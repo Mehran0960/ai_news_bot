@@ -1,6 +1,6 @@
 {
-  "aparat_last_upload_attempt_at": "2026-11-28T18:04:15.040285+00:00",
-  "aparat_last_upload_success_at": "2026-11-28T18:04:18.294576+00:00",
+  "aparat_last_upload_attempt_at": "2026-11-28T18:50:16.761672+00:00",
+  "aparat_last_upload_success_at": "2026-11-28T18:50:19.899016+00:00",
   "catalog_sweep_handoff": {
     "deferred_ids": {},
     "last_handoff_at": "2026-11-28T18:44:24.920343+00:00",
@@ -290748,7 +290748,13 @@
       "youtube_upload_status": "skipped_stale_after_freshness_window"
     },
     "dkp-21258073": {
-      "aparat_upload_status": "pending",
+      "aparat_upload_started_at": "2026-11-28T18:50:16.761672+00:00",
+      "aparat_upload_status": "uploaded",
+      "aparat_uploaded_at": "2026-11-28T18:50:19.899016+00:00",
+      "aparat_video_hash": "lzx900u",
+      "aparat_video_record_id": "74434869",
+      "aparat_video_url": "https://www.aparat.com/v/lzx900u",
+      "aparat_visibility": "public",
       "bale_message_id": 2733,
       "bale_posted_at": "2026-11-28T18:48:04.575112+00:00",
       "brand": "نوزده نودیک",
@@ -290872,8 +290878,16 @@
       "telegram_posted_at": "2026-11-28T18:48:04.479998+00:00",
       "title": "سرهمی ورزشی زنانه نوزده نودیک مدل TS1997",
       "ts": 1795891677.531705,
-      "video_generation_status": "pending",
-      "youtube_upload_status": "pending"
+      "video_file_name": "offerchin-dkp-21258073.mp4",
+      "video_file_names": {
+        "aparat": "offerchin-dkp-21258073.mp4"
+      },
+      "video_generated_at": "2026-11-28T18:50:12.191648+00:00",
+      "video_generation_status": "generated",
+      "video_style_version": 7,
+      "youtube_last_error": "",
+      "youtube_skip_reason": "credentials_not_configured",
+      "youtube_upload_status": "skipped_unavailable"
     },
     "dkp-21259246": {
       "aparat_upload_started_at": "2026-11-28T10:44:24.360119+00:00",
