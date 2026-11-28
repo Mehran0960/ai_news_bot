@@ -1,6 +1,6 @@
 {
-  "aparat_last_upload_attempt_at": "2026-11-28T21:56:22.234580+00:00",
-  "aparat_last_upload_success_at": "2026-11-28T21:56:25.456881+00:00",
+  "aparat_last_upload_attempt_at": "2026-11-28T22:44:27.438825+00:00",
+  "aparat_last_upload_success_at": "2026-11-28T22:44:31.864936+00:00",
   "catalog_sweep_handoff": {
     "deferred_ids": {},
     "last_handoff_at": "2026-11-28T22:28:21.059533+00:00",
@@ -228229,7 +228229,13 @@
       "youtube_upload_status": "skipped_stale_after_freshness_window"
     },
     "dkp-12141228": {
-      "aparat_upload_status": "pending",
+      "aparat_upload_started_at": "2026-11-28T22:44:27.438825+00:00",
+      "aparat_upload_status": "uploaded",
+      "aparat_uploaded_at": "2026-11-28T22:44:31.864936+00:00",
+      "aparat_video_hash": "umuw9v2",
+      "aparat_video_record_id": "74436817",
+      "aparat_video_url": "https://www.aparat.com/v/umuw9v2",
+      "aparat_visibility": "public",
       "bale_message_id": 2740,
       "bale_posted_at": "2026-11-28T22:42:18.826487+00:00",
       "brand": "نانیوا",
@@ -228353,8 +228359,16 @@
       "telegram_posted_at": "2026-11-28T22:42:18.211515+00:00",
       "title": "چرخ گوشت نانیوا مدل MK-G35",
       "ts": 1795905731.491978,
-      "video_generation_status": "pending",
-      "youtube_upload_status": "pending"
+      "video_file_name": "offerchin-dkp-12141228.mp4",
+      "video_file_names": {
+        "aparat": "offerchin-dkp-12141228.mp4"
+      },
+      "video_generated_at": "2026-11-28T22:44:18.767344+00:00",
+      "video_generation_status": "generated",
+      "video_style_version": 7,
+      "youtube_last_error": "",
+      "youtube_skip_reason": "credentials_not_configured",
+      "youtube_upload_status": "skipped_unavailable"
     },
     "dkp-12145114": {
       "aparat_skip_reason": "selection_outside_freshness_window",
