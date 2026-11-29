@@ -1,6 +1,6 @@
 {
-  "aparat_last_upload_attempt_at": "2026-11-29T07:41:29.591857+00:00",
-  "aparat_last_upload_success_at": "2026-11-29T07:41:33.569136+00:00",
+  "aparat_last_upload_attempt_at": "2026-11-29T09:01:30.526813+00:00",
+  "aparat_last_upload_success_at": "2026-11-29T09:01:36.062088+00:00",
   "catalog_sweep_handoff": {
     "deferred_ids": {},
     "last_handoff_at": "2026-11-29T04:32:24.918801+00:00",
@@ -330186,7 +330186,13 @@
       "youtube_upload_status": "skipped_stale_after_freshness_window"
     },
     "dkp-22161579": {
-      "aparat_upload_status": "pending",
+      "aparat_upload_started_at": "2026-11-29T09:01:30.526813+00:00",
+      "aparat_upload_status": "uploaded",
+      "aparat_uploaded_at": "2026-11-29T09:01:36.062088+00:00",
+      "aparat_video_hash": "eef45ro",
+      "aparat_video_record_id": "74441189",
+      "aparat_video_url": "https://www.aparat.com/v/eef45ro",
+      "aparat_visibility": "public",
       "bale_message_id": 2761,
       "bale_posted_at": "2026-11-29T08:51:33.127476+00:00",
       "brand": "",
@@ -330310,8 +330316,16 @@
       "telegram_posted_at": "2026-11-29T08:51:32.393988+00:00",
       "title": "سفره 4 نفره مدل چهارخانه کد 01 سایز 100×72 سانتی‌متر",
       "ts": 1795942284.191394,
-      "video_generation_status": "pending",
-      "youtube_upload_status": "pending"
+      "video_file_name": "offerchin-dkp-22161579.mp4",
+      "video_file_names": {
+        "aparat": "offerchin-dkp-22161579.mp4"
+      },
+      "video_generated_at": "2026-11-29T09:01:23.776231+00:00",
+      "video_generation_status": "generated",
+      "video_style_version": 7,
+      "youtube_last_error": "",
+      "youtube_skip_reason": "credentials_not_configured",
+      "youtube_upload_status": "skipped_unavailable"
     },
     "dkp-22164178": {
       "aparat_skip_reason": "selection_outside_freshness_window",
