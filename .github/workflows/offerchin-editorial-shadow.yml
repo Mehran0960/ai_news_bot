@@ -11,7 +11,7 @@ on:
       - "affilio_radar/editorial_content.py"
       - "affilio_radar/editorial_publisher.py"
   schedule:
-    - cron: "*/10 * * * *"
+    - cron: "0 */2 * * *"
   workflow_dispatch:
 
 permissions:
