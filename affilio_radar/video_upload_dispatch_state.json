@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-29T13:00:14.444922+00:00",
-  "pending_product_queue_count": 2,
-  "last_product_channel_published_at": "2026-11-29T12:56:45.145298+00:00",
+  "aparat_next_upload_at": null,
+  "last_channel_published_at": "2026-11-29T12:56:45.145298+00:00",
+  "filo_upload_interval_policy_version": 3,
   "editorial_video_queue": [
     {
       "content_id": "editorial:measure-room-size",
@@ -17,21 +17,11 @@
       "status": "partial"
     }
   ],
-  "product_publication_plan_cycle_id": "2026-11-29T04:30:12.793308+00:00",
   "emergency_continuity_snapshot_sha256": null,
-  "youtube_upload_pause_reason": null,
-  "product_publication_interval_seconds": 3420.0,
-  "last_channel_published_at": "2026-11-29T12:56:45.145298+00:00",
+  "pending_product_queue_count": 14,
+  "editorial_delivery_queue": {},
   "filo_login_verified_at": "2026-11-29T12:59:34.150692+00:00",
-  "aparat_next_upload_at": null,
-  "filo_login_verification_status": "verified",
-  "next_editorial_planning_at": "2026-11-18T03:07:19.173867+00:00",
   "next_channel_content_due_at": "2026-11-29T13:36:45.145298+00:00",
-  "product_publication_cadence_cycle_id": "2026-11-29T04:30:12.793308+00:00",
-  "youtube_next_upload_at": "2026-11-29T15:01:01.157673+00:00",
-  "editorial_channel_queue": [],
-  "youtube_uploads_paused_until": null,
-  "emergency_continuity_baseline_completed_at": null,
   "published": {
     "dkp-21258073": {
       "aparat_upload_status": "uploaded",
@@ -877,10 +867,20 @@
       "youtube_upload_status": "pending"
     }
   },
-  "emergency_continuity_expires_at": null,
-  "filo_upload_interval_policy_version": 3,
-  "schema_version": 2,
+  "product_publication_cadence_cycle_id": "2026-11-29T04:30:12.793308+00:00",
+  "product_publication_plan_cycle_id": "2026-11-29T04:30:12.793308+00:00",
+  "youtube_next_upload_at": "2026-11-29T15:01:01.157673+00:00",
   "filo_next_upload_at": null,
+  "next_editorial_planning_at": "2026-11-18T03:07:19.173867+00:00",
+  "youtube_uploads_paused_until": null,
   "emergency_continuity_active": false,
-  "editorial_delivery_queue": {}
+  "editorial_channel_queue": [],
+  "emergency_continuity_expires_at": null,
+  "last_product_channel_published_at": "2026-11-29T12:56:45.145298+00:00",
+  "filo_login_verification_status": "verified",
+  "product_publication_interval_seconds": 3420.0,
+  "generated_at": "2026-11-29T13:05:58.734285+00:00",
+  "youtube_upload_pause_reason": null,
+  "emergency_continuity_baseline_completed_at": null,
+  "schema_version": 2
 }
