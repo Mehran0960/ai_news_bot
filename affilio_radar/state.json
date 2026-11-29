@@ -1,6 +1,6 @@
 {
-  "aparat_last_upload_attempt_at": "2026-11-29T03:42:22.568604+00:00",
-  "aparat_last_upload_success_at": "2026-11-29T03:42:26.217304+00:00",
+  "aparat_last_upload_attempt_at": "2026-11-29T04:26:28.933865+00:00",
+  "aparat_last_upload_success_at": "2026-11-29T04:26:32.723234+00:00",
   "catalog_sweep_handoff": {
     "deferred_ids": {},
     "last_handoff_at": "2026-11-29T03:20:15.932233+00:00",
@@ -357083,7 +357083,13 @@
       "youtube_visual_repair_completed_at": ""
     },
     "dkp-22892000": {
-      "aparat_upload_status": "pending",
+      "aparat_upload_started_at": "2026-11-29T04:26:28.933865+00:00",
+      "aparat_upload_status": "uploaded",
+      "aparat_uploaded_at": "2026-11-29T04:26:32.723234+00:00",
+      "aparat_video_hash": "xwacs2h",
+      "aparat_video_record_id": "74437785",
+      "aparat_video_url": "https://www.aparat.com/v/xwacs2h",
+      "aparat_visibility": "public",
       "bale_message_id": 2752,
       "bale_posted_at": "2026-11-29T04:24:25.250242+00:00",
       "brand": "",
@@ -357207,8 +357213,16 @@
       "telegram_posted_at": "2026-11-29T04:24:24.107244+00:00",
       "title": "چتر تاپ مدل T710 طرح چهارخانه",
       "ts": 1795926256.442957,
-      "video_generation_status": "pending",
-      "youtube_upload_status": "pending"
+      "video_file_name": "offerchin-dkp-22892000.mp4",
+      "video_file_names": {
+        "aparat": "offerchin-dkp-22892000.mp4"
+      },
+      "video_generated_at": "2026-11-29T04:26:22.935443+00:00",
+      "video_generation_status": "generated",
+      "video_style_version": 7,
+      "youtube_last_error": "",
+      "youtube_skip_reason": "credentials_not_configured",
+      "youtube_upload_status": "skipped_unavailable"
     },
     "dkp-22892535": {
       "aparat_expiry_status": "tracked",
