@@ -1,6 +1,6 @@
 {
-  "aparat_last_upload_attempt_at": "2026-11-29T19:52:47.731867+00:00",
-  "aparat_last_upload_success_at": "2026-11-29T19:52:57.301405+00:00",
+  "aparat_last_upload_attempt_at": "2026-11-29T20:32:53.021614+00:00",
+  "aparat_last_upload_success_at": "2026-11-29T20:32:59.942819+00:00",
   "catalog_sweep_handoff": {
     "deferred_ids": {},
     "last_handoff_at": "2026-11-29T14:56:38.375703+00:00",
@@ -360574,7 +360574,13 @@
       "youtube_upload_status": "skipped_stale_after_freshness_window"
     },
     "dkp-22556995": {
-      "aparat_upload_status": "pending",
+      "aparat_upload_started_at": "2026-11-29T20:32:53.021614+00:00",
+      "aparat_upload_status": "uploaded",
+      "aparat_uploaded_at": "2026-11-29T20:32:59.942819+00:00",
+      "aparat_video_hash": "vmtyqg8",
+      "aparat_video_record_id": "74450771",
+      "aparat_video_url": "https://www.aparat.com/v/vmtyqg8",
+      "aparat_visibility": "public",
       "bale_message_id": 2785,
       "bale_posted_at": "2026-11-29T20:30:33.601430+00:00",
       "brand": "",
@@ -360698,8 +360704,16 @@
       "telegram_posted_at": "2026-11-29T20:30:33.547657+00:00",
       "title": "شلوار ورزشی ایکس پروداکتس مدل Nki Fit با فیت معمولی، کمر کشی، جنس آیرو خارجی، فاق متوسط و طراحی ساده مناسب استفاده ورزش و روزمره",
       "ts": 1795984227.34114,
-      "video_generation_status": "pending",
-      "youtube_upload_status": "pending"
+      "video_file_name": "offerchin-dkp-22556995.mp4",
+      "video_file_names": {
+        "aparat": "offerchin-dkp-22556995.mp4"
+      },
+      "video_generated_at": "2026-11-29T20:32:36.188346+00:00",
+      "video_generation_status": "generated",
+      "video_style_version": 7,
+      "youtube_last_error": "",
+      "youtube_skip_reason": "credentials_not_configured",
+      "youtube_upload_status": "skipped_unavailable"
     },
     "dkp-22558780": {
       "aparat_skip_reason": "selection_outside_freshness_window",
