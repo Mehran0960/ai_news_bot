@@ -4736,188 +4736,6 @@
   "content_delivery_history": [
     {
       "attempt_count": 1,
-      "content_id": "dkp-736874",
-      "content_type": "product",
-      "last_attempt_at": "2026-11-24T00:03:45.801113+00:00",
-      "last_detail": "telegram=sent,bale=sent,rubika=sent,eitaa=not_connected",
-      "next_attempt_at": "2026-11-24T00:02:50.852075+00:00",
-      "payload": {
-        "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-736874%2F",
-        "availability": "in_stock",
-        "availability_source": "digikala_api",
-        "caption_experiment_id": "offerchin-caption-v1",
-        "caption_variant": "B",
-        "catalog_best_selling_category_id": "11553",
-        "catalog_best_selling_category_name": "اسباب بازی سگ",
-        "catalog_best_selling_rank": 9,
-        "catalog_best_selling_ranks_by_category": {
-          "11553": {
-            "category_name": "اسباب بازی سگ",
-            "observed_at": "2026-11-23T11:09:25.488383+00:00",
-            "rank": 9,
-            "rank_history": [
-              {
-                "category_name": "اسباب بازی سگ",
-                "observed_at": "2026-11-23T11:09:25.488383+00:00",
-                "rank": 9
-              }
-            ]
-          }
-        },
-        "catalog_cycle_completed_at": "2026-11-23T11:36:38.054198+00:00",
-        "catalog_cycle_snapshot_rank": 389,
-        "catalog_rank_observed_at": "2026-11-23T11:09:25.488383+00:00",
-        "catalog_sort_mode": "best_selling",
-        "category": "kids_sports",
-        "checked_at": "2026-11-23T11:43:47.305781+00:00",
-        "click_count_30d": 0,
-        "content_id": "dkp-736874",
-        "creative_experiment_id": "offerchin-creative-v1",
-        "creative_variant": "A",
-        "current_demand_verified": false,
-        "current_price": 239000,
-        "deal_expires_at": "",
-        "demand_observed_at": "",
-        "demand_signal_source": "",
-        "demand_window_hours": 0.0,
-        "discount_attractiveness_evidence": "live_retailer_markdown_only",
-        "discount_attractiveness_minimum_for_publication": 40.0,
-        "discount_attractiveness_score": 52.89,
-        "discount_percent": 35,
-        "discount_vs_30d_median_pct": 0,
-        "expiry_deadline_verified_directly": false,
-        "expiry_deadline_verified_from_site_card": false,
-        "expiry_estimated": false,
-        "expiry_source": "unavailable",
-        "has_affiliate_link": true,
-        "historical_deal_eligible": false,
-        "historical_discount_savings_toman": 0,
-        "history_checked_at": "2026-11-23T11:44:08.495177+00:00",
-        "history_days": 1,
-        "history_end_day": "2026-11-23",
-        "history_high_toman": 239000,
-        "history_low_toman": 239000,
-        "history_median_toman": 239000,
-        "history_source": "radar_daily_snapshots",
-        "history_stable_low_toman": null,
-        "history_start_day": "2026-11-23",
-        "history_status": "pending_history",
-        "image_url": "https://dkstatics-public.digikala.com/digikala-products/4699b7d3c2261cccea1b762e034bcf57819cbaa8_1783408362.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90",
-        "market_price_advantage_pct": null,
-        "market_publish_blocked": false,
-        "market_status": "not_checked",
-        "market_value_status": "unknown",
-        "merchant": "دیجی‌کالا",
-        "offerchin_four_factor": {
-          "balanced_score": 58.04,
-          "dimensions": [
-            "live_demand",
-            "generality",
-            "discount_attractiveness"
-          ],
-          "discount_attractiveness": 52.89,
-          "discount_evidence": "live_retailer_markdown_only",
-          "generality": 44.0,
-          "generality_group": "pet_care",
-          "live_demand": 99.47,
-          "policy_version": "offerchin_three_factor_harmonic_v5",
-          "price_independent": true,
-          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
-          "scored_at": "2026-11-23T11:44:08.497544+00:00",
-          "weakest_factor_score": 44.0
-        },
-        "original_price": 366500,
-        "pct_above_stable_low": null,
-        "product_id": "dkp-736874",
-        "product_url": "https://www.digikala.com/product/dkp-736874/",
-        "promo_score": 24,
-        "publication_policy": "offerchin_three_factor_harmonic_v5",
-        "qualifies_as_deal": true,
-        "rating": 3.91,
-        "recent_review_growth_7d": 0,
-        "recent_review_growth_window": 0,
-        "review_count": 1384,
-        "savings_toman": 127500,
-        "selection_bestseller_category_count": 1,
-        "selection_bestseller_rank": 9,
-        "selection_bestseller_rank_improvement": 0,
-        "selection_demand_evidence": "digikala_native_bestseller_rank",
-        "selection_demand_quality": "direct_relative_sales_rank_not_units_sold",
-        "selection_demand_scope": "digikala_store_only",
-        "selection_discount_band": "1%+",
-        "selection_discount_floor": 1,
-        "selection_fallback_mode": "normal",
-        "selection_four_factor": {
-          "balanced_score": 58.04,
-          "dimensions": [
-            "live_demand",
-            "generality",
-            "discount_attractiveness"
-          ],
-          "discount_attractiveness": 52.89,
-          "discount_evidence": "live_retailer_markdown_only",
-          "generality": 44.0,
-          "generality_group": "pet_care",
-          "live_demand": 99.47,
-          "policy_version": "offerchin_three_factor_harmonic_v5",
-          "price_independent": true,
-          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
-          "scored_at": "2026-11-23T11:44:08.497544+00:00",
-          "weakest_factor_score": 44.0
-        },
-        "selection_review_growth_evidence": "none",
-        "selection_value_evidence": "retailer_listed_markdown_only",
-        "sequence_number": 1774,
-        "title": "اسباب بازی دندونی سگ و گربه مدل استخوان"
-      },
-      "platforms": {
-        "aparat": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "bale": {
-          "attempt_started_at": "2026-11-24T00:03:45.801113+00:00",
-          "attempts": 1,
-          "status": "sent",
-          "updated_at": "2026-11-24T00:03:53.776224+00:00"
-        },
-        "eitaa": {
-          "attempts": 0,
-          "last_error": "credentials_not_configured",
-          "status": "not_connected",
-          "updated_at": "2026-11-24T00:03:45.801113+00:00"
-        },
-        "filo": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "rubika": {
-          "attempt_started_at": "2026-11-24T00:03:45.801113+00:00",
-          "attempts": 1,
-          "status": "sent",
-          "updated_at": "2026-11-24T00:03:58.313966+00:00"
-        },
-        "telegram": {
-          "attempt_started_at": "2026-11-24T00:03:45.801113+00:00",
-          "attempts": 1,
-          "status": "sent",
-          "updated_at": "2026-11-24T00:03:53.305196+00:00"
-        },
-        "youtube": {
-          "attempts": 0,
-          "status": "pending"
-        }
-      },
-      "product_id": "dkp-736874",
-      "product_plan_cycle_id": "2026-11-23T23:50:29.826630+00:00",
-      "scheduled_at": "2026-11-24T00:02:50.852075+00:00",
-      "selected_at": "2026-11-23T11:44:12.481782+00:00",
-      "sequence_number": 1774,
-      "status": "published",
-      "updated_at": "2026-11-24T00:03:58.680597+00:00"
-    },
-    {
-      "attempt_count": 1,
       "content_id": "dkp-22967116",
       "content_type": "product",
       "last_attempt_at": "2026-11-24T00:39:37.015921+00:00",
@@ -41871,6 +41689,188 @@
       "sequence_number": 1973,
       "status": "stale_selection",
       "updated_at": "2026-11-29T08:11:18.481227+00:00"
+    },
+    {
+      "attempt_count": 1,
+      "content_id": "dkp-22161579",
+      "content_type": "product",
+      "last_attempt_at": "2026-11-29T08:51:24.191394+00:00",
+      "last_detail": "telegram=sent,bale=sent,rubika=sent,eitaa=not_connected",
+      "next_attempt_at": "2026-11-29T08:44:35.419262+00:00",
+      "payload": {
+        "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-22161579%2F",
+        "availability": "in_stock",
+        "availability_source": "digikala_api",
+        "caption_experiment_id": "offerchin-caption-v1",
+        "caption_variant": "B",
+        "catalog_best_selling_category_id": "9279",
+        "catalog_best_selling_category_name": "سفره",
+        "catalog_best_selling_rank": 1,
+        "catalog_best_selling_ranks_by_category": {
+          "9279": {
+            "category_name": "سفره",
+            "observed_at": "2026-11-28T23:42:22.035310+00:00",
+            "rank": 1,
+            "rank_history": [
+              {
+                "category_name": "سفره",
+                "observed_at": "2026-11-28T23:42:22.035310+00:00",
+                "rank": 1
+              }
+            ]
+          }
+        },
+        "catalog_cycle_completed_at": "2026-11-29T00:50:10.750608+00:00",
+        "catalog_cycle_snapshot_rank": 988,
+        "catalog_rank_observed_at": "2026-11-28T23:42:22.035310+00:00",
+        "catalog_sort_mode": "best_selling",
+        "category": "home",
+        "checked_at": "2026-11-29T01:21:43.039578+00:00",
+        "click_count_30d": 0,
+        "content_id": "dkp-22161579",
+        "creative_experiment_id": "offerchin-creative-v1",
+        "creative_variant": "B",
+        "current_demand_verified": false,
+        "current_price": 459000,
+        "deal_expires_at": "",
+        "demand_observed_at": "",
+        "demand_signal_source": "",
+        "demand_window_hours": 0.0,
+        "discount_attractiveness_evidence": "live_retailer_markdown_only",
+        "discount_attractiveness_minimum_for_publication": 40.0,
+        "discount_attractiveness_score": 50.43,
+        "discount_percent": 29,
+        "discount_vs_30d_median_pct": 0,
+        "expiry_deadline_verified_directly": false,
+        "expiry_deadline_verified_from_site_card": false,
+        "expiry_estimated": false,
+        "expiry_source": "unavailable",
+        "has_affiliate_link": true,
+        "historical_deal_eligible": false,
+        "historical_discount_savings_toman": 0,
+        "history_checked_at": "2026-11-29T01:22:12.117624+00:00",
+        "history_days": 1,
+        "history_end_day": "2026-11-29",
+        "history_high_toman": 459000,
+        "history_low_toman": 459000,
+        "history_median_toman": 459000,
+        "history_source": "radar_daily_snapshots",
+        "history_stable_low_toman": null,
+        "history_start_day": "2026-11-29",
+        "history_status": "pending_history",
+        "image_url": "https://dkstatics-public.digikala.com/digikala-products/4bd54ad09bf470776d99b81a4b2898a58bf03fb8_1788940042.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90",
+        "market_price_advantage_pct": null,
+        "market_publish_blocked": false,
+        "market_status": "not_checked",
+        "market_value_status": "unknown",
+        "merchant": "دیجی‌کالا",
+        "offerchin_four_factor": {
+          "balanced_score": 71.62,
+          "dimensions": [
+            "live_demand",
+            "generality",
+            "discount_attractiveness"
+          ],
+          "discount_attractiveness": 50.43,
+          "discount_evidence": "live_retailer_markdown_only",
+          "generality": 84.0,
+          "generality_group": "home_living",
+          "live_demand": 98.47,
+          "policy_version": "offerchin_three_factor_harmonic_v5",
+          "price_independent": true,
+          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
+          "scored_at": "2026-11-29T01:22:25.533374+00:00",
+          "weakest_factor_score": 50.43
+        },
+        "original_price": 649000,
+        "pct_above_stable_low": null,
+        "product_id": "dkp-22161579",
+        "product_url": "https://www.digikala.com/product/dkp-22161579/",
+        "promo_score": 21,
+        "publication_policy": "offerchin_three_factor_harmonic_v5",
+        "qualifies_as_deal": true,
+        "rating": 4.35,
+        "recent_review_growth_7d": 0,
+        "recent_review_growth_window": 0,
+        "review_count": 20,
+        "savings_toman": 190000,
+        "selection_bestseller_category_count": 1,
+        "selection_bestseller_rank": 1,
+        "selection_bestseller_rank_improvement": 0,
+        "selection_demand_evidence": "digikala_native_bestseller_rank",
+        "selection_demand_quality": "direct_relative_sales_rank_not_units_sold",
+        "selection_demand_scope": "digikala_store_only",
+        "selection_discount_band": "1%+",
+        "selection_discount_floor": 1,
+        "selection_fallback_mode": "normal",
+        "selection_four_factor": {
+          "balanced_score": 71.62,
+          "dimensions": [
+            "live_demand",
+            "generality",
+            "discount_attractiveness"
+          ],
+          "discount_attractiveness": 50.43,
+          "discount_evidence": "live_retailer_markdown_only",
+          "generality": 84.0,
+          "generality_group": "home_living",
+          "live_demand": 98.47,
+          "policy_version": "offerchin_three_factor_harmonic_v5",
+          "price_independent": true,
+          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
+          "scored_at": "2026-11-29T01:22:25.533374+00:00",
+          "weakest_factor_score": 50.43
+        },
+        "selection_review_growth_evidence": "none",
+        "selection_value_evidence": "retailer_listed_markdown_only",
+        "sequence_number": 1974,
+        "title": "سفره 4 نفره مدل چهارخانه کد 01 سایز 100×72 سانتی‌متر"
+      },
+      "platforms": {
+        "aparat": {
+          "attempts": 0,
+          "status": "pending"
+        },
+        "bale": {
+          "attempt_started_at": "2026-11-29T08:51:24.191394+00:00",
+          "attempts": 1,
+          "status": "sent",
+          "updated_at": "2026-11-29T08:51:33.127476+00:00"
+        },
+        "eitaa": {
+          "attempts": 0,
+          "last_error": "credentials_not_configured",
+          "status": "not_connected",
+          "updated_at": "2026-11-29T08:51:24.191394+00:00"
+        },
+        "filo": {
+          "attempts": 0,
+          "status": "pending"
+        },
+        "rubika": {
+          "attempt_started_at": "2026-11-29T08:51:24.191394+00:00",
+          "attempts": 1,
+          "status": "sent",
+          "updated_at": "2026-11-29T08:51:37.019449+00:00"
+        },
+        "telegram": {
+          "attempt_started_at": "2026-11-29T08:51:24.191394+00:00",
+          "attempts": 1,
+          "status": "sent",
+          "updated_at": "2026-11-29T08:51:32.393988+00:00"
+        },
+        "youtube": {
+          "attempts": 0,
+          "status": "pending"
+        }
+      },
+      "product_id": "dkp-22161579",
+      "product_plan_cycle_id": "2026-11-29T04:30:12.793308+00:00",
+      "scheduled_at": "2026-11-29T08:44:35.419262+00:00",
+      "selected_at": "2026-11-29T01:22:31.614761+00:00",
+      "sequence_number": 1974,
+      "status": "published",
+      "updated_at": "2026-11-29T08:51:37.487801+00:00"
     }
   ],
   "content_delivery_last_enqueue_summary": {
@@ -41885,7 +41885,7 @@
       "attempt_count": 0,
       "content_id": "dkp-13065037",
       "content_type": "product",
-      "next_attempt_at": "2026-11-29T11:07:35.419262+00:00",
+      "next_attempt_at": "2026-11-29T11:14:37.486492+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-13065037%2F",
         "availability": "in_stock",
@@ -42048,7 +42048,7 @@
       },
       "product_id": "dkp-13065037",
       "product_plan_cycle_id": "2026-11-29T04:30:12.793308+00:00",
-      "scheduled_at": "2026-11-29T11:07:35.419262+00:00",
+      "scheduled_at": "2026-11-29T11:14:37.486492+00:00",
       "selected_at": "2026-11-29T01:22:31.614761+00:00",
       "sequence_number": 1978,
       "status": "queued"
@@ -42057,7 +42057,7 @@
       "attempt_count": 0,
       "content_id": "dkp-21976880",
       "content_type": "product",
-      "next_attempt_at": "2026-11-29T09:24:35.419262+00:00",
+      "next_attempt_at": "2026-11-29T09:31:37.486492+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-21976880%2F",
         "availability": "in_stock",
@@ -42238,7 +42238,7 @@
       },
       "product_id": "dkp-21976880",
       "product_plan_cycle_id": "2026-11-29T04:30:12.793308+00:00",
-      "scheduled_at": "2026-11-29T09:24:35.419262+00:00",
+      "scheduled_at": "2026-11-29T09:31:37.486492+00:00",
       "selected_at": "2026-11-29T01:22:31.614761+00:00",
       "sequence_number": 1975,
       "status": "queued"
@@ -42247,7 +42247,7 @@
       "attempt_count": 0,
       "content_id": "dkp-22034252",
       "content_type": "product",
-      "next_attempt_at": "2026-11-29T09:55:35.419262+00:00",
+      "next_attempt_at": "2026-11-29T10:02:37.486492+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-22034252%2F",
         "availability": "in_stock",
@@ -42410,187 +42410,16 @@
       },
       "product_id": "dkp-22034252",
       "product_plan_cycle_id": "2026-11-29T04:30:12.793308+00:00",
-      "scheduled_at": "2026-11-29T09:55:35.419262+00:00",
+      "scheduled_at": "2026-11-29T10:02:37.486492+00:00",
       "selected_at": "2026-11-29T01:22:31.614761+00:00",
       "sequence_number": 1976,
-      "status": "queued"
-    },
-    "dkp-22161579": {
-      "attempt_count": 0,
-      "content_id": "dkp-22161579",
-      "content_type": "product",
-      "next_attempt_at": "2026-11-29T08:44:35.419262+00:00",
-      "payload": {
-        "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-22161579%2F",
-        "availability": "in_stock",
-        "availability_source": "digikala_api",
-        "caption_experiment_id": "offerchin-caption-v1",
-        "caption_variant": "B",
-        "catalog_best_selling_category_id": "9279",
-        "catalog_best_selling_category_name": "سفره",
-        "catalog_best_selling_rank": 1,
-        "catalog_best_selling_ranks_by_category": {
-          "9279": {
-            "category_name": "سفره",
-            "observed_at": "2026-11-28T23:42:22.035310+00:00",
-            "rank": 1,
-            "rank_history": [
-              {
-                "category_name": "سفره",
-                "observed_at": "2026-11-28T23:42:22.035310+00:00",
-                "rank": 1
-              }
-            ]
-          }
-        },
-        "catalog_cycle_completed_at": "2026-11-29T00:50:10.750608+00:00",
-        "catalog_cycle_snapshot_rank": 988,
-        "catalog_rank_observed_at": "2026-11-28T23:42:22.035310+00:00",
-        "catalog_sort_mode": "best_selling",
-        "category": "home",
-        "checked_at": "2026-11-29T01:21:43.039578+00:00",
-        "click_count_30d": 0,
-        "content_id": "dkp-22161579",
-        "creative_experiment_id": "offerchin-creative-v1",
-        "creative_variant": "B",
-        "current_demand_verified": false,
-        "current_price": 459000,
-        "deal_expires_at": "",
-        "demand_observed_at": "",
-        "demand_signal_source": "",
-        "demand_window_hours": 0.0,
-        "discount_attractiveness_evidence": "live_retailer_markdown_only",
-        "discount_attractiveness_minimum_for_publication": 40.0,
-        "discount_attractiveness_score": 50.43,
-        "discount_percent": 29,
-        "discount_vs_30d_median_pct": 0,
-        "expiry_deadline_verified_directly": false,
-        "expiry_deadline_verified_from_site_card": false,
-        "expiry_estimated": false,
-        "expiry_source": "unavailable",
-        "has_affiliate_link": true,
-        "historical_deal_eligible": false,
-        "historical_discount_savings_toman": 0,
-        "history_checked_at": "2026-11-29T01:22:12.117624+00:00",
-        "history_days": 1,
-        "history_end_day": "2026-11-29",
-        "history_high_toman": 459000,
-        "history_low_toman": 459000,
-        "history_median_toman": 459000,
-        "history_source": "radar_daily_snapshots",
-        "history_stable_low_toman": null,
-        "history_start_day": "2026-11-29",
-        "history_status": "pending_history",
-        "image_url": "https://dkstatics-public.digikala.com/digikala-products/4bd54ad09bf470776d99b81a4b2898a58bf03fb8_1788940042.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90",
-        "market_price_advantage_pct": null,
-        "market_publish_blocked": false,
-        "market_status": "not_checked",
-        "market_value_status": "unknown",
-        "merchant": "دیجی‌کالا",
-        "offerchin_four_factor": {
-          "balanced_score": 71.62,
-          "dimensions": [
-            "live_demand",
-            "generality",
-            "discount_attractiveness"
-          ],
-          "discount_attractiveness": 50.43,
-          "discount_evidence": "live_retailer_markdown_only",
-          "generality": 84.0,
-          "generality_group": "home_living",
-          "live_demand": 98.47,
-          "policy_version": "offerchin_three_factor_harmonic_v5",
-          "price_independent": true,
-          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
-          "scored_at": "2026-11-29T01:22:25.533374+00:00",
-          "weakest_factor_score": 50.43
-        },
-        "original_price": 649000,
-        "pct_above_stable_low": null,
-        "product_id": "dkp-22161579",
-        "product_url": "https://www.digikala.com/product/dkp-22161579/",
-        "promo_score": 21,
-        "publication_policy": "offerchin_three_factor_harmonic_v5",
-        "qualifies_as_deal": true,
-        "rating": 4.35,
-        "recent_review_growth_7d": 0,
-        "recent_review_growth_window": 0,
-        "review_count": 20,
-        "savings_toman": 190000,
-        "selection_bestseller_category_count": 1,
-        "selection_bestseller_rank": 1,
-        "selection_bestseller_rank_improvement": 0,
-        "selection_demand_evidence": "digikala_native_bestseller_rank",
-        "selection_demand_quality": "direct_relative_sales_rank_not_units_sold",
-        "selection_demand_scope": "digikala_store_only",
-        "selection_discount_band": "1%+",
-        "selection_discount_floor": 1,
-        "selection_fallback_mode": "normal",
-        "selection_four_factor": {
-          "balanced_score": 71.62,
-          "dimensions": [
-            "live_demand",
-            "generality",
-            "discount_attractiveness"
-          ],
-          "discount_attractiveness": 50.43,
-          "discount_evidence": "live_retailer_markdown_only",
-          "generality": 84.0,
-          "generality_group": "home_living",
-          "live_demand": 98.47,
-          "policy_version": "offerchin_three_factor_harmonic_v5",
-          "price_independent": true,
-          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
-          "scored_at": "2026-11-29T01:22:25.533374+00:00",
-          "weakest_factor_score": 50.43
-        },
-        "selection_review_growth_evidence": "none",
-        "selection_value_evidence": "retailer_listed_markdown_only",
-        "sequence_number": 1974,
-        "title": "سفره 4 نفره مدل چهارخانه کد 01 سایز 100×72 سانتی‌متر"
-      },
-      "platforms": {
-        "aparat": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "bale": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "eitaa": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "filo": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "rubika": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "telegram": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "youtube": {
-          "attempts": 0,
-          "status": "pending"
-        }
-      },
-      "product_id": "dkp-22161579",
-      "product_plan_cycle_id": "2026-11-29T04:30:12.793308+00:00",
-      "scheduled_at": "2026-11-29T08:44:35.419262+00:00",
-      "selected_at": "2026-11-29T01:22:31.614761+00:00",
-      "sequence_number": 1974,
       "status": "queued"
     },
     "dkp-594805": {
       "attempt_count": 0,
       "content_id": "dkp-594805",
       "content_type": "product",
-      "next_attempt_at": "2026-11-29T10:26:35.419262+00:00",
+      "next_attempt_at": "2026-11-29T10:33:37.486492+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-594805%2F",
         "availability": "in_stock",
@@ -42753,7 +42582,7 @@
       },
       "product_id": "dkp-594805",
       "product_plan_cycle_id": "2026-11-29T04:30:12.793308+00:00",
-      "scheduled_at": "2026-11-29T10:26:35.419262+00:00",
+      "scheduled_at": "2026-11-29T10:33:37.486492+00:00",
       "selected_at": "2026-11-29T01:22:31.614761+00:00",
       "sequence_number": 1977,
       "status": "queued"
@@ -122606,7 +122435,7 @@
       "body": "برای وسایل خانه، ابتدا فضای نصب و مسیر عبور کالا را اندازه بگیر. عرض در، راه‌پله، آسانسور و محل قرارگیری را هم حساب کن. به ابعاد بسته‌بندی و خود محصول توجه کن؛ عکس‌ها همیشه مقیاس واقعی را نشان نمی‌دهند.",
       "content_fingerprint": "6879b6a9ecb7698c71449134da41ead6988530aa58471a198e4b2c075b49143d",
       "content_id": "editorial:measure-room-size",
-      "delivery_duration_seconds": 1.4,
+      "delivery_duration_seconds": 2.2,
       "delivery_event_id": "editorial:measure-room-size:sequence:1554",
       "destinations": {
         "aparat": {
@@ -122669,8 +122498,8 @@
       "attempt_count": 0,
       "content_id": "editorial:measure-room-size",
       "content_type": "editorial",
-      "delivery_duration_seconds": 1.4,
-      "delivery_started_at": "2026-11-29T08:11:21.287795+00:00",
+      "delivery_duration_seconds": 2.2,
+      "delivery_started_at": "2026-11-29T08:51:38.873126+00:00",
       "next_attempt_at": "2026-11-18T03:07:19.173867+00:00",
       "payload": {
         "body": "برای وسایل خانه، ابتدا فضای نصب و مسیر عبور کالا را اندازه بگیر. عرض در، راه‌پله، آسانسور و محل قرارگیری را هم حساب کن. به ابعاد بسته‌بندی و خود محصول توجه کن؛ عکس‌ها همیشه مقیاس واقعی را نشان نمی‌دهند.",
@@ -123192,13 +123021,13 @@
       }
     }
   },
-  "last_channel_published_at": "2026-11-29T07:31:35.419262+00:00",
+  "last_channel_published_at": "2026-11-29T08:51:37.486492+00:00",
   "last_content_selection_at": "2026-11-29T01:22:31.614761+00:00",
   "last_editorial_attempt_at": "2026-11-18T02:10:38.177140+00:00",
   "last_editorial_confirmed_at": "2026-11-18T02:10:49.933296+00:00",
   "last_editorial_empty_bank_check_at": "2026-11-18T01:24:46.585898+00:00",
-  "last_product_channel_published_at": "2026-11-29T07:31:35.419262+00:00",
-  "last_published_at": "2026-11-29T07:31:35.419262+00:00",
+  "last_product_channel_published_at": "2026-11-29T08:51:37.486492+00:00",
+  "last_published_at": "2026-11-29T08:51:37.486492+00:00",
   "market_price_api_checks": {
     "dkp-10003939": {
       "checked_at": "2026-11-15T16:33:16.406305+00:00",
@@ -181019,8 +180848,8 @@
     }
   },
   "product_publication_cadence": {
-    "calculated_at": "2026-11-29T07:31:35.419267+00:00",
-    "candidate_count": 6,
+    "calculated_at": "2026-11-29T08:51:37.486501+00:00",
+    "candidate_count": 4,
     "catalog_cycle_id": "2026-11-29T04:30:12.793308+00:00",
     "current_cycle_started_at": "2026-11-29T04:30:13.275750+00:00",
     "daily_post_limit": 72,
@@ -181032,20 +180861,20 @@
     "interval_seconds": 3420.0,
     "last_clean_cycle_completed_at": "2026-11-29T04:30:12.793308+00:00",
     "maximum_product_interval_seconds": 3420,
-    "plan_anchor_at": "2026-11-29T07:31:35.419262+00:00",
+    "plan_anchor_at": "2026-11-29T08:51:37.486492+00:00",
     "plan_anchor_kind": "last_channel_provisional",
-    "planned_product_slots": 6,
-    "planned_window_end_at": "2026-11-29T13:13:35.419262+00:00",
+    "planned_product_slots": 4,
+    "planned_window_end_at": "2026-11-29T12:39:37.486492+00:00",
     "policy": "shared_variable_31_to_47_minute_channel_spacing_with_product_max_interval_57_minutes_and_provisional_fallback",
     "scan_eta_is_provisional": true,
     "scan_eta_source": "provisional_max_interval_after_overdue_or_missing_scan_eta",
     "scheduled_product_count": 10,
-    "seconds_from_plan_anchor_to_next_scan": 20520,
+    "seconds_from_plan_anchor_to_next_scan": 13680,
     "seconds_until_estimated_next_clean_scan": 0.0
   },
   "product_publication_interval_seconds": 3420.0,
   "product_publication_plan": {
-    "anchor_at": "2026-11-29T07:31:35.419262+00:00",
+    "anchor_at": "2026-11-29T08:51:37.486492+00:00",
     "anchor_kind": "last_channel_provisional",
     "catalog_cycle_id": "2026-11-29T04:30:12.793308+00:00",
     "first_slot_due_now": false,
@@ -181053,19 +180882,17 @@
     "interval_seconds": 3420.0,
     "maximum_product_interval_seconds": 3420,
     "next_clean_scan_at": "",
-    "pending_product_count": 6,
+    "pending_product_count": 4,
     "product_ids": [
-      "dkp-2325246",
-      "dkp-22161579",
       "dkp-21976880",
       "dkp-22034252",
       "dkp-594805",
       "dkp-13065037"
     ],
-    "scheduled_product_count": 6,
-    "updated_at": "2026-11-29T07:31:35.419267+00:00"
+    "scheduled_product_count": 4,
+    "updated_at": "2026-11-29T08:51:37.486501+00:00"
   },
-  "product_publication_plan_anchor_at": "2026-11-29T07:31:35.419262+00:00",
+  "product_publication_plan_anchor_at": "2026-11-29T08:51:37.486492+00:00",
   "product_publication_plan_anchor_kind": "last_channel_provisional",
   "product_publication_plan_cycle_id": "2026-11-29T04:30:12.793308+00:00",
   "publication_diversity_fallback_count": 5307,
@@ -330357,6 +330184,134 @@
       "youtube_skip_reason": "selection_outside_freshness_window",
       "youtube_skip_recorded_at": "2026-11-29T06:45:52.176992+00:00",
       "youtube_upload_status": "skipped_stale_after_freshness_window"
+    },
+    "dkp-22161579": {
+      "aparat_upload_status": "pending",
+      "bale_message_id": 2761,
+      "bale_posted_at": "2026-11-29T08:51:33.127476+00:00",
+      "brand": "",
+      "caption_deadline_format_version": 14,
+      "caption_experiment_id": "offerchin-caption-v1",
+      "caption_variant": "B",
+      "catalog_best_selling_category_id": "9279",
+      "catalog_best_selling_category_name": "سفره",
+      "catalog_best_selling_rank": 1,
+      "catalog_best_selling_ranks_by_category": {
+        "9279": {
+          "category_name": "سفره",
+          "observed_at": "2026-11-28T23:42:22.035310+00:00",
+          "rank": 1,
+          "rank_history": [
+            {
+              "category_name": "سفره",
+              "observed_at": "2026-11-28T23:42:22.035310+00:00",
+              "rank": 1
+            }
+          ]
+        }
+      },
+      "catalog_category_id": "",
+      "catalog_category_ids": [],
+      "catalog_category_name": "",
+      "catalog_category_path": "",
+      "catalog_cycle_completed_at": "2026-11-29T00:50:10.750608+00:00",
+      "catalog_cycle_snapshot_rank": 988,
+      "catalog_rank_observed_at": "2026-11-28T23:42:22.035310+00:00",
+      "catalog_sort_mode": "best_selling",
+      "click_count_30d": 0,
+      "click_tracking_url": "",
+      "content_id": "dkp-22161579",
+      "content_type": "product",
+      "creative_experiment_id": "offerchin-creative-v1",
+      "creative_variant": "B",
+      "delivery_attempts": {
+        "aparat": 0,
+        "bale": 1,
+        "eitaa": 0,
+        "filo": 0,
+        "rubika": 1,
+        "telegram": 1,
+        "youtube": 0
+      },
+      "delivery_last_attempt_at": "2026-11-29T08:51:37.019472+00:00",
+      "delivery_status": {
+        "bale": "sent",
+        "eitaa": "not_connected",
+        "rubika": "sent",
+        "telegram": "sent"
+      },
+      "delivery_version": 1,
+      "discount_vs_30d_median_pct": 0,
+      "distribution_queue_id": "dkp-22161579:2026-11-29T01:22:31.614761+00:00",
+      "emergency_continuity_baseline_completed_at": "",
+      "emergency_continuity_quality_score": null,
+      "emergency_continuity_snapshot_sha256": "",
+      "expires_at": "",
+      "expiry_deadline_verified_directly": false,
+      "expiry_deadline_verified_from_site_card": false,
+      "expiry_estimated": false,
+      "expiry_source": "unavailable",
+      "filo_upload_status": "pending",
+      "historical_deal_eligible": false,
+      "history_checked_at": "2026-11-29T01:22:12.117624+00:00",
+      "history_days": 1,
+      "history_status": "pending_history",
+      "image_url": "https://dkstatics-public.digikala.com/digikala-products/4bd54ad09bf470776d99b81a4b2898a58bf03fb8_1788940042.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90",
+      "market_price_advantage_pct": null,
+      "market_price_checked_at": "",
+      "market_reference_kind": "",
+      "market_status": "not_checked",
+      "platform_message_ids": {
+        "rubika": "1986840761329588651"
+      },
+      "posted_current_price": 459000,
+      "posted_discount_percent": 29,
+      "posted_original_price": 649000,
+      "product_url": "https://www.digikala.com/product/dkp-22161579/",
+      "promo_score": 21,
+      "publication_category": "home",
+      "publication_family": "digikala_category:9279",
+      "publication_use_case": "home_living",
+      "review_growth_proxy_count": 0,
+      "review_growth_proxy_observed_at": "",
+      "review_growth_proxy_source": "",
+      "review_growth_proxy_verified": false,
+      "review_growth_proxy_window_hours": 0.0,
+      "rubika_posted_at": "2026-11-29T08:51:37.019449+00:00",
+      "selection_bestseller_category_count": 1,
+      "selection_bestseller_rank": 1,
+      "selection_bestseller_rank_improvement": 0,
+      "selection_continuity_mode": "",
+      "selection_demand_evidence": "digikala_native_bestseller_rank",
+      "selection_demand_quality": "direct_relative_sales_rank_not_units_sold",
+      "selection_discount_band": "1%+",
+      "selection_discount_floor": 1,
+      "selection_four_factor": {
+        "balanced_score": 71.62,
+        "dimensions": [
+          "live_demand",
+          "generality",
+          "discount_attractiveness"
+        ],
+        "discount_attractiveness": 50.43,
+        "discount_evidence": "live_retailer_markdown_only",
+        "generality": 84.0,
+        "generality_group": "home_living",
+        "live_demand": 98.47,
+        "policy_version": "offerchin_three_factor_harmonic_v5",
+        "price_independent": true,
+        "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
+        "scored_at": "2026-11-29T01:22:25.533374+00:00",
+        "weakest_factor_score": 50.43
+      },
+      "selection_review_growth_evidence": "none",
+      "sequence_number": 1974,
+      "telegram_message_id": 2031,
+      "telegram_posted_at": "2026-11-29T08:51:32.393988+00:00",
+      "title": "سفره 4 نفره مدل چهارخانه کد 01 سایز 100×72 سانتی‌متر",
+      "ts": 1795942284.191394,
+      "video_generation_status": "pending",
+      "youtube_upload_status": "pending"
     },
     "dkp-22164178": {
       "aparat_skip_reason": "selection_outside_freshness_window",
