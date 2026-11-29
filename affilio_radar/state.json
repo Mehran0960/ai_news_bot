@@ -1,6 +1,6 @@
 {
-  "aparat_last_upload_attempt_at": "2026-11-29T16:30:38.232326+00:00",
-  "aparat_last_upload_success_at": "2026-11-29T16:30:43.358324+00:00",
+  "aparat_last_upload_attempt_at": "2026-11-29T17:13:47.138111+00:00",
+  "aparat_last_upload_success_at": "2026-11-29T17:13:51.255172+00:00",
   "catalog_sweep_handoff": {
     "deferred_ids": {},
     "last_handoff_at": "2026-11-29T14:56:38.375703+00:00",
@@ -328924,7 +328924,13 @@
       "youtube_upload_status": "skipped_stale_after_freshness_window"
     },
     "dkp-21436208": {
-      "aparat_upload_status": "pending",
+      "aparat_upload_started_at": "2026-11-29T17:13:47.138111+00:00",
+      "aparat_upload_status": "uploaded",
+      "aparat_uploaded_at": "2026-11-29T17:13:51.255172+00:00",
+      "aparat_video_hash": "upzdnl2",
+      "aparat_video_record_id": "74448282",
+      "aparat_video_url": "https://www.aparat.com/v/upzdnl2",
+      "aparat_visibility": "public",
       "bale_message_id": 2778,
       "bale_posted_at": "2026-11-29T17:12:41.325950+00:00",
       "brand": "تن زیب",
@@ -329048,8 +329054,16 @@
       "telegram_posted_at": "2026-11-29T17:12:41.050853+00:00",
       "title": "میله بارفیکس سه لول تن زیب مدل 32-PP به همراه بارفیکس کودکان",
       "ts": 1795972353.457015,
-      "video_generation_status": "pending",
-      "youtube_upload_status": "pending"
+      "video_file_name": "offerchin-dkp-21436208.mp4",
+      "video_file_names": {
+        "aparat": "offerchin-dkp-21436208.mp4"
+      },
+      "video_generated_at": "2026-11-29T17:13:42.303897+00:00",
+      "video_generation_status": "generated",
+      "video_style_version": 7,
+      "youtube_last_error": "",
+      "youtube_skip_reason": "credentials_not_configured",
+      "youtube_upload_status": "skipped_unavailable"
     },
     "dkp-21458835": {
       "aparat_upload_started_at": "2026-11-17T19:31:07.006397+00:00",
