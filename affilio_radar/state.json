@@ -4751,189 +4751,6 @@
   },
   "content_delivery_history": [
     {
-      "attempt_count": 3,
-      "content_id": "dkp-1487229",
-      "content_type": "product",
-      "last_attempt_at": "2026-11-23T18:04:47.235887+00:00",
-      "last_detail": "stale_due_unpublished_selection_replaced_by_live_scan",
-      "next_attempt_at": "2026-11-23T18:09:47.235887+00:00",
-      "payload": {
-        "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-1487229%2F",
-        "availability": "in_stock",
-        "availability_source": "digikala_api",
-        "brand": "سرلاک",
-        "caption_experiment_id": "offerchin-caption-v1",
-        "caption_variant": "A",
-        "catalog_best_selling_category_id": "10067",
-        "catalog_best_selling_category_name": "غذای مادر و کودک",
-        "catalog_best_selling_rank": 2,
-        "catalog_best_selling_ranks_by_category": {
-          "10067": {
-            "category_name": "غذای مادر و کودک",
-            "observed_at": "2026-11-23T05:07:30.422141+00:00",
-            "rank": 2,
-            "rank_history": [
-              {
-                "category_name": "غذای مادر و کودک",
-                "observed_at": "2026-11-23T05:07:30.422141+00:00",
-                "rank": 2
-              }
-            ]
-          }
-        },
-        "catalog_cycle_completed_at": "2026-11-23T05:32:35.742664+00:00",
-        "catalog_cycle_snapshot_rank": 464,
-        "catalog_rank_observed_at": "2026-11-23T05:07:30.422141+00:00",
-        "catalog_sort_mode": "best_selling",
-        "category": "kids_sports",
-        "checked_at": "2026-11-23T05:38:02.904789+00:00",
-        "click_count_30d": 0,
-        "content_id": "dkp-1487229",
-        "creative_experiment_id": "offerchin-creative-v1",
-        "creative_variant": "A",
-        "current_demand_verified": false,
-        "current_price": 700000,
-        "deal_expires_at": "",
-        "demand_observed_at": "",
-        "demand_signal_source": "",
-        "demand_window_hours": 23.6,
-        "discount_attractiveness_evidence": "live_retailer_markdown_only",
-        "discount_attractiveness_minimum_for_publication": 40.0,
-        "discount_attractiveness_score": 51.52,
-        "discount_percent": 29,
-        "discount_vs_30d_median_pct": 0,
-        "expiry_deadline_verified_directly": false,
-        "expiry_deadline_verified_from_site_card": false,
-        "expiry_estimated": false,
-        "expiry_source": "unavailable",
-        "has_affiliate_link": true,
-        "historical_deal_eligible": false,
-        "historical_discount_savings_toman": 0,
-        "history_checked_at": "2026-11-23T05:38:26.151904+00:00",
-        "history_days": 3,
-        "history_end_day": "2026-11-23",
-        "history_high_toman": 700000,
-        "history_low_toman": 700000,
-        "history_median_toman": 700000,
-        "history_source": "radar_daily_snapshots",
-        "history_stable_low_toman": 700000,
-        "history_start_day": "2026-11-21",
-        "history_status": "pending_history",
-        "image_url": "https://dkstatics-public.digikala.com/digikala-products/d297511374f4b1f284656d7f2d7956dad5b3ec00_1650444377.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90",
-        "market_price_advantage_pct": null,
-        "market_publish_blocked": false,
-        "market_status": "not_checked",
-        "market_value_status": "unknown",
-        "merchant": "دیجی‌کالا",
-        "offerchin_four_factor": {
-          "balanced_score": 68.58,
-          "dimensions": [
-            "live_demand",
-            "generality",
-            "discount_attractiveness"
-          ],
-          "discount_attractiveness": 51.52,
-          "discount_evidence": "live_retailer_markdown_only",
-          "generality": 70.0,
-          "generality_group": "baby_care",
-          "live_demand": 99.52,
-          "policy_version": "offerchin_three_factor_harmonic_v5",
-          "price_independent": true,
-          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
-          "scored_at": "2026-11-23T05:38:26.154191+00:00",
-          "weakest_factor_score": 51.52
-        },
-        "original_price": 990000,
-        "pct_above_stable_low": 0,
-        "product_id": "dkp-1487229",
-        "product_url": "https://www.digikala.com/product/dkp-1487229/",
-        "promo_score": 22,
-        "publication_policy": "offerchin_three_factor_harmonic_v5",
-        "qualifies_as_deal": true,
-        "rating": 4.2,
-        "recent_review_growth_7d": 0,
-        "recent_review_growth_window": 0,
-        "review_count": 431,
-        "savings_toman": 290000,
-        "selection_bestseller_category_count": 1,
-        "selection_bestseller_rank": 2,
-        "selection_bestseller_rank_improvement": 0,
-        "selection_demand_evidence": "digikala_native_bestseller_rank",
-        "selection_demand_quality": "direct_relative_sales_rank_not_units_sold",
-        "selection_demand_scope": "digikala_store_only",
-        "selection_discount_band": "1%+",
-        "selection_discount_floor": 1,
-        "selection_fallback_mode": "normal",
-        "selection_four_factor": {
-          "balanced_score": 68.58,
-          "dimensions": [
-            "live_demand",
-            "generality",
-            "discount_attractiveness"
-          ],
-          "discount_attractiveness": 51.52,
-          "discount_evidence": "live_retailer_markdown_only",
-          "generality": 70.0,
-          "generality_group": "baby_care",
-          "live_demand": 99.52,
-          "policy_version": "offerchin_three_factor_harmonic_v5",
-          "price_independent": true,
-          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
-          "scored_at": "2026-11-23T05:38:26.154191+00:00",
-          "weakest_factor_score": 51.52
-        },
-        "selection_review_growth_evidence": "none",
-        "selection_value_evidence": "retailer_listed_markdown_only",
-        "sequence_number": 1764,
-        "title": "غذای کودک گندم و موز سرلاک - 400 گرم"
-      },
-      "platforms": {
-        "aparat": {
-          "attempts": 3,
-          "last_error": "live_price_unusable",
-          "next_attempt_at": "2026-11-23T18:24:47.235887+00:00",
-          "status": "failed"
-        },
-        "bale": {
-          "attempts": 3,
-          "last_error": "live_price_unusable",
-          "next_attempt_at": "2026-11-23T18:24:47.235887+00:00",
-          "status": "failed"
-        },
-        "eitaa": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "filo": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "rubika": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "telegram": {
-          "attempts": 3,
-          "last_error": "live_price_unusable",
-          "next_attempt_at": "2026-11-23T18:24:47.235887+00:00",
-          "status": "failed"
-        },
-        "youtube": {
-          "attempts": 3,
-          "last_error": "live_price_unusable",
-          "next_attempt_at": "2026-11-23T18:24:47.235887+00:00",
-          "status": "failed"
-        }
-      },
-      "product_id": "dkp-1487229",
-      "product_plan_cycle_id": "2026-11-23T17:43:40.321925+00:00",
-      "scheduled_at": "2026-11-23T17:44:58.310595+00:00",
-      "selected_at": "2026-11-23T05:38:31.322743+00:00",
-      "sequence_number": 1764,
-      "status": "stale_selection",
-      "updated_at": "2026-11-23T18:17:52.846629+00:00"
-    },
-    {
       "attempt_count": 1,
       "content_id": "dkp-1451908",
       "content_type": "product",
@@ -41898,6 +41715,192 @@
       "sequence_number": 1963,
       "status": "published",
       "updated_at": "2026-11-29T00:52:17.073865+00:00"
+    },
+    {
+      "attempt_count": 1,
+      "content_id": "dkp-4081199",
+      "content_type": "product",
+      "last_attempt_at": "2026-11-29T01:40:21.457700+00:00",
+      "last_detail": "telegram=sent,bale=sent,rubika=sent,eitaa=not_connected",
+      "next_attempt_at": "2026-11-29T01:39:17.072864+00:00",
+      "payload": {
+        "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-4081199%2F",
+        "availability": "in_stock",
+        "availability_source": "digikala_api",
+        "caption_experiment_id": "offerchin-caption-v1",
+        "caption_variant": "A",
+        "catalog_best_selling_category_id": "100",
+        "catalog_best_selling_category_name": "ماوس پد",
+        "catalog_best_selling_rank": 9,
+        "catalog_best_selling_ranks_by_category": {
+          "100": {
+            "category_name": "ماوس پد",
+            "observed_at": "2026-11-28T21:10:25.086248+00:00",
+            "rank": 9,
+            "rank_history": [
+              {
+                "category_name": "ماوس پد",
+                "observed_at": "2026-11-28T21:10:25.086248+00:00",
+                "rank": 9
+              }
+            ]
+          }
+        },
+        "catalog_cycle_completed_at": "2026-11-28T22:26:04.571903+00:00",
+        "catalog_cycle_snapshot_rank": 492,
+        "catalog_rank_observed_at": "2026-11-28T21:10:25.086248+00:00",
+        "catalog_sort_mode": "best_selling",
+        "category": "computer_network",
+        "checked_at": "2026-11-28T23:27:13.749063+00:00",
+        "click_count_30d": 0,
+        "content_id": "dkp-4081199",
+        "creative_experiment_id": "offerchin-creative-v1",
+        "creative_variant": "A",
+        "current_demand_verified": false,
+        "current_price": 213500,
+        "deal_expires_at": "",
+        "demand_observed_at": "",
+        "demand_signal_source": "",
+        "demand_window_hours": 7.1,
+        "discount_attractiveness_evidence": "live_retailer_markdown_only",
+        "discount_attractiveness_minimum_for_publication": 40.0,
+        "discount_attractiveness_score": 54.95,
+        "discount_percent": 39,
+        "discount_vs_30d_median_pct": 0,
+        "expiry_deadline_verified_directly": false,
+        "expiry_deadline_verified_from_site_card": false,
+        "expiry_estimated": false,
+        "expiry_source": "unavailable",
+        "has_affiliate_link": true,
+        "historical_deal_eligible": false,
+        "historical_discount_savings_toman": 0,
+        "history_checked_at": "2026-11-28T23:27:42.018347+00:00",
+        "history_days": 1,
+        "history_end_day": "2026-11-28",
+        "history_high_toman": 213500,
+        "history_low_toman": 213500,
+        "history_median_toman": 213500,
+        "history_source": "radar_daily_snapshots",
+        "history_stable_low_toman": null,
+        "history_start_day": "2026-11-28",
+        "history_status": "pending_history",
+        "image_url": "https://dkstatics-public.digikala.com/digikala-products/47cbc3ad0869c2af6ff98d29287e2d53fcc6a9c0_1608911454.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90",
+        "market_check_cached": true,
+        "market_error": "RuntimeError",
+        "market_price_advantage_pct": null,
+        "market_publish_blocked": false,
+        "market_query": "ماوس پد طرح نقشه جهان مدل MP1018",
+        "market_status": "unavailable",
+        "market_value_status": "unknown",
+        "merchant": "دیجی‌کالا",
+        "offerchin_four_factor": {
+          "balanced_score": 74.92,
+          "dimensions": [
+            "live_demand",
+            "generality",
+            "discount_attractiveness"
+          ],
+          "discount_attractiveness": 54.95,
+          "discount_evidence": "live_retailer_markdown_only",
+          "generality": 86.0,
+          "generality_group": "mobile_productivity",
+          "live_demand": 97.9,
+          "policy_version": "offerchin_three_factor_harmonic_v5",
+          "price_independent": true,
+          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
+          "scored_at": "2026-11-28T23:27:55.882940+00:00",
+          "weakest_factor_score": 54.95
+        },
+        "original_price": 350000,
+        "pct_above_stable_low": null,
+        "product_id": "dkp-4081199",
+        "product_url": "https://www.digikala.com/product/dkp-4081199/",
+        "promo_score": 28,
+        "publication_policy": "offerchin_three_factor_harmonic_v5",
+        "qualifies_as_deal": true,
+        "rating": 3.97,
+        "recent_review_growth_7d": 0,
+        "recent_review_growth_window": 0,
+        "review_count": 1281,
+        "savings_toman": 136500,
+        "selection_bestseller_category_count": 1,
+        "selection_bestseller_rank": 9,
+        "selection_bestseller_rank_improvement": 0,
+        "selection_demand_evidence": "digikala_native_bestseller_rank",
+        "selection_demand_quality": "direct_relative_sales_rank_not_units_sold",
+        "selection_demand_scope": "digikala_store_only",
+        "selection_discount_band": "1%+",
+        "selection_discount_floor": 1,
+        "selection_fallback_mode": "normal",
+        "selection_four_factor": {
+          "balanced_score": 74.92,
+          "dimensions": [
+            "live_demand",
+            "generality",
+            "discount_attractiveness"
+          ],
+          "discount_attractiveness": 54.95,
+          "discount_evidence": "live_retailer_markdown_only",
+          "generality": 86.0,
+          "generality_group": "mobile_productivity",
+          "live_demand": 97.9,
+          "policy_version": "offerchin_three_factor_harmonic_v5",
+          "price_independent": true,
+          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
+          "scored_at": "2026-11-28T23:27:55.882940+00:00",
+          "weakest_factor_score": 54.95
+        },
+        "selection_review_growth_evidence": "none",
+        "selection_value_evidence": "retailer_listed_markdown_only",
+        "sequence_number": 1964,
+        "title": "ماوس پد طرح نقشه جهان مدل MP1018",
+        "variant_label": "مشکی"
+      },
+      "platforms": {
+        "aparat": {
+          "attempts": 0,
+          "status": "pending"
+        },
+        "bale": {
+          "attempt_started_at": "2026-11-29T01:40:21.457700+00:00",
+          "attempts": 1,
+          "status": "sent",
+          "updated_at": "2026-11-29T01:40:27.895938+00:00"
+        },
+        "eitaa": {
+          "attempts": 0,
+          "last_error": "credentials_not_configured",
+          "status": "not_connected",
+          "updated_at": "2026-11-29T01:40:21.457700+00:00"
+        },
+        "filo": {
+          "attempts": 0,
+          "status": "pending"
+        },
+        "rubika": {
+          "attempt_started_at": "2026-11-29T01:40:21.457700+00:00",
+          "attempts": 1,
+          "status": "sent",
+          "updated_at": "2026-11-29T01:40:31.240895+00:00"
+        },
+        "telegram": {
+          "attempt_started_at": "2026-11-29T01:40:21.457700+00:00",
+          "attempts": 1,
+          "status": "sent",
+          "updated_at": "2026-11-29T01:40:27.484093+00:00"
+        },
+        "youtube": {
+          "attempts": 0,
+          "status": "pending"
+        }
+      },
+      "product_id": "dkp-4081199",
+      "product_plan_cycle_id": "2026-11-29T00:50:10.750608+00:00",
+      "scheduled_at": "2026-11-29T01:39:17.072864+00:00",
+      "selected_at": "2026-11-28T23:27:59.339210+00:00",
+      "sequence_number": 1964,
+      "status": "published",
+      "updated_at": "2026-11-29T01:40:31.535647+00:00"
     }
   ],
   "content_delivery_last_enqueue_summary": {
@@ -41912,7 +41915,7 @@
       "attempt_count": 0,
       "content_id": "dkp-12914389",
       "content_type": "product",
-      "next_attempt_at": "2026-11-29T02:25:17.072864+00:00",
+      "next_attempt_at": "2026-11-29T02:26:31.534509+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-12914389%2F",
         "availability": "in_stock",
@@ -42075,7 +42078,7 @@
       },
       "product_id": "dkp-12914389",
       "product_plan_cycle_id": "2026-11-29T00:50:10.750608+00:00",
-      "scheduled_at": "2026-11-29T02:25:17.072864+00:00",
+      "scheduled_at": "2026-11-29T02:26:31.534509+00:00",
       "selected_at": "2026-11-29T00:22:57.860553+00:00",
       "sequence_number": 1965,
       "status": "queued"
@@ -42084,7 +42087,7 @@
       "attempt_count": 0,
       "content_id": "dkp-13065037",
       "content_type": "product",
-      "next_attempt_at": "2026-11-29T10:37:17.072864+00:00",
+      "next_attempt_at": "2026-11-29T10:38:31.534509+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-13065037%2F",
         "availability": "in_stock",
@@ -42247,7 +42250,7 @@
       },
       "product_id": "dkp-13065037",
       "product_plan_cycle_id": "2026-11-29T00:50:10.750608+00:00",
-      "scheduled_at": "2026-11-29T10:37:17.072864+00:00",
+      "scheduled_at": "2026-11-29T10:38:31.534509+00:00",
       "selected_at": "2026-11-29T01:22:31.614761+00:00",
       "sequence_number": 1978,
       "status": "queued"
@@ -42256,7 +42259,7 @@
       "attempt_count": 0,
       "content_id": "dkp-13153987",
       "content_type": "product",
-      "next_attempt_at": "2026-11-29T02:58:17.072864+00:00",
+      "next_attempt_at": "2026-11-29T02:59:31.534509+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-13153987%2F",
         "availability": "in_stock",
@@ -42446,7 +42449,7 @@
       },
       "product_id": "dkp-13153987",
       "product_plan_cycle_id": "2026-11-29T00:50:10.750608+00:00",
-      "scheduled_at": "2026-11-29T02:58:17.072864+00:00",
+      "scheduled_at": "2026-11-29T02:59:31.534509+00:00",
       "selected_at": "2026-11-29T01:22:31.614761+00:00",
       "sequence_number": 1966,
       "status": "queued"
@@ -42455,7 +42458,7 @@
       "attempt_count": 0,
       "content_id": "dkp-21976880",
       "content_type": "product",
-      "next_attempt_at": "2026-11-29T08:54:17.072864+00:00",
+      "next_attempt_at": "2026-11-29T08:55:31.534509+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-21976880%2F",
         "availability": "in_stock",
@@ -42636,7 +42639,7 @@
       },
       "product_id": "dkp-21976880",
       "product_plan_cycle_id": "2026-11-29T00:50:10.750608+00:00",
-      "scheduled_at": "2026-11-29T08:54:17.072864+00:00",
+      "scheduled_at": "2026-11-29T08:55:31.534509+00:00",
       "selected_at": "2026-11-29T01:22:31.614761+00:00",
       "sequence_number": 1975,
       "status": "queued"
@@ -42645,7 +42648,7 @@
       "attempt_count": 0,
       "content_id": "dkp-22034252",
       "content_type": "product",
-      "next_attempt_at": "2026-11-29T09:25:17.072864+00:00",
+      "next_attempt_at": "2026-11-29T09:26:31.534509+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-22034252%2F",
         "availability": "in_stock",
@@ -42808,7 +42811,7 @@
       },
       "product_id": "dkp-22034252",
       "product_plan_cycle_id": "2026-11-29T00:50:10.750608+00:00",
-      "scheduled_at": "2026-11-29T09:25:17.072864+00:00",
+      "scheduled_at": "2026-11-29T09:26:31.534509+00:00",
       "selected_at": "2026-11-29T01:22:31.614761+00:00",
       "sequence_number": 1976,
       "status": "queued"
@@ -42817,7 +42820,7 @@
       "attempt_count": 0,
       "content_id": "dkp-22052191",
       "content_type": "product",
-      "next_attempt_at": "2026-11-29T07:01:17.072864+00:00",
+      "next_attempt_at": "2026-11-29T07:02:31.534509+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-22052191%2F",
         "availability": "in_stock",
@@ -42980,7 +42983,7 @@
       },
       "product_id": "dkp-22052191",
       "product_plan_cycle_id": "2026-11-29T00:50:10.750608+00:00",
-      "scheduled_at": "2026-11-29T07:01:17.072864+00:00",
+      "scheduled_at": "2026-11-29T07:02:31.534509+00:00",
       "selected_at": "2026-11-29T01:22:31.614761+00:00",
       "sequence_number": 1972,
       "status": "queued"
@@ -42989,7 +42992,7 @@
       "attempt_count": 0,
       "content_id": "dkp-22161579",
       "content_type": "product",
-      "next_attempt_at": "2026-11-29T08:14:17.072864+00:00",
+      "next_attempt_at": "2026-11-29T08:15:31.534509+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-22161579%2F",
         "availability": "in_stock",
@@ -43151,7 +43154,7 @@
       },
       "product_id": "dkp-22161579",
       "product_plan_cycle_id": "2026-11-29T00:50:10.750608+00:00",
-      "scheduled_at": "2026-11-29T08:14:17.072864+00:00",
+      "scheduled_at": "2026-11-29T08:15:31.534509+00:00",
       "selected_at": "2026-11-29T01:22:31.614761+00:00",
       "sequence_number": 1974,
       "status": "queued"
@@ -43160,7 +43163,7 @@
       "attempt_count": 0,
       "content_id": "dkp-22892000",
       "content_type": "product",
-      "next_attempt_at": "2026-11-29T04:18:17.072864+00:00",
+      "next_attempt_at": "2026-11-29T04:19:31.534509+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-22892000%2F",
         "availability": "in_stock",
@@ -43323,7 +43326,7 @@
       },
       "product_id": "dkp-22892000",
       "product_plan_cycle_id": "2026-11-29T00:50:10.750608+00:00",
-      "scheduled_at": "2026-11-29T04:18:17.072864+00:00",
+      "scheduled_at": "2026-11-29T04:19:31.534509+00:00",
       "selected_at": "2026-11-29T01:22:31.614761+00:00",
       "sequence_number": 1968,
       "status": "queued"
@@ -43332,7 +43335,7 @@
       "attempt_count": 0,
       "content_id": "dkp-22942643",
       "content_type": "product",
-      "next_attempt_at": "2026-11-29T03:35:17.072864+00:00",
+      "next_attempt_at": "2026-11-29T03:36:31.534509+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-22942643%2F",
         "availability": "in_stock",
@@ -43494,7 +43497,7 @@
       },
       "product_id": "dkp-22942643",
       "product_plan_cycle_id": "2026-11-29T00:50:10.750608+00:00",
-      "scheduled_at": "2026-11-29T03:35:17.072864+00:00",
+      "scheduled_at": "2026-11-29T03:36:31.534509+00:00",
       "selected_at": "2026-11-29T01:22:31.614761+00:00",
       "sequence_number": 1967,
       "status": "queued"
@@ -43503,7 +43506,7 @@
       "attempt_count": 0,
       "content_id": "dkp-23238965",
       "content_type": "product",
-      "next_attempt_at": "2026-11-29T05:05:17.072864+00:00",
+      "next_attempt_at": "2026-11-29T05:06:31.534509+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-23238965%2F",
         "availability": "in_stock",
@@ -43665,7 +43668,7 @@
       },
       "product_id": "dkp-23238965",
       "product_plan_cycle_id": "2026-11-29T00:50:10.750608+00:00",
-      "scheduled_at": "2026-11-29T05:05:17.072864+00:00",
+      "scheduled_at": "2026-11-29T05:06:31.534509+00:00",
       "selected_at": "2026-11-29T01:22:31.614761+00:00",
       "sequence_number": 1969,
       "status": "queued"
@@ -43674,7 +43677,7 @@
       "attempt_count": 0,
       "content_id": "dkp-2325246",
       "content_type": "product",
-      "next_attempt_at": "2026-11-29T07:38:17.072864+00:00",
+      "next_attempt_at": "2026-11-29T07:39:31.534509+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-2325246%2F",
         "availability": "in_stock",
@@ -43838,7 +43841,7 @@
       },
       "product_id": "dkp-2325246",
       "product_plan_cycle_id": "2026-11-29T00:50:10.750608+00:00",
-      "scheduled_at": "2026-11-29T07:38:17.072864+00:00",
+      "scheduled_at": "2026-11-29T07:39:31.534509+00:00",
       "selected_at": "2026-11-29T01:22:31.614761+00:00",
       "sequence_number": 1973,
       "status": "queued"
@@ -43847,7 +43850,7 @@
       "attempt_count": 0,
       "content_id": "dkp-3897702",
       "content_type": "product",
-      "next_attempt_at": "2026-11-29T05:43:17.072864+00:00",
+      "next_attempt_at": "2026-11-29T05:44:31.534509+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-3897702%2F",
         "availability": "in_stock",
@@ -44010,191 +44013,16 @@
       },
       "product_id": "dkp-3897702",
       "product_plan_cycle_id": "2026-11-29T00:50:10.750608+00:00",
-      "scheduled_at": "2026-11-29T05:43:17.072864+00:00",
+      "scheduled_at": "2026-11-29T05:44:31.534509+00:00",
       "selected_at": "2026-11-29T01:22:31.614761+00:00",
       "sequence_number": 1970,
-      "status": "queued"
-    },
-    "dkp-4081199": {
-      "attempt_count": 0,
-      "content_id": "dkp-4081199",
-      "content_type": "product",
-      "next_attempt_at": "2026-11-29T01:39:17.072864+00:00",
-      "payload": {
-        "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-4081199%2F",
-        "availability": "in_stock",
-        "availability_source": "digikala_api",
-        "caption_experiment_id": "offerchin-caption-v1",
-        "caption_variant": "A",
-        "catalog_best_selling_category_id": "100",
-        "catalog_best_selling_category_name": "ماوس پد",
-        "catalog_best_selling_rank": 9,
-        "catalog_best_selling_ranks_by_category": {
-          "100": {
-            "category_name": "ماوس پد",
-            "observed_at": "2026-11-28T21:10:25.086248+00:00",
-            "rank": 9,
-            "rank_history": [
-              {
-                "category_name": "ماوس پد",
-                "observed_at": "2026-11-28T21:10:25.086248+00:00",
-                "rank": 9
-              }
-            ]
-          }
-        },
-        "catalog_cycle_completed_at": "2026-11-28T22:26:04.571903+00:00",
-        "catalog_cycle_snapshot_rank": 492,
-        "catalog_rank_observed_at": "2026-11-28T21:10:25.086248+00:00",
-        "catalog_sort_mode": "best_selling",
-        "category": "computer_network",
-        "checked_at": "2026-11-28T23:27:13.749063+00:00",
-        "click_count_30d": 0,
-        "content_id": "dkp-4081199",
-        "creative_experiment_id": "offerchin-creative-v1",
-        "creative_variant": "A",
-        "current_demand_verified": false,
-        "current_price": 213500,
-        "deal_expires_at": "",
-        "demand_observed_at": "",
-        "demand_signal_source": "",
-        "demand_window_hours": 7.1,
-        "discount_attractiveness_evidence": "live_retailer_markdown_only",
-        "discount_attractiveness_minimum_for_publication": 40.0,
-        "discount_attractiveness_score": 54.95,
-        "discount_percent": 39,
-        "discount_vs_30d_median_pct": 0,
-        "expiry_deadline_verified_directly": false,
-        "expiry_deadline_verified_from_site_card": false,
-        "expiry_estimated": false,
-        "expiry_source": "unavailable",
-        "has_affiliate_link": true,
-        "historical_deal_eligible": false,
-        "historical_discount_savings_toman": 0,
-        "history_checked_at": "2026-11-28T23:27:42.018347+00:00",
-        "history_days": 1,
-        "history_end_day": "2026-11-28",
-        "history_high_toman": 213500,
-        "history_low_toman": 213500,
-        "history_median_toman": 213500,
-        "history_source": "radar_daily_snapshots",
-        "history_stable_low_toman": null,
-        "history_start_day": "2026-11-28",
-        "history_status": "pending_history",
-        "image_url": "https://dkstatics-public.digikala.com/digikala-products/47cbc3ad0869c2af6ff98d29287e2d53fcc6a9c0_1608911454.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90",
-        "market_check_cached": true,
-        "market_error": "RuntimeError",
-        "market_price_advantage_pct": null,
-        "market_publish_blocked": false,
-        "market_query": "ماوس پد طرح نقشه جهان مدل MP1018",
-        "market_status": "unavailable",
-        "market_value_status": "unknown",
-        "merchant": "دیجی‌کالا",
-        "offerchin_four_factor": {
-          "balanced_score": 74.92,
-          "dimensions": [
-            "live_demand",
-            "generality",
-            "discount_attractiveness"
-          ],
-          "discount_attractiveness": 54.95,
-          "discount_evidence": "live_retailer_markdown_only",
-          "generality": 86.0,
-          "generality_group": "mobile_productivity",
-          "live_demand": 97.9,
-          "policy_version": "offerchin_three_factor_harmonic_v5",
-          "price_independent": true,
-          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
-          "scored_at": "2026-11-28T23:27:55.882940+00:00",
-          "weakest_factor_score": 54.95
-        },
-        "original_price": 350000,
-        "pct_above_stable_low": null,
-        "product_id": "dkp-4081199",
-        "product_url": "https://www.digikala.com/product/dkp-4081199/",
-        "promo_score": 28,
-        "publication_policy": "offerchin_three_factor_harmonic_v5",
-        "qualifies_as_deal": true,
-        "rating": 3.97,
-        "recent_review_growth_7d": 0,
-        "recent_review_growth_window": 0,
-        "review_count": 1281,
-        "savings_toman": 136500,
-        "selection_bestseller_category_count": 1,
-        "selection_bestseller_rank": 9,
-        "selection_bestseller_rank_improvement": 0,
-        "selection_demand_evidence": "digikala_native_bestseller_rank",
-        "selection_demand_quality": "direct_relative_sales_rank_not_units_sold",
-        "selection_demand_scope": "digikala_store_only",
-        "selection_discount_band": "1%+",
-        "selection_discount_floor": 1,
-        "selection_fallback_mode": "normal",
-        "selection_four_factor": {
-          "balanced_score": 74.92,
-          "dimensions": [
-            "live_demand",
-            "generality",
-            "discount_attractiveness"
-          ],
-          "discount_attractiveness": 54.95,
-          "discount_evidence": "live_retailer_markdown_only",
-          "generality": 86.0,
-          "generality_group": "mobile_productivity",
-          "live_demand": 97.9,
-          "policy_version": "offerchin_three_factor_harmonic_v5",
-          "price_independent": true,
-          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
-          "scored_at": "2026-11-28T23:27:55.882940+00:00",
-          "weakest_factor_score": 54.95
-        },
-        "selection_review_growth_evidence": "none",
-        "selection_value_evidence": "retailer_listed_markdown_only",
-        "sequence_number": 1964,
-        "title": "ماوس پد طرح نقشه جهان مدل MP1018",
-        "variant_label": "مشکی"
-      },
-      "platforms": {
-        "aparat": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "bale": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "eitaa": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "filo": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "rubika": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "telegram": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "youtube": {
-          "attempts": 0,
-          "status": "pending"
-        }
-      },
-      "product_id": "dkp-4081199",
-      "product_plan_cycle_id": "2026-11-29T00:50:10.750608+00:00",
-      "scheduled_at": "2026-11-29T01:39:17.072864+00:00",
-      "selected_at": "2026-11-28T23:27:59.339210+00:00",
-      "sequence_number": 1964,
       "status": "queued"
     },
     "dkp-5580721": {
       "attempt_count": 0,
       "content_id": "dkp-5580721",
       "content_type": "product",
-      "next_attempt_at": "2026-11-29T06:18:17.072864+00:00",
+      "next_attempt_at": "2026-11-29T06:19:31.534509+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-5580721%2F",
         "availability": "in_stock",
@@ -44357,7 +44185,7 @@
       },
       "product_id": "dkp-5580721",
       "product_plan_cycle_id": "2026-11-29T00:50:10.750608+00:00",
-      "scheduled_at": "2026-11-29T06:18:17.072864+00:00",
+      "scheduled_at": "2026-11-29T06:19:31.534509+00:00",
       "selected_at": "2026-11-29T01:22:31.614761+00:00",
       "sequence_number": 1971,
       "status": "queued"
@@ -44366,7 +44194,7 @@
       "attempt_count": 0,
       "content_id": "dkp-594805",
       "content_type": "product",
-      "next_attempt_at": "2026-11-29T09:56:17.072864+00:00",
+      "next_attempt_at": "2026-11-29T09:57:31.534509+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-594805%2F",
         "availability": "in_stock",
@@ -44529,7 +44357,7 @@
       },
       "product_id": "dkp-594805",
       "product_plan_cycle_id": "2026-11-29T00:50:10.750608+00:00",
-      "scheduled_at": "2026-11-29T09:56:17.072864+00:00",
+      "scheduled_at": "2026-11-29T09:57:31.534509+00:00",
       "selected_at": "2026-11-29T01:22:31.614761+00:00",
       "sequence_number": 1977,
       "status": "queued"
@@ -124330,7 +124158,7 @@
       "body": "برای وسایل خانه، ابتدا فضای نصب و مسیر عبور کالا را اندازه بگیر. عرض در، راه‌پله، آسانسور و محل قرارگیری را هم حساب کن. به ابعاد بسته‌بندی و خود محصول توجه کن؛ عکس‌ها همیشه مقیاس واقعی را نشان نمی‌دهند.",
       "content_fingerprint": "6879b6a9ecb7698c71449134da41ead6988530aa58471a198e4b2c075b49143d",
       "content_id": "editorial:measure-room-size",
-      "delivery_duration_seconds": 2.2,
+      "delivery_duration_seconds": 1.5,
       "delivery_event_id": "editorial:measure-room-size:sequence:1554",
       "destinations": {
         "aparat": {
@@ -124393,8 +124221,8 @@
       "attempt_count": 0,
       "content_id": "editorial:measure-room-size",
       "content_type": "editorial",
-      "delivery_duration_seconds": 2.2,
-      "delivery_started_at": "2026-11-29T01:22:33.511714+00:00",
+      "delivery_duration_seconds": 1.5,
+      "delivery_started_at": "2026-11-29T01:40:32.501514+00:00",
       "next_attempt_at": "2026-11-18T03:07:19.173867+00:00",
       "payload": {
         "body": "برای وسایل خانه، ابتدا فضای نصب و مسیر عبور کالا را اندازه بگیر. عرض در، راه‌پله، آسانسور و محل قرارگیری را هم حساب کن. به ابعاد بسته‌بندی و خود محصول توجه کن؛ عکس‌ها همیشه مقیاس واقعی را نشان نمی‌دهند.",
@@ -124916,13 +124744,13 @@
       }
     }
   },
-  "last_channel_published_at": "2026-11-29T00:52:17.072864+00:00",
+  "last_channel_published_at": "2026-11-29T01:40:31.534509+00:00",
   "last_content_selection_at": "2026-11-29T01:22:31.614761+00:00",
   "last_editorial_attempt_at": "2026-11-18T02:10:38.177140+00:00",
   "last_editorial_confirmed_at": "2026-11-18T02:10:49.933296+00:00",
   "last_editorial_empty_bank_check_at": "2026-11-18T01:24:46.585898+00:00",
-  "last_product_channel_published_at": "2026-11-29T00:52:17.072864+00:00",
-  "last_published_at": "2026-11-29T00:52:17.072864+00:00",
+  "last_product_channel_published_at": "2026-11-29T01:40:31.534509+00:00",
+  "last_published_at": "2026-11-29T01:40:31.534509+00:00",
   "market_price_api_checks": {
     "dkp-10003939": {
       "checked_at": "2026-11-15T16:33:16.406305+00:00",
@@ -182901,8 +182729,8 @@
     }
   },
   "product_publication_cadence": {
-    "calculated_at": "2026-11-29T01:22:31.614761+00:00",
-    "candidate_count": 15,
+    "calculated_at": "2026-11-29T01:40:31.534515+00:00",
+    "candidate_count": 14,
     "catalog_cycle_id": "2026-11-29T00:50:10.750608+00:00",
     "current_cycle_started_at": "2026-11-29T00:50:11.227232+00:00",
     "daily_post_limit": 72,
@@ -182914,30 +182742,29 @@
     "interval_seconds": 1860.0,
     "last_clean_cycle_completed_at": "2026-11-29T00:50:10.750608+00:00",
     "maximum_product_interval_seconds": 3420,
-    "plan_anchor_at": "2026-11-29T00:52:17.072864+00:00",
-    "plan_anchor_kind": "last_product",
-    "planned_product_slots": 15,
+    "plan_anchor_at": "2026-11-29T01:40:31.534509+00:00",
+    "plan_anchor_kind": "last_channel",
+    "planned_product_slots": 14,
     "planned_window_end_at": "2026-11-29T02:02:11.227232+00:00",
-    "policy": "shared_variable_31_to_47_minute_channel_spacing_with_product_max_interval_57_minutes",
+    "policy": "shared_variable_31_to_47_minute_channel_spacing_with_product_max_interval_57_minutes_and_provisional_fallback",
     "scan_eta_is_provisional": false,
     "scan_eta_source": "last_observed_full_cycle_duration",
     "scheduled_product_count": 15,
-    "seconds_from_plan_anchor_to_next_scan": 4194.154368,
-    "seconds_until_estimated_next_clean_scan": 2379.612471
+    "seconds_from_plan_anchor_to_next_scan": 1299.692723,
+    "seconds_until_estimated_next_clean_scan": 1299.692717
   },
   "product_publication_interval_seconds": 1860.0,
   "product_publication_plan": {
-    "anchor_at": "2026-11-29T00:52:17.072864+00:00",
-    "anchor_kind": "last_product",
+    "anchor_at": "2026-11-29T01:40:31.534509+00:00",
+    "anchor_kind": "last_channel",
     "catalog_cycle_id": "2026-11-29T00:50:10.750608+00:00",
     "first_slot_due_now": false,
     "interval_minutes": 31.0,
     "interval_seconds": 1860.0,
     "maximum_product_interval_seconds": 3420,
     "next_clean_scan_at": "2026-11-29T02:02:11.227232+00:00",
-    "pending_product_count": 15,
+    "pending_product_count": 14,
     "product_ids": [
-      "dkp-4081199",
       "dkp-12914389",
       "dkp-13153987",
       "dkp-22942643",
@@ -182953,11 +182780,11 @@
       "dkp-594805",
       "dkp-13065037"
     ],
-    "scheduled_product_count": 15,
-    "updated_at": "2026-11-29T01:22:31.614761+00:00"
+    "scheduled_product_count": 14,
+    "updated_at": "2026-11-29T01:40:31.534515+00:00"
   },
-  "product_publication_plan_anchor_at": "2026-11-29T00:52:17.072864+00:00",
-  "product_publication_plan_anchor_kind": "last_product",
+  "product_publication_plan_anchor_at": "2026-11-29T01:40:31.534509+00:00",
+  "product_publication_plan_anchor_kind": "last_channel",
   "product_publication_plan_cycle_id": "2026-11-29T00:50:10.750608+00:00",
   "publication_diversity_fallback_count": 5307,
   "publication_diversity_fallback_events": [
@@ -372424,12 +372251,17 @@
       "emergency_continuity_baseline_completed_at": "",
       "emergency_continuity_quality_score": null,
       "emergency_continuity_snapshot_sha256": "",
-      "expires_at": "",
-      "expiry_deadline_verified_directly": false,
+      "expired_deleted_at": "2026-11-29T01:18:27.782555+00:00",
+      "expires_at": "2026-11-29T01:18:24.930295+00:00",
+      "expiry_deadline_verified_directly": true,
       "expiry_deadline_verified_from_site_card": false,
       "expiry_estimated": false,
-      "expiry_source": "unavailable",
-      "expiry_status": "unknown",
+      "expiry_last_direct_verification_at": "2026-11-29T01:18:24.930295+00:00",
+      "expiry_last_removal_check_at": "2026-11-29T01:18:24.930295+00:00",
+      "expiry_last_removal_check_result": "confirmed",
+      "expiry_reason": "price_mismatch",
+      "expiry_source": "live_product_stock_or_price",
+      "expiry_status": "deleted",
       "filo_last_error": "",
       "filo_review_required": false,
       "filo_submitted_at": "2026-11-27T01:55:41.138352+00:00",
@@ -372443,6 +372275,9 @@
       "history_days": 1,
       "history_status": "pending_history",
       "image_url": "https://dkstatics-public.digikala.com/digikala-products/120488515.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90",
+      "last_seen_current_price": 39600000,
+      "last_seen_in_stock": true,
+      "last_seen_original_price": 49500000,
       "market_price_advantage_pct": null,
       "market_price_checked_at": "",
       "market_reference_kind": "",
@@ -372453,6 +372288,19 @@
       "posted_current_price": 37125000,
       "posted_discount_percent": 25,
       "posted_original_price": 49500000,
+      "price_audit_invalidated_at": "2026-11-29T01:18:24.930295+00:00",
+      "price_audit_last_checked_at": "2026-11-29T01:18:24.930295+00:00",
+      "price_audit_live_original_price": 49500000,
+      "price_audit_live_price": 39600000,
+      "price_audit_mismatch_fields": [
+        "current_price",
+        "discount_percent"
+      ],
+      "price_audit_next_check_at": "2026-11-29T01:23:24.930295+00:00",
+      "price_audit_posted_original_price": 49500000,
+      "price_audit_posted_price": 37125000,
+      "price_audit_reason": "price_mismatch",
+      "price_audit_status": "invalidated",
       "product_url": "https://www.digikala.com/product/dkp-2689038/",
       "promo_score": 30,
       "publication_category": "other",
@@ -380095,6 +379943,134 @@
       "youtube_skip_reason": "selection_outside_freshness_window",
       "youtube_skip_recorded_at": "2026-11-18T21:30:04.118953+00:00",
       "youtube_upload_status": "skipped_stale_after_freshness_window"
+    },
+    "dkp-4081199": {
+      "aparat_upload_status": "pending",
+      "bale_message_id": 2746,
+      "bale_posted_at": "2026-11-29T01:40:27.895938+00:00",
+      "brand": "",
+      "caption_deadline_format_version": 14,
+      "caption_experiment_id": "offerchin-caption-v1",
+      "caption_variant": "A",
+      "catalog_best_selling_category_id": "100",
+      "catalog_best_selling_category_name": "ماوس پد",
+      "catalog_best_selling_rank": 9,
+      "catalog_best_selling_ranks_by_category": {
+        "100": {
+          "category_name": "ماوس پد",
+          "observed_at": "2026-11-28T21:10:25.086248+00:00",
+          "rank": 9,
+          "rank_history": [
+            {
+              "category_name": "ماوس پد",
+              "observed_at": "2026-11-28T21:10:25.086248+00:00",
+              "rank": 9
+            }
+          ]
+        }
+      },
+      "catalog_category_id": "",
+      "catalog_category_ids": [],
+      "catalog_category_name": "",
+      "catalog_category_path": "",
+      "catalog_cycle_completed_at": "2026-11-28T22:26:04.571903+00:00",
+      "catalog_cycle_snapshot_rank": 492,
+      "catalog_rank_observed_at": "2026-11-28T21:10:25.086248+00:00",
+      "catalog_sort_mode": "best_selling",
+      "click_count_30d": 0,
+      "click_tracking_url": "",
+      "content_id": "dkp-4081199",
+      "content_type": "product",
+      "creative_experiment_id": "offerchin-creative-v1",
+      "creative_variant": "A",
+      "delivery_attempts": {
+        "aparat": 0,
+        "bale": 1,
+        "eitaa": 0,
+        "filo": 0,
+        "rubika": 1,
+        "telegram": 1,
+        "youtube": 0
+      },
+      "delivery_last_attempt_at": "2026-11-29T01:40:31.240922+00:00",
+      "delivery_status": {
+        "bale": "sent",
+        "eitaa": "not_connected",
+        "rubika": "sent",
+        "telegram": "sent"
+      },
+      "delivery_version": 1,
+      "discount_vs_30d_median_pct": 0,
+      "distribution_queue_id": "dkp-4081199:2026-11-28T23:27:59.339210+00:00",
+      "emergency_continuity_baseline_completed_at": "",
+      "emergency_continuity_quality_score": null,
+      "emergency_continuity_snapshot_sha256": "",
+      "expires_at": "",
+      "expiry_deadline_verified_directly": false,
+      "expiry_deadline_verified_from_site_card": false,
+      "expiry_estimated": false,
+      "expiry_source": "unavailable",
+      "filo_upload_status": "pending",
+      "historical_deal_eligible": false,
+      "history_checked_at": "2026-11-28T23:27:42.018347+00:00",
+      "history_days": 1,
+      "history_status": "pending_history",
+      "image_url": "https://dkstatics-public.digikala.com/digikala-products/47cbc3ad0869c2af6ff98d29287e2d53fcc6a9c0_1608911454.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90",
+      "market_price_advantage_pct": null,
+      "market_price_checked_at": "",
+      "market_reference_kind": "",
+      "market_status": "unavailable",
+      "platform_message_ids": {
+        "rubika": "1986723693947588651"
+      },
+      "posted_current_price": 213500,
+      "posted_discount_percent": 39,
+      "posted_original_price": 350000,
+      "product_url": "https://www.digikala.com/product/dkp-4081199/",
+      "promo_score": 28,
+      "publication_category": "computer_network",
+      "publication_family": "digikala_category:100",
+      "publication_use_case": "mobile_productivity",
+      "review_growth_proxy_count": 0,
+      "review_growth_proxy_observed_at": "",
+      "review_growth_proxy_source": "",
+      "review_growth_proxy_verified": false,
+      "review_growth_proxy_window_hours": 7.1,
+      "rubika_posted_at": "2026-11-29T01:40:31.240895+00:00",
+      "selection_bestseller_category_count": 1,
+      "selection_bestseller_rank": 9,
+      "selection_bestseller_rank_improvement": 0,
+      "selection_continuity_mode": "",
+      "selection_demand_evidence": "digikala_native_bestseller_rank",
+      "selection_demand_quality": "direct_relative_sales_rank_not_units_sold",
+      "selection_discount_band": "1%+",
+      "selection_discount_floor": 1,
+      "selection_four_factor": {
+        "balanced_score": 74.92,
+        "dimensions": [
+          "live_demand",
+          "generality",
+          "discount_attractiveness"
+        ],
+        "discount_attractiveness": 54.95,
+        "discount_evidence": "live_retailer_markdown_only",
+        "generality": 86.0,
+        "generality_group": "mobile_productivity",
+        "live_demand": 97.9,
+        "policy_version": "offerchin_three_factor_harmonic_v5",
+        "price_independent": true,
+        "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
+        "scored_at": "2026-11-28T23:27:55.882940+00:00",
+        "weakest_factor_score": 54.95
+      },
+      "selection_review_growth_evidence": "none",
+      "sequence_number": 1964,
+      "telegram_message_id": 2022,
+      "telegram_posted_at": "2026-11-29T01:40:27.484093+00:00",
+      "title": "ماوس پد طرح نقشه جهان مدل MP1018",
+      "ts": 1795916421.4577,
+      "video_generation_status": "pending",
+      "youtube_upload_status": "pending"
     },
     "dkp-4085561": {
       "aparat_skip_reason": "selection_outside_freshness_window",
