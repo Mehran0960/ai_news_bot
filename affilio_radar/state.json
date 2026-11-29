@@ -1,6 +1,6 @@
 {
-  "aparat_last_upload_attempt_at": "2026-11-29T13:40:45.778759+00:00",
-  "aparat_last_upload_success_at": "2026-11-29T13:40:49.104610+00:00",
+  "aparat_last_upload_attempt_at": "2026-11-29T14:28:41.786360+00:00",
+  "aparat_last_upload_success_at": "2026-11-29T14:28:44.767783+00:00",
   "catalog_sweep_handoff": {
     "deferred_ids": {},
     "last_handoff_at": "2026-11-29T13:00:43.630893+00:00",
@@ -406040,7 +406040,13 @@
       "youtube_upload_status": "skipped_unavailable"
     },
     "dkp-5964821": {
-      "aparat_upload_status": "pending",
+      "aparat_upload_started_at": "2026-11-29T14:28:41.786360+00:00",
+      "aparat_upload_status": "uploaded",
+      "aparat_uploaded_at": "2026-11-29T14:28:44.767783+00:00",
+      "aparat_video_hash": "urfd4a3",
+      "aparat_video_record_id": "74445942",
+      "aparat_video_url": "https://www.aparat.com/v/urfd4a3",
+      "aparat_visibility": "public",
       "bale_message_id": 2772,
       "bale_posted_at": "2026-11-29T14:26:37.681005+00:00",
       "brand": "",
@@ -406164,8 +406170,16 @@
       "telegram_posted_at": "2026-11-29T14:26:36.997162+00:00",
       "title": "تابلو راهنما طرح لطفا نظافت را رعایت کنید مدل NG121",
       "ts": 1795962389.808321,
-      "video_generation_status": "pending",
-      "youtube_upload_status": "pending"
+      "video_file_name": "offerchin-dkp-5964821.mp4",
+      "video_file_names": {
+        "aparat": "offerchin-dkp-5964821.mp4"
+      },
+      "video_generated_at": "2026-11-29T14:28:35.763530+00:00",
+      "video_generation_status": "generated",
+      "video_style_version": 7,
+      "youtube_last_error": "",
+      "youtube_skip_reason": "credentials_not_configured",
+      "youtube_upload_status": "skipped_unavailable"
     },
     "dkp-5972549": {
       "aparat_skip_reason": "selection_outside_freshness_window",
