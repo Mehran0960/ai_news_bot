@@ -1,7 +1,7 @@
 {
   "approved_commission": null,
   "caption_experiment_assignment_active": true,
-  "caption_experiment_assignment_coverage_percent": 33.95,
+  "caption_experiment_assignment_coverage_percent": 33.99,
   "caption_experiment_attribution_active": false,
   "caption_experiment_attribution_supported_by_worker": true,
   "caption_experiment_measurement_status": "blocked_live_cta_bypasses_click_tracker",
@@ -12,7 +12,7 @@
       "clicks_per_published_post": null,
       "ctr": null,
       "orders": null,
-      "published_posts": 239,
+      "published_posts": 240,
       "sales_amount": null,
       "tracked_clicks_30d": null
     },
@@ -34,7 +34,7 @@
       "clicks_per_published_post": null,
       "ctr": null,
       "orders": null,
-      "published_posts": 308,
+      "published_posts": 309,
       "sales_amount": null,
       "tracked_clicks_30d": null
     },
@@ -50,13 +50,13 @@
   },
   "ctr": null,
   "experiment_assignment_active": true,
-  "experiment_assignment_coverage_percent": 40.57,
+  "experiment_assignment_coverage_percent": 40.61,
   "experiment_attribution_active": false,
   "experiment_attribution_available": true,
   "experiment_attribution_supported_by_worker": true,
   "experiment_measurement_status": "blocked_live_cta_bypasses_click_tracker",
   "experiment_publication_status": "partially_assigned",
-  "generated_at": "2026-11-29T01:22:25.533374+00:00",
+  "generated_at": "2026-11-29T02:12:14.824215+00:00",
   "impressions": null,
   "interpretation": "Tracked clicks and clicks per published post are descriptive signals, not CTR or causal lift. Live purchase buttons intentionally use direct Affilio URLs and bypass the Cloudflare click tracker; Worker capability and historical tagged events do not establish attribution for current live CTAs. Official Affilio SubID support or an order/report export is required for verified source attribution. Impressions, orders, sales and commission are not inferred from clicks.",
   "live_purchase_attribution_blocker": "requires_official_affilio_subid_or_report_export",
@@ -64,17 +64,17 @@
   "live_purchase_link_mode": "direct_affilio_link",
   "live_purchase_source_attribution_available": false,
   "orders": null,
-  "published_caption_experiment_posts": 497,
-  "published_experiment_posts": 594,
+  "published_caption_experiment_posts": 498,
+  "published_experiment_posts": 595,
   "published_posts_by_caption_variant": {
-    "offerchin-caption-v1:A": 239,
+    "offerchin-caption-v1:A": 240,
     "offerchin-caption-v1:B": 258
   },
   "published_posts_by_platform": {
     "aparat": 41,
-    "bale": 1455,
-    "rubika": 611,
-    "telegram": 1462,
+    "bale": 1456,
+    "rubika": 612,
+    "telegram": 1463,
     "youtube": 212
   },
   "published_posts_by_product": {
@@ -21993,6 +21993,24 @@
       "selection_demand_evidence": "digikala_recent_review_growth_proxy",
       "selection_demand_quality": "indirect_review_growth_proxy_not_sales"
     },
+    "dkp-4081199": {
+      "bestseller_category_count": 1,
+      "bestseller_rank": 9,
+      "caption_experiment_id": "offerchin-caption-v1",
+      "caption_variant": "A",
+      "creative_experiment_id": "offerchin-creative-v1",
+      "creative_variant": "A",
+      "delivery_status": {
+        "bale": "sent",
+        "eitaa": "not_connected",
+        "rubika": "sent",
+        "telegram": "sent"
+      },
+      "demand_evidence_scope": "legacy_unknown",
+      "discount_percent": 39,
+      "selection_demand_evidence": "digikala_native_bestseller_rank",
+      "selection_demand_quality": "direct_relative_sales_rank_not_units_sold"
+    },
     "dkp-4085561": {
       "bestseller_category_count": 0,
       "bestseller_rank": null,
@@ -25853,10 +25871,10 @@
     }
   },
   "published_posts_by_variant": {
-    "offerchin-creative-v1:A": 308,
+    "offerchin-creative-v1:A": 309,
     "offerchin-creative-v1:B": 286
   },
-  "published_product_count": 1464,
+  "published_product_count": 1465,
   "sales_amount": null,
   "sales_data_status": "unavailable_until_official_Affilio_report_or_export_is_connected",
   "source_attribution_available": false,
@@ -25864,14 +25882,8 @@
   "tracked_clicks_by_experiment_variant": {},
   "tracked_clicks_by_product": {
     "dkp-12755767": 3,
-    "dkp-17797406": 1,
-    "dkp-19655591": 1,
     "dkp-20615539": 3,
     "dkp-21240900": 3,
-    "dkp-22037067": 1,
-    "dkp-22343690": 3,
-    "dkp-22417178": 1,
-    "dkp-22484527": 3,
     "dkp-2299236": 3,
     "dkp-23134597": 3,
     "dkp-5927887": 3,
@@ -25882,28 +25894,10 @@
     "dkp-12755767": {
       "youtube": 3
     },
-    "dkp-17797406": {
-      "bale": 1
-    },
-    "dkp-19655591": {
-      "youtube": 1
-    },
     "dkp-20615539": {
       "youtube": 3
     },
     "dkp-21240900": {
-      "youtube": 3
-    },
-    "dkp-22037067": {
-      "bale": 1
-    },
-    "dkp-22343690": {
-      "youtube": 3
-    },
-    "dkp-22417178": {
-      "youtube": 1
-    },
-    "dkp-22484527": {
       "youtube": 3
     },
     "dkp-2299236": {
@@ -25921,14 +25915,13 @@
   },
   "tracked_clicks_by_product_variant": {},
   "tracked_clicks_by_source": {
-    "bale": 2,
-    "youtube": 29
+    "youtube": 21
   },
-  "tracked_clicks_total": 31,
+  "tracked_clicks_total": 21,
   "tracked_clicks_with_caption_experiment_attribution": 0,
   "tracked_clicks_with_experiment_attribution": 0,
-  "tracked_clicks_without_caption_experiment_attribution": 31,
-  "tracked_clicks_without_experiment_attribution": 31,
+  "tracked_clicks_without_caption_experiment_attribution": 21,
+  "tracked_clicks_without_experiment_attribution": 21,
   "unassigned_caption_experiment_posts": 967,
   "unassigned_published_posts": 870,
   "window_days": 30,
