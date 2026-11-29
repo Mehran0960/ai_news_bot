@@ -1,6 +1,6 @@
 {
-  "aparat_last_upload_attempt_at": "2026-11-29T03:04:29.652994+00:00",
-  "aparat_last_upload_success_at": "2026-11-29T03:04:33.607949+00:00",
+  "aparat_last_upload_attempt_at": "2026-11-29T03:42:22.568604+00:00",
+  "aparat_last_upload_success_at": "2026-11-29T03:42:26.217304+00:00",
   "catalog_sweep_handoff": {
     "deferred_ids": {},
     "last_handoff_at": "2026-11-29T03:20:15.932233+00:00",
@@ -360907,7 +360907,13 @@
       "youtube_visual_repair_completed_at": ""
     },
     "dkp-22942643": {
-      "aparat_upload_status": "pending",
+      "aparat_upload_started_at": "2026-11-29T03:42:22.568604+00:00",
+      "aparat_upload_status": "uploaded",
+      "aparat_uploaded_at": "2026-11-29T03:42:26.217304+00:00",
+      "aparat_video_hash": "xhd2804",
+      "aparat_video_record_id": "74437589",
+      "aparat_video_url": "https://www.aparat.com/v/xhd2804",
+      "aparat_visibility": "public",
       "bale_message_id": 2750,
       "bale_posted_at": "2026-11-29T03:40:22.544392+00:00",
       "brand": "هگزاگونا",
@@ -361031,8 +361037,16 @@
       "telegram_posted_at": "2026-11-29T03:40:21.776138+00:00",
       "title": "کیف موبایل و پول هگزاگونا مدل COMFORT کد 468366",
       "ts": 1795923614.205193,
-      "video_generation_status": "pending",
-      "youtube_upload_status": "pending"
+      "video_file_name": "offerchin-dkp-22942643.mp4",
+      "video_file_names": {
+        "aparat": "offerchin-dkp-22942643.mp4"
+      },
+      "video_generated_at": "2026-11-29T03:42:14.519750+00:00",
+      "video_generation_status": "generated",
+      "video_style_version": 7,
+      "youtube_last_error": "",
+      "youtube_skip_reason": "credentials_not_configured",
+      "youtube_upload_status": "skipped_unavailable"
     },
     "dkp-22942845": {
       "aparat_skip_reason": "selection_outside_freshness_window",
