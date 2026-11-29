@@ -1,6 +1,6 @@
 {
-  "aparat_last_upload_attempt_at": "2026-11-29T21:20:41.225345+00:00",
-  "aparat_last_upload_success_at": "2026-11-29T21:20:45.018319+00:00",
+  "aparat_last_upload_attempt_at": "2026-11-29T21:53:41.583422+00:00",
+  "aparat_last_upload_success_at": "2026-11-29T21:53:44.953003+00:00",
   "catalog_sweep_handoff": {
     "deferred_ids": {},
     "last_handoff_at": "2026-11-29T20:56:32.567858+00:00",
@@ -315311,7 +315311,13 @@
       "youtube_upload_status": "skipped_stale_after_freshness_window"
     },
     "dkp-20871710": {
-      "aparat_upload_status": "pending",
+      "aparat_upload_started_at": "2026-11-29T21:53:41.583422+00:00",
+      "aparat_upload_status": "uploaded",
+      "aparat_uploaded_at": "2026-11-29T21:53:44.953003+00:00",
+      "aparat_video_hash": "ywx6s8c",
+      "aparat_video_record_id": "74451372",
+      "aparat_video_url": "https://www.aparat.com/v/ywx6s8c",
+      "aparat_visibility": "public",
       "bale_message_id": 2788,
       "bale_posted_at": "2026-11-29T21:52:47.226058+00:00",
       "brand": "پرایم",
@@ -315435,8 +315441,16 @@
       "telegram_posted_at": "2026-11-29T21:52:46.834345+00:00",
       "title": "هود مخفی پرایم مدل lb 510 سایز 70",
       "ts": 1795989161.178976,
-      "video_generation_status": "pending",
-      "youtube_upload_status": "pending"
+      "video_file_name": "offerchin-dkp-20871710.mp4",
+      "video_file_names": {
+        "aparat": "offerchin-dkp-20871710.mp4"
+      },
+      "video_generated_at": "2026-11-29T21:53:37.006266+00:00",
+      "video_generation_status": "generated",
+      "video_style_version": 7,
+      "youtube_last_error": "",
+      "youtube_skip_reason": "credentials_not_configured",
+      "youtube_upload_status": "skipped_unavailable"
     },
     "dkp-20880719": {
       "aparat_skip_reason": "selection_outside_freshness_window",
