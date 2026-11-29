@@ -5360,190 +5360,6 @@
   "content_delivery_history": [
     {
       "attempt_count": 1,
-      "content_id": "dkp-3597522",
-      "content_type": "product",
-      "last_attempt_at": "2026-11-24T13:17:20.605759+00:00",
-      "last_detail": "telegram=sent,bale=sent,rubika=sent,eitaa=not_connected",
-      "next_attempt_at": "2026-11-24T13:17:19.996098+00:00",
-      "payload": {
-        "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-3597522%2F",
-        "availability": "in_stock",
-        "availability_source": "digikala_api",
-        "brand": "فلاویا",
-        "caption_experiment_id": "offerchin-caption-v1",
-        "caption_variant": "A",
-        "catalog_best_selling_category_id": "5778",
-        "catalog_best_selling_category_name": "قهوه ساز برقی",
-        "catalog_best_selling_rank": 6,
-        "catalog_best_selling_ranks_by_category": {
-          "5778": {
-            "category_name": "قهوه ساز برقی",
-            "observed_at": "2026-11-23T19:42:58.413660+00:00",
-            "rank": 6,
-            "rank_history": [
-              {
-                "category_name": "قهوه ساز برقی",
-                "observed_at": "2026-11-23T19:42:58.413660+00:00",
-                "rank": 6
-              }
-            ]
-          }
-        },
-        "catalog_cycle_completed_at": "2026-11-23T20:15:39.361691+00:00",
-        "catalog_cycle_snapshot_rank": 374,
-        "catalog_rank_observed_at": "2026-11-23T19:42:58.413660+00:00",
-        "catalog_sort_mode": "best_selling",
-        "category": "home",
-        "checked_at": "2026-11-23T20:24:11.332960+00:00",
-        "click_count_30d": 0,
-        "content_id": "dkp-3597522",
-        "creative_experiment_id": "offerchin-creative-v1",
-        "creative_variant": "A",
-        "current_demand_verified": false,
-        "current_price": 2499000,
-        "deal_expires_at": "",
-        "demand_observed_at": "",
-        "demand_signal_source": "",
-        "demand_window_hours": 0.0,
-        "discount_attractiveness_evidence": "live_retailer_markdown_only",
-        "discount_attractiveness_minimum_for_publication": 40.0,
-        "discount_attractiveness_score": 54.77,
-        "discount_percent": 29,
-        "discount_vs_30d_median_pct": 0,
-        "expiry_deadline_verified_directly": false,
-        "expiry_deadline_verified_from_site_card": false,
-        "expiry_estimated": false,
-        "expiry_source": "unavailable",
-        "has_affiliate_link": true,
-        "historical_deal_eligible": false,
-        "historical_discount_savings_toman": 0,
-        "history_checked_at": "2026-11-23T20:24:30.954135+00:00",
-        "history_days": 1,
-        "history_end_day": "2026-11-23",
-        "history_high_toman": 2499000,
-        "history_low_toman": 2499000,
-        "history_median_toman": 2499000,
-        "history_source": "radar_daily_snapshots",
-        "history_stable_low_toman": null,
-        "history_start_day": "2026-11-23",
-        "history_status": "pending_history",
-        "image_url": "https://dkstatics-public.digikala.com/digikala-products/677b97f3a49b68c14a2e14fd3cd0c9916e6d3452_1791218094.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90",
-        "market_price_advantage_pct": null,
-        "market_publish_blocked": false,
-        "market_status": "not_checked",
-        "market_value_status": "unknown",
-        "merchant": "دیجی‌کالا",
-        "offerchin_four_factor": {
-          "balanced_score": 77.0,
-          "dimensions": [
-            "live_demand",
-            "generality",
-            "discount_attractiveness"
-          ],
-          "discount_attractiveness": 54.77,
-          "discount_evidence": "live_retailer_markdown_only",
-          "generality": 94.0,
-          "generality_group": "grocery_food",
-          "live_demand": 99.37,
-          "policy_version": "offerchin_three_factor_harmonic_v5",
-          "price_independent": true,
-          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
-          "scored_at": "2026-11-23T20:24:30.956866+00:00",
-          "weakest_factor_score": 54.77
-        },
-        "original_price": 3500000,
-        "pct_above_stable_low": null,
-        "product_id": "dkp-3597522",
-        "product_url": "https://www.digikala.com/product/dkp-3597522/",
-        "promo_score": 25,
-        "publication_policy": "offerchin_three_factor_harmonic_v5",
-        "qualifies_as_deal": true,
-        "rating": 3.93,
-        "recent_review_growth_7d": 0,
-        "recent_review_growth_window": 0,
-        "review_count": 267,
-        "savings_toman": 1001000,
-        "selection_bestseller_category_count": 1,
-        "selection_bestseller_rank": 6,
-        "selection_bestseller_rank_improvement": 0,
-        "selection_demand_evidence": "digikala_native_bestseller_rank",
-        "selection_demand_quality": "direct_relative_sales_rank_not_units_sold",
-        "selection_demand_scope": "digikala_store_only",
-        "selection_discount_band": "1%+",
-        "selection_discount_floor": 1,
-        "selection_fallback_mode": "normal",
-        "selection_four_factor": {
-          "balanced_score": 77.0,
-          "dimensions": [
-            "live_demand",
-            "generality",
-            "discount_attractiveness"
-          ],
-          "discount_attractiveness": 54.77,
-          "discount_evidence": "live_retailer_markdown_only",
-          "generality": 94.0,
-          "generality_group": "grocery_food",
-          "live_demand": 99.37,
-          "policy_version": "offerchin_three_factor_harmonic_v5",
-          "price_independent": true,
-          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
-          "scored_at": "2026-11-23T20:24:30.956866+00:00",
-          "weakest_factor_score": 54.77
-        },
-        "selection_review_growth_evidence": "none",
-        "selection_value_evidence": "retailer_listed_markdown_only",
-        "sequence_number": 1796,
-        "title": "قهوه‌ساز فلاویا مدل FL_200W، با فیلتر قابل تعویض، دارای صفحه گرم نگهدارنده قهوه",
-        "variant_label": "مشکی"
-      },
-      "platforms": {
-        "aparat": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "bale": {
-          "attempt_started_at": "2026-11-24T13:17:20.605759+00:00",
-          "attempts": 1,
-          "status": "sent",
-          "updated_at": "2026-11-24T13:17:26.648498+00:00"
-        },
-        "eitaa": {
-          "attempts": 0,
-          "last_error": "credentials_not_configured",
-          "status": "not_connected",
-          "updated_at": "2026-11-24T13:17:20.605759+00:00"
-        },
-        "filo": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "rubika": {
-          "attempt_started_at": "2026-11-24T13:17:20.605759+00:00",
-          "attempts": 1,
-          "status": "sent",
-          "updated_at": "2026-11-24T13:17:29.896084+00:00"
-        },
-        "telegram": {
-          "attempt_started_at": "2026-11-24T13:17:20.605759+00:00",
-          "attempts": 1,
-          "status": "sent",
-          "updated_at": "2026-11-24T13:17:26.237074+00:00"
-        },
-        "youtube": {
-          "attempts": 0,
-          "status": "pending"
-        }
-      },
-      "product_id": "dkp-3597522",
-      "product_plan_cycle_id": "2026-11-24T13:11:26.663414+00:00",
-      "scheduled_at": "2026-11-24T13:17:19.996098+00:00",
-      "selected_at": "2026-11-23T20:24:36.204285+00:00",
-      "sequence_number": 1796,
-      "status": "published",
-      "updated_at": "2026-11-24T13:17:30.153976+00:00"
-    },
-    {
-      "attempt_count": 1,
       "content_id": "dkp-22655339",
       "content_type": "product",
       "last_attempt_at": "2026-11-24T13:51:35.154716+00:00",
@@ -42495,6 +42311,194 @@
       "sequence_number": 1995,
       "status": "published",
       "updated_at": "2026-11-29T23:18:52.737630+00:00"
+    },
+    {
+      "attempt_count": 1,
+      "content_id": "dkp-23096400",
+      "content_type": "product",
+      "last_attempt_at": "2026-11-29T23:50:31.667768+00:00",
+      "last_detail": "telegram=sent,bale=sent,rubika=sent,eitaa=not_connected",
+      "next_attempt_at": "2026-11-29T23:49:52.736372+00:00",
+      "payload": {
+        "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-23096400%2F",
+        "availability": "in_stock",
+        "availability_source": "digikala_api",
+        "brand": "پارس آکوا",
+        "caption_experiment_id": "offerchin-caption-v1",
+        "caption_variant": "B",
+        "catalog_best_selling_category_id": "11333",
+        "catalog_best_selling_category_name": "شیر ظرفشویی",
+        "catalog_best_selling_rank": 2,
+        "catalog_best_selling_ranks_by_category": {
+          "11333": {
+            "category_name": "شیر ظرفشویی",
+            "observed_at": "2026-11-29T14:54:37.731824+00:00",
+            "rank": 2,
+            "rank_history": [
+              {
+                "category_name": "شیر ظرفشویی",
+                "observed_at": "2026-11-29T14:54:37.731824+00:00",
+                "rank": 2
+              }
+            ]
+          }
+        },
+        "catalog_cycle_completed_at": "2026-11-29T20:53:35.033053+00:00",
+        "catalog_cycle_snapshot_rank": 29,
+        "catalog_rank_observed_at": "2026-11-29T14:54:37.731824+00:00",
+        "catalog_sort_mode": "best_selling",
+        "category": "home",
+        "checked_at": "2026-11-29T20:59:14.517241+00:00",
+        "click_count_30d": 0,
+        "content_id": "dkp-23096400",
+        "creative_experiment_id": "offerchin-creative-v1",
+        "creative_variant": "A",
+        "current_demand_verified": false,
+        "current_price": 3543470,
+        "deal_expires_at": "",
+        "demand_observed_at": "",
+        "demand_signal_source": "",
+        "demand_window_hours": 0.0,
+        "discount_attractiveness_evidence": "live_retailer_markdown_only",
+        "discount_attractiveness_minimum_for_publication": 40.0,
+        "discount_attractiveness_score": 66.98,
+        "discount_percent": 50,
+        "discount_vs_30d_median_pct": 0,
+        "expiry_deadline_verified_directly": false,
+        "expiry_deadline_verified_from_site_card": false,
+        "expiry_estimated": false,
+        "expiry_source": "unavailable",
+        "has_affiliate_link": true,
+        "historical_deal_eligible": false,
+        "historical_discount_savings_toman": 0,
+        "history_checked_at": "2026-11-29T20:59:37.827313+00:00",
+        "history_days": 1,
+        "history_end_day": "2026-11-29",
+        "history_high_toman": 3543470,
+        "history_low_toman": 3543470,
+        "history_median_toman": 3543470,
+        "history_source": "radar_daily_snapshots",
+        "history_stable_low_toman": null,
+        "history_start_day": "2026-11-29",
+        "history_status": "pending_history",
+        "image_url": "https://dkstatics-public.digikala.com/digikala-products/77eba18610f083a4522a083852e02c789b149b62_1793530092.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90",
+        "market_check_cached": true,
+        "market_error": "no_sufficiently_similar_in_stock_product",
+        "market_match_score": 67,
+        "market_price_advantage_pct": null,
+        "market_publish_blocked": false,
+        "market_query": "شیر آشپزخانه پارس آکوا مدل ایتالیایی میلان",
+        "market_status": "no_confident_match",
+        "market_value_status": "unknown",
+        "merchant": "دیجی‌کالا",
+        "offerchin_four_factor": {
+          "balanced_score": 82.44,
+          "dimensions": [
+            "live_demand",
+            "generality",
+            "discount_attractiveness"
+          ],
+          "discount_attractiveness": 66.98,
+          "discount_evidence": "live_retailer_markdown_only",
+          "generality": 92.0,
+          "generality_group": "kitchen_food",
+          "live_demand": 94.42,
+          "policy_version": "offerchin_three_factor_harmonic_v5",
+          "price_independent": true,
+          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
+          "scored_at": "2026-11-29T20:59:48.150914+00:00",
+          "weakest_factor_score": 66.98
+        },
+        "original_price": 7086940,
+        "pct_above_stable_low": null,
+        "product_id": "dkp-23096400",
+        "product_url": "https://www.digikala.com/product/dkp-23096400/",
+        "promo_score": 43,
+        "publication_policy": "offerchin_three_factor_harmonic_v5",
+        "qualifies_as_deal": true,
+        "rating": 3.5,
+        "recent_review_growth_7d": 0,
+        "recent_review_growth_window": 0,
+        "review_count": 2,
+        "savings_toman": 3543470,
+        "selection_bestseller_category_count": 1,
+        "selection_bestseller_rank": 2,
+        "selection_bestseller_rank_improvement": 0,
+        "selection_demand_evidence": "digikala_native_bestseller_rank",
+        "selection_demand_quality": "direct_relative_sales_rank_not_units_sold",
+        "selection_demand_scope": "digikala_store_only",
+        "selection_discount_band": "1%+",
+        "selection_discount_floor": 1,
+        "selection_fallback_mode": "normal",
+        "selection_four_factor": {
+          "balanced_score": 82.44,
+          "dimensions": [
+            "live_demand",
+            "generality",
+            "discount_attractiveness"
+          ],
+          "discount_attractiveness": 66.98,
+          "discount_evidence": "live_retailer_markdown_only",
+          "generality": 92.0,
+          "generality_group": "kitchen_food",
+          "live_demand": 94.42,
+          "policy_version": "offerchin_three_factor_harmonic_v5",
+          "price_independent": true,
+          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
+          "scored_at": "2026-11-29T20:59:48.150914+00:00",
+          "weakest_factor_score": 66.98
+        },
+        "selection_review_growth_evidence": "none",
+        "selection_value_evidence": "retailer_listed_markdown_only",
+        "sequence_number": 1996,
+        "title": "شیر آشپزخانه پارس آکوا مدل ایتالیایی میلان",
+        "variant_label": "استیل"
+      },
+      "platforms": {
+        "aparat": {
+          "attempts": 0,
+          "status": "pending"
+        },
+        "bale": {
+          "attempt_started_at": "2026-11-29T23:50:31.667768+00:00",
+          "attempts": 1,
+          "status": "sent",
+          "updated_at": "2026-11-29T23:50:39.664571+00:00"
+        },
+        "eitaa": {
+          "attempts": 0,
+          "last_error": "credentials_not_configured",
+          "status": "not_connected",
+          "updated_at": "2026-11-29T23:50:31.667768+00:00"
+        },
+        "filo": {
+          "attempts": 0,
+          "status": "pending"
+        },
+        "rubika": {
+          "attempt_started_at": "2026-11-29T23:50:31.667768+00:00",
+          "attempts": 1,
+          "status": "sent",
+          "updated_at": "2026-11-29T23:50:46.694151+00:00"
+        },
+        "telegram": {
+          "attempt_started_at": "2026-11-29T23:50:31.667768+00:00",
+          "attempts": 1,
+          "status": "sent",
+          "updated_at": "2026-11-29T23:50:38.911734+00:00"
+        },
+        "youtube": {
+          "attempts": 0,
+          "status": "pending"
+        }
+      },
+      "product_id": "dkp-23096400",
+      "product_plan_cycle_id": "2026-11-29T20:53:35.033053+00:00",
+      "scheduled_at": "2026-11-29T23:49:52.736372+00:00",
+      "selected_at": "2026-11-29T20:59:51.373315+00:00",
+      "sequence_number": 1996,
+      "status": "published",
+      "updated_at": "2026-11-29T23:50:47.160218+00:00"
     }
   ],
   "content_delivery_last_enqueue_summary": {
@@ -42509,7 +42513,7 @@
       "attempt_count": 0,
       "content_id": "dkp-15229254",
       "content_type": "product",
-      "next_attempt_at": "2026-11-30T01:08:52.736372+00:00",
+      "next_attempt_at": "2026-11-30T01:09:47.159048+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-15229254%2F",
         "availability": "in_stock",
@@ -42672,7 +42676,7 @@
       },
       "product_id": "dkp-15229254",
       "product_plan_cycle_id": "2026-11-29T20:53:35.033053+00:00",
-      "scheduled_at": "2026-11-30T01:08:52.736372+00:00",
+      "scheduled_at": "2026-11-30T01:09:47.159048+00:00",
       "selected_at": "2026-11-29T22:41:00.718409+00:00",
       "sequence_number": 1998,
       "status": "queued"
@@ -42681,7 +42685,7 @@
       "attempt_count": 0,
       "content_id": "dkp-18552884",
       "content_type": "product",
-      "next_attempt_at": "2026-11-30T00:30:52.736372+00:00",
+      "next_attempt_at": "2026-11-30T00:31:47.159048+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-18552884%2F",
         "availability": "in_stock",
@@ -42869,186 +42873,9 @@
       },
       "product_id": "dkp-18552884",
       "product_plan_cycle_id": "2026-11-29T20:53:35.033053+00:00",
-      "scheduled_at": "2026-11-30T00:30:52.736372+00:00",
+      "scheduled_at": "2026-11-30T00:31:47.159048+00:00",
       "selected_at": "2026-11-29T22:41:00.718409+00:00",
       "sequence_number": 1997,
-      "status": "queued"
-    },
-    "dkp-23096400": {
-      "attempt_count": 0,
-      "content_id": "dkp-23096400",
-      "content_type": "product",
-      "next_attempt_at": "2026-11-29T23:49:52.736372+00:00",
-      "payload": {
-        "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-23096400%2F",
-        "availability": "in_stock",
-        "availability_source": "digikala_api",
-        "brand": "پارس آکوا",
-        "caption_experiment_id": "offerchin-caption-v1",
-        "caption_variant": "B",
-        "catalog_best_selling_category_id": "11333",
-        "catalog_best_selling_category_name": "شیر ظرفشویی",
-        "catalog_best_selling_rank": 2,
-        "catalog_best_selling_ranks_by_category": {
-          "11333": {
-            "category_name": "شیر ظرفشویی",
-            "observed_at": "2026-11-29T14:54:37.731824+00:00",
-            "rank": 2,
-            "rank_history": [
-              {
-                "category_name": "شیر ظرفشویی",
-                "observed_at": "2026-11-29T14:54:37.731824+00:00",
-                "rank": 2
-              }
-            ]
-          }
-        },
-        "catalog_cycle_completed_at": "2026-11-29T20:53:35.033053+00:00",
-        "catalog_cycle_snapshot_rank": 29,
-        "catalog_rank_observed_at": "2026-11-29T14:54:37.731824+00:00",
-        "catalog_sort_mode": "best_selling",
-        "category": "home",
-        "checked_at": "2026-11-29T20:59:14.517241+00:00",
-        "click_count_30d": 0,
-        "content_id": "dkp-23096400",
-        "creative_experiment_id": "offerchin-creative-v1",
-        "creative_variant": "A",
-        "current_demand_verified": false,
-        "current_price": 3543470,
-        "deal_expires_at": "",
-        "demand_observed_at": "",
-        "demand_signal_source": "",
-        "demand_window_hours": 0.0,
-        "discount_attractiveness_evidence": "live_retailer_markdown_only",
-        "discount_attractiveness_minimum_for_publication": 40.0,
-        "discount_attractiveness_score": 66.98,
-        "discount_percent": 50,
-        "discount_vs_30d_median_pct": 0,
-        "expiry_deadline_verified_directly": false,
-        "expiry_deadline_verified_from_site_card": false,
-        "expiry_estimated": false,
-        "expiry_source": "unavailable",
-        "has_affiliate_link": true,
-        "historical_deal_eligible": false,
-        "historical_discount_savings_toman": 0,
-        "history_checked_at": "2026-11-29T20:59:37.827313+00:00",
-        "history_days": 1,
-        "history_end_day": "2026-11-29",
-        "history_high_toman": 3543470,
-        "history_low_toman": 3543470,
-        "history_median_toman": 3543470,
-        "history_source": "radar_daily_snapshots",
-        "history_stable_low_toman": null,
-        "history_start_day": "2026-11-29",
-        "history_status": "pending_history",
-        "image_url": "https://dkstatics-public.digikala.com/digikala-products/77eba18610f083a4522a083852e02c789b149b62_1793530092.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90",
-        "market_check_cached": true,
-        "market_error": "no_sufficiently_similar_in_stock_product",
-        "market_match_score": 67,
-        "market_price_advantage_pct": null,
-        "market_publish_blocked": false,
-        "market_query": "شیر آشپزخانه پارس آکوا مدل ایتالیایی میلان",
-        "market_status": "no_confident_match",
-        "market_value_status": "unknown",
-        "merchant": "دیجی‌کالا",
-        "offerchin_four_factor": {
-          "balanced_score": 82.44,
-          "dimensions": [
-            "live_demand",
-            "generality",
-            "discount_attractiveness"
-          ],
-          "discount_attractiveness": 66.98,
-          "discount_evidence": "live_retailer_markdown_only",
-          "generality": 92.0,
-          "generality_group": "kitchen_food",
-          "live_demand": 94.42,
-          "policy_version": "offerchin_three_factor_harmonic_v5",
-          "price_independent": true,
-          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
-          "scored_at": "2026-11-29T20:59:48.150914+00:00",
-          "weakest_factor_score": 66.98
-        },
-        "original_price": 7086940,
-        "pct_above_stable_low": null,
-        "product_id": "dkp-23096400",
-        "product_url": "https://www.digikala.com/product/dkp-23096400/",
-        "promo_score": 43,
-        "publication_policy": "offerchin_three_factor_harmonic_v5",
-        "qualifies_as_deal": true,
-        "rating": 3.5,
-        "recent_review_growth_7d": 0,
-        "recent_review_growth_window": 0,
-        "review_count": 2,
-        "savings_toman": 3543470,
-        "selection_bestseller_category_count": 1,
-        "selection_bestseller_rank": 2,
-        "selection_bestseller_rank_improvement": 0,
-        "selection_demand_evidence": "digikala_native_bestseller_rank",
-        "selection_demand_quality": "direct_relative_sales_rank_not_units_sold",
-        "selection_demand_scope": "digikala_store_only",
-        "selection_discount_band": "1%+",
-        "selection_discount_floor": 1,
-        "selection_fallback_mode": "normal",
-        "selection_four_factor": {
-          "balanced_score": 82.44,
-          "dimensions": [
-            "live_demand",
-            "generality",
-            "discount_attractiveness"
-          ],
-          "discount_attractiveness": 66.98,
-          "discount_evidence": "live_retailer_markdown_only",
-          "generality": 92.0,
-          "generality_group": "kitchen_food",
-          "live_demand": 94.42,
-          "policy_version": "offerchin_three_factor_harmonic_v5",
-          "price_independent": true,
-          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
-          "scored_at": "2026-11-29T20:59:48.150914+00:00",
-          "weakest_factor_score": 66.98
-        },
-        "selection_review_growth_evidence": "none",
-        "selection_value_evidence": "retailer_listed_markdown_only",
-        "sequence_number": 1996,
-        "title": "شیر آشپزخانه پارس آکوا مدل ایتالیایی میلان",
-        "variant_label": "استیل"
-      },
-      "platforms": {
-        "aparat": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "bale": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "eitaa": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "filo": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "rubika": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "telegram": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "youtube": {
-          "attempts": 0,
-          "status": "pending"
-        }
-      },
-      "product_id": "dkp-23096400",
-      "product_plan_cycle_id": "2026-11-29T20:53:35.033053+00:00",
-      "scheduled_at": "2026-11-29T23:49:52.736372+00:00",
-      "selected_at": "2026-11-29T20:59:51.373315+00:00",
-      "sequence_number": 1996,
       "status": "queued"
     }
   },
@@ -135864,7 +135691,7 @@
       "body": "برای وسایل خانه، ابتدا فضای نصب و مسیر عبور کالا را اندازه بگیر. عرض در، راه‌پله، آسانسور و محل قرارگیری را هم حساب کن. به ابعاد بسته‌بندی و خود محصول توجه کن؛ عکس‌ها همیشه مقیاس واقعی را نشان نمی‌دهند.",
       "content_fingerprint": "6879b6a9ecb7698c71449134da41ead6988530aa58471a198e4b2c075b49143d",
       "content_id": "editorial:measure-room-size",
-      "delivery_duration_seconds": 2.2,
+      "delivery_duration_seconds": 2.0,
       "delivery_event_id": "editorial:measure-room-size:sequence:1554",
       "destinations": {
         "aparat": {
@@ -135927,8 +135754,8 @@
       "attempt_count": 0,
       "content_id": "editorial:measure-room-size",
       "content_type": "editorial",
-      "delivery_duration_seconds": 2.2,
-      "delivery_started_at": "2026-11-29T23:18:54.138903+00:00",
+      "delivery_duration_seconds": 2.0,
+      "delivery_started_at": "2026-11-29T23:50:48.528658+00:00",
       "next_attempt_at": "2026-11-18T03:07:19.173867+00:00",
       "payload": {
         "body": "برای وسایل خانه، ابتدا فضای نصب و مسیر عبور کالا را اندازه بگیر. عرض در، راه‌پله، آسانسور و محل قرارگیری را هم حساب کن. به ابعاد بسته‌بندی و خود محصول توجه کن؛ عکس‌ها همیشه مقیاس واقعی را نشان نمی‌دهند.",
@@ -136460,13 +136287,13 @@
       }
     }
   },
-  "last_channel_published_at": "2026-11-29T23:18:52.736372+00:00",
+  "last_channel_published_at": "2026-11-29T23:50:47.159048+00:00",
   "last_content_selection_at": "2026-11-29T22:41:00.718409+00:00",
   "last_editorial_attempt_at": "2026-11-18T02:10:38.177140+00:00",
   "last_editorial_confirmed_at": "2026-11-18T02:10:49.933296+00:00",
   "last_editorial_empty_bank_check_at": "2026-11-18T01:24:46.585898+00:00",
-  "last_product_channel_published_at": "2026-11-29T23:18:52.736372+00:00",
-  "last_published_at": "2026-11-29T23:18:52.736372+00:00",
+  "last_product_channel_published_at": "2026-11-29T23:50:47.159048+00:00",
+  "last_published_at": "2026-11-29T23:50:47.159048+00:00",
   "market_price_api_checks": {
     "dkp-10003939": {
       "checked_at": "2026-11-15T16:33:16.406305+00:00",
@@ -194404,8 +194231,8 @@
     }
   },
   "product_publication_cadence": {
-    "calculated_at": "2026-11-29T23:18:52.736379+00:00",
-    "candidate_count": 3,
+    "calculated_at": "2026-11-29T23:50:47.159058+00:00",
+    "candidate_count": 2,
     "catalog_cycle_id": "2026-11-29T20:53:35.033053+00:00",
     "current_cycle_started_at": "2026-11-29T20:53:35.352113+00:00",
     "daily_post_limit": 72,
@@ -194417,20 +194244,20 @@
     "interval_seconds": 3420.0,
     "last_clean_cycle_completed_at": "2026-11-29T20:53:35.033053+00:00",
     "maximum_product_interval_seconds": 3420,
-    "plan_anchor_at": "2026-11-29T23:18:52.736372+00:00",
+    "plan_anchor_at": "2026-11-29T23:50:47.159048+00:00",
     "plan_anchor_kind": "last_channel",
-    "planned_product_slots": 3,
+    "planned_product_slots": 2,
     "planned_window_end_at": "2026-11-30T02:53:36.352113+00:00",
     "policy": "shared_variable_31_to_47_minute_channel_spacing_with_product_max_interval_57_minutes_and_provisional_fallback",
     "scan_eta_is_provisional": false,
     "scan_eta_source": "last_observed_full_cycle_duration",
     "scheduled_product_count": 4,
-    "seconds_from_plan_anchor_to_next_scan": 12883.615741,
-    "seconds_until_estimated_next_clean_scan": 12883.615734
+    "seconds_from_plan_anchor_to_next_scan": 10969.193065,
+    "seconds_until_estimated_next_clean_scan": 10969.193055
   },
   "product_publication_interval_seconds": 3420.0,
   "product_publication_plan": {
-    "anchor_at": "2026-11-29T23:18:52.736372+00:00",
+    "anchor_at": "2026-11-29T23:50:47.159048+00:00",
     "anchor_kind": "last_channel",
     "catalog_cycle_id": "2026-11-29T20:53:35.033053+00:00",
     "first_slot_due_now": false,
@@ -194438,16 +194265,15 @@
     "interval_seconds": 3420.0,
     "maximum_product_interval_seconds": 3420,
     "next_clean_scan_at": "2026-11-30T02:53:36.352113+00:00",
-    "pending_product_count": 3,
+    "pending_product_count": 2,
     "product_ids": [
-      "dkp-23096400",
       "dkp-18552884",
       "dkp-15229254"
     ],
-    "scheduled_product_count": 3,
-    "updated_at": "2026-11-29T23:18:52.736379+00:00"
+    "scheduled_product_count": 2,
+    "updated_at": "2026-11-29T23:50:47.159058+00:00"
   },
-  "product_publication_plan_anchor_at": "2026-11-29T23:18:52.736372+00:00",
+  "product_publication_plan_anchor_at": "2026-11-29T23:50:47.159048+00:00",
   "product_publication_plan_anchor_kind": "last_channel",
   "product_publication_plan_cycle_id": "2026-11-29T20:53:35.033053+00:00",
   "publication_diversity_fallback_count": 5307,
@@ -270398,9 +270224,13 @@
       "aparat_video_record_id": "74347714",
       "aparat_video_url": "https://www.aparat.com/v/skel3j9",
       "aparat_visibility": "public",
-      "bale_expiry_status": "deleted",
+      "bale_expiry_status": "unknown",
       "bale_message_id": 2472,
       "bale_posted_at": "2026-11-22T21:08:41.971715+00:00",
+      "bale_retention_deleted_at": "2026-11-29T23:33:30.616107+00:00",
+      "bale_retention_last_attempt_at": "2026-11-29T23:33:30.616107+00:00",
+      "bale_retention_started_at": "2026-11-29T23:33:30.616107+00:00",
+      "bale_retention_status": "deleted",
       "brand": "ال سون",
       "caption_deadline_format_version": 14,
       "caption_experiment_id": "offerchin-caption-v1",
@@ -270541,11 +270371,7 @@
       "youtube_last_error": "",
       "youtube_skip_reason": "selection_outside_freshness_window",
       "youtube_skip_recorded_at": "2026-11-24T01:30:22.400726+00:00",
-      "youtube_upload_status": "skipped_stale_after_freshness_window",
-      "bale_retention_status": "deleted",
-      "bale_retention_started_at": "2026-11-29T23:33:30.616107+00:00",
-      "bale_retention_deleted_at": "2026-11-29T23:33:30.616107+00:00",
-      "bale_retention_last_attempt_at": "2026-11-29T23:33:30.616107+00:00"
+      "youtube_upload_status": "skipped_stale_after_freshness_window"
     },
     "dkp-14224818": {
       "aparat_upload_started_at": "2026-11-28T14:34:28.276851+00:00",
@@ -291738,9 +291564,13 @@
       "aparat_video_record_id": "74348398",
       "aparat_video_url": "https://www.aparat.com/v/uzbb585",
       "aparat_visibility": "public",
-      "bale_expiry_status": "deleted",
+      "bale_expiry_status": "unknown",
       "bale_message_id": 2477,
       "bale_posted_at": "2026-11-22T23:16:56.887894+00:00",
+      "bale_retention_deleted_at": "2026-11-29T23:33:30.616107+00:00",
+      "bale_retention_last_attempt_at": "2026-11-29T23:33:30.616107+00:00",
+      "bale_retention_started_at": "2026-11-29T23:33:30.616107+00:00",
+      "bale_retention_status": "deleted",
       "brand": "",
       "caption_deadline_format_version": 14,
       "caption_experiment_id": "offerchin-caption-v1",
@@ -291881,11 +291711,7 @@
       "youtube_last_error": "",
       "youtube_skip_reason": "selection_outside_freshness_window",
       "youtube_skip_recorded_at": "2026-11-24T01:30:22.400726+00:00",
-      "youtube_upload_status": "skipped_stale_after_freshness_window",
-      "bale_retention_status": "deleted",
-      "bale_retention_started_at": "2026-11-29T23:33:30.616107+00:00",
-      "bale_retention_deleted_at": "2026-11-29T23:33:30.616107+00:00",
-      "bale_retention_last_attempt_at": "2026-11-29T23:33:30.616107+00:00"
+      "youtube_upload_status": "skipped_stale_after_freshness_window"
     },
     "dkp-17909394": {
       "aparat_upload_started_at": "2026-11-26T03:28:25.159684+00:00",
@@ -310994,9 +310820,13 @@
       "aparat_video_record_id": "74348063",
       "aparat_video_url": "https://www.aparat.com/v/uodr07b",
       "aparat_visibility": "public",
-      "bale_expiry_status": "deleted",
+      "bale_expiry_status": "unknown",
       "bale_message_id": 2473,
       "bale_posted_at": "2026-11-22T21:54:40.161046+00:00",
+      "bale_retention_deleted_at": "2026-11-29T23:33:30.616107+00:00",
+      "bale_retention_last_attempt_at": "2026-11-29T23:33:30.616107+00:00",
+      "bale_retention_started_at": "2026-11-29T23:33:30.616107+00:00",
+      "bale_retention_status": "deleted",
       "brand": "سانگبو کلایمی",
       "caption_deadline_format_version": 14,
       "caption_experiment_id": "offerchin-caption-v1",
@@ -311137,11 +310967,7 @@
       "youtube_last_error": "",
       "youtube_skip_reason": "selection_outside_freshness_window",
       "youtube_skip_recorded_at": "2026-11-24T01:30:22.400726+00:00",
-      "youtube_upload_status": "skipped_stale_after_freshness_window",
-      "bale_retention_status": "deleted",
-      "bale_retention_started_at": "2026-11-29T23:33:30.616107+00:00",
-      "bale_retention_deleted_at": "2026-11-29T23:33:30.616107+00:00",
-      "bale_retention_last_attempt_at": "2026-11-29T23:33:30.616107+00:00"
+      "youtube_upload_status": "skipped_stale_after_freshness_window"
     },
     "dkp-20589844": {
       "aparat_skip_reason": "selection_outside_freshness_window",
@@ -384281,6 +384107,134 @@
       "youtube_skip_recorded_at": "2026-11-27T21:14:51.265331+00:00",
       "youtube_upload_status": "skipped_stale_after_freshness_window"
     },
+    "dkp-23096400": {
+      "aparat_upload_status": "pending",
+      "bale_message_id": 2793,
+      "bale_posted_at": "2026-11-29T23:50:39.664571+00:00",
+      "brand": "پارس آکوا",
+      "caption_deadline_format_version": 14,
+      "caption_experiment_id": "offerchin-caption-v1",
+      "caption_variant": "B",
+      "catalog_best_selling_category_id": "11333",
+      "catalog_best_selling_category_name": "شیر ظرفشویی",
+      "catalog_best_selling_rank": 2,
+      "catalog_best_selling_ranks_by_category": {
+        "11333": {
+          "category_name": "شیر ظرفشویی",
+          "observed_at": "2026-11-29T14:54:37.731824+00:00",
+          "rank": 2,
+          "rank_history": [
+            {
+              "category_name": "شیر ظرفشویی",
+              "observed_at": "2026-11-29T14:54:37.731824+00:00",
+              "rank": 2
+            }
+          ]
+        }
+      },
+      "catalog_category_id": "",
+      "catalog_category_ids": [],
+      "catalog_category_name": "",
+      "catalog_category_path": "",
+      "catalog_cycle_completed_at": "2026-11-29T20:53:35.033053+00:00",
+      "catalog_cycle_snapshot_rank": 29,
+      "catalog_rank_observed_at": "2026-11-29T14:54:37.731824+00:00",
+      "catalog_sort_mode": "best_selling",
+      "click_count_30d": 0,
+      "click_tracking_url": "",
+      "content_id": "dkp-23096400",
+      "content_type": "product",
+      "creative_experiment_id": "offerchin-creative-v1",
+      "creative_variant": "A",
+      "delivery_attempts": {
+        "aparat": 0,
+        "bale": 1,
+        "eitaa": 0,
+        "filo": 0,
+        "rubika": 1,
+        "telegram": 1,
+        "youtube": 0
+      },
+      "delivery_last_attempt_at": "2026-11-29T23:50:46.694180+00:00",
+      "delivery_status": {
+        "bale": "sent",
+        "eitaa": "not_connected",
+        "rubika": "sent",
+        "telegram": "sent"
+      },
+      "delivery_version": 1,
+      "discount_vs_30d_median_pct": 0,
+      "distribution_queue_id": "dkp-23096400:2026-11-29T20:59:51.373315+00:00",
+      "emergency_continuity_baseline_completed_at": "",
+      "emergency_continuity_quality_score": null,
+      "emergency_continuity_snapshot_sha256": "",
+      "expires_at": "",
+      "expiry_deadline_verified_directly": false,
+      "expiry_deadline_verified_from_site_card": false,
+      "expiry_estimated": false,
+      "expiry_source": "unavailable",
+      "filo_upload_status": "pending",
+      "historical_deal_eligible": false,
+      "history_checked_at": "2026-11-29T20:59:37.827313+00:00",
+      "history_days": 1,
+      "history_status": "pending_history",
+      "image_url": "https://dkstatics-public.digikala.com/digikala-products/77eba18610f083a4522a083852e02c789b149b62_1793530092.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90",
+      "market_price_advantage_pct": null,
+      "market_price_checked_at": "",
+      "market_reference_kind": "",
+      "market_status": "no_confident_match",
+      "platform_message_ids": {
+        "rubika": "1987746178266588651"
+      },
+      "posted_current_price": 3543470,
+      "posted_discount_percent": 50,
+      "posted_original_price": 7086940,
+      "product_url": "https://www.digikala.com/product/dkp-23096400/",
+      "promo_score": 43,
+      "publication_category": "large_appliances",
+      "publication_family": "digikala_category:11333",
+      "publication_use_case": "kitchen_food",
+      "review_growth_proxy_count": 0,
+      "review_growth_proxy_observed_at": "",
+      "review_growth_proxy_source": "",
+      "review_growth_proxy_verified": false,
+      "review_growth_proxy_window_hours": 0.0,
+      "rubika_posted_at": "2026-11-29T23:50:46.694151+00:00",
+      "selection_bestseller_category_count": 1,
+      "selection_bestseller_rank": 2,
+      "selection_bestseller_rank_improvement": 0,
+      "selection_continuity_mode": "",
+      "selection_demand_evidence": "digikala_native_bestseller_rank",
+      "selection_demand_quality": "direct_relative_sales_rank_not_units_sold",
+      "selection_discount_band": "1%+",
+      "selection_discount_floor": 1,
+      "selection_four_factor": {
+        "balanced_score": 82.44,
+        "dimensions": [
+          "live_demand",
+          "generality",
+          "discount_attractiveness"
+        ],
+        "discount_attractiveness": 66.98,
+        "discount_evidence": "live_retailer_markdown_only",
+        "generality": 92.0,
+        "generality_group": "kitchen_food",
+        "live_demand": 94.42,
+        "policy_version": "offerchin_three_factor_harmonic_v5",
+        "price_independent": true,
+        "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
+        "scored_at": "2026-11-29T20:59:48.150914+00:00",
+        "weakest_factor_score": 66.98
+      },
+      "selection_review_growth_evidence": "none",
+      "sequence_number": 1996,
+      "telegram_message_id": 2052,
+      "telegram_posted_at": "2026-11-29T23:50:38.911734+00:00",
+      "title": "شیر آشپزخانه پارس آکوا مدل ایتالیایی میلان",
+      "ts": 1795996231.667768,
+      "video_generation_status": "pending",
+      "youtube_upload_status": "pending"
+    },
     "dkp-23096792": {
       "aparat_skip_reason": "selection_outside_freshness_window",
       "aparat_skip_recorded_at": "2026-11-18T21:25:40.291642+00:00",
@@ -386581,9 +386535,13 @@
       "aparat_video_record_id": "74348253",
       "aparat_video_url": "https://www.aparat.com/v/tmp4r9d",
       "aparat_visibility": "public",
-      "bale_expiry_status": "deleted",
+      "bale_expiry_status": "unknown",
       "bale_message_id": 2475,
       "bale_posted_at": "2026-11-22T22:32:53.086610+00:00",
+      "bale_retention_deleted_at": "2026-11-29T23:33:30.616107+00:00",
+      "bale_retention_last_attempt_at": "2026-11-29T23:33:30.616107+00:00",
+      "bale_retention_started_at": "2026-11-29T23:33:30.616107+00:00",
+      "bale_retention_status": "deleted",
       "brand": "اورز",
       "caption_deadline_format_version": 14,
       "caption_experiment_id": "offerchin-caption-v1",
@@ -386724,11 +386682,7 @@
       "youtube_last_error": "",
       "youtube_skip_reason": "selection_outside_freshness_window",
       "youtube_skip_recorded_at": "2026-11-24T01:30:22.400726+00:00",
-      "youtube_upload_status": "skipped_stale_after_freshness_window",
-      "bale_retention_status": "deleted",
-      "bale_retention_started_at": "2026-11-29T23:33:30.616107+00:00",
-      "bale_retention_deleted_at": "2026-11-29T23:33:30.616107+00:00",
-      "bale_retention_last_attempt_at": "2026-11-29T23:33:30.616107+00:00"
+      "youtube_upload_status": "skipped_stale_after_freshness_window"
     },
     "dkp-23273790": {
       "aparat_upload_started_at": "2026-11-21T17:49:55.835702+00:00",
@@ -421068,9 +421022,13 @@
       "aparat_video_record_id": "74347411",
       "aparat_video_url": "https://www.aparat.com/v/aicoqmq",
       "aparat_visibility": "public",
-      "bale_expiry_status": "deleted",
+      "bale_expiry_status": "unknown",
       "bale_message_id": 2471,
       "bale_posted_at": "2026-11-22T20:31:14.970285+00:00",
+      "bale_retention_deleted_at": "2026-11-29T23:33:30.616107+00:00",
+      "bale_retention_last_attempt_at": "2026-11-29T23:33:30.616107+00:00",
+      "bale_retention_started_at": "2026-11-29T23:33:30.616107+00:00",
+      "bale_retention_status": "deleted",
       "brand": "اعیان",
       "caption_deadline_format_version": 14,
       "caption_experiment_id": "offerchin-caption-v1",
@@ -421211,11 +421169,7 @@
       "youtube_last_error": "",
       "youtube_skip_reason": "selection_outside_freshness_window",
       "youtube_skip_recorded_at": "2026-11-24T01:30:22.400726+00:00",
-      "youtube_upload_status": "skipped_stale_after_freshness_window",
-      "bale_retention_status": "deleted",
-      "bale_retention_started_at": "2026-11-29T23:33:30.616107+00:00",
-      "bale_retention_deleted_at": "2026-11-29T23:33:30.616107+00:00",
-      "bale_retention_last_attempt_at": "2026-11-29T23:33:30.616107+00:00"
+      "youtube_upload_status": "skipped_stale_after_freshness_window"
     },
     "dkp-9520173": {
       "aparat_upload_started_at": "2026-11-24T20:34:09.614607+00:00",
