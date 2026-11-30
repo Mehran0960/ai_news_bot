@@ -6816,188 +6816,6 @@
   "content_delivery_history": [
     {
       "attempt_count": 1,
-      "content_id": "dkp-23019998",
-      "content_type": "product",
-      "last_attempt_at": "2026-11-25T01:26:47.334427+00:00",
-      "last_detail": "telegram=sent,bale=sent,rubika=sent,eitaa=not_connected",
-      "next_attempt_at": "2026-11-25T01:25:59.318666+00:00",
-      "payload": {
-        "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-23019998%2F",
-        "availability": "in_stock",
-        "availability_source": "digikala_api",
-        "caption_experiment_id": "offerchin-caption-v1",
-        "caption_variant": "A",
-        "catalog_best_selling_category_id": "10863",
-        "catalog_best_selling_category_name": "بادام",
-        "catalog_best_selling_rank": 4,
-        "catalog_best_selling_ranks_by_category": {
-          "10863": {
-            "category_name": "بادام",
-            "observed_at": "2026-11-24T04:23:03.515012+00:00",
-            "rank": 4,
-            "rank_history": [
-              {
-                "category_name": "بادام",
-                "observed_at": "2026-11-24T04:23:03.515012+00:00",
-                "rank": 4
-              }
-            ]
-          }
-        },
-        "catalog_cycle_completed_at": "2026-11-24T04:44:35.945217+00:00",
-        "catalog_cycle_snapshot_rank": 202,
-        "catalog_rank_observed_at": "2026-11-24T04:23:03.515012+00:00",
-        "catalog_sort_mode": "best_selling",
-        "category": "other",
-        "checked_at": "2026-11-24T04:48:49.443780+00:00",
-        "click_count_30d": 0,
-        "content_id": "dkp-23019998",
-        "creative_experiment_id": "offerchin-creative-v1",
-        "creative_variant": "B",
-        "current_demand_verified": false,
-        "current_price": 896000,
-        "deal_expires_at": "",
-        "demand_observed_at": "",
-        "demand_signal_source": "",
-        "demand_window_hours": 0.0,
-        "discount_attractiveness_evidence": "live_retailer_markdown_only",
-        "discount_attractiveness_minimum_for_publication": 40.0,
-        "discount_attractiveness_score": 52.89,
-        "discount_percent": 30,
-        "discount_vs_30d_median_pct": 0,
-        "expiry_deadline_verified_directly": false,
-        "expiry_deadline_verified_from_site_card": false,
-        "expiry_estimated": false,
-        "expiry_source": "unavailable",
-        "has_affiliate_link": true,
-        "historical_deal_eligible": false,
-        "historical_discount_savings_toman": 0,
-        "history_checked_at": "2026-11-24T04:49:09.601632+00:00",
-        "history_days": 1,
-        "history_end_day": "2026-11-24",
-        "history_high_toman": 896000,
-        "history_low_toman": 896000,
-        "history_median_toman": 896000,
-        "history_source": "radar_daily_snapshots",
-        "history_stable_low_toman": null,
-        "history_start_day": "2026-11-24",
-        "history_status": "pending_history",
-        "image_url": "https://dkstatics-public.digikala.com/digikala-products/60e6c7dd572d0ad506d9ecdfcfb3606b0ab2b6fc_1792511436.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90",
-        "market_price_advantage_pct": null,
-        "market_publish_blocked": false,
-        "market_status": "not_checked",
-        "market_value_status": "unknown",
-        "merchant": "دیجی‌کالا",
-        "offerchin_four_factor": {
-          "balanced_score": 35.5,
-          "dimensions": [
-            "live_demand",
-            "generality",
-            "discount_attractiveness"
-          ],
-          "discount_attractiveness": 52.89,
-          "discount_evidence": "live_retailer_markdown_only",
-          "generality": 18.0,
-          "generality_group": "catalog_taxonomy_other",
-          "live_demand": 99.6,
-          "policy_version": "offerchin_three_factor_harmonic_v5",
-          "price_independent": true,
-          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
-          "scored_at": "2026-11-24T04:49:19.419647+00:00",
-          "weakest_factor_score": 18.0
-        },
-        "original_price": 1280000,
-        "pct_above_stable_low": null,
-        "product_id": "dkp-23019998",
-        "product_url": "https://www.digikala.com/product/dkp-23019998/",
-        "promo_score": 24,
-        "publication_policy": "offerchin_three_factor_harmonic_v5",
-        "qualifies_as_deal": true,
-        "rating": 5.0,
-        "recent_review_growth_7d": 0,
-        "recent_review_growth_window": 0,
-        "review_count": 2,
-        "savings_toman": 384000,
-        "selection_bestseller_category_count": 1,
-        "selection_bestseller_rank": 4,
-        "selection_bestseller_rank_improvement": 0,
-        "selection_demand_evidence": "digikala_native_bestseller_rank",
-        "selection_demand_quality": "direct_relative_sales_rank_not_units_sold",
-        "selection_demand_scope": "digikala_store_only",
-        "selection_discount_band": "1%+",
-        "selection_discount_floor": 1,
-        "selection_fallback_mode": "normal",
-        "selection_four_factor": {
-          "balanced_score": 35.5,
-          "dimensions": [
-            "live_demand",
-            "generality",
-            "discount_attractiveness"
-          ],
-          "discount_attractiveness": 52.89,
-          "discount_evidence": "live_retailer_markdown_only",
-          "generality": 18.0,
-          "generality_group": "catalog_taxonomy_other",
-          "live_demand": 99.6,
-          "policy_version": "offerchin_three_factor_harmonic_v5",
-          "price_independent": true,
-          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
-          "scored_at": "2026-11-24T04:49:19.419647+00:00",
-          "weakest_factor_score": 18.0
-        },
-        "selection_review_growth_evidence": "none",
-        "selection_value_evidence": "retailer_listed_markdown_only",
-        "sequence_number": 1818,
-        "title": "بادام درختی شور نورا - 230 گرم"
-      },
-      "platforms": {
-        "aparat": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "bale": {
-          "attempt_started_at": "2026-11-25T01:26:47.334427+00:00",
-          "attempts": 1,
-          "status": "sent",
-          "updated_at": "2026-11-25T01:26:54.367037+00:00"
-        },
-        "eitaa": {
-          "attempts": 0,
-          "last_error": "credentials_not_configured",
-          "status": "not_connected",
-          "updated_at": "2026-11-25T01:26:47.334427+00:00"
-        },
-        "filo": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "rubika": {
-          "attempt_started_at": "2026-11-25T01:26:47.334427+00:00",
-          "attempts": 1,
-          "status": "sent",
-          "updated_at": "2026-11-25T01:26:58.011772+00:00"
-        },
-        "telegram": {
-          "attempt_started_at": "2026-11-25T01:26:47.334427+00:00",
-          "attempts": 1,
-          "status": "sent",
-          "updated_at": "2026-11-25T01:26:53.463846+00:00"
-        },
-        "youtube": {
-          "attempts": 0,
-          "status": "pending"
-        }
-      },
-      "product_id": "dkp-23019998",
-      "product_plan_cycle_id": "2026-11-25T01:13:37.850687+00:00",
-      "scheduled_at": "2026-11-25T01:25:59.318666+00:00",
-      "selected_at": "2026-11-24T04:49:24.551092+00:00",
-      "sequence_number": 1818,
-      "status": "published",
-      "updated_at": "2026-11-25T01:26:58.251860+00:00"
-    },
-    {
-      "attempt_count": 1,
       "content_id": "dkp-17336104",
       "content_type": "product",
       "last_attempt_at": "2026-11-25T02:15:35.339838+00:00",
@@ -44057,6 +43875,189 @@
       "sequence_number": 2017,
       "status": "published",
       "updated_at": "2026-11-30T13:40:51.015092+00:00"
+    },
+    {
+      "attempt_count": 1,
+      "content_id": "dkp-22472377",
+      "content_type": "product",
+      "last_attempt_at": "2026-11-30T14:28:42.890760+00:00",
+      "last_detail": "telegram=sent,bale=sent,rubika=sent,eitaa=not_connected",
+      "next_attempt_at": "2026-11-30T14:26:51.013876+00:00",
+      "payload": {
+        "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-22472377%2F",
+        "availability": "in_stock",
+        "availability_source": "digikala_api",
+        "brand": "هارلینگن",
+        "caption_experiment_id": "offerchin-caption-v1",
+        "caption_variant": "A",
+        "catalog_best_selling_category_id": "10941",
+        "catalog_best_selling_category_name": "عطر و ادکلن زنانه",
+        "catalog_best_selling_rank": 3,
+        "catalog_best_selling_ranks_by_category": {
+          "10941": {
+            "category_name": "عطر و ادکلن زنانه",
+            "observed_at": "2026-11-30T03:14:24.330737+00:00",
+            "rank": 3,
+            "rank_history": [
+              {
+                "category_name": "عطر و ادکلن زنانه",
+                "observed_at": "2026-11-30T03:14:24.330737+00:00",
+                "rank": 3
+              }
+            ]
+          }
+        },
+        "catalog_cycle_completed_at": "2026-11-30T09:13:37.868575+00:00",
+        "catalog_cycle_snapshot_rank": 66,
+        "catalog_rank_observed_at": "2026-11-30T03:14:24.330737+00:00",
+        "catalog_sort_mode": "best_selling",
+        "category": "beauty_fragrance",
+        "checked_at": "2026-11-30T11:49:22.291951+00:00",
+        "click_count_30d": 0,
+        "content_id": "dkp-22472377",
+        "creative_experiment_id": "offerchin-creative-v1",
+        "creative_variant": "B",
+        "current_demand_verified": false,
+        "current_price": 1790000,
+        "deal_expires_at": "",
+        "demand_observed_at": "",
+        "demand_signal_source": "",
+        "demand_window_hours": 0.0,
+        "discount_attractiveness_evidence": "live_retailer_markdown_only",
+        "discount_attractiveness_minimum_for_publication": 40.0,
+        "discount_attractiveness_score": 67.01,
+        "discount_percent": 54,
+        "discount_vs_30d_median_pct": 0,
+        "expiry_deadline_verified_directly": false,
+        "expiry_deadline_verified_from_site_card": false,
+        "expiry_estimated": false,
+        "expiry_source": "unavailable",
+        "has_affiliate_link": true,
+        "historical_deal_eligible": false,
+        "historical_discount_savings_toman": 0,
+        "history_checked_at": "2026-11-30T11:49:39.787660+00:00",
+        "history_days": 1,
+        "history_end_day": "2026-11-30",
+        "history_high_toman": 1790000,
+        "history_low_toman": 1790000,
+        "history_median_toman": 1790000,
+        "history_source": "radar_daily_snapshots",
+        "history_stable_low_toman": null,
+        "history_start_day": "2026-11-30",
+        "history_status": "pending_history",
+        "image_url": "https://dkstatics-public.digikala.com/digikala-products/eb70bbac8b6cd9289757fc32ab9eae6abaac3604_1786308698.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90",
+        "market_price_advantage_pct": null,
+        "market_publish_blocked": false,
+        "market_status": "not_checked",
+        "market_value_status": "unknown",
+        "merchant": "دیجی‌کالا",
+        "offerchin_four_factor": {
+          "balanced_score": 80.77,
+          "dimensions": [
+            "live_demand",
+            "generality",
+            "discount_attractiveness"
+          ],
+          "discount_attractiveness": 67.01,
+          "discount_evidence": "live_retailer_markdown_only",
+          "generality": 88.0,
+          "generality_group": "personal_care",
+          "live_demand": 92.13,
+          "policy_version": "offerchin_three_factor_harmonic_v5",
+          "price_independent": true,
+          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
+          "scored_at": "2026-11-30T11:49:39.789888+00:00",
+          "weakest_factor_score": 67.01
+        },
+        "original_price": 3900000,
+        "pct_above_stable_low": null,
+        "product_id": "dkp-22472377",
+        "product_url": "https://www.digikala.com/product/dkp-22472377/",
+        "promo_score": 44,
+        "publication_policy": "offerchin_three_factor_harmonic_v5",
+        "qualifies_as_deal": true,
+        "rating": 3.97,
+        "recent_review_growth_7d": 0,
+        "recent_review_growth_window": 0,
+        "review_count": 89,
+        "savings_toman": 2110000,
+        "selection_bestseller_category_count": 1,
+        "selection_bestseller_rank": 3,
+        "selection_bestseller_rank_improvement": 0,
+        "selection_demand_evidence": "digikala_native_bestseller_rank",
+        "selection_demand_quality": "direct_relative_sales_rank_not_units_sold",
+        "selection_demand_scope": "digikala_store_only",
+        "selection_discount_band": "1%+",
+        "selection_discount_floor": 1,
+        "selection_fallback_mode": "normal",
+        "selection_four_factor": {
+          "balanced_score": 80.77,
+          "dimensions": [
+            "live_demand",
+            "generality",
+            "discount_attractiveness"
+          ],
+          "discount_attractiveness": 67.01,
+          "discount_evidence": "live_retailer_markdown_only",
+          "generality": 88.0,
+          "generality_group": "personal_care",
+          "live_demand": 92.13,
+          "policy_version": "offerchin_three_factor_harmonic_v5",
+          "price_independent": true,
+          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
+          "scored_at": "2026-11-30T11:49:39.789888+00:00",
+          "weakest_factor_score": 67.01
+        },
+        "selection_review_growth_evidence": "none",
+        "selection_value_evidence": "retailer_listed_markdown_only",
+        "sequence_number": 2018,
+        "title": "ادو پرفیوم زنانه هارلینگن مدل بیلی آیلیش گلد با رایحه گرم و معتدل حجم 100 میلی لیتر"
+      },
+      "platforms": {
+        "aparat": {
+          "attempts": 0,
+          "status": "pending"
+        },
+        "bale": {
+          "attempt_started_at": "2026-11-30T14:28:42.890760+00:00",
+          "attempts": 1,
+          "status": "sent",
+          "updated_at": "2026-11-30T14:28:51.118934+00:00"
+        },
+        "eitaa": {
+          "attempts": 0,
+          "last_error": "credentials_not_configured",
+          "status": "not_connected",
+          "updated_at": "2026-11-30T14:28:42.890760+00:00"
+        },
+        "filo": {
+          "attempts": 0,
+          "status": "pending"
+        },
+        "rubika": {
+          "attempt_started_at": "2026-11-30T14:28:42.890760+00:00",
+          "attempts": 1,
+          "status": "sent",
+          "updated_at": "2026-11-30T14:28:54.870497+00:00"
+        },
+        "telegram": {
+          "attempt_started_at": "2026-11-30T14:28:42.890760+00:00",
+          "attempts": 1,
+          "status": "sent",
+          "updated_at": "2026-11-30T14:28:50.410436+00:00"
+        },
+        "youtube": {
+          "attempts": 0,
+          "status": "pending"
+        }
+      },
+      "product_id": "dkp-22472377",
+      "product_plan_cycle_id": "2026-11-30T09:13:37.868575+00:00",
+      "scheduled_at": "2026-11-30T14:26:51.013876+00:00",
+      "selected_at": "2026-11-30T11:49:43.531721+00:00",
+      "sequence_number": 2018,
+      "status": "published",
+      "updated_at": "2026-11-30T14:28:55.345359+00:00"
     }
   ],
   "content_delivery_last_enqueue_summary": {
@@ -44071,7 +44072,7 @@
       "attempt_count": 0,
       "content_id": "dkp-11823666",
       "content_type": "product",
-      "next_attempt_at": "2026-11-30T22:42:51.013876+00:00",
+      "next_attempt_at": "2026-11-30T22:44:55.343910+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-11823666%2F",
         "availability": "in_stock",
@@ -44234,7 +44235,7 @@
       },
       "product_id": "dkp-11823666",
       "product_plan_cycle_id": "2026-11-30T09:13:37.868575+00:00",
-      "scheduled_at": "2026-11-30T22:42:51.013876+00:00",
+      "scheduled_at": "2026-11-30T22:44:55.343910+00:00",
       "selected_at": "2026-11-30T11:49:43.531721+00:00",
       "sequence_number": 2030,
       "status": "queued"
@@ -44243,7 +44244,7 @@
       "attempt_count": 0,
       "content_id": "dkp-14727323",
       "content_type": "product",
-      "next_attempt_at": "2026-11-30T21:24:51.013876+00:00",
+      "next_attempt_at": "2026-11-30T21:26:55.343910+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-14727323%2F",
         "availability": "in_stock",
@@ -44406,7 +44407,7 @@
       },
       "product_id": "dkp-14727323",
       "product_plan_cycle_id": "2026-11-30T09:13:37.868575+00:00",
-      "scheduled_at": "2026-11-30T21:24:51.013876+00:00",
+      "scheduled_at": "2026-11-30T21:26:55.343910+00:00",
       "selected_at": "2026-11-30T11:49:43.531721+00:00",
       "sequence_number": 2028,
       "status": "queued"
@@ -44415,7 +44416,7 @@
       "attempt_count": 0,
       "content_id": "dkp-163232",
       "content_type": "product",
-      "next_attempt_at": "2026-11-30T16:35:51.013876+00:00",
+      "next_attempt_at": "2026-11-30T16:37:55.343910+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-163232%2F",
         "availability": "in_stock",
@@ -44578,7 +44579,7 @@
       },
       "product_id": "dkp-163232",
       "product_plan_cycle_id": "2026-11-30T09:13:37.868575+00:00",
-      "scheduled_at": "2026-11-30T16:35:51.013876+00:00",
+      "scheduled_at": "2026-11-30T16:37:55.343910+00:00",
       "selected_at": "2026-11-30T11:49:43.531721+00:00",
       "sequence_number": 2021,
       "status": "queued"
@@ -44587,7 +44588,7 @@
       "attempt_count": 0,
       "content_id": "dkp-20150153",
       "content_type": "product",
-      "next_attempt_at": "2026-11-30T18:39:51.013876+00:00",
+      "next_attempt_at": "2026-11-30T18:41:55.343910+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-20150153%2F",
         "availability": "in_stock",
@@ -44750,7 +44751,7 @@
       },
       "product_id": "dkp-20150153",
       "product_plan_cycle_id": "2026-11-30T09:13:37.868575+00:00",
-      "scheduled_at": "2026-11-30T18:39:51.013876+00:00",
+      "scheduled_at": "2026-11-30T18:41:55.343910+00:00",
       "selected_at": "2026-11-30T11:49:43.531721+00:00",
       "sequence_number": 2024,
       "status": "queued"
@@ -44759,7 +44760,7 @@
       "attempt_count": 0,
       "content_id": "dkp-21799157",
       "content_type": "product",
-      "next_attempt_at": "2026-11-30T21:55:51.013876+00:00",
+      "next_attempt_at": "2026-11-30T21:57:55.343910+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-21799157%2F",
         "availability": "in_stock",
@@ -44921,188 +44922,16 @@
       },
       "product_id": "dkp-21799157",
       "product_plan_cycle_id": "2026-11-30T09:13:37.868575+00:00",
-      "scheduled_at": "2026-11-30T21:55:51.013876+00:00",
+      "scheduled_at": "2026-11-30T21:57:55.343910+00:00",
       "selected_at": "2026-11-30T11:49:43.531721+00:00",
       "sequence_number": 2029,
-      "status": "queued"
-    },
-    "dkp-22472377": {
-      "attempt_count": 0,
-      "content_id": "dkp-22472377",
-      "content_type": "product",
-      "next_attempt_at": "2026-11-30T14:26:51.013876+00:00",
-      "payload": {
-        "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-22472377%2F",
-        "availability": "in_stock",
-        "availability_source": "digikala_api",
-        "brand": "هارلینگن",
-        "caption_experiment_id": "offerchin-caption-v1",
-        "caption_variant": "A",
-        "catalog_best_selling_category_id": "10941",
-        "catalog_best_selling_category_name": "عطر و ادکلن زنانه",
-        "catalog_best_selling_rank": 3,
-        "catalog_best_selling_ranks_by_category": {
-          "10941": {
-            "category_name": "عطر و ادکلن زنانه",
-            "observed_at": "2026-11-30T03:14:24.330737+00:00",
-            "rank": 3,
-            "rank_history": [
-              {
-                "category_name": "عطر و ادکلن زنانه",
-                "observed_at": "2026-11-30T03:14:24.330737+00:00",
-                "rank": 3
-              }
-            ]
-          }
-        },
-        "catalog_cycle_completed_at": "2026-11-30T09:13:37.868575+00:00",
-        "catalog_cycle_snapshot_rank": 66,
-        "catalog_rank_observed_at": "2026-11-30T03:14:24.330737+00:00",
-        "catalog_sort_mode": "best_selling",
-        "category": "beauty_fragrance",
-        "checked_at": "2026-11-30T11:49:22.291951+00:00",
-        "click_count_30d": 0,
-        "content_id": "dkp-22472377",
-        "creative_experiment_id": "offerchin-creative-v1",
-        "creative_variant": "B",
-        "current_demand_verified": false,
-        "current_price": 1790000,
-        "deal_expires_at": "",
-        "demand_observed_at": "",
-        "demand_signal_source": "",
-        "demand_window_hours": 0.0,
-        "discount_attractiveness_evidence": "live_retailer_markdown_only",
-        "discount_attractiveness_minimum_for_publication": 40.0,
-        "discount_attractiveness_score": 67.01,
-        "discount_percent": 54,
-        "discount_vs_30d_median_pct": 0,
-        "expiry_deadline_verified_directly": false,
-        "expiry_deadline_verified_from_site_card": false,
-        "expiry_estimated": false,
-        "expiry_source": "unavailable",
-        "has_affiliate_link": true,
-        "historical_deal_eligible": false,
-        "historical_discount_savings_toman": 0,
-        "history_checked_at": "2026-11-30T11:49:39.787660+00:00",
-        "history_days": 1,
-        "history_end_day": "2026-11-30",
-        "history_high_toman": 1790000,
-        "history_low_toman": 1790000,
-        "history_median_toman": 1790000,
-        "history_source": "radar_daily_snapshots",
-        "history_stable_low_toman": null,
-        "history_start_day": "2026-11-30",
-        "history_status": "pending_history",
-        "image_url": "https://dkstatics-public.digikala.com/digikala-products/eb70bbac8b6cd9289757fc32ab9eae6abaac3604_1786308698.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90",
-        "market_price_advantage_pct": null,
-        "market_publish_blocked": false,
-        "market_status": "not_checked",
-        "market_value_status": "unknown",
-        "merchant": "دیجی‌کالا",
-        "offerchin_four_factor": {
-          "balanced_score": 80.77,
-          "dimensions": [
-            "live_demand",
-            "generality",
-            "discount_attractiveness"
-          ],
-          "discount_attractiveness": 67.01,
-          "discount_evidence": "live_retailer_markdown_only",
-          "generality": 88.0,
-          "generality_group": "personal_care",
-          "live_demand": 92.13,
-          "policy_version": "offerchin_three_factor_harmonic_v5",
-          "price_independent": true,
-          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
-          "scored_at": "2026-11-30T11:49:39.789888+00:00",
-          "weakest_factor_score": 67.01
-        },
-        "original_price": 3900000,
-        "pct_above_stable_low": null,
-        "product_id": "dkp-22472377",
-        "product_url": "https://www.digikala.com/product/dkp-22472377/",
-        "promo_score": 44,
-        "publication_policy": "offerchin_three_factor_harmonic_v5",
-        "qualifies_as_deal": true,
-        "rating": 3.97,
-        "recent_review_growth_7d": 0,
-        "recent_review_growth_window": 0,
-        "review_count": 89,
-        "savings_toman": 2110000,
-        "selection_bestseller_category_count": 1,
-        "selection_bestseller_rank": 3,
-        "selection_bestseller_rank_improvement": 0,
-        "selection_demand_evidence": "digikala_native_bestseller_rank",
-        "selection_demand_quality": "direct_relative_sales_rank_not_units_sold",
-        "selection_demand_scope": "digikala_store_only",
-        "selection_discount_band": "1%+",
-        "selection_discount_floor": 1,
-        "selection_fallback_mode": "normal",
-        "selection_four_factor": {
-          "balanced_score": 80.77,
-          "dimensions": [
-            "live_demand",
-            "generality",
-            "discount_attractiveness"
-          ],
-          "discount_attractiveness": 67.01,
-          "discount_evidence": "live_retailer_markdown_only",
-          "generality": 88.0,
-          "generality_group": "personal_care",
-          "live_demand": 92.13,
-          "policy_version": "offerchin_three_factor_harmonic_v5",
-          "price_independent": true,
-          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
-          "scored_at": "2026-11-30T11:49:39.789888+00:00",
-          "weakest_factor_score": 67.01
-        },
-        "selection_review_growth_evidence": "none",
-        "selection_value_evidence": "retailer_listed_markdown_only",
-        "sequence_number": 2018,
-        "title": "ادو پرفیوم زنانه هارلینگن مدل بیلی آیلیش گلد با رایحه گرم و معتدل حجم 100 میلی لیتر"
-      },
-      "platforms": {
-        "aparat": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "bale": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "eitaa": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "filo": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "rubika": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "telegram": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "youtube": {
-          "attempts": 0,
-          "status": "pending"
-        }
-      },
-      "product_id": "dkp-22472377",
-      "product_plan_cycle_id": "2026-11-30T09:13:37.868575+00:00",
-      "scheduled_at": "2026-11-30T14:26:51.013876+00:00",
-      "selected_at": "2026-11-30T11:49:43.531721+00:00",
-      "sequence_number": 2018,
       "status": "queued"
     },
     "dkp-22569132": {
       "attempt_count": 0,
       "content_id": "dkp-22569132",
       "content_type": "product",
-      "next_attempt_at": "2026-11-30T19:58:51.013876+00:00",
+      "next_attempt_at": "2026-11-30T20:00:55.343910+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-22569132%2F",
         "availability": "in_stock",
@@ -45266,7 +45095,7 @@
       },
       "product_id": "dkp-22569132",
       "product_plan_cycle_id": "2026-11-30T09:13:37.868575+00:00",
-      "scheduled_at": "2026-11-30T19:58:51.013876+00:00",
+      "scheduled_at": "2026-11-30T20:00:55.343910+00:00",
       "selected_at": "2026-11-30T11:49:43.531721+00:00",
       "sequence_number": 2026,
       "status": "queued"
@@ -45275,7 +45104,7 @@
       "attempt_count": 0,
       "content_id": "dkp-22638540",
       "content_type": "product",
-      "next_attempt_at": "2026-11-30T20:38:51.013876+00:00",
+      "next_attempt_at": "2026-11-30T20:40:55.343910+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-22638540%2F",
         "availability": "in_stock",
@@ -45438,7 +45267,7 @@
       },
       "product_id": "dkp-22638540",
       "product_plan_cycle_id": "2026-11-30T09:13:37.868575+00:00",
-      "scheduled_at": "2026-11-30T20:38:51.013876+00:00",
+      "scheduled_at": "2026-11-30T20:40:55.343910+00:00",
       "selected_at": "2026-11-30T11:49:43.531721+00:00",
       "sequence_number": 2027,
       "status": "queued"
@@ -45447,7 +45276,7 @@
       "attempt_count": 0,
       "content_id": "dkp-22677078",
       "content_type": "product",
-      "next_attempt_at": "2026-11-30T17:59:51.013876+00:00",
+      "next_attempt_at": "2026-11-30T18:01:55.343910+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-22677078%2F",
         "availability": "in_stock",
@@ -45608,7 +45437,7 @@
       },
       "product_id": "dkp-22677078",
       "product_plan_cycle_id": "2026-11-30T09:13:37.868575+00:00",
-      "scheduled_at": "2026-11-30T17:59:51.013876+00:00",
+      "scheduled_at": "2026-11-30T18:01:55.343910+00:00",
       "selected_at": "2026-11-30T11:49:43.531721+00:00",
       "sequence_number": 2023,
       "status": "queued"
@@ -45617,7 +45446,7 @@
       "attempt_count": 0,
       "content_id": "dkp-7032653",
       "content_type": "product",
-      "next_attempt_at": "2026-11-30T17:12:51.013876+00:00",
+      "next_attempt_at": "2026-11-30T17:14:55.343910+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-7032653%2F",
         "availability": "in_stock",
@@ -45781,7 +45610,7 @@
       },
       "product_id": "dkp-7032653",
       "product_plan_cycle_id": "2026-11-30T09:13:37.868575+00:00",
-      "scheduled_at": "2026-11-30T17:12:51.013876+00:00",
+      "scheduled_at": "2026-11-30T17:14:55.343910+00:00",
       "selected_at": "2026-11-30T11:49:43.531721+00:00",
       "sequence_number": 2022,
       "status": "queued"
@@ -45790,7 +45619,7 @@
       "attempt_count": 0,
       "content_id": "dkp-7596627",
       "content_type": "product",
-      "next_attempt_at": "2026-11-30T19:23:51.013876+00:00",
+      "next_attempt_at": "2026-11-30T19:25:55.343910+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-7596627%2F",
         "availability": "in_stock",
@@ -45953,7 +45782,7 @@
       },
       "product_id": "dkp-7596627",
       "product_plan_cycle_id": "2026-11-30T09:13:37.868575+00:00",
-      "scheduled_at": "2026-11-30T19:23:51.013876+00:00",
+      "scheduled_at": "2026-11-30T19:25:55.343910+00:00",
       "selected_at": "2026-11-30T11:49:43.531721+00:00",
       "sequence_number": 2025,
       "status": "queued"
@@ -45962,7 +45791,7 @@
       "attempt_count": 0,
       "content_id": "dkp-8688499",
       "content_type": "product",
-      "next_attempt_at": "2026-11-30T15:58:51.013876+00:00",
+      "next_attempt_at": "2026-11-30T16:00:55.343910+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-8688499%2F",
         "availability": "in_stock",
@@ -46125,7 +45954,7 @@
       },
       "product_id": "dkp-8688499",
       "product_plan_cycle_id": "2026-11-30T09:13:37.868575+00:00",
-      "scheduled_at": "2026-11-30T15:58:51.013876+00:00",
+      "scheduled_at": "2026-11-30T16:00:55.343910+00:00",
       "selected_at": "2026-11-30T11:49:43.531721+00:00",
       "sequence_number": 2020,
       "status": "queued"
@@ -46134,7 +45963,7 @@
       "attempt_count": 0,
       "content_id": "dkp-9326333",
       "content_type": "product",
-      "next_attempt_at": "2026-11-30T15:12:51.013876+00:00",
+      "next_attempt_at": "2026-11-30T15:14:55.343910+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-9326333%2F",
         "availability": "in_stock",
@@ -46297,7 +46126,7 @@
       },
       "product_id": "dkp-9326333",
       "product_plan_cycle_id": "2026-11-30T09:13:37.868575+00:00",
-      "scheduled_at": "2026-11-30T15:12:51.013876+00:00",
+      "scheduled_at": "2026-11-30T15:14:55.343910+00:00",
       "selected_at": "2026-11-30T11:49:43.531721+00:00",
       "sequence_number": 2019,
       "status": "queued"
@@ -160011,7 +159840,7 @@
       "body": "برای وسایل خانه، ابتدا فضای نصب و مسیر عبور کالا را اندازه بگیر. عرض در، راه‌پله، آسانسور و محل قرارگیری را هم حساب کن. به ابعاد بسته‌بندی و خود محصول توجه کن؛ عکس‌ها همیشه مقیاس واقعی را نشان نمی‌دهند.",
       "content_fingerprint": "6879b6a9ecb7698c71449134da41ead6988530aa58471a198e4b2c075b49143d",
       "content_id": "editorial:measure-room-size",
-      "delivery_duration_seconds": 1.9,
+      "delivery_duration_seconds": 2.4,
       "delivery_event_id": "editorial:measure-room-size:sequence:1554",
       "destinations": {
         "aparat": {
@@ -160074,8 +159903,8 @@
       "attempt_count": 0,
       "content_id": "editorial:measure-room-size",
       "content_type": "editorial",
-      "delivery_duration_seconds": 1.9,
-      "delivery_started_at": "2026-11-30T13:40:52.147761+00:00",
+      "delivery_duration_seconds": 2.4,
+      "delivery_started_at": "2026-11-30T14:28:56.847443+00:00",
       "next_attempt_at": "2026-11-18T03:07:19.173867+00:00",
       "payload": {
         "body": "برای وسایل خانه، ابتدا فضای نصب و مسیر عبور کالا را اندازه بگیر. عرض در، راه‌پله، آسانسور و محل قرارگیری را هم حساب کن. به ابعاد بسته‌بندی و خود محصول توجه کن؛ عکس‌ها همیشه مقیاس واقعی را نشان نمی‌دهند.",
@@ -160607,13 +160436,13 @@
       }
     }
   },
-  "last_channel_published_at": "2026-11-30T13:40:51.013876+00:00",
+  "last_channel_published_at": "2026-11-30T14:28:55.343910+00:00",
   "last_content_selection_at": "2026-11-30T11:49:43.531721+00:00",
   "last_editorial_attempt_at": "2026-11-18T02:10:38.177140+00:00",
   "last_editorial_confirmed_at": "2026-11-18T02:10:49.933296+00:00",
   "last_editorial_empty_bank_check_at": "2026-11-18T01:24:46.585898+00:00",
-  "last_product_channel_published_at": "2026-11-30T13:40:51.013876+00:00",
-  "last_published_at": "2026-11-30T13:40:51.013876+00:00",
+  "last_product_channel_published_at": "2026-11-30T14:28:55.343910+00:00",
+  "last_published_at": "2026-11-30T14:28:55.343910+00:00",
   "market_price_api_checks": {
     "dkp-10003939": {
       "checked_at": "2026-11-15T16:33:16.406305+00:00",
@@ -172457,23 +172286,6 @@
       "publish_failure_count": 0,
       "savings_toman": 1001000,
       "title": "اره تاشو اس ام تی سی مدل 180",
-      "urgent": false
-    },
-    "dkp-22472377": {
-      "current_price": 1790000,
-      "deal_expires_at": "",
-      "discount_percent": 54,
-      "first_seen_at": "2026-11-30T11:49:39.789888+00:00",
-      "last_publish_failure": "",
-      "last_publish_failure_at": "",
-      "next_publish_attempt_at": "",
-      "original_price": 3900000,
-      "product_id": "dkp-22472377",
-      "product_url": "https://www.digikala.com/product/dkp-22472377/",
-      "promo_score": 44,
-      "publish_failure_count": 0,
-      "savings_toman": 2110000,
-      "title": "ادو پرفیوم زنانه هارلینگن مدل بیلی آیلیش گلد با رایحه گرم و معتدل حجم 100 میلی لیتر",
       "urgent": false
     },
     "dkp-22569132": {
@@ -219341,8 +219153,8 @@
     }
   },
   "product_publication_cadence": {
-    "calculated_at": "2026-11-30T13:40:51.013888+00:00",
-    "candidate_count": 13,
+    "calculated_at": "2026-11-30T14:28:55.343917+00:00",
+    "candidate_count": 12,
     "catalog_cycle_id": "2026-11-30T09:13:37.868575+00:00",
     "current_cycle_started_at": "2026-11-30T09:13:38.236331+00:00",
     "daily_post_limit": 72,
@@ -219354,20 +219166,20 @@
     "interval_seconds": 1860.0,
     "last_clean_cycle_completed_at": "2026-11-30T09:13:37.868575+00:00",
     "maximum_product_interval_seconds": 3420,
-    "plan_anchor_at": "2026-11-30T13:40:51.013876+00:00",
+    "plan_anchor_at": "2026-11-30T14:28:55.343910+00:00",
     "plan_anchor_kind": "last_channel",
-    "planned_product_slots": 13,
+    "planned_product_slots": 12,
     "planned_window_end_at": "2026-11-30T15:13:49.236331+00:00",
     "policy": "shared_variable_31_to_47_minute_channel_spacing_with_product_max_interval_57_minutes_and_provisional_fallback",
     "scan_eta_is_provisional": false,
     "scan_eta_source": "last_observed_full_cycle_duration",
     "scheduled_product_count": 16,
-    "seconds_from_plan_anchor_to_next_scan": 5578.222455,
-    "seconds_until_estimated_next_clean_scan": 5578.222443
+    "seconds_from_plan_anchor_to_next_scan": 2693.892421,
+    "seconds_until_estimated_next_clean_scan": 2693.892414
   },
   "product_publication_interval_seconds": 1860.0,
   "product_publication_plan": {
-    "anchor_at": "2026-11-30T13:40:51.013876+00:00",
+    "anchor_at": "2026-11-30T14:28:55.343910+00:00",
     "anchor_kind": "last_channel",
     "catalog_cycle_id": "2026-11-30T09:13:37.868575+00:00",
     "first_slot_due_now": false,
@@ -219375,9 +219187,8 @@
     "interval_seconds": 1860.0,
     "maximum_product_interval_seconds": 3420,
     "next_clean_scan_at": "2026-11-30T15:13:49.236331+00:00",
-    "pending_product_count": 13,
+    "pending_product_count": 12,
     "product_ids": [
-      "dkp-22472377",
       "dkp-9326333",
       "dkp-8688499",
       "dkp-163232",
@@ -219391,10 +219202,10 @@
       "dkp-21799157",
       "dkp-11823666"
     ],
-    "scheduled_product_count": 13,
-    "updated_at": "2026-11-30T13:40:51.013888+00:00"
+    "scheduled_product_count": 12,
+    "updated_at": "2026-11-30T14:28:55.343917+00:00"
   },
-  "product_publication_plan_anchor_at": "2026-11-30T13:40:51.013876+00:00",
+  "product_publication_plan_anchor_at": "2026-11-30T14:28:55.343910+00:00",
   "product_publication_plan_anchor_kind": "last_channel",
   "product_publication_plan_cycle_id": "2026-11-30T09:13:37.868575+00:00",
   "publication_diversity_fallback_count": 5307,
@@ -384743,6 +384554,134 @@
       "youtube_skip_reason": "selection_outside_freshness_window",
       "youtube_skip_recorded_at": "2026-11-23T00:32:19.936800+00:00",
       "youtube_upload_status": "skipped_stale_after_freshness_window"
+    },
+    "dkp-22472377": {
+      "aparat_upload_status": "pending",
+      "bale_message_id": 2825,
+      "bale_posted_at": "2026-11-30T14:28:51.118934+00:00",
+      "brand": "هارلینگن",
+      "caption_deadline_format_version": 14,
+      "caption_experiment_id": "offerchin-caption-v1",
+      "caption_variant": "A",
+      "catalog_best_selling_category_id": "10941",
+      "catalog_best_selling_category_name": "عطر و ادکلن زنانه",
+      "catalog_best_selling_rank": 3,
+      "catalog_best_selling_ranks_by_category": {
+        "10941": {
+          "category_name": "عطر و ادکلن زنانه",
+          "observed_at": "2026-11-30T03:14:24.330737+00:00",
+          "rank": 3,
+          "rank_history": [
+            {
+              "category_name": "عطر و ادکلن زنانه",
+              "observed_at": "2026-11-30T03:14:24.330737+00:00",
+              "rank": 3
+            }
+          ]
+        }
+      },
+      "catalog_category_id": "",
+      "catalog_category_ids": [],
+      "catalog_category_name": "",
+      "catalog_category_path": "",
+      "catalog_cycle_completed_at": "2026-11-30T09:13:37.868575+00:00",
+      "catalog_cycle_snapshot_rank": 66,
+      "catalog_rank_observed_at": "2026-11-30T03:14:24.330737+00:00",
+      "catalog_sort_mode": "best_selling",
+      "click_count_30d": 0,
+      "click_tracking_url": "",
+      "content_id": "dkp-22472377",
+      "content_type": "product",
+      "creative_experiment_id": "offerchin-creative-v1",
+      "creative_variant": "B",
+      "delivery_attempts": {
+        "aparat": 0,
+        "bale": 1,
+        "eitaa": 0,
+        "filo": 0,
+        "rubika": 1,
+        "telegram": 1,
+        "youtube": 0
+      },
+      "delivery_last_attempt_at": "2026-11-30T14:28:54.870518+00:00",
+      "delivery_status": {
+        "bale": "sent",
+        "eitaa": "not_connected",
+        "rubika": "sent",
+        "telegram": "sent"
+      },
+      "delivery_version": 1,
+      "discount_vs_30d_median_pct": 0,
+      "distribution_queue_id": "dkp-22472377:2026-11-30T11:49:43.531721+00:00",
+      "emergency_continuity_baseline_completed_at": "",
+      "emergency_continuity_quality_score": null,
+      "emergency_continuity_snapshot_sha256": "",
+      "expires_at": "",
+      "expiry_deadline_verified_directly": false,
+      "expiry_deadline_verified_from_site_card": false,
+      "expiry_estimated": false,
+      "expiry_source": "unavailable",
+      "filo_upload_status": "pending",
+      "historical_deal_eligible": false,
+      "history_checked_at": "2026-11-30T11:49:39.787660+00:00",
+      "history_days": 1,
+      "history_status": "pending_history",
+      "image_url": "https://dkstatics-public.digikala.com/digikala-products/eb70bbac8b6cd9289757fc32ab9eae6abaac3604_1786308698.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90",
+      "market_price_advantage_pct": null,
+      "market_price_checked_at": "",
+      "market_reference_kind": "",
+      "market_status": "not_checked",
+      "platform_message_ids": {
+        "rubika": "1988172389343588651"
+      },
+      "posted_current_price": 1790000,
+      "posted_discount_percent": 54,
+      "posted_original_price": 3900000,
+      "product_url": "https://www.digikala.com/product/dkp-22472377/",
+      "promo_score": 44,
+      "publication_category": "beauty_fragrance",
+      "publication_family": "digikala_category:10941",
+      "publication_use_case": "personal_care",
+      "review_growth_proxy_count": 0,
+      "review_growth_proxy_observed_at": "",
+      "review_growth_proxy_source": "",
+      "review_growth_proxy_verified": false,
+      "review_growth_proxy_window_hours": 0.0,
+      "rubika_posted_at": "2026-11-30T14:28:54.870497+00:00",
+      "selection_bestseller_category_count": 1,
+      "selection_bestseller_rank": 3,
+      "selection_bestseller_rank_improvement": 0,
+      "selection_continuity_mode": "",
+      "selection_demand_evidence": "digikala_native_bestseller_rank",
+      "selection_demand_quality": "direct_relative_sales_rank_not_units_sold",
+      "selection_discount_band": "1%+",
+      "selection_discount_floor": 1,
+      "selection_four_factor": {
+        "balanced_score": 80.77,
+        "dimensions": [
+          "live_demand",
+          "generality",
+          "discount_attractiveness"
+        ],
+        "discount_attractiveness": 67.01,
+        "discount_evidence": "live_retailer_markdown_only",
+        "generality": 88.0,
+        "generality_group": "personal_care",
+        "live_demand": 92.13,
+        "policy_version": "offerchin_three_factor_harmonic_v5",
+        "price_independent": true,
+        "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
+        "scored_at": "2026-11-30T11:49:39.789888+00:00",
+        "weakest_factor_score": 67.01
+      },
+      "selection_review_growth_evidence": "none",
+      "sequence_number": 2018,
+      "telegram_message_id": 2073,
+      "telegram_posted_at": "2026-11-30T14:28:50.410436+00:00",
+      "title": "ادو پرفیوم زنانه هارلینگن مدل بیلی آیلیش گلد با رایحه گرم و معتدل حجم 100 میلی لیتر",
+      "ts": 1796048922.89076,
+      "video_generation_status": "pending",
+      "youtube_upload_status": "pending"
     },
     "dkp-22475245": {
       "aparat_upload_attempts": 1,
