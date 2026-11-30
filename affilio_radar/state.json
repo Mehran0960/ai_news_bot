@@ -1,6 +1,6 @@
 {
-  "aparat_last_upload_attempt_at": "2026-11-30T03:06:46.210787+00:00",
-  "aparat_last_upload_success_at": "2026-11-30T03:06:50.456458+00:00",
+  "aparat_last_upload_attempt_at": "2026-11-30T03:44:42.865160+00:00",
+  "aparat_last_upload_success_at": "2026-11-30T03:44:59.001349+00:00",
   "catalog_sweep_handoff": {
     "deferred_ids": {},
     "last_handoff_at": "2026-11-30T03:18:41.286880+00:00",
@@ -382549,7 +382549,13 @@
       "youtube_upload_status": "skipped_stale_after_freshness_window"
     },
     "dkp-22949983": {
-      "aparat_upload_status": "pending",
+      "aparat_upload_started_at": "2026-11-30T03:44:42.865160+00:00",
+      "aparat_upload_status": "uploaded",
+      "aparat_uploaded_at": "2026-11-30T03:44:59.001349+00:00",
+      "aparat_video_hash": "gxh1tzl",
+      "aparat_video_record_id": "74452368",
+      "aparat_video_url": "https://www.aparat.com/v/gxh1tzl",
+      "aparat_visibility": "public",
       "bale_message_id": 2800,
       "bale_posted_at": "2026-11-30T03:43:45.535114+00:00",
       "brand": "",
@@ -382673,8 +382679,16 @@
       "telegram_posted_at": "2026-11-30T03:43:44.675179+00:00",
       "title": "ست بلوز و شلوار دخترانه پنبه‌ای طرح عروسکی مدل دختر و قلعه",
       "ts": 1796010216.382649,
-      "video_generation_status": "pending",
-      "youtube_upload_status": "pending"
+      "video_file_name": "offerchin-dkp-22949983.mp4",
+      "video_file_names": {
+        "aparat": "offerchin-dkp-22949983.mp4"
+      },
+      "video_generated_at": "2026-11-30T03:44:37.675247+00:00",
+      "video_generation_status": "generated",
+      "video_style_version": 7,
+      "youtube_last_error": "",
+      "youtube_skip_reason": "credentials_not_configured",
+      "youtube_upload_status": "skipped_unavailable"
     },
     "dkp-22950014": {
       "aparat_upload_started_at": "2026-11-28T13:16:21.730802+00:00",
