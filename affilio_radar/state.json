@@ -1,6 +1,6 @@
 {
-  "aparat_last_upload_attempt_at": "2026-11-30T01:13:52.847639+00:00",
-  "aparat_last_upload_success_at": "2026-11-30T01:13:56.411806+00:00",
+  "aparat_last_upload_attempt_at": "2026-11-30T01:48:54.382450+00:00",
+  "aparat_last_upload_success_at": "2026-11-30T01:48:58.573867+00:00",
   "catalog_sweep_handoff": {
     "deferred_ids": {},
     "last_handoff_at": "2026-11-29T23:54:36.653532+00:00",
@@ -299305,7 +299305,13 @@
       "youtube_upload_status": "skipped_stale_after_freshness_window"
     },
     "dkp-18657865": {
-      "aparat_upload_status": "pending",
+      "aparat_upload_started_at": "2026-11-30T01:48:54.382450+00:00",
+      "aparat_upload_status": "uploaded",
+      "aparat_uploaded_at": "2026-11-30T01:48:58.573867+00:00",
+      "aparat_video_hash": "zmrbgsb",
+      "aparat_video_record_id": "74452070",
+      "aparat_video_url": "https://www.aparat.com/v/zmrbgsb",
+      "aparat_visibility": "public",
       "bale_message_id": 2796,
       "bale_posted_at": "2026-11-30T01:46:39.678382+00:00",
       "brand": "دوو",
@@ -299429,8 +299435,16 @@
       "telegram_posted_at": "2026-11-30T01:46:38.830892+00:00",
       "title": "جاروبرقی 2100 وات دوو مدل DVC-LH22R",
       "ts": 1796003192.954217,
-      "video_generation_status": "pending",
-      "youtube_upload_status": "pending"
+      "video_file_name": "offerchin-dkp-18657865.mp4",
+      "video_file_names": {
+        "aparat": "offerchin-dkp-18657865.mp4"
+      },
+      "video_generated_at": "2026-11-30T01:48:47.946038+00:00",
+      "video_generation_status": "generated",
+      "video_style_version": 7,
+      "youtube_last_error": "",
+      "youtube_skip_reason": "credentials_not_configured",
+      "youtube_upload_status": "skipped_unavailable"
     },
     "dkp-18661060": {
       "aparat_skip_reason": "selection_outside_freshness_window",
