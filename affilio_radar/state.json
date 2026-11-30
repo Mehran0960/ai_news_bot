@@ -5808,190 +5808,6 @@
   "content_delivery_history": [
     {
       "attempt_count": 1,
-      "content_id": "dkp-616041",
-      "content_type": "product",
-      "last_attempt_at": "2026-11-24T21:12:45.519717+00:00",
-      "last_detail": "telegram=sent,bale=sent,rubika=sent,eitaa=not_connected",
-      "next_attempt_at": "2026-11-24T21:11:58.572944+00:00",
-      "payload": {
-        "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-616041%2F",
-        "availability": "in_stock",
-        "availability_source": "digikala_api",
-        "brand": "نوزده نودیک",
-        "caption_experiment_id": "offerchin-caption-v1",
-        "caption_variant": "A",
-        "catalog_best_selling_category_id": "9458",
-        "catalog_best_selling_category_name": "لباس زیر ورزشی مردانه",
-        "catalog_best_selling_rank": 1,
-        "catalog_best_selling_ranks_by_category": {
-          "9458": {
-            "category_name": "لباس زیر ورزشی مردانه",
-            "observed_at": "2026-11-24T04:23:03.340760+00:00",
-            "rank": 1,
-            "rank_history": [
-              {
-                "category_name": "لباس زیر ورزشی مردانه",
-                "observed_at": "2026-11-24T04:23:03.340760+00:00",
-                "rank": 1
-              }
-            ]
-          }
-        },
-        "catalog_cycle_completed_at": "2026-11-24T04:44:35.945217+00:00",
-        "catalog_cycle_snapshot_rank": 243,
-        "catalog_rank_observed_at": "2026-11-24T04:23:03.340760+00:00",
-        "catalog_sort_mode": "best_selling",
-        "category": "sports_outdoor",
-        "checked_at": "2026-11-24T04:48:47.435058+00:00",
-        "click_count_30d": 0,
-        "content_id": "dkp-616041",
-        "creative_experiment_id": "offerchin-creative-v1",
-        "creative_variant": "A",
-        "current_demand_verified": false,
-        "current_price": 1068000,
-        "deal_expires_at": "",
-        "demand_observed_at": "",
-        "demand_signal_source": "",
-        "demand_window_hours": 0.0,
-        "discount_attractiveness_evidence": "fresh_independent_history_or_market",
-        "discount_attractiveness_minimum_for_publication": 40.0,
-        "discount_attractiveness_score": 86.32,
-        "discount_percent": 67,
-        "discount_vs_30d_median_pct": 16,
-        "expiry_deadline_verified_directly": false,
-        "expiry_deadline_verified_from_site_card": false,
-        "expiry_estimated": false,
-        "expiry_source": "unavailable",
-        "has_affiliate_link": true,
-        "historical_deal_eligible": true,
-        "historical_discount_savings_toman": 200000,
-        "history_checked_at": "2026-11-24T04:49:09.601336+00:00",
-        "history_days": 11,
-        "history_end_day": "2026-11-24",
-        "history_high_toman": 1268000,
-        "history_low_toman": 1068000,
-        "history_median_toman": 1268000,
-        "history_source": "radar_daily_snapshots",
-        "history_stable_low_toman": 1068000,
-        "history_start_day": "2026-11-11",
-        "history_status": "verified",
-        "image_url": "https://dkstatics-public.digikala.com/digikala-products/776fd3c0b99c1121a380b3bbf3ece700b54c2512_1776501430.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90",
-        "market_price_advantage_pct": null,
-        "market_publish_blocked": false,
-        "market_status": "not_checked",
-        "market_value_status": "unknown",
-        "merchant": "دیجی‌کالا",
-        "offerchin_four_factor": {
-          "balanced_score": 75.98,
-          "dimensions": [
-            "live_demand",
-            "generality",
-            "discount_attractiveness"
-          ],
-          "discount_attractiveness": 86.32,
-          "discount_evidence": "fresh_independent_history_or_market",
-          "generality": 56.0,
-          "generality_group": "sports_fitness",
-          "live_demand": 99.6,
-          "policy_version": "offerchin_three_factor_harmonic_v5",
-          "price_independent": true,
-          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
-          "scored_at": "2026-11-24T04:49:19.419647+00:00",
-          "weakest_factor_score": 56.0
-        },
-        "original_price": 3285000,
-        "pct_above_stable_low": 0,
-        "product_id": "dkp-616041",
-        "product_url": "https://www.digikala.com/product/dkp-616041/",
-        "promo_score": 52,
-        "publication_policy": "offerchin_three_factor_harmonic_v5",
-        "qualifies_as_deal": true,
-        "rating": 4.07,
-        "recent_review_growth_7d": 0,
-        "recent_review_growth_window": 0,
-        "review_count": 281,
-        "savings_toman": 2217000,
-        "selection_bestseller_category_count": 1,
-        "selection_bestseller_rank": 1,
-        "selection_bestseller_rank_improvement": 0,
-        "selection_demand_evidence": "digikala_native_bestseller_rank",
-        "selection_demand_quality": "direct_relative_sales_rank_not_units_sold",
-        "selection_demand_scope": "digikala_store_only",
-        "selection_discount_band": "1%+",
-        "selection_discount_floor": 1,
-        "selection_fallback_mode": "normal",
-        "selection_four_factor": {
-          "balanced_score": 75.98,
-          "dimensions": [
-            "live_demand",
-            "generality",
-            "discount_attractiveness"
-          ],
-          "discount_attractiveness": 86.32,
-          "discount_evidence": "fresh_independent_history_or_market",
-          "generality": 56.0,
-          "generality_group": "sports_fitness",
-          "live_demand": 99.6,
-          "policy_version": "offerchin_three_factor_harmonic_v5",
-          "price_independent": true,
-          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
-          "scored_at": "2026-11-24T04:49:19.419647+00:00",
-          "weakest_factor_score": 56.0
-        },
-        "selection_review_growth_evidence": "none",
-        "selection_value_evidence": "independently_verified",
-        "sequence_number": 1811,
-        "title": "شورت ورزشی مردانه نوزده نودیک مدل Simplex Black",
-        "variant_label": "سرمه ای XL"
-      },
-      "platforms": {
-        "aparat": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "bale": {
-          "attempt_started_at": "2026-11-24T21:12:45.519717+00:00",
-          "attempts": 1,
-          "status": "sent",
-          "updated_at": "2026-11-24T21:12:53.928957+00:00"
-        },
-        "eitaa": {
-          "attempts": 0,
-          "last_error": "credentials_not_configured",
-          "status": "not_connected",
-          "updated_at": "2026-11-24T21:12:45.519717+00:00"
-        },
-        "filo": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "rubika": {
-          "attempt_started_at": "2026-11-24T21:12:45.519717+00:00",
-          "attempts": 1,
-          "status": "sent",
-          "updated_at": "2026-11-24T21:12:57.724536+00:00"
-        },
-        "telegram": {
-          "attempt_started_at": "2026-11-24T21:12:45.519717+00:00",
-          "attempts": 1,
-          "status": "sent",
-          "updated_at": "2026-11-24T21:12:53.055170+00:00"
-        },
-        "youtube": {
-          "attempts": 0,
-          "status": "pending"
-        }
-      },
-      "product_id": "dkp-616041",
-      "product_plan_cycle_id": "2026-11-24T21:03:43.123489+00:00",
-      "scheduled_at": "2026-11-24T21:11:58.572944+00:00",
-      "selected_at": "2026-11-24T04:49:24.551092+00:00",
-      "sequence_number": 1811,
-      "status": "published",
-      "updated_at": "2026-11-24T21:12:58.087985+00:00"
-    },
-    {
-      "attempt_count": 1,
       "content_id": "dkp-22957214",
       "content_type": "product",
       "last_attempt_at": "2026-11-24T21:55:32.296848+00:00",
@@ -43021,6 +42837,189 @@
       "sequence_number": 2010,
       "status": "published",
       "updated_at": "2026-11-30T09:08:52.157850+00:00"
+    },
+    {
+      "attempt_count": 1,
+      "content_id": "dkp-4825904",
+      "content_type": "product",
+      "last_attempt_at": "2026-11-30T09:42:36.819809+00:00",
+      "last_detail": "telegram=sent,bale=sent,rubika=sent,eitaa=not_connected",
+      "next_attempt_at": "2026-11-30T09:41:52.156211+00:00",
+      "payload": {
+        "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-4825904%2F",
+        "availability": "in_stock",
+        "availability_source": "digikala_api",
+        "brand": "انتشارات تیموری",
+        "caption_experiment_id": "offerchin-caption-v1",
+        "caption_variant": "A",
+        "catalog_best_selling_category_id": "11600",
+        "catalog_best_selling_category_name": "کتاب کسب و کار و اقتصاد",
+        "catalog_best_selling_rank": 5,
+        "catalog_best_selling_ranks_by_category": {
+          "11600": {
+            "category_name": "کتاب کسب و کار و اقتصاد",
+            "observed_at": "2026-11-29T20:54:51.629013+00:00",
+            "rank": 5,
+            "rank_history": [
+              {
+                "category_name": "کتاب کسب و کار و اقتصاد",
+                "observed_at": "2026-11-29T20:54:51.629013+00:00",
+                "rank": 5
+              }
+            ]
+          }
+        },
+        "catalog_cycle_completed_at": "2026-11-30T03:13:25.941860+00:00",
+        "catalog_cycle_snapshot_rank": 959,
+        "catalog_rank_observed_at": "2026-11-29T20:54:51.629013+00:00",
+        "catalog_sort_mode": "best_selling",
+        "category": "books_stationery",
+        "checked_at": "2026-11-30T05:54:10.466795+00:00",
+        "click_count_30d": 0,
+        "content_id": "dkp-4825904",
+        "creative_experiment_id": "offerchin-creative-v1",
+        "creative_variant": "B",
+        "current_demand_verified": false,
+        "current_price": 135000,
+        "deal_expires_at": "",
+        "demand_observed_at": "",
+        "demand_signal_source": "",
+        "demand_window_hours": 0.0,
+        "discount_attractiveness_evidence": "live_retailer_markdown_only",
+        "discount_attractiveness_minimum_for_publication": 40.0,
+        "discount_attractiveness_score": 58.13,
+        "discount_percent": 48,
+        "discount_vs_30d_median_pct": 4,
+        "expiry_deadline_verified_directly": false,
+        "expiry_deadline_verified_from_site_card": false,
+        "expiry_estimated": false,
+        "expiry_source": "unavailable",
+        "has_affiliate_link": true,
+        "historical_deal_eligible": false,
+        "historical_discount_savings_toman": 5000,
+        "history_checked_at": "2026-11-30T05:54:31.165459+00:00",
+        "history_days": 5,
+        "history_end_day": "2026-11-30",
+        "history_high_toman": 140000,
+        "history_low_toman": 135000,
+        "history_median_toman": 140000,
+        "history_source": "radar_daily_snapshots",
+        "history_stable_low_toman": 140000,
+        "history_start_day": "2026-11-15",
+        "history_status": "pending_history",
+        "image_url": "https://dkstatics-public.digikala.com/digikala-products/e20d8cae30d74b208d0d6635aac53046deb15983_1617522610.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90",
+        "market_price_advantage_pct": null,
+        "market_publish_blocked": false,
+        "market_status": "not_checked",
+        "market_value_status": "unknown",
+        "merchant": "دیجی‌کالا",
+        "offerchin_four_factor": {
+          "balanced_score": 70.08,
+          "dimensions": [
+            "live_demand",
+            "generality",
+            "discount_attractiveness"
+          ],
+          "discount_attractiveness": 58.13,
+          "discount_evidence": "live_retailer_markdown_only",
+          "generality": 68.0,
+          "generality_group": "books_learning",
+          "live_demand": 91.75,
+          "policy_version": "offerchin_three_factor_harmonic_v5",
+          "price_independent": true,
+          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
+          "scored_at": "2026-11-30T05:54:41.622095+00:00",
+          "weakest_factor_score": 58.13
+        },
+        "original_price": 258000,
+        "pct_above_stable_low": -4,
+        "product_id": "dkp-4825904",
+        "product_url": "https://www.digikala.com/product/dkp-4825904/",
+        "promo_score": 33,
+        "publication_policy": "offerchin_three_factor_harmonic_v5",
+        "qualifies_as_deal": true,
+        "rating": 4.38,
+        "recent_review_growth_7d": 0,
+        "recent_review_growth_window": 0,
+        "review_count": 97,
+        "savings_toman": 123000,
+        "selection_bestseller_category_count": 1,
+        "selection_bestseller_rank": 5,
+        "selection_bestseller_rank_improvement": 0,
+        "selection_demand_evidence": "digikala_native_bestseller_rank",
+        "selection_demand_quality": "direct_relative_sales_rank_not_units_sold",
+        "selection_demand_scope": "digikala_store_only",
+        "selection_discount_band": "1%+",
+        "selection_discount_floor": 1,
+        "selection_fallback_mode": "normal",
+        "selection_four_factor": {
+          "balanced_score": 70.08,
+          "dimensions": [
+            "live_demand",
+            "generality",
+            "discount_attractiveness"
+          ],
+          "discount_attractiveness": 58.13,
+          "discount_evidence": "live_retailer_markdown_only",
+          "generality": 68.0,
+          "generality_group": "books_learning",
+          "live_demand": 91.75,
+          "policy_version": "offerchin_three_factor_harmonic_v5",
+          "price_independent": true,
+          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
+          "scored_at": "2026-11-30T05:54:41.622095+00:00",
+          "weakest_factor_score": 58.13
+        },
+        "selection_review_growth_evidence": "none",
+        "selection_value_evidence": "retailer_listed_markdown_only",
+        "sequence_number": 2011,
+        "title": "کتاب پول، پول، پول، پول، پول اثر جان میلتون فاگ انتشارات تیموری"
+      },
+      "platforms": {
+        "aparat": {
+          "attempts": 0,
+          "status": "pending"
+        },
+        "bale": {
+          "attempt_started_at": "2026-11-30T09:42:36.819809+00:00",
+          "attempts": 1,
+          "status": "sent",
+          "updated_at": "2026-11-30T09:42:45.729174+00:00"
+        },
+        "eitaa": {
+          "attempts": 0,
+          "last_error": "credentials_not_configured",
+          "status": "not_connected",
+          "updated_at": "2026-11-30T09:42:36.819809+00:00"
+        },
+        "filo": {
+          "attempts": 0,
+          "status": "pending"
+        },
+        "rubika": {
+          "attempt_started_at": "2026-11-30T09:42:36.819809+00:00",
+          "attempts": 1,
+          "status": "sent",
+          "updated_at": "2026-11-30T09:42:48.891572+00:00"
+        },
+        "telegram": {
+          "attempt_started_at": "2026-11-30T09:42:36.819809+00:00",
+          "attempts": 1,
+          "status": "sent",
+          "updated_at": "2026-11-30T09:42:44.762390+00:00"
+        },
+        "youtube": {
+          "attempts": 0,
+          "status": "pending"
+        }
+      },
+      "product_id": "dkp-4825904",
+      "product_plan_cycle_id": "2026-11-30T09:13:37.868575+00:00",
+      "scheduled_at": "2026-11-30T09:41:52.156211+00:00",
+      "selected_at": "2026-11-30T05:54:45.937628+00:00",
+      "sequence_number": 2011,
+      "status": "published",
+      "updated_at": "2026-11-30T09:42:49.329352+00:00"
     }
   ],
   "content_delivery_last_enqueue_summary": {
@@ -43035,7 +43034,7 @@
       "attempt_count": 0,
       "content_id": "dkp-11754154",
       "content_type": "product",
-      "next_attempt_at": "2026-11-30T10:48:52.156211+00:00",
+      "next_attempt_at": "2026-11-30T10:49:49.328145+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-11754154%2F",
         "availability": "in_stock",
@@ -43204,7 +43203,7 @@
       },
       "product_id": "dkp-11754154",
       "product_plan_cycle_id": "2026-11-30T09:13:37.868575+00:00",
-      "scheduled_at": "2026-11-30T10:48:52.156211+00:00",
+      "scheduled_at": "2026-11-30T10:49:49.328145+00:00",
       "selected_at": "2026-11-30T05:54:45.937628+00:00",
       "sequence_number": 2013,
       "status": "queued"
@@ -43213,7 +43212,7 @@
       "attempt_count": 0,
       "content_id": "dkp-19305530",
       "content_type": "product",
-      "next_attempt_at": "2026-11-30T10:14:52.156211+00:00",
+      "next_attempt_at": "2026-11-30T10:15:49.328145+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-19305530%2F",
         "availability": "in_stock",
@@ -43376,181 +43375,9 @@
       },
       "product_id": "dkp-19305530",
       "product_plan_cycle_id": "2026-11-30T09:13:37.868575+00:00",
-      "scheduled_at": "2026-11-30T10:14:52.156211+00:00",
+      "scheduled_at": "2026-11-30T10:15:49.328145+00:00",
       "selected_at": "2026-11-30T05:54:45.937628+00:00",
       "sequence_number": 2012,
-      "status": "queued"
-    },
-    "dkp-4825904": {
-      "attempt_count": 0,
-      "content_id": "dkp-4825904",
-      "content_type": "product",
-      "next_attempt_at": "2026-11-30T09:41:52.156211+00:00",
-      "payload": {
-        "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-4825904%2F",
-        "availability": "in_stock",
-        "availability_source": "digikala_api",
-        "brand": "انتشارات تیموری",
-        "caption_experiment_id": "offerchin-caption-v1",
-        "caption_variant": "A",
-        "catalog_best_selling_category_id": "11600",
-        "catalog_best_selling_category_name": "کتاب کسب و کار و اقتصاد",
-        "catalog_best_selling_rank": 5,
-        "catalog_best_selling_ranks_by_category": {
-          "11600": {
-            "category_name": "کتاب کسب و کار و اقتصاد",
-            "observed_at": "2026-11-29T20:54:51.629013+00:00",
-            "rank": 5,
-            "rank_history": [
-              {
-                "category_name": "کتاب کسب و کار و اقتصاد",
-                "observed_at": "2026-11-29T20:54:51.629013+00:00",
-                "rank": 5
-              }
-            ]
-          }
-        },
-        "catalog_cycle_completed_at": "2026-11-30T03:13:25.941860+00:00",
-        "catalog_cycle_snapshot_rank": 959,
-        "catalog_rank_observed_at": "2026-11-29T20:54:51.629013+00:00",
-        "catalog_sort_mode": "best_selling",
-        "category": "books_stationery",
-        "checked_at": "2026-11-30T05:54:10.466795+00:00",
-        "click_count_30d": 0,
-        "content_id": "dkp-4825904",
-        "creative_experiment_id": "offerchin-creative-v1",
-        "creative_variant": "B",
-        "current_demand_verified": false,
-        "current_price": 135000,
-        "deal_expires_at": "",
-        "demand_observed_at": "",
-        "demand_signal_source": "",
-        "demand_window_hours": 0.0,
-        "discount_attractiveness_evidence": "live_retailer_markdown_only",
-        "discount_attractiveness_minimum_for_publication": 40.0,
-        "discount_attractiveness_score": 58.13,
-        "discount_percent": 48,
-        "discount_vs_30d_median_pct": 4,
-        "expiry_deadline_verified_directly": false,
-        "expiry_deadline_verified_from_site_card": false,
-        "expiry_estimated": false,
-        "expiry_source": "unavailable",
-        "has_affiliate_link": true,
-        "historical_deal_eligible": false,
-        "historical_discount_savings_toman": 5000,
-        "history_checked_at": "2026-11-30T05:54:31.165459+00:00",
-        "history_days": 5,
-        "history_end_day": "2026-11-30",
-        "history_high_toman": 140000,
-        "history_low_toman": 135000,
-        "history_median_toman": 140000,
-        "history_source": "radar_daily_snapshots",
-        "history_stable_low_toman": 140000,
-        "history_start_day": "2026-11-15",
-        "history_status": "pending_history",
-        "image_url": "https://dkstatics-public.digikala.com/digikala-products/e20d8cae30d74b208d0d6635aac53046deb15983_1617522610.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90",
-        "market_price_advantage_pct": null,
-        "market_publish_blocked": false,
-        "market_status": "not_checked",
-        "market_value_status": "unknown",
-        "merchant": "دیجی‌کالا",
-        "offerchin_four_factor": {
-          "balanced_score": 70.08,
-          "dimensions": [
-            "live_demand",
-            "generality",
-            "discount_attractiveness"
-          ],
-          "discount_attractiveness": 58.13,
-          "discount_evidence": "live_retailer_markdown_only",
-          "generality": 68.0,
-          "generality_group": "books_learning",
-          "live_demand": 91.75,
-          "policy_version": "offerchin_three_factor_harmonic_v5",
-          "price_independent": true,
-          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
-          "scored_at": "2026-11-30T05:54:41.622095+00:00",
-          "weakest_factor_score": 58.13
-        },
-        "original_price": 258000,
-        "pct_above_stable_low": -4,
-        "product_id": "dkp-4825904",
-        "product_url": "https://www.digikala.com/product/dkp-4825904/",
-        "promo_score": 33,
-        "publication_policy": "offerchin_three_factor_harmonic_v5",
-        "qualifies_as_deal": true,
-        "rating": 4.38,
-        "recent_review_growth_7d": 0,
-        "recent_review_growth_window": 0,
-        "review_count": 97,
-        "savings_toman": 123000,
-        "selection_bestseller_category_count": 1,
-        "selection_bestseller_rank": 5,
-        "selection_bestseller_rank_improvement": 0,
-        "selection_demand_evidence": "digikala_native_bestseller_rank",
-        "selection_demand_quality": "direct_relative_sales_rank_not_units_sold",
-        "selection_demand_scope": "digikala_store_only",
-        "selection_discount_band": "1%+",
-        "selection_discount_floor": 1,
-        "selection_fallback_mode": "normal",
-        "selection_four_factor": {
-          "balanced_score": 70.08,
-          "dimensions": [
-            "live_demand",
-            "generality",
-            "discount_attractiveness"
-          ],
-          "discount_attractiveness": 58.13,
-          "discount_evidence": "live_retailer_markdown_only",
-          "generality": 68.0,
-          "generality_group": "books_learning",
-          "live_demand": 91.75,
-          "policy_version": "offerchin_three_factor_harmonic_v5",
-          "price_independent": true,
-          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
-          "scored_at": "2026-11-30T05:54:41.622095+00:00",
-          "weakest_factor_score": 58.13
-        },
-        "selection_review_growth_evidence": "none",
-        "selection_value_evidence": "retailer_listed_markdown_only",
-        "sequence_number": 2011,
-        "title": "کتاب پول، پول، پول، پول، پول اثر جان میلتون فاگ انتشارات تیموری"
-      },
-      "platforms": {
-        "aparat": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "bale": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "eitaa": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "filo": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "rubika": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "telegram": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "youtube": {
-          "attempts": 0,
-          "status": "pending"
-        }
-      },
-      "product_id": "dkp-4825904",
-      "product_plan_cycle_id": "2026-11-30T09:13:37.868575+00:00",
-      "scheduled_at": "2026-11-30T09:41:52.156211+00:00",
-      "selected_at": "2026-11-30T05:54:45.937628+00:00",
-      "sequence_number": 2011,
       "status": "queued"
     }
   },
@@ -143810,7 +143637,7 @@
       "body": "برای وسایل خانه، ابتدا فضای نصب و مسیر عبور کالا را اندازه بگیر. عرض در، راه‌پله، آسانسور و محل قرارگیری را هم حساب کن. به ابعاد بسته‌بندی و خود محصول توجه کن؛ عکس‌ها همیشه مقیاس واقعی را نشان نمی‌دهند.",
       "content_fingerprint": "6879b6a9ecb7698c71449134da41ead6988530aa58471a198e4b2c075b49143d",
       "content_id": "editorial:measure-room-size",
-      "delivery_duration_seconds": 2.2,
+      "delivery_duration_seconds": 2.0,
       "delivery_event_id": "editorial:measure-room-size:sequence:1554",
       "destinations": {
         "aparat": {
@@ -143873,8 +143700,8 @@
       "attempt_count": 0,
       "content_id": "editorial:measure-room-size",
       "content_type": "editorial",
-      "delivery_duration_seconds": 2.2,
-      "delivery_started_at": "2026-11-30T09:20:10.706008+00:00",
+      "delivery_duration_seconds": 2.0,
+      "delivery_started_at": "2026-11-30T09:42:50.677130+00:00",
       "next_attempt_at": "2026-11-18T03:07:19.173867+00:00",
       "payload": {
         "body": "برای وسایل خانه، ابتدا فضای نصب و مسیر عبور کالا را اندازه بگیر. عرض در، راه‌پله، آسانسور و محل قرارگیری را هم حساب کن. به ابعاد بسته‌بندی و خود محصول توجه کن؛ عکس‌ها همیشه مقیاس واقعی را نشان نمی‌دهند.",
@@ -144406,13 +144233,13 @@
       }
     }
   },
-  "last_channel_published_at": "2026-11-30T09:08:52.156211+00:00",
+  "last_channel_published_at": "2026-11-30T09:42:49.328145+00:00",
   "last_content_selection_at": "2026-11-30T05:54:45.937628+00:00",
   "last_editorial_attempt_at": "2026-11-18T02:10:38.177140+00:00",
   "last_editorial_confirmed_at": "2026-11-18T02:10:49.933296+00:00",
   "last_editorial_empty_bank_check_at": "2026-11-18T01:24:46.585898+00:00",
-  "last_product_channel_published_at": "2026-11-30T09:08:52.156211+00:00",
-  "last_published_at": "2026-11-30T09:08:52.156211+00:00",
+  "last_product_channel_published_at": "2026-11-30T09:42:49.328145+00:00",
+  "last_published_at": "2026-11-30T09:42:49.328145+00:00",
   "market_price_api_checks": {
     "dkp-10003939": {
       "checked_at": "2026-11-15T16:33:16.406305+00:00",
@@ -202889,8 +202716,8 @@
     }
   },
   "product_publication_cadence": {
-    "calculated_at": "2026-11-30T09:20:08.793632+00:00",
-    "candidate_count": 3,
+    "calculated_at": "2026-11-30T09:42:49.328153+00:00",
+    "candidate_count": 2,
     "catalog_cycle_id": "2026-11-30T09:13:37.868575+00:00",
     "current_cycle_started_at": "2026-11-30T09:13:38.236331+00:00",
     "daily_post_limit": 72,
@@ -202902,38 +202729,37 @@
     "interval_seconds": 3420.0,
     "last_clean_cycle_completed_at": "2026-11-30T09:13:37.868575+00:00",
     "maximum_product_interval_seconds": 3420,
-    "plan_anchor_at": "2026-11-30T09:08:52.156211+00:00",
-    "plan_anchor_kind": "last_product",
-    "planned_product_slots": 3,
+    "plan_anchor_at": "2026-11-30T09:42:49.328145+00:00",
+    "plan_anchor_kind": "last_channel",
+    "planned_product_slots": 2,
     "planned_window_end_at": "2026-11-30T15:13:49.236331+00:00",
-    "policy": "shared_variable_31_to_47_minute_channel_spacing_with_product_max_interval_57_minutes",
+    "policy": "shared_variable_31_to_47_minute_channel_spacing_with_product_max_interval_57_minutes_and_provisional_fallback",
     "scan_eta_is_provisional": false,
     "scan_eta_source": "last_observed_full_cycle_duration",
     "scheduled_product_count": 3,
-    "seconds_from_plan_anchor_to_next_scan": 21897.08012,
-    "seconds_until_estimated_next_clean_scan": 21220.442699
+    "seconds_from_plan_anchor_to_next_scan": 19859.908186,
+    "seconds_until_estimated_next_clean_scan": 19859.908178
   },
   "product_publication_interval_seconds": 3420.0,
   "product_publication_plan": {
-    "anchor_at": "2026-11-30T09:08:52.156211+00:00",
-    "anchor_kind": "last_product",
+    "anchor_at": "2026-11-30T09:42:49.328145+00:00",
+    "anchor_kind": "last_channel",
     "catalog_cycle_id": "2026-11-30T09:13:37.868575+00:00",
     "first_slot_due_now": false,
     "interval_minutes": 57.0,
     "interval_seconds": 3420.0,
     "maximum_product_interval_seconds": 3420,
     "next_clean_scan_at": "2026-11-30T15:13:49.236331+00:00",
-    "pending_product_count": 3,
+    "pending_product_count": 2,
     "product_ids": [
-      "dkp-4825904",
       "dkp-19305530",
       "dkp-11754154"
     ],
-    "scheduled_product_count": 3,
-    "updated_at": "2026-11-30T09:20:08.793632+00:00"
+    "scheduled_product_count": 2,
+    "updated_at": "2026-11-30T09:42:49.328153+00:00"
   },
-  "product_publication_plan_anchor_at": "2026-11-30T09:08:52.156211+00:00",
-  "product_publication_plan_anchor_kind": "last_product",
+  "product_publication_plan_anchor_at": "2026-11-30T09:42:49.328145+00:00",
+  "product_publication_plan_anchor_kind": "last_channel",
   "product_publication_plan_cycle_id": "2026-11-30T09:13:37.868575+00:00",
   "publication_diversity_fallback_count": 5307,
   "publication_diversity_fallback_events": [
@@ -410093,6 +409919,134 @@
       "youtube_skip_reason": "selection_outside_freshness_window",
       "youtube_skip_recorded_at": "2026-11-18T21:30:04.118953+00:00",
       "youtube_upload_status": "skipped_stale_after_freshness_window"
+    },
+    "dkp-4825904": {
+      "aparat_upload_status": "pending",
+      "bale_message_id": 2814,
+      "bale_posted_at": "2026-11-30T09:42:45.729174+00:00",
+      "brand": "انتشارات تیموری",
+      "caption_deadline_format_version": 14,
+      "caption_experiment_id": "offerchin-caption-v1",
+      "caption_variant": "A",
+      "catalog_best_selling_category_id": "11600",
+      "catalog_best_selling_category_name": "کتاب کسب و کار و اقتصاد",
+      "catalog_best_selling_rank": 5,
+      "catalog_best_selling_ranks_by_category": {
+        "11600": {
+          "category_name": "کتاب کسب و کار و اقتصاد",
+          "observed_at": "2026-11-29T20:54:51.629013+00:00",
+          "rank": 5,
+          "rank_history": [
+            {
+              "category_name": "کتاب کسب و کار و اقتصاد",
+              "observed_at": "2026-11-29T20:54:51.629013+00:00",
+              "rank": 5
+            }
+          ]
+        }
+      },
+      "catalog_category_id": "",
+      "catalog_category_ids": [],
+      "catalog_category_name": "",
+      "catalog_category_path": "",
+      "catalog_cycle_completed_at": "2026-11-30T03:13:25.941860+00:00",
+      "catalog_cycle_snapshot_rank": 959,
+      "catalog_rank_observed_at": "2026-11-29T20:54:51.629013+00:00",
+      "catalog_sort_mode": "best_selling",
+      "click_count_30d": 0,
+      "click_tracking_url": "",
+      "content_id": "dkp-4825904",
+      "content_type": "product",
+      "creative_experiment_id": "offerchin-creative-v1",
+      "creative_variant": "B",
+      "delivery_attempts": {
+        "aparat": 0,
+        "bale": 1,
+        "eitaa": 0,
+        "filo": 0,
+        "rubika": 1,
+        "telegram": 1,
+        "youtube": 0
+      },
+      "delivery_last_attempt_at": "2026-11-30T09:42:48.891596+00:00",
+      "delivery_status": {
+        "bale": "sent",
+        "eitaa": "not_connected",
+        "rubika": "sent",
+        "telegram": "sent"
+      },
+      "delivery_version": 1,
+      "discount_vs_30d_median_pct": 4,
+      "distribution_queue_id": "dkp-4825904:2026-11-30T05:54:45.937628+00:00",
+      "emergency_continuity_baseline_completed_at": "",
+      "emergency_continuity_quality_score": null,
+      "emergency_continuity_snapshot_sha256": "",
+      "expires_at": "",
+      "expiry_deadline_verified_directly": false,
+      "expiry_deadline_verified_from_site_card": false,
+      "expiry_estimated": false,
+      "expiry_source": "unavailable",
+      "filo_upload_status": "pending",
+      "historical_deal_eligible": false,
+      "history_checked_at": "2026-11-30T05:54:31.165459+00:00",
+      "history_days": 5,
+      "history_status": "pending_history",
+      "image_url": "https://dkstatics-public.digikala.com/digikala-products/e20d8cae30d74b208d0d6635aac53046deb15983_1617522610.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90",
+      "market_price_advantage_pct": null,
+      "market_price_checked_at": "",
+      "market_reference_kind": "",
+      "market_status": "not_checked",
+      "platform_message_ids": {
+        "rubika": "1987946279618588651"
+      },
+      "posted_current_price": 135000,
+      "posted_discount_percent": 48,
+      "posted_original_price": 258000,
+      "product_url": "https://www.digikala.com/product/dkp-4825904/",
+      "promo_score": 33,
+      "publication_category": "books_stationery",
+      "publication_family": "digikala_category:11600",
+      "publication_use_case": "books_learning",
+      "review_growth_proxy_count": 0,
+      "review_growth_proxy_observed_at": "",
+      "review_growth_proxy_source": "",
+      "review_growth_proxy_verified": false,
+      "review_growth_proxy_window_hours": 0.0,
+      "rubika_posted_at": "2026-11-30T09:42:48.891572+00:00",
+      "selection_bestseller_category_count": 1,
+      "selection_bestseller_rank": 5,
+      "selection_bestseller_rank_improvement": 0,
+      "selection_continuity_mode": "",
+      "selection_demand_evidence": "digikala_native_bestseller_rank",
+      "selection_demand_quality": "direct_relative_sales_rank_not_units_sold",
+      "selection_discount_band": "1%+",
+      "selection_discount_floor": 1,
+      "selection_four_factor": {
+        "balanced_score": 70.08,
+        "dimensions": [
+          "live_demand",
+          "generality",
+          "discount_attractiveness"
+        ],
+        "discount_attractiveness": 58.13,
+        "discount_evidence": "live_retailer_markdown_only",
+        "generality": 68.0,
+        "generality_group": "books_learning",
+        "live_demand": 91.75,
+        "policy_version": "offerchin_three_factor_harmonic_v5",
+        "price_independent": true,
+        "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
+        "scored_at": "2026-11-30T05:54:41.622095+00:00",
+        "weakest_factor_score": 58.13
+      },
+      "selection_review_growth_evidence": "none",
+      "sequence_number": 2011,
+      "telegram_message_id": 2066,
+      "telegram_posted_at": "2026-11-30T09:42:44.762390+00:00",
+      "title": "کتاب پول، پول، پول، پول، پول اثر جان میلتون فاگ انتشارات تیموری",
+      "ts": 1796031756.819809,
+      "video_generation_status": "pending",
+      "youtube_upload_status": "pending"
     },
     "dkp-487319": {
       "aparat_skip_reason": "selection_outside_freshness_window",
