@@ -1,6 +1,6 @@
 {
-  "aparat_last_upload_attempt_at": "2026-11-30T04:26:46.964623+00:00",
-  "aparat_last_upload_success_at": "2026-11-30T04:26:50.913267+00:00",
+  "aparat_last_upload_attempt_at": "2026-11-30T05:03:38.220953+00:00",
+  "aparat_last_upload_success_at": "2026-11-30T05:03:42.125297+00:00",
   "catalog_sweep_handoff": {
     "deferred_ids": {},
     "last_handoff_at": "2026-11-30T04:38:38.722088+00:00",
@@ -374376,7 +374376,13 @@
       "youtube_upload_status": "skipped_stale_after_freshness_window"
     },
     "dkp-22750270": {
-      "aparat_upload_status": "pending",
+      "aparat_upload_started_at": "2026-11-30T05:03:38.220953+00:00",
+      "aparat_upload_status": "uploaded",
+      "aparat_uploaded_at": "2026-11-30T05:03:42.125297+00:00",
+      "aparat_video_hash": "qtg39cx",
+      "aparat_video_record_id": "74452794",
+      "aparat_video_url": "https://www.aparat.com/v/qtg39cx",
+      "aparat_visibility": "public",
       "bale_message_id": 2804,
       "bale_posted_at": "2026-11-30T05:02:33.965013+00:00",
       "brand": "",
@@ -374500,8 +374506,16 @@
       "telegram_posted_at": "2026-11-30T05:02:33.266924+00:00",
       "title": "شلوار پارچه‌ای راسته مردانه مدل Maserati با گرم بالا و یک جیب پشتی",
       "ts": 1796014947.401358,
-      "video_generation_status": "pending",
-      "youtube_upload_status": "pending"
+      "video_file_name": "offerchin-dkp-22750270.mp4",
+      "video_file_names": {
+        "aparat": "offerchin-dkp-22750270.mp4"
+      },
+      "video_generated_at": "2026-11-30T05:03:32.044567+00:00",
+      "video_generation_status": "generated",
+      "video_style_version": 7,
+      "youtube_last_error": "",
+      "youtube_skip_reason": "credentials_not_configured",
+      "youtube_upload_status": "skipped_unavailable"
     },
     "dkp-22750608": {
       "aparat_upload_started_at": "2026-11-18T05:04:59.205784+00:00",
