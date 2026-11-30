@@ -1,6 +1,6 @@
 {
-  "aparat_last_upload_attempt_at": "2026-11-30T23:02:45.592691+00:00",
-  "aparat_last_upload_success_at": "2026-11-30T23:02:48.874399+00:00",
+  "aparat_last_upload_attempt_at": "2026-11-30T23:44:49.888938+00:00",
+  "aparat_last_upload_success_at": "2026-11-30T23:44:55.316774+00:00",
   "catalog_sweep_handoff": {
     "deferred_ids": {},
     "last_handoff_at": "2026-11-30T22:52:38.337741+00:00",
@@ -358168,7 +358168,13 @@
       "youtube_upload_status": "skipped_stale_after_freshness_window"
     },
     "dkp-21490428": {
-      "aparat_upload_status": "pending",
+      "aparat_upload_started_at": "2026-11-30T23:44:49.888938+00:00",
+      "aparat_upload_status": "uploaded",
+      "aparat_uploaded_at": "2026-11-30T23:44:55.316774+00:00",
+      "aparat_video_hash": "hvx1s34",
+      "aparat_video_record_id": "74466767",
+      "aparat_video_url": "https://www.aparat.com/v/hvx1s34",
+      "aparat_visibility": "public",
       "bale_message_id": 2842,
       "bale_posted_at": "2026-11-30T23:43:42.296985+00:00",
       "brand": "",
@@ -358292,8 +358298,16 @@
       "telegram_posted_at": "2026-11-30T23:43:41.411022+00:00",
       "title": "تونیک آستین بلند زنانه مدل چهارخانه",
       "ts": 1796082214.764034,
-      "video_generation_status": "pending",
-      "youtube_upload_status": "pending"
+      "video_file_name": "offerchin-dkp-21490428.mp4",
+      "video_file_names": {
+        "aparat": "offerchin-dkp-21490428.mp4"
+      },
+      "video_generated_at": "2026-11-30T23:44:43.287662+00:00",
+      "video_generation_status": "generated",
+      "video_style_version": 7,
+      "youtube_last_error": "",
+      "youtube_skip_reason": "credentials_not_configured",
+      "youtube_upload_status": "skipped_unavailable"
     },
     "dkp-21492107": {
       "aparat_upload_started_at": "2026-11-19T13:49:49.357394+00:00",
