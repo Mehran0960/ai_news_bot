@@ -1,6 +1,6 @@
 {
-  "aparat_last_upload_attempt_at": "2026-11-30T14:30:46.614436+00:00",
-  "aparat_last_upload_success_at": "2026-11-30T14:30:51.811247+00:00",
+  "aparat_last_upload_attempt_at": "2026-11-30T15:18:48.893311+00:00",
+  "aparat_last_upload_success_at": "2026-11-30T15:18:52.762461+00:00",
   "catalog_sweep_handoff": {
     "deferred_ids": {},
     "last_handoff_at": "2026-11-30T11:46:39.791595+00:00",
@@ -448691,7 +448691,13 @@
       "youtube_visual_repair_completed_at": ""
     },
     "dkp-9326333": {
-      "aparat_upload_status": "pending",
+      "aparat_upload_started_at": "2026-11-30T15:18:48.893311+00:00",
+      "aparat_upload_status": "uploaded",
+      "aparat_uploaded_at": "2026-11-30T15:18:52.762461+00:00",
+      "aparat_video_hash": "mqf9yg4",
+      "aparat_video_record_id": "74461245",
+      "aparat_video_url": "https://www.aparat.com/v/mqf9yg4",
+      "aparat_visibility": "public",
       "bale_message_id": 2827,
       "bale_posted_at": "2026-11-30T15:16:43.515341+00:00",
       "brand": "گلها",
@@ -448815,8 +448821,16 @@
       "telegram_posted_at": "2026-11-30T15:16:42.400557+00:00",
       "title": "آرد نشاسته ذرت گلها - 150 گرم",
       "ts": 1796051794.195535,
-      "video_generation_status": "pending",
-      "youtube_upload_status": "pending"
+      "video_file_name": "offerchin-dkp-9326333.mp4",
+      "video_file_names": {
+        "aparat": "offerchin-dkp-9326333.mp4"
+      },
+      "video_generated_at": "2026-11-30T15:18:42.397736+00:00",
+      "video_generation_status": "generated",
+      "video_style_version": 7,
+      "youtube_last_error": "",
+      "youtube_skip_reason": "credentials_not_configured",
+      "youtube_upload_status": "skipped_unavailable"
     },
     "dkp-9327987": {
       "aparat_skip_reason": "selection_outside_freshness_window",
