@@ -6780,189 +6780,6 @@
   "content_delivery_history": [
     {
       "attempt_count": 1,
-      "content_id": "dkp-22633708",
-      "content_type": "product",
-      "last_attempt_at": "2026-11-25T07:58:28.736424+00:00",
-      "last_detail": "telegram=sent,bale=sent,rubika=sent,eitaa=not_connected",
-      "next_attempt_at": "2026-11-25T07:58:27.911670+00:00",
-      "payload": {
-        "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-22633708%2F",
-        "availability": "in_stock",
-        "availability_source": "digikala_api",
-        "caption_experiment_id": "offerchin-caption-v1",
-        "caption_variant": "A",
-        "catalog_best_selling_category_id": "5781",
-        "catalog_best_selling_category_name": "کتری برقی",
-        "catalog_best_selling_rank": 14,
-        "catalog_best_selling_ranks_by_category": {
-          "5781": {
-            "category_name": "کتری برقی",
-            "observed_at": "2026-11-24T19:31:39.478216+00:00",
-            "rank": 14,
-            "rank_history": [
-              {
-                "category_name": "کتری برقی",
-                "observed_at": "2026-11-24T19:31:39.478216+00:00",
-                "rank": 14
-              }
-            ]
-          }
-        },
-        "catalog_cycle_completed_at": "2026-11-24T20:04:25.149347+00:00",
-        "catalog_cycle_snapshot_rank": 216,
-        "catalog_rank_observed_at": "2026-11-24T19:31:39.478216+00:00",
-        "catalog_sort_mode": "best_selling",
-        "category": "other",
-        "checked_at": "2026-11-24T20:09:55.651279+00:00",
-        "click_count_30d": 0,
-        "content_id": "dkp-22633708",
-        "creative_experiment_id": "offerchin-creative-v1",
-        "creative_variant": "B",
-        "current_demand_verified": false,
-        "current_price": 3450000,
-        "deal_expires_at": "",
-        "demand_observed_at": "",
-        "demand_signal_source": "",
-        "demand_window_hours": 0.0,
-        "discount_attractiveness_evidence": "live_retailer_markdown_only",
-        "discount_attractiveness_minimum_for_publication": 40.0,
-        "discount_attractiveness_score": 64.46,
-        "discount_percent": 44,
-        "discount_vs_30d_median_pct": 0,
-        "expiry_deadline_verified_directly": false,
-        "expiry_deadline_verified_from_site_card": false,
-        "expiry_estimated": false,
-        "expiry_source": "unavailable",
-        "has_affiliate_link": true,
-        "historical_deal_eligible": false,
-        "historical_discount_savings_toman": 0,
-        "history_checked_at": "2026-11-24T20:10:11.858089+00:00",
-        "history_days": 1,
-        "history_end_day": "2026-11-24",
-        "history_high_toman": 3450000,
-        "history_low_toman": 3450000,
-        "history_median_toman": 3450000,
-        "history_source": "radar_daily_snapshots",
-        "history_stable_low_toman": null,
-        "history_start_day": "2026-11-24",
-        "history_status": "pending_history",
-        "image_url": "https://dkstatics-public.digikala.com/digikala-products/7080b29acc9c098362d4c4aaaf5873d7e6c97e06_1788127008.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90",
-        "market_price_advantage_pct": null,
-        "market_publish_blocked": false,
-        "market_status": "not_checked",
-        "market_value_status": "unknown",
-        "merchant": "دیجی‌کالا",
-        "offerchin_four_factor": {
-          "balanced_score": 36.19,
-          "dimensions": [
-            "live_demand",
-            "generality",
-            "discount_attractiveness"
-          ],
-          "discount_attractiveness": 64.46,
-          "discount_evidence": "live_retailer_markdown_only",
-          "generality": 18.0,
-          "generality_group": "catalog_taxonomy_other",
-          "live_demand": 84.49,
-          "policy_version": "offerchin_three_factor_harmonic_v5",
-          "price_independent": true,
-          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
-          "scored_at": "2026-11-24T20:10:22.305174+00:00",
-          "weakest_factor_score": 18.0
-        },
-        "original_price": 6200000,
-        "pct_above_stable_low": null,
-        "product_id": "dkp-22633708",
-        "product_url": "https://www.digikala.com/product/dkp-22633708/",
-        "promo_score": 38,
-        "publication_policy": "offerchin_three_factor_harmonic_v5",
-        "qualifies_as_deal": true,
-        "rating": 4.57,
-        "recent_review_growth_7d": 0,
-        "recent_review_growth_window": 0,
-        "review_count": 7,
-        "savings_toman": 2750000,
-        "selection_bestseller_category_count": 1,
-        "selection_bestseller_rank": 14,
-        "selection_bestseller_rank_improvement": 0,
-        "selection_demand_evidence": "digikala_native_bestseller_rank",
-        "selection_demand_quality": "direct_relative_sales_rank_not_units_sold",
-        "selection_demand_scope": "digikala_store_only",
-        "selection_discount_band": "1%+",
-        "selection_discount_floor": 1,
-        "selection_fallback_mode": "normal",
-        "selection_four_factor": {
-          "balanced_score": 36.19,
-          "dimensions": [
-            "live_demand",
-            "generality",
-            "discount_attractiveness"
-          ],
-          "discount_attractiveness": 64.46,
-          "discount_evidence": "live_retailer_markdown_only",
-          "generality": 18.0,
-          "generality_group": "catalog_taxonomy_other",
-          "live_demand": 84.49,
-          "policy_version": "offerchin_three_factor_harmonic_v5",
-          "price_independent": true,
-          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
-          "scored_at": "2026-11-24T20:10:22.305174+00:00",
-          "weakest_factor_score": 18.0
-        },
-        "selection_review_growth_evidence": "none",
-        "selection_value_evidence": "retailer_listed_markdown_only",
-        "sequence_number": 1828,
-        "title": "کتری برقی مدل VC-9009 گنجایش 2.5 لیتر",
-        "variant_label": "مشکی"
-      },
-      "platforms": {
-        "aparat": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "bale": {
-          "attempt_started_at": "2026-11-25T07:58:28.736424+00:00",
-          "attempts": 1,
-          "status": "sent",
-          "updated_at": "2026-11-25T07:58:36.057014+00:00"
-        },
-        "eitaa": {
-          "attempts": 0,
-          "last_error": "credentials_not_configured",
-          "status": "not_connected",
-          "updated_at": "2026-11-25T07:58:28.736424+00:00"
-        },
-        "filo": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "rubika": {
-          "attempt_started_at": "2026-11-25T07:58:28.736424+00:00",
-          "attempts": 1,
-          "status": "sent",
-          "updated_at": "2026-11-25T07:58:38.334083+00:00"
-        },
-        "telegram": {
-          "attempt_started_at": "2026-11-25T07:58:28.736424+00:00",
-          "attempts": 1,
-          "status": "sent",
-          "updated_at": "2026-11-25T07:58:35.611846+00:00"
-        },
-        "youtube": {
-          "attempts": 0,
-          "status": "pending"
-        }
-      },
-      "product_id": "dkp-22633708",
-      "product_plan_cycle_id": "2026-11-25T07:54:08.390484+00:00",
-      "scheduled_at": "2026-11-25T07:58:27.911670+00:00",
-      "selected_at": "2026-11-24T20:10:27.400537+00:00",
-      "sequence_number": 1828,
-      "status": "published",
-      "updated_at": "2026-11-25T07:58:38.685587+00:00"
-    },
-    {
-      "attempt_count": 1,
       "content_id": "dkp-10002407",
       "content_type": "product",
       "last_attempt_at": "2026-11-25T08:46:20.086597+00:00",
@@ -43973,6 +43790,189 @@
       "sequence_number": 2027,
       "status": "published",
       "updated_at": "2026-11-30T20:54:04.862613+00:00"
+    },
+    {
+      "attempt_count": 1,
+      "content_id": "dkp-14727323",
+      "content_type": "product",
+      "last_attempt_at": "2026-11-30T21:40:38.488246+00:00",
+      "last_detail": "telegram=sent,bale=sent,rubika=sent,eitaa=not_connected",
+      "next_attempt_at": "2026-11-30T21:40:04.861487+00:00",
+      "payload": {
+        "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-14727323%2F",
+        "availability": "in_stock",
+        "availability_source": "digikala_api",
+        "brand": "جاب",
+        "caption_experiment_id": "offerchin-caption-v1",
+        "caption_variant": "B",
+        "catalog_best_selling_category_id": "6143",
+        "catalog_best_selling_category_name": "اره برقی",
+        "catalog_best_selling_rank": 1,
+        "catalog_best_selling_ranks_by_category": {
+          "6143": {
+            "category_name": "اره برقی",
+            "observed_at": "2026-11-30T03:13:35.432436+00:00",
+            "rank": 1,
+            "rank_history": [
+              {
+                "category_name": "اره برقی",
+                "observed_at": "2026-11-30T03:13:35.432436+00:00",
+                "rank": 1
+              }
+            ]
+          }
+        },
+        "catalog_cycle_completed_at": "2026-11-30T09:13:37.868575+00:00",
+        "catalog_cycle_snapshot_rank": 1372,
+        "catalog_rank_observed_at": "2026-11-30T03:13:35.432436+00:00",
+        "catalog_sort_mode": "best_selling",
+        "category": "other",
+        "checked_at": "2026-11-30T11:49:19.609365+00:00",
+        "click_count_30d": 0,
+        "content_id": "dkp-14727323",
+        "creative_experiment_id": "offerchin-creative-v1",
+        "creative_variant": "B",
+        "current_demand_verified": false,
+        "current_price": 12990000,
+        "deal_expires_at": "",
+        "demand_observed_at": "",
+        "demand_signal_source": "",
+        "demand_window_hours": 0.0,
+        "discount_attractiveness_evidence": "live_retailer_markdown_only",
+        "discount_attractiveness_minimum_for_publication": 40.0,
+        "discount_attractiveness_score": 69.19,
+        "discount_percent": 50,
+        "discount_vs_30d_median_pct": 0,
+        "expiry_deadline_verified_directly": false,
+        "expiry_deadline_verified_from_site_card": false,
+        "expiry_estimated": false,
+        "expiry_source": "unavailable",
+        "has_affiliate_link": true,
+        "historical_deal_eligible": false,
+        "historical_discount_savings_toman": 0,
+        "history_checked_at": "2026-11-30T11:49:39.787965+00:00",
+        "history_days": 1,
+        "history_end_day": "2026-11-30",
+        "history_high_toman": 12990000,
+        "history_low_toman": 12990000,
+        "history_median_toman": 12990000,
+        "history_source": "radar_daily_snapshots",
+        "history_stable_low_toman": null,
+        "history_start_day": "2026-11-30",
+        "history_status": "pending_history",
+        "image_url": "https://dkstatics-public.digikala.com/digikala-products/2c3395f474401e825952954a2fa74af01197816a_1709672753.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90",
+        "market_price_advantage_pct": null,
+        "market_publish_blocked": false,
+        "market_status": "not_checked",
+        "market_value_status": "unknown",
+        "merchant": "دیجی‌کالا",
+        "offerchin_four_factor": {
+          "balanced_score": 37.1,
+          "dimensions": [
+            "live_demand",
+            "generality",
+            "discount_attractiveness"
+          ],
+          "discount_attractiveness": 69.19,
+          "discount_evidence": "live_retailer_markdown_only",
+          "generality": 18.0,
+          "generality_group": "catalog_taxonomy_other",
+          "live_demand": 92.12,
+          "policy_version": "offerchin_three_factor_harmonic_v5",
+          "price_independent": true,
+          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
+          "scored_at": "2026-11-30T11:49:39.789888+00:00",
+          "weakest_factor_score": 18.0
+        },
+        "original_price": 25900000,
+        "pct_above_stable_low": null,
+        "product_id": "dkp-14727323",
+        "product_url": "https://www.digikala.com/product/dkp-14727323/",
+        "promo_score": 47,
+        "publication_policy": "offerchin_three_factor_harmonic_v5",
+        "qualifies_as_deal": true,
+        "rating": 3.8,
+        "recent_review_growth_7d": 0,
+        "recent_review_growth_window": 0,
+        "review_count": 77,
+        "savings_toman": 12910000,
+        "selection_bestseller_category_count": 1,
+        "selection_bestseller_rank": 1,
+        "selection_bestseller_rank_improvement": 0,
+        "selection_demand_evidence": "digikala_native_bestseller_rank",
+        "selection_demand_quality": "direct_relative_sales_rank_not_units_sold",
+        "selection_demand_scope": "digikala_store_only",
+        "selection_discount_band": "1%+",
+        "selection_discount_floor": 1,
+        "selection_fallback_mode": "normal",
+        "selection_four_factor": {
+          "balanced_score": 37.1,
+          "dimensions": [
+            "live_demand",
+            "generality",
+            "discount_attractiveness"
+          ],
+          "discount_attractiveness": 69.19,
+          "discount_evidence": "live_retailer_markdown_only",
+          "generality": 18.0,
+          "generality_group": "catalog_taxonomy_other",
+          "live_demand": 92.12,
+          "policy_version": "offerchin_three_factor_harmonic_v5",
+          "price_independent": true,
+          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
+          "scored_at": "2026-11-30T11:49:39.789888+00:00",
+          "weakest_factor_score": 18.0
+        },
+        "selection_review_growth_evidence": "none",
+        "selection_value_evidence": "retailer_listed_markdown_only",
+        "sequence_number": 2028,
+        "title": "اره عمودبر لیزری جاب مدل JB-1800 B"
+      },
+      "platforms": {
+        "aparat": {
+          "attempts": 0,
+          "status": "pending"
+        },
+        "bale": {
+          "attempt_started_at": "2026-11-30T21:40:38.488246+00:00",
+          "attempts": 1,
+          "status": "sent",
+          "updated_at": "2026-11-30T21:40:44.485301+00:00"
+        },
+        "eitaa": {
+          "attempts": 0,
+          "last_error": "credentials_not_configured",
+          "status": "not_connected",
+          "updated_at": "2026-11-30T21:40:38.488246+00:00"
+        },
+        "filo": {
+          "attempts": 0,
+          "status": "pending"
+        },
+        "rubika": {
+          "attempt_started_at": "2026-11-30T21:40:38.488246+00:00",
+          "attempts": 1,
+          "status": "sent",
+          "updated_at": "2026-11-30T21:40:48.208200+00:00"
+        },
+        "telegram": {
+          "attempt_started_at": "2026-11-30T21:40:38.488246+00:00",
+          "attempts": 1,
+          "status": "sent",
+          "updated_at": "2026-11-30T21:40:43.607595+00:00"
+        },
+        "youtube": {
+          "attempts": 0,
+          "status": "pending"
+        }
+      },
+      "product_id": "dkp-14727323",
+      "product_plan_cycle_id": "2026-11-30T21:13:45.888013+00:00",
+      "scheduled_at": "2026-11-30T21:40:04.861487+00:00",
+      "selected_at": "2026-11-30T11:49:43.531721+00:00",
+      "sequence_number": 2028,
+      "status": "published",
+      "updated_at": "2026-11-30T21:40:48.542961+00:00"
     }
   ],
   "content_delivery_last_enqueue_summary": {
@@ -43987,7 +43987,7 @@
       "attempt_count": 0,
       "content_id": "dkp-11823666",
       "content_type": "product",
-      "next_attempt_at": "2026-11-30T22:58:04.861487+00:00",
+      "next_attempt_at": "2026-11-30T22:58:48.541948+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-11823666%2F",
         "availability": "in_stock",
@@ -44150,188 +44150,16 @@
       },
       "product_id": "dkp-11823666",
       "product_plan_cycle_id": "2026-11-30T21:13:45.888013+00:00",
-      "scheduled_at": "2026-11-30T22:58:04.861487+00:00",
+      "scheduled_at": "2026-11-30T22:58:48.541948+00:00",
       "selected_at": "2026-11-30T11:49:43.531721+00:00",
       "sequence_number": 2030,
-      "status": "queued"
-    },
-    "dkp-14727323": {
-      "attempt_count": 0,
-      "content_id": "dkp-14727323",
-      "content_type": "product",
-      "next_attempt_at": "2026-11-30T21:40:04.861487+00:00",
-      "payload": {
-        "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-14727323%2F",
-        "availability": "in_stock",
-        "availability_source": "digikala_api",
-        "brand": "جاب",
-        "caption_experiment_id": "offerchin-caption-v1",
-        "caption_variant": "B",
-        "catalog_best_selling_category_id": "6143",
-        "catalog_best_selling_category_name": "اره برقی",
-        "catalog_best_selling_rank": 1,
-        "catalog_best_selling_ranks_by_category": {
-          "6143": {
-            "category_name": "اره برقی",
-            "observed_at": "2026-11-30T03:13:35.432436+00:00",
-            "rank": 1,
-            "rank_history": [
-              {
-                "category_name": "اره برقی",
-                "observed_at": "2026-11-30T03:13:35.432436+00:00",
-                "rank": 1
-              }
-            ]
-          }
-        },
-        "catalog_cycle_completed_at": "2026-11-30T09:13:37.868575+00:00",
-        "catalog_cycle_snapshot_rank": 1372,
-        "catalog_rank_observed_at": "2026-11-30T03:13:35.432436+00:00",
-        "catalog_sort_mode": "best_selling",
-        "category": "other",
-        "checked_at": "2026-11-30T11:49:19.609365+00:00",
-        "click_count_30d": 0,
-        "content_id": "dkp-14727323",
-        "creative_experiment_id": "offerchin-creative-v1",
-        "creative_variant": "B",
-        "current_demand_verified": false,
-        "current_price": 12990000,
-        "deal_expires_at": "",
-        "demand_observed_at": "",
-        "demand_signal_source": "",
-        "demand_window_hours": 0.0,
-        "discount_attractiveness_evidence": "live_retailer_markdown_only",
-        "discount_attractiveness_minimum_for_publication": 40.0,
-        "discount_attractiveness_score": 69.19,
-        "discount_percent": 50,
-        "discount_vs_30d_median_pct": 0,
-        "expiry_deadline_verified_directly": false,
-        "expiry_deadline_verified_from_site_card": false,
-        "expiry_estimated": false,
-        "expiry_source": "unavailable",
-        "has_affiliate_link": true,
-        "historical_deal_eligible": false,
-        "historical_discount_savings_toman": 0,
-        "history_checked_at": "2026-11-30T11:49:39.787965+00:00",
-        "history_days": 1,
-        "history_end_day": "2026-11-30",
-        "history_high_toman": 12990000,
-        "history_low_toman": 12990000,
-        "history_median_toman": 12990000,
-        "history_source": "radar_daily_snapshots",
-        "history_stable_low_toman": null,
-        "history_start_day": "2026-11-30",
-        "history_status": "pending_history",
-        "image_url": "https://dkstatics-public.digikala.com/digikala-products/2c3395f474401e825952954a2fa74af01197816a_1709672753.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90",
-        "market_price_advantage_pct": null,
-        "market_publish_blocked": false,
-        "market_status": "not_checked",
-        "market_value_status": "unknown",
-        "merchant": "دیجی‌کالا",
-        "offerchin_four_factor": {
-          "balanced_score": 37.1,
-          "dimensions": [
-            "live_demand",
-            "generality",
-            "discount_attractiveness"
-          ],
-          "discount_attractiveness": 69.19,
-          "discount_evidence": "live_retailer_markdown_only",
-          "generality": 18.0,
-          "generality_group": "catalog_taxonomy_other",
-          "live_demand": 92.12,
-          "policy_version": "offerchin_three_factor_harmonic_v5",
-          "price_independent": true,
-          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
-          "scored_at": "2026-11-30T11:49:39.789888+00:00",
-          "weakest_factor_score": 18.0
-        },
-        "original_price": 25900000,
-        "pct_above_stable_low": null,
-        "product_id": "dkp-14727323",
-        "product_url": "https://www.digikala.com/product/dkp-14727323/",
-        "promo_score": 47,
-        "publication_policy": "offerchin_three_factor_harmonic_v5",
-        "qualifies_as_deal": true,
-        "rating": 3.8,
-        "recent_review_growth_7d": 0,
-        "recent_review_growth_window": 0,
-        "review_count": 77,
-        "savings_toman": 12910000,
-        "selection_bestseller_category_count": 1,
-        "selection_bestseller_rank": 1,
-        "selection_bestseller_rank_improvement": 0,
-        "selection_demand_evidence": "digikala_native_bestseller_rank",
-        "selection_demand_quality": "direct_relative_sales_rank_not_units_sold",
-        "selection_demand_scope": "digikala_store_only",
-        "selection_discount_band": "1%+",
-        "selection_discount_floor": 1,
-        "selection_fallback_mode": "normal",
-        "selection_four_factor": {
-          "balanced_score": 37.1,
-          "dimensions": [
-            "live_demand",
-            "generality",
-            "discount_attractiveness"
-          ],
-          "discount_attractiveness": 69.19,
-          "discount_evidence": "live_retailer_markdown_only",
-          "generality": 18.0,
-          "generality_group": "catalog_taxonomy_other",
-          "live_demand": 92.12,
-          "policy_version": "offerchin_three_factor_harmonic_v5",
-          "price_independent": true,
-          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
-          "scored_at": "2026-11-30T11:49:39.789888+00:00",
-          "weakest_factor_score": 18.0
-        },
-        "selection_review_growth_evidence": "none",
-        "selection_value_evidence": "retailer_listed_markdown_only",
-        "sequence_number": 2028,
-        "title": "اره عمودبر لیزری جاب مدل JB-1800 B"
-      },
-      "platforms": {
-        "aparat": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "bale": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "eitaa": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "filo": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "rubika": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "telegram": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "youtube": {
-          "attempts": 0,
-          "status": "pending"
-        }
-      },
-      "product_id": "dkp-14727323",
-      "product_plan_cycle_id": "2026-11-30T21:13:45.888013+00:00",
-      "scheduled_at": "2026-11-30T21:40:04.861487+00:00",
-      "selected_at": "2026-11-30T11:49:43.531721+00:00",
-      "sequence_number": 2028,
       "status": "queued"
     },
     "dkp-21490428": {
       "attempt_count": 0,
       "content_id": "dkp-21490428",
       "content_type": "product",
-      "next_attempt_at": "2026-11-30T23:40:04.861487+00:00",
+      "next_attempt_at": "2026-11-30T23:40:48.541948+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-21490428%2F",
         "availability": "in_stock",
@@ -44500,7 +44328,7 @@
       },
       "product_id": "dkp-21490428",
       "product_plan_cycle_id": "2026-11-30T21:13:45.888013+00:00",
-      "scheduled_at": "2026-11-30T23:40:04.861487+00:00",
+      "scheduled_at": "2026-11-30T23:40:48.541948+00:00",
       "selected_at": "2026-11-30T21:20:19.587762+00:00",
       "sequence_number": 2031,
       "status": "queued"
@@ -44509,7 +44337,7 @@
       "attempt_count": 0,
       "content_id": "dkp-21799157",
       "content_type": "product",
-      "next_attempt_at": "2026-11-30T22:11:04.861487+00:00",
+      "next_attempt_at": "2026-11-30T22:11:48.541948+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-21799157%2F",
         "availability": "in_stock",
@@ -44671,7 +44499,7 @@
       },
       "product_id": "dkp-21799157",
       "product_plan_cycle_id": "2026-11-30T21:13:45.888013+00:00",
-      "scheduled_at": "2026-11-30T22:11:04.861487+00:00",
+      "scheduled_at": "2026-11-30T22:11:48.541948+00:00",
       "selected_at": "2026-11-30T11:49:43.531721+00:00",
       "sequence_number": 2029,
       "status": "queued"
@@ -156773,7 +156601,7 @@
       "body": "برای وسایل خانه، ابتدا فضای نصب و مسیر عبور کالا را اندازه بگیر. عرض در، راه‌پله، آسانسور و محل قرارگیری را هم حساب کن. به ابعاد بسته‌بندی و خود محصول توجه کن؛ عکس‌ها همیشه مقیاس واقعی را نشان نمی‌دهند.",
       "content_fingerprint": "6879b6a9ecb7698c71449134da41ead6988530aa58471a198e4b2c075b49143d",
       "content_id": "editorial:measure-room-size",
-      "delivery_duration_seconds": 2.0,
+      "delivery_duration_seconds": 1.6,
       "delivery_event_id": "editorial:measure-room-size:sequence:1554",
       "destinations": {
         "aparat": {
@@ -156836,8 +156664,8 @@
       "attempt_count": 0,
       "content_id": "editorial:measure-room-size",
       "content_type": "editorial",
-      "delivery_duration_seconds": 2.0,
-      "delivery_started_at": "2026-11-30T21:20:21.278151+00:00",
+      "delivery_duration_seconds": 1.6,
+      "delivery_started_at": "2026-11-30T21:40:49.572018+00:00",
       "next_attempt_at": "2026-11-18T03:07:19.173867+00:00",
       "payload": {
         "body": "برای وسایل خانه، ابتدا فضای نصب و مسیر عبور کالا را اندازه بگیر. عرض در، راه‌پله، آسانسور و محل قرارگیری را هم حساب کن. به ابعاد بسته‌بندی و خود محصول توجه کن؛ عکس‌ها همیشه مقیاس واقعی را نشان نمی‌دهند.",
@@ -157379,13 +157207,13 @@
       }
     }
   },
-  "last_channel_published_at": "2026-11-30T20:54:04.861487+00:00",
+  "last_channel_published_at": "2026-11-30T21:40:48.541948+00:00",
   "last_content_selection_at": "2026-11-30T21:20:19.587762+00:00",
   "last_editorial_attempt_at": "2026-11-18T02:10:38.177140+00:00",
   "last_editorial_confirmed_at": "2026-11-18T02:10:49.933296+00:00",
   "last_editorial_empty_bank_check_at": "2026-11-18T01:24:46.585898+00:00",
-  "last_product_channel_published_at": "2026-11-30T20:54:04.861487+00:00",
-  "last_published_at": "2026-11-30T20:54:04.861487+00:00",
+  "last_product_channel_published_at": "2026-11-30T21:40:48.541948+00:00",
+  "last_published_at": "2026-11-30T21:40:48.541948+00:00",
   "market_price_api_checks": {
     "dkp-10003939": {
       "checked_at": "2026-11-15T16:33:16.406305+00:00",
@@ -215961,8 +215789,8 @@
     }
   },
   "product_publication_cadence": {
-    "calculated_at": "2026-11-30T21:20:19.587762+00:00",
-    "candidate_count": 4,
+    "calculated_at": "2026-11-30T21:40:48.541954+00:00",
+    "candidate_count": 3,
     "catalog_cycle_id": "2026-11-30T21:13:45.888013+00:00",
     "current_cycle_started_at": "2026-11-30T21:13:46.245440+00:00",
     "daily_post_limit": 72,
@@ -215974,39 +215802,38 @@
     "interval_seconds": 3420.0,
     "last_clean_cycle_completed_at": "2026-11-30T21:13:45.888013+00:00",
     "maximum_product_interval_seconds": 3420,
-    "plan_anchor_at": "2026-11-30T20:54:04.861487+00:00",
-    "plan_anchor_kind": "last_product",
-    "planned_product_slots": 4,
+    "plan_anchor_at": "2026-11-30T21:40:48.541948+00:00",
+    "plan_anchor_kind": "last_channel",
+    "planned_product_slots": 3,
     "planned_window_end_at": "2026-12-01T02:53:59.245440+00:00",
-    "policy": "shared_variable_31_to_47_minute_channel_spacing_with_product_max_interval_57_minutes",
+    "policy": "shared_variable_31_to_47_minute_channel_spacing_with_product_max_interval_57_minutes_and_provisional_fallback",
     "scan_eta_is_provisional": false,
     "scan_eta_source": "last_observed_full_cycle_duration",
     "scheduled_product_count": 4,
-    "seconds_from_plan_anchor_to_next_scan": 21594.383953,
-    "seconds_until_estimated_next_clean_scan": 20019.657678
+    "seconds_from_plan_anchor_to_next_scan": 18790.703492,
+    "seconds_until_estimated_next_clean_scan": 18790.703486
   },
   "product_publication_interval_seconds": 3420.0,
   "product_publication_plan": {
-    "anchor_at": "2026-11-30T20:54:04.861487+00:00",
-    "anchor_kind": "last_product",
+    "anchor_at": "2026-11-30T21:40:48.541948+00:00",
+    "anchor_kind": "last_channel",
     "catalog_cycle_id": "2026-11-30T21:13:45.888013+00:00",
     "first_slot_due_now": false,
     "interval_minutes": 57.0,
     "interval_seconds": 3420.0,
     "maximum_product_interval_seconds": 3420,
     "next_clean_scan_at": "2026-12-01T02:53:59.245440+00:00",
-    "pending_product_count": 4,
+    "pending_product_count": 3,
     "product_ids": [
-      "dkp-14727323",
       "dkp-21799157",
       "dkp-11823666",
       "dkp-21490428"
     ],
-    "scheduled_product_count": 4,
-    "updated_at": "2026-11-30T21:20:19.587762+00:00"
+    "scheduled_product_count": 3,
+    "updated_at": "2026-11-30T21:40:48.541954+00:00"
   },
-  "product_publication_plan_anchor_at": "2026-11-30T20:54:04.861487+00:00",
-  "product_publication_plan_anchor_kind": "last_product",
+  "product_publication_plan_anchor_at": "2026-11-30T21:40:48.541948+00:00",
+  "product_publication_plan_anchor_kind": "last_channel",
   "product_publication_plan_cycle_id": "2026-11-30T21:13:45.888013+00:00",
   "publication_diversity_fallback_count": 5307,
   "publication_diversity_fallback_events": [
@@ -296399,6 +296226,134 @@
       "youtube_skip_reason": "selection_outside_freshness_window",
       "youtube_skip_recorded_at": "2026-11-18T21:30:04.118953+00:00",
       "youtube_upload_status": "skipped_stale_after_freshness_window"
+    },
+    "dkp-14727323": {
+      "aparat_upload_status": "pending",
+      "bale_message_id": 2838,
+      "bale_posted_at": "2026-11-30T21:40:44.485301+00:00",
+      "brand": "جاب",
+      "caption_deadline_format_version": 14,
+      "caption_experiment_id": "offerchin-caption-v1",
+      "caption_variant": "B",
+      "catalog_best_selling_category_id": "6143",
+      "catalog_best_selling_category_name": "اره برقی",
+      "catalog_best_selling_rank": 1,
+      "catalog_best_selling_ranks_by_category": {
+        "6143": {
+          "category_name": "اره برقی",
+          "observed_at": "2026-11-30T03:13:35.432436+00:00",
+          "rank": 1,
+          "rank_history": [
+            {
+              "category_name": "اره برقی",
+              "observed_at": "2026-11-30T03:13:35.432436+00:00",
+              "rank": 1
+            }
+          ]
+        }
+      },
+      "catalog_category_id": "",
+      "catalog_category_ids": [],
+      "catalog_category_name": "",
+      "catalog_category_path": "",
+      "catalog_cycle_completed_at": "2026-11-30T09:13:37.868575+00:00",
+      "catalog_cycle_snapshot_rank": 1372,
+      "catalog_rank_observed_at": "2026-11-30T03:13:35.432436+00:00",
+      "catalog_sort_mode": "best_selling",
+      "click_count_30d": 0,
+      "click_tracking_url": "",
+      "content_id": "dkp-14727323",
+      "content_type": "product",
+      "creative_experiment_id": "offerchin-creative-v1",
+      "creative_variant": "B",
+      "delivery_attempts": {
+        "aparat": 0,
+        "bale": 1,
+        "eitaa": 0,
+        "filo": 0,
+        "rubika": 1,
+        "telegram": 1,
+        "youtube": 0
+      },
+      "delivery_last_attempt_at": "2026-11-30T21:40:48.208219+00:00",
+      "delivery_status": {
+        "bale": "sent",
+        "eitaa": "not_connected",
+        "rubika": "sent",
+        "telegram": "sent"
+      },
+      "delivery_version": 1,
+      "discount_vs_30d_median_pct": 0,
+      "distribution_queue_id": "dkp-14727323:2026-11-30T11:49:43.531721+00:00",
+      "emergency_continuity_baseline_completed_at": "",
+      "emergency_continuity_quality_score": null,
+      "emergency_continuity_snapshot_sha256": "",
+      "expires_at": "",
+      "expiry_deadline_verified_directly": false,
+      "expiry_deadline_verified_from_site_card": false,
+      "expiry_estimated": false,
+      "expiry_source": "unavailable",
+      "filo_upload_status": "pending",
+      "historical_deal_eligible": false,
+      "history_checked_at": "2026-11-30T11:49:39.787965+00:00",
+      "history_days": 1,
+      "history_status": "pending_history",
+      "image_url": "https://dkstatics-public.digikala.com/digikala-products/2c3395f474401e825952954a2fa74af01197816a_1709672753.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90",
+      "market_price_advantage_pct": null,
+      "market_price_checked_at": "",
+      "market_reference_kind": "",
+      "market_status": "not_checked",
+      "platform_message_ids": {
+        "rubika": "1988735645928588651"
+      },
+      "posted_current_price": 12990000,
+      "posted_discount_percent": 50,
+      "posted_original_price": 25900000,
+      "product_url": "https://www.digikala.com/product/dkp-14727323/",
+      "promo_score": 47,
+      "publication_category": "other",
+      "publication_family": "digikala_category:6143",
+      "publication_use_case": "catalog_taxonomy_other",
+      "review_growth_proxy_count": 0,
+      "review_growth_proxy_observed_at": "",
+      "review_growth_proxy_source": "",
+      "review_growth_proxy_verified": false,
+      "review_growth_proxy_window_hours": 0.0,
+      "rubika_posted_at": "2026-11-30T21:40:48.208200+00:00",
+      "selection_bestseller_category_count": 1,
+      "selection_bestseller_rank": 1,
+      "selection_bestseller_rank_improvement": 0,
+      "selection_continuity_mode": "",
+      "selection_demand_evidence": "digikala_native_bestseller_rank",
+      "selection_demand_quality": "direct_relative_sales_rank_not_units_sold",
+      "selection_discount_band": "1%+",
+      "selection_discount_floor": 1,
+      "selection_four_factor": {
+        "balanced_score": 37.1,
+        "dimensions": [
+          "live_demand",
+          "generality",
+          "discount_attractiveness"
+        ],
+        "discount_attractiveness": 69.19,
+        "discount_evidence": "live_retailer_markdown_only",
+        "generality": 18.0,
+        "generality_group": "catalog_taxonomy_other",
+        "live_demand": 92.12,
+        "policy_version": "offerchin_three_factor_harmonic_v5",
+        "price_independent": true,
+        "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
+        "scored_at": "2026-11-30T11:49:39.789888+00:00",
+        "weakest_factor_score": 18.0
+      },
+      "selection_review_growth_evidence": "none",
+      "sequence_number": 2028,
+      "telegram_message_id": 2083,
+      "telegram_posted_at": "2026-11-30T21:40:43.607595+00:00",
+      "title": "اره عمودبر لیزری جاب مدل JB-1800 B",
+      "ts": 1796074838.488246,
+      "video_generation_status": "pending",
+      "youtube_upload_status": "pending"
     },
     "dkp-1479176": {
       "aparat_skip_reason": "selection_outside_freshness_window",
