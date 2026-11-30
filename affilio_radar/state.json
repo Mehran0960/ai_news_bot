@@ -1,6 +1,6 @@
 {
-  "aparat_last_upload_attempt_at": "2026-11-30T19:38:56.259848+00:00",
-  "aparat_last_upload_success_at": "2026-11-30T19:39:17.853319+00:00",
+  "aparat_last_upload_attempt_at": "2026-11-30T20:14:13.171617+00:00",
+  "aparat_last_upload_success_at": "2026-11-30T20:14:18.129274+00:00",
   "catalog_sweep_handoff": {
     "deferred_ids": {},
     "last_handoff_at": "2026-11-30T15:36:40.442264+00:00",
@@ -385481,7 +385481,13 @@
       "youtube_upload_status": "skipped_stale_after_freshness_window"
     },
     "dkp-22569132": {
-      "aparat_upload_status": "pending",
+      "aparat_upload_started_at": "2026-11-30T20:14:13.171617+00:00",
+      "aparat_upload_status": "uploaded",
+      "aparat_uploaded_at": "2026-11-30T20:14:18.129274+00:00",
+      "aparat_video_hash": "lwaod2b",
+      "aparat_video_record_id": "74465310",
+      "aparat_video_url": "https://www.aparat.com/v/lwaod2b",
+      "aparat_visibility": "public",
       "bale_message_id": 2834,
       "bale_posted_at": "2026-11-30T20:12:43.613007+00:00",
       "brand": "زیروتن",
@@ -385605,8 +385611,16 @@
       "telegram_posted_at": "2026-11-30T20:12:43.431708+00:00",
       "title": "بادی نوزادی دخترانه آستین بلند طرح عروسکی زیروتن مدل 1085703559030",
       "ts": 1796069556.135031,
-      "video_generation_status": "pending",
-      "youtube_upload_status": "pending"
+      "video_file_name": "offerchin-dkp-22569132.mp4",
+      "video_file_names": {
+        "aparat": "offerchin-dkp-22569132.mp4"
+      },
+      "video_generated_at": "2026-11-30T20:14:08.018533+00:00",
+      "video_generation_status": "generated",
+      "video_style_version": 7,
+      "youtube_last_error": "",
+      "youtube_skip_reason": "credentials_not_configured",
+      "youtube_upload_status": "skipped_unavailable"
     },
     "dkp-22570636": {
       "aparat_upload_started_at": "2026-10-28T07:13:47.418444+00:00",
