@@ -1,6 +1,6 @@
 {
-  "aparat_last_upload_attempt_at": "2026-11-30T09:43:52.363941+00:00",
-  "aparat_last_upload_success_at": "2026-11-30T09:43:55.539323+00:00",
+  "aparat_last_upload_attempt_at": "2026-11-30T10:18:51.530636+00:00",
+  "aparat_last_upload_success_at": "2026-11-30T10:18:55.015164+00:00",
   "catalog_sweep_handoff": {
     "deferred_ids": {},
     "last_handoff_at": "2026-11-30T09:46:43.595584+00:00",
@@ -310994,7 +310994,13 @@
       "youtube_upload_status": "skipped_stale_after_freshness_window"
     },
     "dkp-19305530": {
-      "aparat_upload_status": "pending",
+      "aparat_upload_started_at": "2026-11-30T10:18:51.530636+00:00",
+      "aparat_upload_status": "uploaded",
+      "aparat_uploaded_at": "2026-11-30T10:18:55.015164+00:00",
+      "aparat_video_hash": "osblld8",
+      "aparat_video_record_id": "74457148",
+      "aparat_video_url": "https://www.aparat.com/v/osblld8",
+      "aparat_visibility": "public",
       "bale_message_id": 2816,
       "bale_posted_at": "2026-11-30T10:16:50.269571+00:00",
       "brand": "ترتیو",
@@ -311118,8 +311124,16 @@
       "telegram_posted_at": "2026-11-30T10:16:49.015571+00:00",
       "title": "اسکراب لایه بردار پوست ترتیو مدل توت فرنگی شی باتر وزن 320 گرم",
       "ts": 1796033803.908623,
-      "video_generation_status": "pending",
-      "youtube_upload_status": "pending"
+      "video_file_name": "offerchin-dkp-19305530.mp4",
+      "video_file_names": {
+        "aparat": "offerchin-dkp-19305530.mp4"
+      },
+      "video_generated_at": "2026-11-30T10:18:43.789503+00:00",
+      "video_generation_status": "generated",
+      "video_style_version": 7,
+      "youtube_last_error": "",
+      "youtube_skip_reason": "credentials_not_configured",
+      "youtube_upload_status": "skipped_unavailable"
     },
     "dkp-19336870": {
       "aparat_shorts_queue_reason": "generic_web_upload_does_not_guarantee_shorts_placement",
