@@ -1,6 +1,6 @@
 {
-  "aparat_last_upload_attempt_at": "2026-11-30T10:53:54.091028+00:00",
-  "aparat_last_upload_success_at": "2026-11-30T10:53:57.790714+00:00",
+  "aparat_last_upload_attempt_at": "2026-11-30T11:33:43.619459+00:00",
+  "aparat_last_upload_success_at": "2026-11-30T11:33:47.029206+00:00",
   "catalog_sweep_handoff": {
     "deferred_ids": {},
     "last_handoff_at": "2026-11-30T10:58:34.996927+00:00",
@@ -302596,7 +302596,13 @@
       "youtube_visual_repair_completed_at": ""
     },
     "dkp-18162958": {
-      "aparat_upload_status": "pending",
+      "aparat_upload_started_at": "2026-11-30T11:33:43.619459+00:00",
+      "aparat_upload_status": "uploaded",
+      "aparat_uploaded_at": "2026-11-30T11:33:47.029206+00:00",
+      "aparat_video_hash": "acxg99t",
+      "aparat_video_record_id": "74458121",
+      "aparat_video_url": "https://www.aparat.com/v/acxg99t",
+      "aparat_visibility": "public",
       "bale_message_id": 2818,
       "bale_posted_at": "2026-11-30T11:32:39.234582+00:00",
       "brand": "یونیک",
@@ -302720,8 +302726,16 @@
       "telegram_posted_at": "2026-11-30T11:32:38.344274+00:00",
       "title": "سرویس آشپزخانه 4 پارچه یونیک درب چوبی ژاپنی کد 80",
       "ts": 1796038351.282885,
-      "video_generation_status": "pending",
-      "youtube_upload_status": "pending"
+      "video_file_name": "offerchin-dkp-18162958.mp4",
+      "video_file_names": {
+        "aparat": "offerchin-dkp-18162958.mp4"
+      },
+      "video_generated_at": "2026-11-30T11:33:37.864218+00:00",
+      "video_generation_status": "generated",
+      "video_style_version": 7,
+      "youtube_last_error": "",
+      "youtube_skip_reason": "credentials_not_configured",
+      "youtube_upload_status": "skipped_unavailable"
     },
     "dkp-18199634": {
       "aparat_upload_started_at": "2026-11-17T20:34:44.343487+00:00",
