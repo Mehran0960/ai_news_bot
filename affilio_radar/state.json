@@ -6816,183 +6816,6 @@
   "content_delivery_history": [
     {
       "attempt_count": 1,
-      "content_id": "dkp-22895958",
-      "content_type": "product",
-      "last_attempt_at": "2026-11-25T02:57:33.895065+00:00",
-      "last_detail": "selected_price_stale_selected=5490000_live=7290000",
-      "next_attempt_at": "2026-11-25T02:56:43.170699+00:00",
-      "payload": {
-        "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-22895958%2F",
-        "availability": "in_stock",
-        "availability_source": "digikala_api",
-        "brand": "جاب",
-        "caption_experiment_id": "offerchin-caption-v1",
-        "caption_variant": "B",
-        "catalog_best_selling_category_id": "6178",
-        "catalog_best_selling_category_name": "دریل",
-        "catalog_best_selling_rank": 4,
-        "catalog_best_selling_ranks_by_category": {
-          "6178": {
-            "category_name": "دریل",
-            "observed_at": "2026-11-24T06:44:37.813322+00:00",
-            "rank": 4,
-            "rank_history": [
-              {
-                "category_name": "دریل",
-                "observed_at": "2026-11-24T06:44:37.813322+00:00",
-                "rank": 4
-              }
-            ]
-          }
-        },
-        "catalog_cycle_completed_at": "2026-11-24T07:13:31.280338+00:00",
-        "catalog_cycle_snapshot_rank": 3,
-        "catalog_rank_observed_at": "2026-11-24T06:44:37.813322+00:00",
-        "catalog_sort_mode": "best_selling",
-        "category": "tools_industrial",
-        "checked_at": "2026-11-24T07:18:43.472097+00:00",
-        "click_count_30d": 0,
-        "content_id": "dkp-22895958",
-        "creative_experiment_id": "offerchin-creative-v1",
-        "creative_variant": "B",
-        "current_demand_verified": false,
-        "current_price": 5490000,
-        "deal_expires_at": "",
-        "demand_observed_at": "",
-        "demand_signal_source": "",
-        "demand_window_hours": 15.8,
-        "discount_attractiveness_evidence": "live_retailer_markdown_only",
-        "discount_attractiveness_minimum_for_publication": 40.0,
-        "discount_attractiveness_score": 69.22,
-        "discount_percent": 54,
-        "discount_vs_30d_median_pct": 0,
-        "expiry_deadline_verified_directly": false,
-        "expiry_deadline_verified_from_site_card": false,
-        "expiry_estimated": false,
-        "expiry_source": "unavailable",
-        "has_affiliate_link": true,
-        "historical_deal_eligible": false,
-        "historical_discount_savings_toman": 0,
-        "history_checked_at": "2026-11-24T07:19:11.843901+00:00",
-        "history_days": 2,
-        "history_end_day": "2026-11-24",
-        "history_high_toman": 5490000,
-        "history_low_toman": 5490000,
-        "history_median_toman": 5490000,
-        "history_source": "radar_daily_snapshots",
-        "history_stable_low_toman": 5490000,
-        "history_start_day": "2026-11-23",
-        "history_status": "pending_history",
-        "image_url": "https://dkstatics-public.digikala.com/digikala-products/a371f437ab41486ec7ef618669ed931273e265f1_1791033270.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90",
-        "market_error": "RuntimeError",
-        "market_price_advantage_pct": null,
-        "market_publish_blocked": false,
-        "market_query": "مجموعه 20 عددی دریل پیچ‌گوشتی شارژی 10 میلی‌متری 158 ولت جاب مدل JB-158 NEW WORK",
-        "market_status": "unavailable",
-        "market_value_status": "unknown",
-        "merchant": "دیجی‌کالا",
-        "offerchin_four_factor": {
-          "balanced_score": 85.38,
-          "dimensions": [
-            "live_demand",
-            "generality",
-            "discount_attractiveness"
-          ],
-          "discount_attractiveness": 69.22,
-          "discount_evidence": "live_retailer_markdown_only",
-          "generality": 94.0,
-          "generality_group": "grocery_food",
-          "live_demand": 99.47,
-          "policy_version": "offerchin_three_factor_harmonic_v5",
-          "price_independent": true,
-          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
-          "scored_at": "2026-11-24T07:19:22.487473+00:00",
-          "weakest_factor_score": 69.22
-        },
-        "original_price": 11990000,
-        "pct_above_stable_low": 0,
-        "product_id": "dkp-22895958",
-        "product_url": "https://www.digikala.com/product/dkp-22895958/",
-        "promo_score": 48,
-        "publication_policy": "offerchin_three_factor_harmonic_v5",
-        "qualifies_as_deal": true,
-        "rating": 3.77,
-        "recent_review_growth_7d": 0,
-        "recent_review_growth_window": 0,
-        "review_count": 18,
-        "savings_toman": 6500000,
-        "selection_bestseller_category_count": 1,
-        "selection_bestseller_rank": 4,
-        "selection_bestseller_rank_improvement": 0,
-        "selection_demand_evidence": "digikala_native_bestseller_rank",
-        "selection_demand_quality": "direct_relative_sales_rank_not_units_sold",
-        "selection_demand_scope": "digikala_store_only",
-        "selection_discount_band": "1%+",
-        "selection_discount_floor": 1,
-        "selection_fallback_mode": "normal",
-        "selection_four_factor": {
-          "balanced_score": 85.38,
-          "dimensions": [
-            "live_demand",
-            "generality",
-            "discount_attractiveness"
-          ],
-          "discount_attractiveness": 69.22,
-          "discount_evidence": "live_retailer_markdown_only",
-          "generality": 94.0,
-          "generality_group": "grocery_food",
-          "live_demand": 99.47,
-          "policy_version": "offerchin_three_factor_harmonic_v5",
-          "price_independent": true,
-          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
-          "scored_at": "2026-11-24T07:19:22.487473+00:00",
-          "weakest_factor_score": 69.22
-        },
-        "selection_review_growth_evidence": "none",
-        "selection_value_evidence": "retailer_listed_markdown_only",
-        "sequence_number": 1820,
-        "title": "مجموعه 20 عددی دریل پیچ‌گوشتی شارژی 10 میلی‌متری 158 ولت جاب مدل JB-158 NEW WORK"
-      },
-      "platforms": {
-        "aparat": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "bale": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "eitaa": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "filo": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "rubika": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "telegram": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "youtube": {
-          "attempts": 0,
-          "status": "pending"
-        }
-      },
-      "product_id": "dkp-22895958",
-      "product_plan_cycle_id": "2026-11-25T02:39:25.576041+00:00",
-      "scheduled_at": "2026-11-25T02:56:43.170699+00:00",
-      "selected_at": "2026-11-24T07:19:25.910327+00:00",
-      "sequence_number": 1820,
-      "status": "stale_selection",
-      "updated_at": "2026-11-25T02:57:33.895065+00:00"
-    },
-    {
-      "attempt_count": 1,
       "content_id": "dkp-23033488",
       "content_type": "product",
       "last_attempt_at": "2026-11-25T03:25:52.038062+00:00",
@@ -44021,6 +43844,189 @@
       "sequence_number": 2019,
       "status": "published",
       "updated_at": "2026-11-30T15:16:49.751041+00:00"
+    },
+    {
+      "attempt_count": 1,
+      "content_id": "dkp-8688499",
+      "content_type": "product",
+      "last_attempt_at": "2026-11-30T16:03:38.781090+00:00",
+      "last_detail": "telegram=sent,bale=sent,rubika=sent,eitaa=not_connected",
+      "next_attempt_at": "2026-11-30T16:02:49.749584+00:00",
+      "payload": {
+        "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-8688499%2F",
+        "availability": "in_stock",
+        "availability_source": "digikala_api",
+        "caption_experiment_id": "offerchin-caption-v1",
+        "caption_variant": "A",
+        "catalog_best_selling_category_id": "6910",
+        "catalog_best_selling_category_name": "جاشمعی، جاعودی و آباژور",
+        "catalog_best_selling_rank": 3,
+        "catalog_best_selling_ranks_by_category": {
+          "6910": {
+            "category_name": "جاشمعی، جاعودی و آباژور",
+            "observed_at": "2026-11-30T03:14:24.039162+00:00",
+            "rank": 3,
+            "rank_history": [
+              {
+                "category_name": "جاشمعی، جاعودی و آباژور",
+                "observed_at": "2026-11-30T03:14:24.039162+00:00",
+                "rank": 3
+              }
+            ]
+          }
+        },
+        "catalog_cycle_completed_at": "2026-11-30T09:13:37.868575+00:00",
+        "catalog_cycle_snapshot_rank": 1317,
+        "catalog_rank_observed_at": "2026-11-30T03:14:24.039162+00:00",
+        "catalog_sort_mode": "best_selling",
+        "category": "home",
+        "checked_at": "2026-11-30T11:49:22.488747+00:00",
+        "click_count_30d": 0,
+        "content_id": "dkp-8688499",
+        "creative_experiment_id": "offerchin-creative-v1",
+        "creative_variant": "A",
+        "current_demand_verified": false,
+        "current_price": 437250,
+        "deal_expires_at": "",
+        "demand_observed_at": "",
+        "demand_signal_source": "",
+        "demand_window_hours": 0.0,
+        "discount_attractiveness_evidence": "live_retailer_markdown_only",
+        "discount_attractiveness_minimum_for_publication": 40.0,
+        "discount_attractiveness_score": 47.05,
+        "discount_percent": 25,
+        "discount_vs_30d_median_pct": 0,
+        "expiry_deadline_verified_directly": false,
+        "expiry_deadline_verified_from_site_card": false,
+        "expiry_estimated": false,
+        "expiry_source": "unavailable",
+        "has_affiliate_link": true,
+        "historical_deal_eligible": false,
+        "historical_discount_savings_toman": 0,
+        "history_checked_at": "2026-11-30T11:49:39.787733+00:00",
+        "history_days": 1,
+        "history_end_day": "2026-11-30",
+        "history_high_toman": 437250,
+        "history_low_toman": 437250,
+        "history_median_toman": 437250,
+        "history_source": "radar_daily_snapshots",
+        "history_stable_low_toman": null,
+        "history_start_day": "2026-11-30",
+        "history_status": "pending_history",
+        "image_url": "https://dkstatics-public.digikala.com/digikala-products/0a08120ed7c68e3c210bfffa23dc6f6709ba88c4_1654606854.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90",
+        "market_price_advantage_pct": null,
+        "market_publish_blocked": false,
+        "market_status": "not_checked",
+        "market_value_status": "unknown",
+        "merchant": "دیجی‌کالا",
+        "offerchin_four_factor": {
+          "balanced_score": 68.16,
+          "dimensions": [
+            "live_demand",
+            "generality",
+            "discount_attractiveness"
+          ],
+          "discount_attractiveness": 47.05,
+          "discount_evidence": "live_retailer_markdown_only",
+          "generality": 84.0,
+          "generality_group": "home_living",
+          "live_demand": 92.13,
+          "policy_version": "offerchin_three_factor_harmonic_v5",
+          "price_independent": true,
+          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
+          "scored_at": "2026-11-30T11:49:39.789888+00:00",
+          "weakest_factor_score": 47.05
+        },
+        "original_price": 583000,
+        "pct_above_stable_low": null,
+        "product_id": "dkp-8688499",
+        "product_url": "https://www.digikala.com/product/dkp-8688499/",
+        "promo_score": 19,
+        "publication_policy": "offerchin_three_factor_harmonic_v5",
+        "qualifies_as_deal": true,
+        "rating": 3.67,
+        "recent_review_growth_7d": 0,
+        "recent_review_growth_window": 0,
+        "review_count": 2,
+        "savings_toman": 145750,
+        "selection_bestseller_category_count": 1,
+        "selection_bestseller_rank": 3,
+        "selection_bestseller_rank_improvement": 0,
+        "selection_demand_evidence": "digikala_native_bestseller_rank",
+        "selection_demand_quality": "direct_relative_sales_rank_not_units_sold",
+        "selection_demand_scope": "digikala_store_only",
+        "selection_discount_band": "1%+",
+        "selection_discount_floor": 1,
+        "selection_fallback_mode": "normal",
+        "selection_four_factor": {
+          "balanced_score": 68.16,
+          "dimensions": [
+            "live_demand",
+            "generality",
+            "discount_attractiveness"
+          ],
+          "discount_attractiveness": 47.05,
+          "discount_evidence": "live_retailer_markdown_only",
+          "generality": 84.0,
+          "generality_group": "home_living",
+          "live_demand": 92.13,
+          "policy_version": "offerchin_three_factor_harmonic_v5",
+          "price_independent": true,
+          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
+          "scored_at": "2026-11-30T11:49:39.789888+00:00",
+          "weakest_factor_score": 47.05
+        },
+        "selection_review_growth_evidence": "none",
+        "selection_value_evidence": "retailer_listed_markdown_only",
+        "sequence_number": 2020,
+        "title": "جا عودی مدل خانه مینیمال کد F500",
+        "variant_label": "قرمز"
+      },
+      "platforms": {
+        "aparat": {
+          "attempts": 0,
+          "status": "pending"
+        },
+        "bale": {
+          "attempt_started_at": "2026-11-30T16:03:38.781090+00:00",
+          "attempts": 1,
+          "status": "sent",
+          "updated_at": "2026-11-30T16:03:46.683506+00:00"
+        },
+        "eitaa": {
+          "attempts": 0,
+          "last_error": "credentials_not_configured",
+          "status": "not_connected",
+          "updated_at": "2026-11-30T16:03:38.781090+00:00"
+        },
+        "filo": {
+          "attempts": 0,
+          "status": "pending"
+        },
+        "rubika": {
+          "attempt_started_at": "2026-11-30T16:03:38.781090+00:00",
+          "attempts": 1,
+          "status": "sent",
+          "updated_at": "2026-11-30T16:03:50.090576+00:00"
+        },
+        "telegram": {
+          "attempt_started_at": "2026-11-30T16:03:38.781090+00:00",
+          "attempts": 1,
+          "status": "sent",
+          "updated_at": "2026-11-30T16:03:46.292385+00:00"
+        },
+        "youtube": {
+          "attempts": 0,
+          "status": "pending"
+        }
+      },
+      "product_id": "dkp-8688499",
+      "product_plan_cycle_id": "2026-11-30T15:33:31.703541+00:00",
+      "scheduled_at": "2026-11-30T16:02:49.749584+00:00",
+      "selected_at": "2026-11-30T11:49:43.531721+00:00",
+      "sequence_number": 2020,
+      "status": "published",
+      "updated_at": "2026-11-30T16:03:50.571440+00:00"
     }
   ],
   "content_delivery_last_enqueue_summary": {
@@ -44035,7 +44041,7 @@
       "attempt_count": 0,
       "content_id": "dkp-11823666",
       "content_type": "product",
-      "next_attempt_at": "2026-11-30T22:46:49.749584+00:00",
+      "next_attempt_at": "2026-11-30T22:47:50.570220+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-11823666%2F",
         "availability": "in_stock",
@@ -44198,7 +44204,7 @@
       },
       "product_id": "dkp-11823666",
       "product_plan_cycle_id": "2026-11-30T15:33:31.703541+00:00",
-      "scheduled_at": "2026-11-30T22:46:49.749584+00:00",
+      "scheduled_at": "2026-11-30T22:47:50.570220+00:00",
       "selected_at": "2026-11-30T11:49:43.531721+00:00",
       "sequence_number": 2030,
       "status": "queued"
@@ -44207,7 +44213,7 @@
       "attempt_count": 0,
       "content_id": "dkp-14727323",
       "content_type": "product",
-      "next_attempt_at": "2026-11-30T21:28:49.749584+00:00",
+      "next_attempt_at": "2026-11-30T21:29:50.570220+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-14727323%2F",
         "availability": "in_stock",
@@ -44370,7 +44376,7 @@
       },
       "product_id": "dkp-14727323",
       "product_plan_cycle_id": "2026-11-30T15:33:31.703541+00:00",
-      "scheduled_at": "2026-11-30T21:28:49.749584+00:00",
+      "scheduled_at": "2026-11-30T21:29:50.570220+00:00",
       "selected_at": "2026-11-30T11:49:43.531721+00:00",
       "sequence_number": 2028,
       "status": "queued"
@@ -44379,7 +44385,7 @@
       "attempt_count": 0,
       "content_id": "dkp-163232",
       "content_type": "product",
-      "next_attempt_at": "2026-11-30T16:39:49.749584+00:00",
+      "next_attempt_at": "2026-11-30T16:40:50.570220+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-163232%2F",
         "availability": "in_stock",
@@ -44542,7 +44548,7 @@
       },
       "product_id": "dkp-163232",
       "product_plan_cycle_id": "2026-11-30T15:33:31.703541+00:00",
-      "scheduled_at": "2026-11-30T16:39:49.749584+00:00",
+      "scheduled_at": "2026-11-30T16:40:50.570220+00:00",
       "selected_at": "2026-11-30T11:49:43.531721+00:00",
       "sequence_number": 2021,
       "status": "queued"
@@ -44551,7 +44557,7 @@
       "attempt_count": 0,
       "content_id": "dkp-20150153",
       "content_type": "product",
-      "next_attempt_at": "2026-11-30T18:43:49.749584+00:00",
+      "next_attempt_at": "2026-11-30T18:44:50.570220+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-20150153%2F",
         "availability": "in_stock",
@@ -44714,7 +44720,7 @@
       },
       "product_id": "dkp-20150153",
       "product_plan_cycle_id": "2026-11-30T15:33:31.703541+00:00",
-      "scheduled_at": "2026-11-30T18:43:49.749584+00:00",
+      "scheduled_at": "2026-11-30T18:44:50.570220+00:00",
       "selected_at": "2026-11-30T11:49:43.531721+00:00",
       "sequence_number": 2024,
       "status": "queued"
@@ -44723,7 +44729,7 @@
       "attempt_count": 0,
       "content_id": "dkp-21799157",
       "content_type": "product",
-      "next_attempt_at": "2026-11-30T21:59:49.749584+00:00",
+      "next_attempt_at": "2026-11-30T22:00:50.570220+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-21799157%2F",
         "availability": "in_stock",
@@ -44885,7 +44891,7 @@
       },
       "product_id": "dkp-21799157",
       "product_plan_cycle_id": "2026-11-30T15:33:31.703541+00:00",
-      "scheduled_at": "2026-11-30T21:59:49.749584+00:00",
+      "scheduled_at": "2026-11-30T22:00:50.570220+00:00",
       "selected_at": "2026-11-30T11:49:43.531721+00:00",
       "sequence_number": 2029,
       "status": "queued"
@@ -44894,7 +44900,7 @@
       "attempt_count": 0,
       "content_id": "dkp-22569132",
       "content_type": "product",
-      "next_attempt_at": "2026-11-30T20:02:49.749584+00:00",
+      "next_attempt_at": "2026-11-30T20:03:50.570220+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-22569132%2F",
         "availability": "in_stock",
@@ -45058,7 +45064,7 @@
       },
       "product_id": "dkp-22569132",
       "product_plan_cycle_id": "2026-11-30T15:33:31.703541+00:00",
-      "scheduled_at": "2026-11-30T20:02:49.749584+00:00",
+      "scheduled_at": "2026-11-30T20:03:50.570220+00:00",
       "selected_at": "2026-11-30T11:49:43.531721+00:00",
       "sequence_number": 2026,
       "status": "queued"
@@ -45067,7 +45073,7 @@
       "attempt_count": 0,
       "content_id": "dkp-22638540",
       "content_type": "product",
-      "next_attempt_at": "2026-11-30T20:42:49.749584+00:00",
+      "next_attempt_at": "2026-11-30T20:43:50.570220+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-22638540%2F",
         "availability": "in_stock",
@@ -45230,7 +45236,7 @@
       },
       "product_id": "dkp-22638540",
       "product_plan_cycle_id": "2026-11-30T15:33:31.703541+00:00",
-      "scheduled_at": "2026-11-30T20:42:49.749584+00:00",
+      "scheduled_at": "2026-11-30T20:43:50.570220+00:00",
       "selected_at": "2026-11-30T11:49:43.531721+00:00",
       "sequence_number": 2027,
       "status": "queued"
@@ -45239,7 +45245,7 @@
       "attempt_count": 0,
       "content_id": "dkp-22677078",
       "content_type": "product",
-      "next_attempt_at": "2026-11-30T18:03:49.749584+00:00",
+      "next_attempt_at": "2026-11-30T18:04:50.570220+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-22677078%2F",
         "availability": "in_stock",
@@ -45400,7 +45406,7 @@
       },
       "product_id": "dkp-22677078",
       "product_plan_cycle_id": "2026-11-30T15:33:31.703541+00:00",
-      "scheduled_at": "2026-11-30T18:03:49.749584+00:00",
+      "scheduled_at": "2026-11-30T18:04:50.570220+00:00",
       "selected_at": "2026-11-30T11:49:43.531721+00:00",
       "sequence_number": 2023,
       "status": "queued"
@@ -45409,7 +45415,7 @@
       "attempt_count": 0,
       "content_id": "dkp-7032653",
       "content_type": "product",
-      "next_attempt_at": "2026-11-30T17:16:49.749584+00:00",
+      "next_attempt_at": "2026-11-30T17:17:50.570220+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-7032653%2F",
         "availability": "in_stock",
@@ -45573,7 +45579,7 @@
       },
       "product_id": "dkp-7032653",
       "product_plan_cycle_id": "2026-11-30T15:33:31.703541+00:00",
-      "scheduled_at": "2026-11-30T17:16:49.749584+00:00",
+      "scheduled_at": "2026-11-30T17:17:50.570220+00:00",
       "selected_at": "2026-11-30T11:49:43.531721+00:00",
       "sequence_number": 2022,
       "status": "queued"
@@ -45582,7 +45588,7 @@
       "attempt_count": 0,
       "content_id": "dkp-7596627",
       "content_type": "product",
-      "next_attempt_at": "2026-11-30T19:27:49.749584+00:00",
+      "next_attempt_at": "2026-11-30T19:28:50.570220+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-7596627%2F",
         "availability": "in_stock",
@@ -45745,181 +45751,9 @@
       },
       "product_id": "dkp-7596627",
       "product_plan_cycle_id": "2026-11-30T15:33:31.703541+00:00",
-      "scheduled_at": "2026-11-30T19:27:49.749584+00:00",
+      "scheduled_at": "2026-11-30T19:28:50.570220+00:00",
       "selected_at": "2026-11-30T11:49:43.531721+00:00",
       "sequence_number": 2025,
-      "status": "queued"
-    },
-    "dkp-8688499": {
-      "attempt_count": 0,
-      "content_id": "dkp-8688499",
-      "content_type": "product",
-      "next_attempt_at": "2026-11-30T16:02:49.749584+00:00",
-      "payload": {
-        "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-8688499%2F",
-        "availability": "in_stock",
-        "availability_source": "digikala_api",
-        "caption_experiment_id": "offerchin-caption-v1",
-        "caption_variant": "A",
-        "catalog_best_selling_category_id": "6910",
-        "catalog_best_selling_category_name": "جاشمعی، جاعودی و آباژور",
-        "catalog_best_selling_rank": 3,
-        "catalog_best_selling_ranks_by_category": {
-          "6910": {
-            "category_name": "جاشمعی، جاعودی و آباژور",
-            "observed_at": "2026-11-30T03:14:24.039162+00:00",
-            "rank": 3,
-            "rank_history": [
-              {
-                "category_name": "جاشمعی، جاعودی و آباژور",
-                "observed_at": "2026-11-30T03:14:24.039162+00:00",
-                "rank": 3
-              }
-            ]
-          }
-        },
-        "catalog_cycle_completed_at": "2026-11-30T09:13:37.868575+00:00",
-        "catalog_cycle_snapshot_rank": 1317,
-        "catalog_rank_observed_at": "2026-11-30T03:14:24.039162+00:00",
-        "catalog_sort_mode": "best_selling",
-        "category": "home",
-        "checked_at": "2026-11-30T11:49:22.488747+00:00",
-        "click_count_30d": 0,
-        "content_id": "dkp-8688499",
-        "creative_experiment_id": "offerchin-creative-v1",
-        "creative_variant": "A",
-        "current_demand_verified": false,
-        "current_price": 437250,
-        "deal_expires_at": "",
-        "demand_observed_at": "",
-        "demand_signal_source": "",
-        "demand_window_hours": 0.0,
-        "discount_attractiveness_evidence": "live_retailer_markdown_only",
-        "discount_attractiveness_minimum_for_publication": 40.0,
-        "discount_attractiveness_score": 47.05,
-        "discount_percent": 25,
-        "discount_vs_30d_median_pct": 0,
-        "expiry_deadline_verified_directly": false,
-        "expiry_deadline_verified_from_site_card": false,
-        "expiry_estimated": false,
-        "expiry_source": "unavailable",
-        "has_affiliate_link": true,
-        "historical_deal_eligible": false,
-        "historical_discount_savings_toman": 0,
-        "history_checked_at": "2026-11-30T11:49:39.787733+00:00",
-        "history_days": 1,
-        "history_end_day": "2026-11-30",
-        "history_high_toman": 437250,
-        "history_low_toman": 437250,
-        "history_median_toman": 437250,
-        "history_source": "radar_daily_snapshots",
-        "history_stable_low_toman": null,
-        "history_start_day": "2026-11-30",
-        "history_status": "pending_history",
-        "image_url": "https://dkstatics-public.digikala.com/digikala-products/0a08120ed7c68e3c210bfffa23dc6f6709ba88c4_1654606854.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90",
-        "market_price_advantage_pct": null,
-        "market_publish_blocked": false,
-        "market_status": "not_checked",
-        "market_value_status": "unknown",
-        "merchant": "دیجی‌کالا",
-        "offerchin_four_factor": {
-          "balanced_score": 68.16,
-          "dimensions": [
-            "live_demand",
-            "generality",
-            "discount_attractiveness"
-          ],
-          "discount_attractiveness": 47.05,
-          "discount_evidence": "live_retailer_markdown_only",
-          "generality": 84.0,
-          "generality_group": "home_living",
-          "live_demand": 92.13,
-          "policy_version": "offerchin_three_factor_harmonic_v5",
-          "price_independent": true,
-          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
-          "scored_at": "2026-11-30T11:49:39.789888+00:00",
-          "weakest_factor_score": 47.05
-        },
-        "original_price": 583000,
-        "pct_above_stable_low": null,
-        "product_id": "dkp-8688499",
-        "product_url": "https://www.digikala.com/product/dkp-8688499/",
-        "promo_score": 19,
-        "publication_policy": "offerchin_three_factor_harmonic_v5",
-        "qualifies_as_deal": true,
-        "rating": 3.67,
-        "recent_review_growth_7d": 0,
-        "recent_review_growth_window": 0,
-        "review_count": 2,
-        "savings_toman": 145750,
-        "selection_bestseller_category_count": 1,
-        "selection_bestseller_rank": 3,
-        "selection_bestseller_rank_improvement": 0,
-        "selection_demand_evidence": "digikala_native_bestseller_rank",
-        "selection_demand_quality": "direct_relative_sales_rank_not_units_sold",
-        "selection_demand_scope": "digikala_store_only",
-        "selection_discount_band": "1%+",
-        "selection_discount_floor": 1,
-        "selection_fallback_mode": "normal",
-        "selection_four_factor": {
-          "balanced_score": 68.16,
-          "dimensions": [
-            "live_demand",
-            "generality",
-            "discount_attractiveness"
-          ],
-          "discount_attractiveness": 47.05,
-          "discount_evidence": "live_retailer_markdown_only",
-          "generality": 84.0,
-          "generality_group": "home_living",
-          "live_demand": 92.13,
-          "policy_version": "offerchin_three_factor_harmonic_v5",
-          "price_independent": true,
-          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
-          "scored_at": "2026-11-30T11:49:39.789888+00:00",
-          "weakest_factor_score": 47.05
-        },
-        "selection_review_growth_evidence": "none",
-        "selection_value_evidence": "retailer_listed_markdown_only",
-        "sequence_number": 2020,
-        "title": "جا عودی مدل خانه مینیمال کد F500",
-        "variant_label": "قرمز"
-      },
-      "platforms": {
-        "aparat": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "bale": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "eitaa": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "filo": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "rubika": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "telegram": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "youtube": {
-          "attempts": 0,
-          "status": "pending"
-        }
-      },
-      "product_id": "dkp-8688499",
-      "product_plan_cycle_id": "2026-11-30T15:33:31.703541+00:00",
-      "scheduled_at": "2026-11-30T16:02:49.749584+00:00",
-      "selected_at": "2026-11-30T11:49:43.531721+00:00",
-      "sequence_number": 2020,
       "status": "queued"
     }
   },
@@ -158221,7 +158055,7 @@
       "body": "برای وسایل خانه، ابتدا فضای نصب و مسیر عبور کالا را اندازه بگیر. عرض در، راه‌پله، آسانسور و محل قرارگیری را هم حساب کن. به ابعاد بسته‌بندی و خود محصول توجه کن؛ عکس‌ها همیشه مقیاس واقعی را نشان نمی‌دهند.",
       "content_fingerprint": "6879b6a9ecb7698c71449134da41ead6988530aa58471a198e4b2c075b49143d",
       "content_id": "editorial:measure-room-size",
-      "delivery_duration_seconds": 2.7,
+      "delivery_duration_seconds": 1.9,
       "delivery_event_id": "editorial:measure-room-size:sequence:1554",
       "destinations": {
         "aparat": {
@@ -158284,8 +158118,8 @@
       "attempt_count": 0,
       "content_id": "editorial:measure-room-size",
       "content_type": "editorial",
-      "delivery_duration_seconds": 2.7,
-      "delivery_started_at": "2026-11-30T15:42:27.444416+00:00",
+      "delivery_duration_seconds": 1.9,
+      "delivery_started_at": "2026-11-30T16:03:51.894557+00:00",
       "next_attempt_at": "2026-11-18T03:07:19.173867+00:00",
       "payload": {
         "body": "برای وسایل خانه، ابتدا فضای نصب و مسیر عبور کالا را اندازه بگیر. عرض در، راه‌پله، آسانسور و محل قرارگیری را هم حساب کن. به ابعاد بسته‌بندی و خود محصول توجه کن؛ عکس‌ها همیشه مقیاس واقعی را نشان نمی‌دهند.",
@@ -158817,13 +158651,13 @@
       }
     }
   },
-  "last_channel_published_at": "2026-11-30T15:16:49.749584+00:00",
+  "last_channel_published_at": "2026-11-30T16:03:50.570220+00:00",
   "last_content_selection_at": "2026-11-30T11:49:43.531721+00:00",
   "last_editorial_attempt_at": "2026-11-18T02:10:38.177140+00:00",
   "last_editorial_confirmed_at": "2026-11-18T02:10:49.933296+00:00",
   "last_editorial_empty_bank_check_at": "2026-11-18T01:24:46.585898+00:00",
-  "last_product_channel_published_at": "2026-11-30T15:16:49.749584+00:00",
-  "last_published_at": "2026-11-30T15:16:49.749584+00:00",
+  "last_product_channel_published_at": "2026-11-30T16:03:50.570220+00:00",
+  "last_published_at": "2026-11-30T16:03:50.570220+00:00",
   "market_price_api_checks": {
     "dkp-10003939": {
       "checked_at": "2026-11-15T16:33:16.406305+00:00",
@@ -217352,8 +217186,8 @@
     }
   },
   "product_publication_cadence": {
-    "calculated_at": "2026-11-30T15:42:25.368589+00:00",
-    "candidate_count": 11,
+    "calculated_at": "2026-11-30T16:03:50.570227+00:00",
+    "candidate_count": 10,
     "catalog_cycle_id": "2026-11-30T15:33:31.703541+00:00",
     "current_cycle_started_at": "2026-11-30T15:33:32.141879+00:00",
     "daily_post_limit": 72,
@@ -217361,34 +217195,33 @@
     "estimated_clean_cycle_seconds": 22793,
     "estimated_next_clean_scan_at": "2026-11-30T21:53:25.141879+00:00",
     "first_slot_due_now": false,
-    "interval_minutes": 36.054,
-    "interval_seconds": 2163.2174813636366,
+    "interval_minutes": 34.958,
+    "interval_seconds": 2097.4571659000003,
     "last_clean_cycle_completed_at": "2026-11-30T15:33:31.703541+00:00",
     "maximum_product_interval_seconds": 3420,
-    "plan_anchor_at": "2026-11-30T15:16:49.749584+00:00",
-    "plan_anchor_kind": "last_product",
-    "planned_product_slots": 11,
+    "plan_anchor_at": "2026-11-30T16:03:50.570220+00:00",
+    "plan_anchor_kind": "last_channel",
+    "planned_product_slots": 10,
     "planned_window_end_at": "2026-11-30T21:53:25.141879+00:00",
-    "policy": "shared_variable_31_to_47_minute_channel_spacing_with_product_max_interval_57_minutes",
+    "policy": "shared_variable_31_to_47_minute_channel_spacing_with_product_max_interval_57_minutes_and_provisional_fallback",
     "scan_eta_is_provisional": false,
     "scan_eta_source": "last_observed_full_cycle_duration",
     "scheduled_product_count": 11,
-    "seconds_from_plan_anchor_to_next_scan": 23795.392295,
-    "seconds_until_estimated_next_clean_scan": 22259.77329
+    "seconds_from_plan_anchor_to_next_scan": 20974.571659,
+    "seconds_until_estimated_next_clean_scan": 20974.571652
   },
-  "product_publication_interval_seconds": 2163.2174813636366,
+  "product_publication_interval_seconds": 2097.4571659000003,
   "product_publication_plan": {
-    "anchor_at": "2026-11-30T15:16:49.749584+00:00",
-    "anchor_kind": "last_product",
+    "anchor_at": "2026-11-30T16:03:50.570220+00:00",
+    "anchor_kind": "last_channel",
     "catalog_cycle_id": "2026-11-30T15:33:31.703541+00:00",
     "first_slot_due_now": false,
-    "interval_minutes": 36.054,
-    "interval_seconds": 2163.2174813636366,
+    "interval_minutes": 34.958,
+    "interval_seconds": 2097.4571659000003,
     "maximum_product_interval_seconds": 3420,
     "next_clean_scan_at": "2026-11-30T21:53:25.141879+00:00",
-    "pending_product_count": 11,
+    "pending_product_count": 10,
     "product_ids": [
-      "dkp-8688499",
       "dkp-163232",
       "dkp-7032653",
       "dkp-22677078",
@@ -217400,11 +217233,11 @@
       "dkp-21799157",
       "dkp-11823666"
     ],
-    "scheduled_product_count": 11,
-    "updated_at": "2026-11-30T15:42:25.368589+00:00"
+    "scheduled_product_count": 10,
+    "updated_at": "2026-11-30T16:03:50.570227+00:00"
   },
-  "product_publication_plan_anchor_at": "2026-11-30T15:16:49.749584+00:00",
-  "product_publication_plan_anchor_kind": "last_product",
+  "product_publication_plan_anchor_at": "2026-11-30T16:03:50.570220+00:00",
+  "product_publication_plan_anchor_kind": "last_channel",
   "product_publication_plan_cycle_id": "2026-11-30T15:33:31.703541+00:00",
   "publication_diversity_fallback_count": 5307,
   "publication_diversity_fallback_events": [
@@ -444462,6 +444295,134 @@
       "youtube_skip_recorded_at": "2026-11-18T21:30:04.118953+00:00",
       "youtube_upload_status": "skipped_stale_after_freshness_window"
     },
+    "dkp-8688499": {
+      "aparat_upload_status": "pending",
+      "bale_message_id": 2828,
+      "bale_posted_at": "2026-11-30T16:03:46.683506+00:00",
+      "brand": "",
+      "caption_deadline_format_version": 14,
+      "caption_experiment_id": "offerchin-caption-v1",
+      "caption_variant": "A",
+      "catalog_best_selling_category_id": "6910",
+      "catalog_best_selling_category_name": "جاشمعی، جاعودی و آباژور",
+      "catalog_best_selling_rank": 3,
+      "catalog_best_selling_ranks_by_category": {
+        "6910": {
+          "category_name": "جاشمعی، جاعودی و آباژور",
+          "observed_at": "2026-11-30T03:14:24.039162+00:00",
+          "rank": 3,
+          "rank_history": [
+            {
+              "category_name": "جاشمعی، جاعودی و آباژور",
+              "observed_at": "2026-11-30T03:14:24.039162+00:00",
+              "rank": 3
+            }
+          ]
+        }
+      },
+      "catalog_category_id": "",
+      "catalog_category_ids": [],
+      "catalog_category_name": "",
+      "catalog_category_path": "",
+      "catalog_cycle_completed_at": "2026-11-30T09:13:37.868575+00:00",
+      "catalog_cycle_snapshot_rank": 1317,
+      "catalog_rank_observed_at": "2026-11-30T03:14:24.039162+00:00",
+      "catalog_sort_mode": "best_selling",
+      "click_count_30d": 0,
+      "click_tracking_url": "",
+      "content_id": "dkp-8688499",
+      "content_type": "product",
+      "creative_experiment_id": "offerchin-creative-v1",
+      "creative_variant": "A",
+      "delivery_attempts": {
+        "aparat": 0,
+        "bale": 1,
+        "eitaa": 0,
+        "filo": 0,
+        "rubika": 1,
+        "telegram": 1,
+        "youtube": 0
+      },
+      "delivery_last_attempt_at": "2026-11-30T16:03:50.090600+00:00",
+      "delivery_status": {
+        "bale": "sent",
+        "eitaa": "not_connected",
+        "rubika": "sent",
+        "telegram": "sent"
+      },
+      "delivery_version": 1,
+      "discount_vs_30d_median_pct": 0,
+      "distribution_queue_id": "dkp-8688499:2026-11-30T11:49:43.531721+00:00",
+      "emergency_continuity_baseline_completed_at": "",
+      "emergency_continuity_quality_score": null,
+      "emergency_continuity_snapshot_sha256": "",
+      "expires_at": "",
+      "expiry_deadline_verified_directly": false,
+      "expiry_deadline_verified_from_site_card": false,
+      "expiry_estimated": false,
+      "expiry_source": "unavailable",
+      "filo_upload_status": "pending",
+      "historical_deal_eligible": false,
+      "history_checked_at": "2026-11-30T11:49:39.787733+00:00",
+      "history_days": 1,
+      "history_status": "pending_history",
+      "image_url": "https://dkstatics-public.digikala.com/digikala-products/0a08120ed7c68e3c210bfffa23dc6f6709ba88c4_1654606854.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90",
+      "market_price_advantage_pct": null,
+      "market_price_checked_at": "",
+      "market_reference_kind": "",
+      "market_status": "not_checked",
+      "platform_message_ids": {
+        "rubika": "1988264434307588651"
+      },
+      "posted_current_price": 437250,
+      "posted_discount_percent": 25,
+      "posted_original_price": 583000,
+      "product_url": "https://www.digikala.com/product/dkp-8688499/",
+      "promo_score": 19,
+      "publication_category": "home",
+      "publication_family": "digikala_category:6910",
+      "publication_use_case": "home_living",
+      "review_growth_proxy_count": 0,
+      "review_growth_proxy_observed_at": "",
+      "review_growth_proxy_source": "",
+      "review_growth_proxy_verified": false,
+      "review_growth_proxy_window_hours": 0.0,
+      "rubika_posted_at": "2026-11-30T16:03:50.090576+00:00",
+      "selection_bestseller_category_count": 1,
+      "selection_bestseller_rank": 3,
+      "selection_bestseller_rank_improvement": 0,
+      "selection_continuity_mode": "",
+      "selection_demand_evidence": "digikala_native_bestseller_rank",
+      "selection_demand_quality": "direct_relative_sales_rank_not_units_sold",
+      "selection_discount_band": "1%+",
+      "selection_discount_floor": 1,
+      "selection_four_factor": {
+        "balanced_score": 68.16,
+        "dimensions": [
+          "live_demand",
+          "generality",
+          "discount_attractiveness"
+        ],
+        "discount_attractiveness": 47.05,
+        "discount_evidence": "live_retailer_markdown_only",
+        "generality": 84.0,
+        "generality_group": "home_living",
+        "live_demand": 92.13,
+        "policy_version": "offerchin_three_factor_harmonic_v5",
+        "price_independent": true,
+        "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
+        "scored_at": "2026-11-30T11:49:39.789888+00:00",
+        "weakest_factor_score": 47.05
+      },
+      "selection_review_growth_evidence": "none",
+      "sequence_number": 2020,
+      "telegram_message_id": 2075,
+      "telegram_posted_at": "2026-11-30T16:03:46.292385+00:00",
+      "title": "جا عودی مدل خانه مینیمال کد F500",
+      "ts": 1796054618.78109,
+      "video_generation_status": "pending",
+      "youtube_upload_status": "pending"
+    },
     "dkp-8711418": {
       "aparat_upload_started_at": "2026-11-20T01:51:49.800474+00:00",
       "aparat_upload_status": "uploaded",
@@ -469096,6 +469057,5 @@
   "snappshop_consecutive_failures": 6,
   "snappshop_retry_after": "2026-11-30T20:58:25.225263+00:00",
   "youtube_last_upload_success_at": "2026-11-30T07:48:26.216478+00:00",
-  "youtube_next_upload_at": "2026-11-30T16:03:26.216478+00:00",
   "youtube_upload_pause_diagnostic_migrated": true
 }

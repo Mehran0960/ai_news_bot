@@ -24,14 +24,14 @@
   "filo_login_verified_at": "2026-11-30T15:19:09.912478+00:00",
   "filo_next_upload_at": null,
   "filo_upload_interval_policy_version": 3,
-  "generated_at": "2026-11-30T15:42:30.605553+00:00",
-  "last_channel_published_at": "2026-11-30T15:16:49.749584+00:00",
-  "last_product_channel_published_at": "2026-11-30T15:16:49.749584+00:00",
-  "next_channel_content_due_at": "2026-11-30T16:02:49.749584+00:00",
+  "generated_at": "2026-11-30T16:03:54.251931+00:00",
+  "last_channel_published_at": "2026-11-30T16:03:50.570220+00:00",
+  "last_product_channel_published_at": "2026-11-30T16:03:50.570220+00:00",
+  "next_channel_content_due_at": "2026-11-30T16:40:50.570220+00:00",
   "next_editorial_planning_at": "2026-11-18T03:07:19.173867+00:00",
-  "pending_product_queue_count": 11,
+  "pending_product_queue_count": 10,
   "product_publication_cadence_cycle_id": "2026-11-30T15:33:31.703541+00:00",
-  "product_publication_interval_seconds": 2163.2174813636366,
+  "product_publication_interval_seconds": 2097.4571659000003,
   "product_publication_plan_cycle_id": "2026-11-30T15:33:31.703541+00:00",
   "published": {
     "dkp-13065037": {
@@ -929,6 +929,30 @@
       "video_generation_status": "generated",
       "youtube_upload_status": "pending"
     },
+    "dkp-8688499": {
+      "aparat_upload_status": "pending",
+      "bale_message_id": 2828,
+      "content_id": "dkp-8688499",
+      "content_type": "product",
+      "delivery_status": {
+        "bale": "sent",
+        "eitaa": "not_connected",
+        "rubika": "sent",
+        "telegram": "sent"
+      },
+      "distribution_queue_id": "dkp-8688499:2026-11-30T11:49:43.531721+00:00",
+      "expiry_deadline_verified_directly": false,
+      "expiry_deadline_verified_from_site_card": false,
+      "expiry_estimated": false,
+      "expiry_source": "unavailable",
+      "filo_upload_status": "pending",
+      "sequence_number": 2020,
+      "telegram_message_id": 2075,
+      "ts": 1796054618.78109,
+      "video_dispatch_eligible": true,
+      "video_generation_status": "pending",
+      "youtube_upload_status": "pending"
+    },
     "dkp-9986330": {
       "aparat_upload_status": "uploaded",
       "bale_message_id": 2791,
@@ -960,7 +984,7 @@
     }
   },
   "schema_version": 2,
-  "youtube_next_upload_at": "2026-11-30T16:03:26.216478+00:00",
+  "youtube_next_upload_at": null,
   "youtube_upload_pause_reason": null,
   "youtube_uploads_paused_until": null
 }
