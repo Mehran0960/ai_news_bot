@@ -160187,10 +160187,11 @@
     "unchanged": 9,
     "updated": 0
   },
-  "filo_last_upload_attempt_at": "2026-11-30T12:11:27.664596+00:00",
-  "filo_last_upload_success_at": "2026-11-30T12:11:58.966218+00:00",
-  "filo_login_verification_attempted_at": "2026-11-30T12:55:16.882968+00:00",
-  "filo_login_verification_status": "failed",
+  "filo_last_upload_attempt_at": "2026-11-30T13:43:31.860451+00:00",
+  "filo_last_upload_success_at": "2026-11-30T13:44:03.933924+00:00",
+  "filo_login_verification_attempted_at": "2026-11-30T13:43:24.280487+00:00",
+  "filo_login_verification_status": "verified",
+  "filo_login_verified_at": "2026-11-30T13:43:24.280487+00:00",
   "filo_upload_interval_policy_version": 3,
   "growth_tracking": {
     "daily_member_counts": {
@@ -448089,8 +448090,14 @@
       "expiry_deadline_verified_from_site_card": false,
       "expiry_estimated": false,
       "expiry_source": "unavailable",
-      "filo_skip_reason": "credentials_or_verified_login_unavailable",
-      "filo_upload_status": "skipped_unavailable",
+      "filo_last_error": "",
+      "filo_review_required": false,
+      "filo_submitted_at": "2026-11-30T13:44:03.933924+00:00",
+      "filo_upload_started_at": "2026-11-30T13:43:31.860451+00:00",
+      "filo_upload_status": "submitted_pending_approval",
+      "filo_video_code": "UBnuvgb",
+      "filo_video_url": "https://ifilo.net/v/UBnuvgb",
+      "filo_visibility": "pending_review",
       "historical_deal_eligible": false,
       "history_checked_at": "2026-11-30T11:03:10.190600+00:00",
       "history_days": 1,
@@ -448151,9 +448158,10 @@
       "ts": 1796043156.985393,
       "video_file_name": "offerchin-dkp-908284.mp4",
       "video_file_names": {
-        "aparat": "offerchin-dkp-908284.mp4"
+        "aparat": "offerchin-dkp-908284.mp4",
+        "filo": "offerchin-dkp-908284.mp4"
       },
-      "video_generated_at": "2026-11-30T12:53:47.449039+00:00",
+      "video_generated_at": "2026-11-30T13:43:26.890775+00:00",
       "video_generation_status": "generated",
       "video_style_version": 7,
       "youtube_last_error": "",
