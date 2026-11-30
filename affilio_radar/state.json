@@ -1,6 +1,6 @@
 {
-  "aparat_last_upload_attempt_at": "2026-11-30T12:10:49.970348+00:00",
-  "aparat_last_upload_success_at": "2026-11-30T12:10:54.716421+00:00",
+  "aparat_last_upload_attempt_at": "2026-11-30T12:53:54.205921+00:00",
+  "aparat_last_upload_success_at": "2026-11-30T12:53:57.517032+00:00",
   "catalog_sweep_handoff": {
     "deferred_ids": {},
     "last_handoff_at": "2026-11-30T11:46:39.791595+00:00",
@@ -448065,7 +448065,13 @@
       "youtube_upload_status": "skipped_stale_after_freshness_window"
     },
     "dkp-908284": {
-      "aparat_upload_status": "pending",
+      "aparat_upload_started_at": "2026-11-30T12:53:54.205921+00:00",
+      "aparat_upload_status": "uploaded",
+      "aparat_uploaded_at": "2026-11-30T12:53:57.517032+00:00",
+      "aparat_video_hash": "ltx33ob",
+      "aparat_video_record_id": "74459197",
+      "aparat_video_url": "https://www.aparat.com/v/ltx33ob",
+      "aparat_visibility": "public",
       "bale_message_id": 2822,
       "bale_posted_at": "2026-11-30T12:52:50.596227+00:00",
       "brand": "اخوان",
@@ -448189,8 +448195,16 @@
       "telegram_posted_at": "2026-11-30T12:52:49.883751+00:00",
       "title": "فر توکار اخوان مدل F19",
       "ts": 1796043156.985393,
-      "video_generation_status": "pending",
-      "youtube_upload_status": "pending"
+      "video_file_name": "offerchin-dkp-908284.mp4",
+      "video_file_names": {
+        "aparat": "offerchin-dkp-908284.mp4"
+      },
+      "video_generated_at": "2026-11-30T12:53:47.449039+00:00",
+      "video_generation_status": "generated",
+      "video_style_version": 7,
+      "youtube_last_error": "",
+      "youtube_skip_reason": "credentials_not_configured",
+      "youtube_upload_status": "skipped_unavailable"
     },
     "dkp-9088322": {
       "aparat_upload_started_at": "2026-11-23T16:19:47.879322+00:00",
