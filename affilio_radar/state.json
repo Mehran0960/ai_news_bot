@@ -9104,181 +9104,6 @@
   "content_delivery_history": [
     {
       "attempt_count": 1,
-      "content_id": "dkp-2882254",
-      "content_type": "product",
-      "last_attempt_at": "2026-11-25T21:36:05.697155+00:00",
-      "last_detail": "selected_price_stale_selected=193100_live=213900",
-      "next_attempt_at": "2026-11-25T21:34:52.821805+00:00",
-      "payload": {
-        "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-2882254%2F",
-        "availability": "in_stock",
-        "availability_source": "digikala_api",
-        "brand": "دکتر ژیلا",
-        "caption_experiment_id": "offerchin-caption-v1",
-        "caption_variant": "B",
-        "catalog_best_selling_category_id": "6475",
-        "catalog_best_selling_category_name": "بالم لب",
-        "catalog_best_selling_rank": 9,
-        "catalog_best_selling_ranks_by_category": {
-          "6475": {
-            "category_name": "بالم لب",
-            "observed_at": "2026-11-25T03:50:27.090755+00:00",
-            "rank": 9,
-            "rank_history": [
-              {
-                "category_name": "بالم لب",
-                "observed_at": "2026-11-25T03:50:27.090755+00:00",
-                "rank": 9
-              }
-            ]
-          }
-        },
-        "catalog_cycle_completed_at": "2026-11-25T04:20:36.570568+00:00",
-        "catalog_cycle_snapshot_rank": 191,
-        "catalog_rank_observed_at": "2026-11-25T03:50:27.090755+00:00",
-        "catalog_sort_mode": "best_selling",
-        "category": "grocery_food",
-        "checked_at": "2026-11-25T04:23:39.013510+00:00",
-        "click_count_30d": 0,
-        "content_id": "dkp-2882254",
-        "creative_experiment_id": "offerchin-creative-v1",
-        "creative_variant": "B",
-        "current_demand_verified": false,
-        "current_price": 193100,
-        "deal_expires_at": "",
-        "demand_observed_at": "",
-        "demand_signal_source": "",
-        "demand_window_hours": 0.0,
-        "discount_attractiveness_evidence": "live_retailer_markdown_only",
-        "discount_attractiveness_minimum_for_publication": 40.0,
-        "discount_attractiveness_score": 49.13,
-        "discount_percent": 30,
-        "discount_vs_30d_median_pct": 0,
-        "expiry_deadline_verified_directly": false,
-        "expiry_deadline_verified_from_site_card": false,
-        "expiry_estimated": false,
-        "expiry_source": "unavailable",
-        "has_affiliate_link": true,
-        "historical_deal_eligible": false,
-        "historical_discount_savings_toman": 0,
-        "history_checked_at": "2026-11-25T04:23:59.921549+00:00",
-        "history_days": 5,
-        "history_end_day": "2026-11-25",
-        "history_high_toman": 198000,
-        "history_low_toman": 137100,
-        "history_median_toman": 193100,
-        "history_source": "radar_daily_snapshots",
-        "history_stable_low_toman": 193100,
-        "history_start_day": "2026-11-17",
-        "history_status": "pending_history",
-        "image_url": "https://dkstatics-public.digikala.com/digikala-products/14a72d200da1f4e279a78a261e79b3fd35a7bfca_1785437991.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90",
-        "market_price_advantage_pct": null,
-        "market_publish_blocked": false,
-        "market_status": "not_checked",
-        "market_value_status": "unknown",
-        "merchant": "دیجی‌کالا",
-        "offerchin_four_factor": {
-          "balanced_score": 73.09,
-          "dimensions": [
-            "live_demand",
-            "generality",
-            "discount_attractiveness"
-          ],
-          "discount_attractiveness": 49.13,
-          "discount_evidence": "live_retailer_markdown_only",
-          "generality": 94.0,
-          "generality_group": "grocery_food",
-          "live_demand": 99.49,
-          "policy_version": "offerchin_three_factor_harmonic_v5",
-          "price_independent": true,
-          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
-          "scored_at": "2026-11-25T04:24:10.067190+00:00",
-          "weakest_factor_score": 49.13
-        },
-        "original_price": 274200,
-        "pct_above_stable_low": 0,
-        "product_id": "dkp-2882254",
-        "product_url": "https://www.digikala.com/product/dkp-2882254/",
-        "promo_score": 21,
-        "publication_policy": "offerchin_three_factor_harmonic_v5",
-        "qualifies_as_deal": true,
-        "rating": 4.23,
-        "recent_review_growth_7d": 0,
-        "recent_review_growth_window": 0,
-        "review_count": 3014,
-        "savings_toman": 81100,
-        "selection_bestseller_category_count": 1,
-        "selection_bestseller_rank": 9,
-        "selection_bestseller_rank_improvement": 0,
-        "selection_demand_evidence": "digikala_native_bestseller_rank",
-        "selection_demand_quality": "direct_relative_sales_rank_not_units_sold",
-        "selection_demand_scope": "digikala_store_only",
-        "selection_discount_band": "1%+",
-        "selection_discount_floor": 1,
-        "selection_fallback_mode": "normal",
-        "selection_four_factor": {
-          "balanced_score": 73.09,
-          "dimensions": [
-            "live_demand",
-            "generality",
-            "discount_attractiveness"
-          ],
-          "discount_attractiveness": 49.13,
-          "discount_evidence": "live_retailer_markdown_only",
-          "generality": 94.0,
-          "generality_group": "grocery_food",
-          "live_demand": 99.49,
-          "policy_version": "offerchin_three_factor_harmonic_v5",
-          "price_independent": true,
-          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
-          "scored_at": "2026-11-25T04:24:10.067190+00:00",
-          "weakest_factor_score": 49.13
-        },
-        "selection_review_growth_evidence": "none",
-        "selection_value_evidence": "retailer_listed_markdown_only",
-        "sequence_number": 1849,
-        "title": "بالم لب دکتر ژیلا مدل B01 وزن 12 گرم نرم‌کننده و مرطوب‌کننده لب‌های خشک و حساس حاوی روغن آووکادو، روغن زیتون، روغن جوجوبا و عصاره چای سبز و بابونه مناسب بانوان و آقایان"
-      },
-      "platforms": {
-        "aparat": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "bale": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "eitaa": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "filo": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "rubika": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "telegram": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "youtube": {
-          "attempts": 0,
-          "status": "pending"
-        }
-      },
-      "product_id": "dkp-2882254",
-      "product_plan_cycle_id": "2026-11-25T20:42:09.477060+00:00",
-      "scheduled_at": "2026-11-25T21:34:52.821805+00:00",
-      "selected_at": "2026-11-25T04:24:14.575548+00:00",
-      "sequence_number": 1849,
-      "status": "stale_selection",
-      "updated_at": "2026-11-25T21:36:05.697155+00:00"
-    },
-    {
-      "attempt_count": 1,
       "content_id": "dkp-21110391",
       "content_type": "product",
       "last_attempt_at": "2026-11-25T22:03:13.517901+00:00",
@@ -46308,20 +46133,13 @@
       "sequence_number": 2048,
       "status": "stale_selection",
       "updated_at": "2026-12-01T10:53:42.124093+00:00"
-    }
-  ],
-  "content_delivery_last_enqueue_summary": {
-    "added": 0,
-    "at": "2026-12-01T09:41:17.859160+00:00",
-    "queue_evicted": 0,
-    "queue_size": 5,
-    "skipped": 1
-  },
-  "content_delivery_queue": {
-    "dkp-19994724": {
-      "attempt_count": 0,
+    },
+    {
+      "attempt_count": 1,
       "content_id": "dkp-19994724",
       "content_type": "product",
+      "last_attempt_at": "2026-12-01T11:36:36.787833+00:00",
+      "last_detail": "telegram=sent,bale=sent,rubika=sent,eitaa=not_connected",
       "next_attempt_at": "2026-12-01T11:35:47.126360+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-19994724%2F",
@@ -46459,24 +46277,32 @@
           "status": "pending"
         },
         "bale": {
-          "attempts": 0,
-          "status": "pending"
+          "attempt_started_at": "2026-12-01T11:36:36.787833+00:00",
+          "attempts": 1,
+          "status": "sent",
+          "updated_at": "2026-12-01T11:36:44.901458+00:00"
         },
         "eitaa": {
           "attempts": 0,
-          "status": "pending"
+          "last_error": "credentials_not_configured",
+          "status": "not_connected",
+          "updated_at": "2026-12-01T11:36:36.787833+00:00"
         },
         "filo": {
           "attempts": 0,
           "status": "pending"
         },
         "rubika": {
-          "attempts": 0,
-          "status": "pending"
+          "attempt_started_at": "2026-12-01T11:36:36.787833+00:00",
+          "attempts": 1,
+          "status": "sent",
+          "updated_at": "2026-12-01T11:36:48.563255+00:00"
         },
         "telegram": {
-          "attempts": 0,
-          "status": "pending"
+          "attempt_started_at": "2026-12-01T11:36:36.787833+00:00",
+          "attempts": 1,
+          "status": "sent",
+          "updated_at": "2026-12-01T11:36:44.240957+00:00"
         },
         "youtube": {
           "attempts": 0,
@@ -46488,13 +46314,23 @@
       "scheduled_at": "2026-12-01T11:35:47.126360+00:00",
       "selected_at": "2026-12-01T08:41:28.599448+00:00",
       "sequence_number": 2049,
-      "status": "queued"
-    },
+      "status": "published",
+      "updated_at": "2026-12-01T11:36:49.098441+00:00"
+    }
+  ],
+  "content_delivery_last_enqueue_summary": {
+    "added": 0,
+    "at": "2026-12-01T09:41:17.859160+00:00",
+    "queue_evicted": 0,
+    "queue_size": 5,
+    "skipped": 1
+  },
+  "content_delivery_queue": {
     "dkp-21623708": {
       "attempt_count": 0,
       "content_id": "dkp-21623708",
       "content_type": "product",
-      "next_attempt_at": "2026-12-01T12:21:47.126360+00:00",
+      "next_attempt_at": "2026-12-01T12:22:49.097089+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-21623708%2F",
         "availability": "in_stock",
@@ -46658,7 +46494,7 @@
       },
       "product_id": "dkp-21623708",
       "product_plan_cycle_id": "2026-12-01T09:33:47.396726+00:00",
-      "scheduled_at": "2026-12-01T12:21:47.126360+00:00",
+      "scheduled_at": "2026-12-01T12:22:49.097089+00:00",
       "selected_at": "2026-12-01T08:41:28.599448+00:00",
       "sequence_number": 2050,
       "status": "queued"
@@ -46667,7 +46503,7 @@
       "attempt_count": 0,
       "content_id": "dkp-22871495",
       "content_type": "product",
-      "next_attempt_at": "2026-12-01T12:55:47.126360+00:00",
+      "next_attempt_at": "2026-12-01T12:56:49.097089+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-22871495%2F",
         "availability": "in_stock",
@@ -46828,7 +46664,7 @@
       },
       "product_id": "dkp-22871495",
       "product_plan_cycle_id": "2026-12-01T09:33:47.396726+00:00",
-      "scheduled_at": "2026-12-01T12:55:47.126360+00:00",
+      "scheduled_at": "2026-12-01T12:56:49.097089+00:00",
       "selected_at": "2026-12-01T08:41:28.599448+00:00",
       "sequence_number": 2051,
       "status": "queued"
@@ -194621,7 +194457,7 @@
       "content_id": "editorial:measure-room-size",
       "content_type": "editorial",
       "delivery_duration_seconds": 2.8,
-      "delivery_started_at": "2026-12-01T10:53:46.669063+00:00",
+      "delivery_started_at": "2026-12-01T11:36:50.764502+00:00",
       "next_attempt_at": "2026-11-18T03:07:19.173867+00:00",
       "payload": {
         "body": "برای وسایل خانه، ابتدا فضای نصب و مسیر عبور کالا را اندازه بگیر. عرض در، راه‌پله، آسانسور و محل قرارگیری را هم حساب کن. به ابعاد بسته‌بندی و خود محصول توجه کن؛ عکس‌ها همیشه مقیاس واقعی را نشان نمی‌دهند.",
@@ -195163,13 +194999,13 @@
       }
     }
   },
-  "last_channel_published_at": "2026-12-01T10:10:47.126360+00:00",
+  "last_channel_published_at": "2026-12-01T11:36:49.097089+00:00",
   "last_content_selection_at": "2026-12-01T08:41:28.599448+00:00",
   "last_editorial_attempt_at": "2026-11-18T02:10:38.177140+00:00",
   "last_editorial_confirmed_at": "2026-11-18T02:10:49.933296+00:00",
   "last_editorial_empty_bank_check_at": "2026-11-18T01:24:46.585898+00:00",
-  "last_product_channel_published_at": "2026-12-01T10:10:47.126360+00:00",
-  "last_published_at": "2026-12-01T10:10:47.126360+00:00",
+  "last_product_channel_published_at": "2026-12-01T11:36:49.097089+00:00",
+  "last_published_at": "2026-12-01T11:36:49.097089+00:00",
   "market_price_api_checks": {
     "dkp-10003939": {
       "checked_at": "2026-11-15T16:33:16.406305+00:00",
@@ -254552,8 +254388,8 @@
     }
   },
   "product_publication_cadence": {
-    "calculated_at": "2026-12-01T10:10:47.126369+00:00",
-    "candidate_count": 4,
+    "calculated_at": "2026-12-01T11:36:49.097097+00:00",
+    "candidate_count": 2,
     "catalog_cycle_id": "2026-12-01T09:33:47.396726+00:00",
     "current_cycle_started_at": "2026-12-01T09:33:47.748251+00:00",
     "daily_post_limit": 72,
@@ -254565,20 +254401,20 @@
     "interval_seconds": 3420.0,
     "last_clean_cycle_completed_at": "2026-12-01T09:33:47.396726+00:00",
     "maximum_product_interval_seconds": 3420,
-    "plan_anchor_at": "2026-12-01T10:10:47.126360+00:00",
+    "plan_anchor_at": "2026-12-01T11:36:49.097089+00:00",
     "plan_anchor_kind": "last_channel",
-    "planned_product_slots": 4,
+    "planned_product_slots": 2,
     "planned_window_end_at": "2026-12-01T15:34:01.748251+00:00",
     "policy": "shared_variable_31_to_47_minute_channel_spacing_with_product_max_interval_57_minutes_and_provisional_fallback",
     "scan_eta_is_provisional": false,
     "scan_eta_source": "last_observed_full_cycle_duration",
     "scheduled_product_count": 5,
-    "seconds_from_plan_anchor_to_next_scan": 19394.621891,
-    "seconds_until_estimated_next_clean_scan": 19394.621882
+    "seconds_from_plan_anchor_to_next_scan": 14232.651162,
+    "seconds_until_estimated_next_clean_scan": 14232.651154
   },
   "product_publication_interval_seconds": 3420.0,
   "product_publication_plan": {
-    "anchor_at": "2026-12-01T10:10:47.126360+00:00",
+    "anchor_at": "2026-12-01T11:36:49.097089+00:00",
     "anchor_kind": "last_channel",
     "catalog_cycle_id": "2026-12-01T09:33:47.396726+00:00",
     "first_slot_due_now": false,
@@ -254586,17 +254422,15 @@
     "interval_seconds": 3420.0,
     "maximum_product_interval_seconds": 3420,
     "next_clean_scan_at": "2026-12-01T15:34:01.748251+00:00",
-    "pending_product_count": 4,
+    "pending_product_count": 2,
     "product_ids": [
-      "dkp-16546403",
-      "dkp-19994724",
       "dkp-21623708",
       "dkp-22871495"
     ],
-    "scheduled_product_count": 4,
-    "updated_at": "2026-12-01T10:10:47.126369+00:00"
+    "scheduled_product_count": 2,
+    "updated_at": "2026-12-01T11:36:49.097097+00:00"
   },
-  "product_publication_plan_anchor_at": "2026-12-01T10:10:47.126360+00:00",
+  "product_publication_plan_anchor_at": "2026-12-01T11:36:49.097089+00:00",
   "product_publication_plan_anchor_kind": "last_channel",
   "product_publication_plan_cycle_id": "2026-12-01T09:33:47.396726+00:00",
   "publication_diversity_fallback_count": 5307,
@@ -368700,6 +368534,134 @@
       "youtube_skip_reason": "selection_outside_freshness_window",
       "youtube_skip_recorded_at": "2026-11-18T21:30:04.118953+00:00",
       "youtube_upload_status": "skipped_stale_after_freshness_window"
+    },
+    "dkp-19994724": {
+      "aparat_upload_status": "pending",
+      "bale_message_id": 2865,
+      "bale_posted_at": "2026-12-01T11:36:44.901458+00:00",
+      "brand": "انتشارات مون",
+      "caption_deadline_format_version": 14,
+      "caption_experiment_id": "offerchin-caption-v1",
+      "caption_variant": "B",
+      "catalog_best_selling_category_id": "11598",
+      "catalog_best_selling_category_name": "کتاب فلسفه",
+      "catalog_best_selling_rank": 1,
+      "catalog_best_selling_ranks_by_category": {
+        "11598": {
+          "category_name": "کتاب فلسفه",
+          "observed_at": "2026-11-30T21:34:24.825670+00:00",
+          "rank": 1,
+          "rank_history": [
+            {
+              "category_name": "کتاب فلسفه",
+              "observed_at": "2026-11-30T21:34:24.825670+00:00",
+              "rank": 1
+            }
+          ]
+        }
+      },
+      "catalog_category_id": "",
+      "catalog_category_ids": [],
+      "catalog_category_name": "",
+      "catalog_category_path": "",
+      "catalog_cycle_completed_at": "2026-12-01T03:33:32.378342+00:00",
+      "catalog_cycle_snapshot_rank": 2030,
+      "catalog_rank_observed_at": "2026-11-30T21:34:24.825670+00:00",
+      "catalog_sort_mode": "best_selling",
+      "click_count_30d": 0,
+      "click_tracking_url": "",
+      "content_id": "dkp-19994724",
+      "content_type": "product",
+      "creative_experiment_id": "offerchin-creative-v1",
+      "creative_variant": "A",
+      "delivery_attempts": {
+        "aparat": 0,
+        "bale": 1,
+        "eitaa": 0,
+        "filo": 0,
+        "rubika": 1,
+        "telegram": 1,
+        "youtube": 0
+      },
+      "delivery_last_attempt_at": "2026-12-01T11:36:48.563278+00:00",
+      "delivery_status": {
+        "bale": "sent",
+        "eitaa": "not_connected",
+        "rubika": "sent",
+        "telegram": "sent"
+      },
+      "delivery_version": 1,
+      "discount_vs_30d_median_pct": 0,
+      "distribution_queue_id": "dkp-19994724:2026-12-01T08:41:28.599448+00:00",
+      "emergency_continuity_baseline_completed_at": "",
+      "emergency_continuity_quality_score": null,
+      "emergency_continuity_snapshot_sha256": "",
+      "expires_at": "",
+      "expiry_deadline_verified_directly": false,
+      "expiry_deadline_verified_from_site_card": false,
+      "expiry_estimated": false,
+      "expiry_source": "unavailable",
+      "filo_upload_status": "pending",
+      "historical_deal_eligible": false,
+      "history_checked_at": "2026-12-01T08:41:23.497171+00:00",
+      "history_days": 1,
+      "history_status": "pending_history",
+      "image_url": "https://dkstatics-public.digikala.com/digikala-products/038a2f80e6053798f9bd78554b5658ace24536c0_1753858712.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90",
+      "market_price_advantage_pct": null,
+      "market_price_checked_at": "",
+      "market_reference_kind": "",
+      "market_status": "not_checked",
+      "platform_message_ids": {
+        "rubika": "1989120832047588651"
+      },
+      "posted_current_price": 508600,
+      "posted_discount_percent": 26,
+      "posted_original_price": 690000,
+      "product_url": "https://www.digikala.com/product/dkp-19994724/",
+      "promo_score": 19,
+      "publication_category": "books_stationery",
+      "publication_family": "digikala_category:11598",
+      "publication_use_case": "books_learning",
+      "review_growth_proxy_count": 0,
+      "review_growth_proxy_observed_at": "",
+      "review_growth_proxy_source": "",
+      "review_growth_proxy_verified": false,
+      "review_growth_proxy_window_hours": 0.0,
+      "rubika_posted_at": "2026-12-01T11:36:48.563255+00:00",
+      "selection_bestseller_category_count": 1,
+      "selection_bestseller_rank": 1,
+      "selection_bestseller_rank_improvement": 0,
+      "selection_continuity_mode": "",
+      "selection_demand_evidence": "digikala_native_bestseller_rank",
+      "selection_demand_quality": "direct_relative_sales_rank_not_units_sold",
+      "selection_discount_band": "1%+",
+      "selection_discount_floor": 1,
+      "selection_four_factor": {
+        "balanced_score": 64.45,
+        "dimensions": [
+          "live_demand",
+          "generality",
+          "discount_attractiveness"
+        ],
+        "discount_attractiveness": 48.3,
+        "discount_evidence": "live_retailer_markdown_only",
+        "generality": 68.0,
+        "generality_group": "books_learning",
+        "live_demand": 89.81,
+        "policy_version": "offerchin_three_factor_harmonic_v5",
+        "price_independent": true,
+        "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
+        "scored_at": "2026-12-01T08:41:23.501110+00:00",
+        "weakest_factor_score": 48.3
+      },
+      "selection_review_growth_evidence": "none",
+      "sequence_number": 2049,
+      "telegram_message_id": 2103,
+      "telegram_posted_at": "2026-12-01T11:36:44.240957+00:00",
+      "title": "کتاب هنر زندگي كردن اثر تیک نات هان ترجمه حسین ارا انتشارات مون",
+      "ts": 1796124996.787833,
+      "video_generation_status": "pending",
+      "youtube_upload_status": "pending"
     },
     "dkp-20057329": {
       "aparat_upload_started_at": "2026-11-20T05:28:46.685530+00:00",
