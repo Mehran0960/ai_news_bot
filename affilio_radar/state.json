@@ -1,6 +1,6 @@
 {
-  "aparat_last_upload_attempt_at": "2026-12-01T00:52:43.051135+00:00",
-  "aparat_last_upload_success_at": "2026-12-01T00:52:46.606543+00:00",
+  "aparat_last_upload_attempt_at": "2026-12-01T01:33:57.411635+00:00",
+  "aparat_last_upload_success_at": "2026-12-01T01:34:03.257830+00:00",
   "catalog_sweep_handoff": {
     "deferred_ids": {},
     "last_handoff_at": "2026-12-01T00:22:41.198955+00:00",
@@ -304910,7 +304910,13 @@
       "youtube_upload_status": "skipped_stale_after_freshness_window"
     },
     "dkp-12294345": {
-      "aparat_upload_status": "pending",
+      "aparat_upload_started_at": "2026-12-01T01:33:57.411635+00:00",
+      "aparat_upload_status": "uploaded",
+      "aparat_uploaded_at": "2026-12-01T01:34:03.257830+00:00",
+      "aparat_video_hash": "rrrp5p0",
+      "aparat_video_record_id": "74467112",
+      "aparat_video_url": "https://www.aparat.com/v/rrrp5p0",
+      "aparat_visibility": "public",
       "bale_message_id": 2846,
       "bale_posted_at": "2026-12-01T01:32:35.089454+00:00",
       "brand": "هوکیا",
@@ -305034,8 +305040,16 @@
       "telegram_posted_at": "2026-12-01T01:32:34.278249+00:00",
       "title": "ظرف غذای 3 تکه کودک هوکیا مدل پازلی",
       "ts": 1796088748.604799,
-      "video_generation_status": "pending",
-      "youtube_upload_status": "pending"
+      "video_file_name": "offerchin-dkp-12294345.mp4",
+      "video_file_names": {
+        "aparat": "offerchin-dkp-12294345.mp4"
+      },
+      "video_generated_at": "2026-12-01T01:33:52.314872+00:00",
+      "video_generation_status": "generated",
+      "video_style_version": 7,
+      "youtube_last_error": "",
+      "youtube_skip_reason": "credentials_not_configured",
+      "youtube_upload_status": "skipped_unavailable"
     },
     "dkp-12298605": {
       "aparat_skip_reason": "selection_outside_freshness_window",
