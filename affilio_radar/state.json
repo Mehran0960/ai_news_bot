@@ -1,6 +1,6 @@
 {
-  "aparat_last_upload_attempt_at": "2026-12-01T07:00:53.953527+00:00",
-  "aparat_last_upload_success_at": "2026-12-01T07:00:57.704231+00:00",
+  "aparat_last_upload_attempt_at": "2026-12-01T07:38:42.460671+00:00",
+  "aparat_last_upload_success_at": "2026-12-01T07:38:47.603737+00:00",
   "catalog_sweep_handoff": {
     "deferred_ids": {},
     "last_handoff_at": "2026-12-01T07:16:46.686760+00:00",
@@ -358836,7 +358836,13 @@
       "youtube_upload_status": "skipped_stale_after_freshness_window"
     },
     "dkp-20937570": {
-      "aparat_upload_status": "pending",
+      "aparat_upload_started_at": "2026-12-01T07:38:42.460671+00:00",
+      "aparat_upload_status": "uploaded",
+      "aparat_uploaded_at": "2026-12-01T07:38:47.603737+00:00",
+      "aparat_video_hash": "ggbx901",
+      "aparat_video_record_id": "74470638",
+      "aparat_video_url": "https://www.aparat.com/v/ggbx901",
+      "aparat_visibility": "public",
       "bale_message_id": 2857,
       "bale_posted_at": "2026-12-01T07:36:39.854648+00:00",
       "brand": "",
@@ -358960,8 +358966,16 @@
       "telegram_posted_at": "2026-12-01T07:36:39.229468+00:00",
       "title": "میت رزمی مدل ابری حرفه‌ای",
       "ts": 1796110592.902583,
-      "video_generation_status": "pending",
-      "youtube_upload_status": "pending"
+      "video_file_name": "offerchin-dkp-20937570.mp4",
+      "video_file_names": {
+        "aparat": "offerchin-dkp-20937570.mp4"
+      },
+      "video_generated_at": "2026-12-01T07:38:36.291288+00:00",
+      "video_generation_status": "generated",
+      "video_style_version": 7,
+      "youtube_last_error": "",
+      "youtube_skip_reason": "credentials_not_configured",
+      "youtube_upload_status": "skipped_unavailable"
     },
     "dkp-20952806": {
       "aparat_upload_started_at": "2026-11-24T14:52:51.461726+00:00",
