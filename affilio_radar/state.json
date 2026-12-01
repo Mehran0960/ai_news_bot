@@ -1,6 +1,6 @@
 {
-  "aparat_last_upload_attempt_at": "2026-12-01T22:18:56.802042+00:00",
-  "aparat_last_upload_success_at": "2026-12-01T22:19:01.154792+00:00",
+  "aparat_last_upload_attempt_at": "2026-12-01T23:16:54.933417+00:00",
+  "aparat_last_upload_success_at": "2026-12-01T23:16:58.868607+00:00",
   "catalog_sweep_handoff": {
     "deferred_ids": {},
     "last_handoff_at": "2026-12-01T23:06:47.306267+00:00",
@@ -503743,7 +503743,13 @@
       "youtube_upload_status": "skipped_stale_after_freshness_window"
     },
     "dkp-8183360": {
-      "aparat_upload_status": "pending",
+      "aparat_upload_started_at": "2026-12-01T23:16:54.933417+00:00",
+      "aparat_upload_status": "uploaded",
+      "aparat_uploaded_at": "2026-12-01T23:16:58.868607+00:00",
+      "aparat_video_hash": "kondo1k",
+      "aparat_video_record_id": "74484685",
+      "aparat_video_url": "https://www.aparat.com/v/kondo1k",
+      "aparat_visibility": "public",
       "bale_message_id": 2886,
       "bale_posted_at": "2026-12-01T23:15:44.254847+00:00",
       "brand": "پستاکو",
@@ -503867,8 +503873,16 @@
       "telegram_posted_at": "2026-12-01T23:15:43.522221+00:00",
       "title": "پسته احمدآقایی خام پستاکو - 500 گرم",
       "ts": 1796166936.491723,
-      "video_generation_status": "pending",
-      "youtube_upload_status": "pending"
+      "video_file_name": "offerchin-dkp-8183360.mp4",
+      "video_file_names": {
+        "aparat": "offerchin-dkp-8183360.mp4"
+      },
+      "video_generated_at": "2026-12-01T23:16:48.782170+00:00",
+      "video_generation_status": "generated",
+      "video_style_version": 7,
+      "youtube_last_error": "",
+      "youtube_skip_reason": "credentials_not_configured",
+      "youtube_upload_status": "skipped_unavailable"
     },
     "dkp-8183463": {
       "aparat_upload_started_at": "2026-11-29T21:20:41.225345+00:00",
