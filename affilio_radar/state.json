@@ -1,6 +1,6 @@
 {
-  "aparat_last_upload_attempt_at": "2026-12-01T02:49:04.993886+00:00",
-  "aparat_last_upload_success_at": "2026-12-01T02:49:10.444920+00:00",
+  "aparat_last_upload_attempt_at": "2026-12-01T03:30:52.302717+00:00",
+  "aparat_last_upload_success_at": "2026-12-01T03:30:56.463357+00:00",
   "catalog_sweep_handoff": {
     "deferred_ids": {},
     "last_handoff_at": "2026-12-01T00:22:41.198955+00:00",
@@ -464247,7 +464247,13 @@
       "youtube_upload_status": "skipped_stale_after_freshness_window"
     },
     "dkp-8257279": {
-      "aparat_upload_status": "pending",
+      "aparat_upload_started_at": "2026-12-01T03:30:52.302717+00:00",
+      "aparat_upload_status": "uploaded",
+      "aparat_uploaded_at": "2026-12-01T03:30:56.463357+00:00",
+      "aparat_video_hash": "upbiq0l",
+      "aparat_video_record_id": "74467511",
+      "aparat_video_url": "https://www.aparat.com/v/upbiq0l",
+      "aparat_visibility": "public",
       "bale_message_id": 2850,
       "bale_posted_at": "2026-12-01T03:28:49.330460+00:00",
       "brand": "استونیش",
@@ -464371,8 +464377,16 @@
       "telegram_posted_at": "2026-12-01T03:28:48.830627+00:00",
       "title": "اسپری پاک کننده سطوح آشپزخانه استونیش مدل Multi-Surface Premium حجم 750 میلی لیتر",
       "ts": 1796095721.915037,
-      "video_generation_status": "pending",
-      "youtube_upload_status": "pending"
+      "video_file_name": "offerchin-dkp-8257279.mp4",
+      "video_file_names": {
+        "aparat": "offerchin-dkp-8257279.mp4"
+      },
+      "video_generated_at": "2026-12-01T03:30:45.457111+00:00",
+      "video_generation_status": "generated",
+      "video_style_version": 7,
+      "youtube_last_error": "",
+      "youtube_skip_reason": "credentials_not_configured",
+      "youtube_upload_status": "skipped_unavailable"
     },
     "dkp-8258039": {
       "aparat_skip_reason": "selection_outside_freshness_window",
