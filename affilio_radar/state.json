@@ -195991,9 +195991,8 @@
   },
   "filo_last_upload_attempt_at": "2026-12-01T13:43:26.338068+00:00",
   "filo_last_upload_success_at": "2026-12-01T13:44:03.974990+00:00",
-  "filo_login_verification_attempted_at": "2026-12-01T13:43:16.152812+00:00",
-  "filo_login_verification_status": "verified",
-  "filo_login_verified_at": "2026-12-01T13:43:16.152812+00:00",
+  "filo_login_verification_attempted_at": "2026-12-01T14:21:39.304409+00:00",
+  "filo_login_verification_status": "failed",
   "filo_upload_interval_policy_version": 3,
   "growth_tracking": {
     "daily_member_counts": {
@@ -374279,7 +374278,8 @@
       "expiry_deadline_verified_from_site_card": false,
       "expiry_estimated": false,
       "expiry_source": "unavailable",
-      "filo_upload_status": "pending",
+      "filo_skip_reason": "credentials_or_verified_login_unavailable",
+      "filo_upload_status": "skipped_unavailable",
       "historical_deal_eligible": false,
       "history_checked_at": "2026-12-01T12:48:10.760144+00:00",
       "history_days": 2,
