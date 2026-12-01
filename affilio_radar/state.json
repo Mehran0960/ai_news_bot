@@ -1,6 +1,6 @@
 {
-  "aparat_last_upload_attempt_at": "2026-12-01T13:00:44.781357+00:00",
-  "aparat_last_upload_success_at": "2026-12-01T13:00:48.487753+00:00",
+  "aparat_last_upload_attempt_at": "2026-12-01T13:42:55.259246+00:00",
+  "aparat_last_upload_success_at": "2026-12-01T13:42:59.079819+00:00",
   "catalog_sweep_handoff": {
     "deferred_ids": {},
     "last_handoff_at": "2026-12-01T13:14:36.339871+00:00",
@@ -364647,7 +364647,13 @@
       "youtube_upload_status": "skipped_stale_after_freshness_window"
     },
     "dkp-19163408": {
-      "aparat_upload_status": "pending",
+      "aparat_upload_started_at": "2026-12-01T13:42:55.259246+00:00",
+      "aparat_upload_status": "uploaded",
+      "aparat_uploaded_at": "2026-12-01T13:42:59.079819+00:00",
+      "aparat_video_hash": "pjndp57",
+      "aparat_video_record_id": "74476789",
+      "aparat_video_url": "https://www.aparat.com/v/pjndp57",
+      "aparat_visibility": "public",
       "bale_message_id": 2870,
       "bale_posted_at": "2026-12-01T13:40:47.812428+00:00",
       "brand": "نوزده نودیک",
@@ -364771,8 +364777,16 @@
       "telegram_posted_at": "2026-12-01T13:40:47.608558+00:00",
       "title": "لگینگ ورزشی مردانه نوزده نودیک مدل SH20 NB",
       "ts": 1796132441.642187,
-      "video_generation_status": "pending",
-      "youtube_upload_status": "pending"
+      "video_file_name": "offerchin-dkp-19163408.mp4",
+      "video_file_names": {
+        "aparat": "offerchin-dkp-19163408.mp4"
+      },
+      "video_generated_at": "2026-12-01T13:42:47.603104+00:00",
+      "video_generation_status": "generated",
+      "video_style_version": 7,
+      "youtube_last_error": "",
+      "youtube_skip_reason": "credentials_not_configured",
+      "youtube_upload_status": "skipped_unavailable"
     },
     "dkp-19192461": {
       "aparat_upload_started_at": "2026-11-17T19:20:57.311326+00:00",
