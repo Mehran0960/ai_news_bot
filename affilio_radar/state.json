@@ -1,6 +1,6 @@
 {
-  "aparat_last_upload_attempt_at": "2026-12-01T21:40:36.530355+00:00",
-  "aparat_last_upload_success_at": "2026-12-01T21:40:39.714430+00:00",
+  "aparat_last_upload_attempt_at": "2026-12-01T22:18:56.802042+00:00",
+  "aparat_last_upload_success_at": "2026-12-01T22:19:01.154792+00:00",
   "catalog_sweep_handoff": {
     "deferred_ids": {},
     "last_handoff_at": "2026-12-01T21:28:56.643750+00:00",
@@ -427047,7 +427047,13 @@
       "youtube_upload_status": "skipped_stale_after_freshness_window"
     },
     "dkp-21948810": {
-      "aparat_upload_status": "pending",
+      "aparat_upload_started_at": "2026-12-01T22:18:56.802042+00:00",
+      "aparat_upload_status": "uploaded",
+      "aparat_uploaded_at": "2026-12-01T22:19:01.154792+00:00",
+      "aparat_video_hash": "ofg7ubx",
+      "aparat_video_record_id": "74484295",
+      "aparat_video_url": "https://www.aparat.com/v/ofg7ubx",
+      "aparat_visibility": "public",
       "bale_message_id": 2884,
       "bale_posted_at": "2026-12-01T22:16:43.931497+00:00",
       "brand": "سایا",
@@ -427171,8 +427177,16 @@
       "telegram_posted_at": "2026-12-01T22:16:43.271349+00:00",
       "title": "جاروبرقی 2000 وات سایا مدل لوتوس LVC-2000",
       "ts": 1796163396.652112,
-      "video_generation_status": "pending",
-      "youtube_upload_status": "pending"
+      "video_file_name": "offerchin-dkp-21948810.mp4",
+      "video_file_names": {
+        "aparat": "offerchin-dkp-21948810.mp4"
+      },
+      "video_generated_at": "2026-12-01T22:18:49.048575+00:00",
+      "video_generation_status": "generated",
+      "video_style_version": 7,
+      "youtube_last_error": "",
+      "youtube_skip_reason": "credentials_not_configured",
+      "youtube_upload_status": "skipped_unavailable"
     },
     "dkp-21950317": {
       "aparat_skip_reason": "selection_outside_freshness_window",
