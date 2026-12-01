@@ -1,6 +1,6 @@
 {
-  "aparat_last_upload_attempt_at": "2026-12-01T08:12:38.145746+00:00",
-  "aparat_last_upload_success_at": "2026-12-01T08:12:44.115443+00:00",
+  "aparat_last_upload_attempt_at": "2026-12-01T08:53:56.623050+00:00",
+  "aparat_last_upload_success_at": "2026-12-01T08:54:00.884547+00:00",
   "catalog_sweep_handoff": {
     "deferred_ids": {},
     "last_handoff_at": "2026-12-01T08:34:45.613360+00:00",
@@ -450693,7 +450693,13 @@
       "youtube_upload_status": "skipped_stale_after_freshness_window"
     },
     "dkp-23047596": {
-      "aparat_upload_status": "pending",
+      "aparat_upload_started_at": "2026-12-01T08:53:56.623050+00:00",
+      "aparat_upload_status": "uploaded",
+      "aparat_uploaded_at": "2026-12-01T08:54:00.884547+00:00",
+      "aparat_video_hash": "bcfobvc",
+      "aparat_video_record_id": "74471959",
+      "aparat_video_url": "https://www.aparat.com/v/bcfobvc",
+      "aparat_visibility": "public",
       "bale_message_id": 2859,
       "bale_posted_at": "2026-12-01T08:52:44.241570+00:00",
       "brand": "",
@@ -450817,8 +450823,16 @@
       "telegram_posted_at": "2026-12-01T08:52:43.404150+00:00",
       "title": "سفره 4 نفره مدل چهارخانه و برگ کد 54 سایز 100×72 سانتی‌متر",
       "ts": 1796115155.343653,
-      "video_generation_status": "pending",
-      "youtube_upload_status": "pending"
+      "video_file_name": "offerchin-dkp-23047596.mp4",
+      "video_file_names": {
+        "aparat": "offerchin-dkp-23047596.mp4"
+      },
+      "video_generated_at": "2026-12-01T08:53:48.372849+00:00",
+      "video_generation_status": "generated",
+      "video_style_version": 7,
+      "youtube_last_error": "",
+      "youtube_skip_reason": "credentials_not_configured",
+      "youtube_upload_status": "skipped_unavailable"
     },
     "dkp-2305355": {
       "aparat_upload_started_at": "2026-11-27T14:12:20.142495+00:00",
