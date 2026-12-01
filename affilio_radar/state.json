@@ -1,6 +1,6 @@
 {
-  "aparat_last_upload_attempt_at": "2026-12-01T10:12:46.708810+00:00",
-  "aparat_last_upload_success_at": "2026-12-01T10:12:50.307687+00:00",
+  "aparat_last_upload_attempt_at": "2026-12-01T11:38:47.959735+00:00",
+  "aparat_last_upload_success_at": "2026-12-01T11:38:52.016096+00:00",
   "catalog_sweep_handoff": {
     "deferred_ids": {},
     "last_handoff_at": "2026-12-01T09:34:52.791770+00:00",
@@ -368536,7 +368536,13 @@
       "youtube_upload_status": "skipped_stale_after_freshness_window"
     },
     "dkp-19994724": {
-      "aparat_upload_status": "pending",
+      "aparat_upload_started_at": "2026-12-01T11:38:47.959735+00:00",
+      "aparat_upload_status": "uploaded",
+      "aparat_uploaded_at": "2026-12-01T11:38:52.016096+00:00",
+      "aparat_video_hash": "ptxfyuw",
+      "aparat_video_record_id": "74474768",
+      "aparat_video_url": "https://www.aparat.com/v/ptxfyuw",
+      "aparat_visibility": "public",
       "bale_message_id": 2865,
       "bale_posted_at": "2026-12-01T11:36:44.901458+00:00",
       "brand": "انتشارات مون",
@@ -368660,8 +368666,16 @@
       "telegram_posted_at": "2026-12-01T11:36:44.240957+00:00",
       "title": "کتاب هنر زندگي كردن اثر تیک نات هان ترجمه حسین ارا انتشارات مون",
       "ts": 1796124996.787833,
-      "video_generation_status": "pending",
-      "youtube_upload_status": "pending"
+      "video_file_name": "offerchin-dkp-19994724.mp4",
+      "video_file_names": {
+        "aparat": "offerchin-dkp-19994724.mp4"
+      },
+      "video_generated_at": "2026-12-01T11:38:41.569990+00:00",
+      "video_generation_status": "generated",
+      "video_style_version": 7,
+      "youtube_last_error": "",
+      "youtube_skip_reason": "credentials_not_configured",
+      "youtube_upload_status": "skipped_unavailable"
     },
     "dkp-20057329": {
       "aparat_upload_started_at": "2026-11-20T05:28:46.685530+00:00",
