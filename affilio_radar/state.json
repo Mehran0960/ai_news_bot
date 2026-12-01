@@ -1,6 +1,6 @@
 {
-  "aparat_last_upload_attempt_at": "2026-12-01T06:13:57.591812+00:00",
-  "aparat_last_upload_success_at": "2026-12-01T06:14:03.071240+00:00",
+  "aparat_last_upload_attempt_at": "2026-12-01T07:00:53.953527+00:00",
+  "aparat_last_upload_success_at": "2026-12-01T07:00:57.704231+00:00",
   "catalog_sweep_handoff": {
     "deferred_ids": {},
     "last_handoff_at": "2026-12-01T06:19:02.396565+00:00",
@@ -407253,7 +407253,13 @@
       "youtube_visual_repair_completed_at": ""
     },
     "dkp-22671500": {
-      "aparat_upload_status": "pending",
+      "aparat_upload_started_at": "2026-12-01T07:00:53.953527+00:00",
+      "aparat_upload_status": "uploaded",
+      "aparat_uploaded_at": "2026-12-01T07:00:57.704231+00:00",
+      "aparat_video_hash": "epv6218",
+      "aparat_video_record_id": "74469925",
+      "aparat_video_url": "https://www.aparat.com/v/epv6218",
+      "aparat_visibility": "public",
       "bale_message_id": 2856,
       "bale_posted_at": "2026-12-01T06:58:52.733611+00:00",
       "brand": "",
@@ -407445,8 +407451,16 @@
       "telegram_posted_at": "2026-12-01T06:58:51.549370+00:00",
       "title": "تبر چندکاره آیدی تولز مدل TacticalX1",
       "ts": 1796108323.814016,
-      "video_generation_status": "pending",
-      "youtube_upload_status": "pending"
+      "video_file_name": "offerchin-dkp-22671500.mp4",
+      "video_file_names": {
+        "aparat": "offerchin-dkp-22671500.mp4"
+      },
+      "video_generated_at": "2026-12-01T07:00:47.439708+00:00",
+      "video_generation_status": "generated",
+      "video_style_version": 7,
+      "youtube_last_error": "",
+      "youtube_skip_reason": "credentials_not_configured",
+      "youtube_upload_status": "skipped_unavailable"
     },
     "dkp-22672843": {
       "aparat_skip_reason": "selection_outside_freshness_window",
