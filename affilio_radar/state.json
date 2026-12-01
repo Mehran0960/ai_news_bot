@@ -1,6 +1,6 @@
 {
-  "aparat_last_upload_attempt_at": "2026-12-01T15:06:51.686463+00:00",
-  "aparat_last_upload_success_at": "2026-12-01T15:06:55.509751+00:00",
+  "aparat_last_upload_attempt_at": "2026-12-01T15:53:54.359244+00:00",
+  "aparat_last_upload_success_at": "2026-12-01T15:53:58.865595+00:00",
   "catalog_sweep_handoff": {
     "deferred_ids": {},
     "last_handoff_at": "2026-12-01T14:23:49.702305+00:00",
@@ -403656,7 +403656,13 @@
       "youtube_upload_status": "skipped_stale_after_freshness_window"
     },
     "dkp-21110107": {
-      "aparat_upload_status": "pending",
+      "aparat_upload_started_at": "2026-12-01T15:53:54.359244+00:00",
+      "aparat_upload_status": "uploaded",
+      "aparat_uploaded_at": "2026-12-01T15:53:58.865595+00:00",
+      "aparat_video_hash": "uayk4g1",
+      "aparat_video_record_id": "74478966",
+      "aparat_video_url": "https://www.aparat.com/v/uayk4g1",
+      "aparat_visibility": "public",
       "bale_message_id": 2874,
       "bale_posted_at": "2026-12-01T15:52:48.740556+00:00",
       "brand": "",
@@ -403780,8 +403786,16 @@
       "telegram_posted_at": "2026-12-01T15:52:47.993434+00:00",
       "title": "سرهمی ورزشی زنانه مدل Bravora کد M5527",
       "ts": 1796140360.09114,
-      "video_generation_status": "pending",
-      "youtube_upload_status": "pending"
+      "video_file_name": "offerchin-dkp-21110107.mp4",
+      "video_file_names": {
+        "aparat": "offerchin-dkp-21110107.mp4"
+      },
+      "video_generated_at": "2026-12-01T15:53:48.419577+00:00",
+      "video_generation_status": "generated",
+      "video_style_version": 7,
+      "youtube_last_error": "",
+      "youtube_skip_reason": "credentials_not_configured",
+      "youtube_upload_status": "skipped_unavailable"
     },
     "dkp-21110391": {
       "aparat_upload_started_at": "2026-11-25T22:04:25.211810+00:00",
