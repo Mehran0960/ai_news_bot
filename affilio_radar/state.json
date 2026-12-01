@@ -1,6 +1,6 @@
 {
-  "aparat_last_upload_attempt_at": "2026-12-01T00:18:52.289353+00:00",
-  "aparat_last_upload_success_at": "2026-12-01T00:18:56.327725+00:00",
+  "aparat_last_upload_attempt_at": "2026-12-01T00:52:43.051135+00:00",
+  "aparat_last_upload_success_at": "2026-12-01T00:52:46.606543+00:00",
   "catalog_sweep_handoff": {
     "deferred_ids": {},
     "last_handoff_at": "2026-12-01T00:22:41.198955+00:00",
@@ -424960,7 +424960,13 @@
       "youtube_upload_status": "skipped_stale_after_freshness_window"
     },
     "dkp-22948308": {
-      "aparat_upload_status": "pending",
+      "aparat_upload_started_at": "2026-12-01T00:52:43.051135+00:00",
+      "aparat_upload_status": "uploaded",
+      "aparat_uploaded_at": "2026-12-01T00:52:46.606543+00:00",
+      "aparat_video_hash": "hmgt9fy",
+      "aparat_video_record_id": "74466975",
+      "aparat_video_url": "https://www.aparat.com/v/hmgt9fy",
+      "aparat_visibility": "public",
       "bale_message_id": 2844,
       "bale_posted_at": "2026-12-01T00:50:32.700560+00:00",
       "brand": "",
@@ -425084,8 +425090,16 @@
       "telegram_posted_at": "2026-12-01T00:50:32.154913+00:00",
       "title": "کفش تخت زنانه مدل عروسکی پاپیونی",
       "ts": 1796086227.358763,
-      "video_generation_status": "pending",
-      "youtube_upload_status": "pending"
+      "video_file_name": "offerchin-dkp-22948308.mp4",
+      "video_file_names": {
+        "aparat": "offerchin-dkp-22948308.mp4"
+      },
+      "video_generated_at": "2026-12-01T00:52:35.317304+00:00",
+      "video_generation_status": "generated",
+      "video_style_version": 7,
+      "youtube_last_error": "",
+      "youtube_skip_reason": "credentials_not_configured",
+      "youtube_upload_status": "skipped_unavailable"
     },
     "dkp-22949493": {
       "aparat_upload_started_at": "2026-11-23T03:53:45.696880+00:00",
