@@ -1,6 +1,6 @@
 {
-  "aparat_last_upload_attempt_at": "2026-12-01T14:20:52.065331+00:00",
-  "aparat_last_upload_success_at": "2026-12-01T14:20:56.594205+00:00",
+  "aparat_last_upload_attempt_at": "2026-12-01T15:06:51.686463+00:00",
+  "aparat_last_upload_success_at": "2026-12-01T15:06:55.509751+00:00",
   "catalog_sweep_handoff": {
     "deferred_ids": {},
     "last_handoff_at": "2026-12-01T14:23:49.702305+00:00",
@@ -415222,7 +415222,13 @@
       "youtube_upload_status": "skipped_stale_after_freshness_window"
     },
     "dkp-21571366": {
-      "aparat_upload_status": "pending",
+      "aparat_upload_started_at": "2026-12-01T15:06:51.686463+00:00",
+      "aparat_upload_status": "uploaded",
+      "aparat_uploaded_at": "2026-12-01T15:06:55.509751+00:00",
+      "aparat_video_hash": "xsd5p43",
+      "aparat_video_record_id": "74478211",
+      "aparat_video_url": "https://www.aparat.com/v/xsd5p43",
+      "aparat_visibility": "public",
       "bale_message_id": 2873,
       "bale_posted_at": "2026-12-01T15:03:55.536725+00:00",
       "brand": "",
@@ -415346,8 +415352,16 @@
       "telegram_posted_at": "2026-12-01T15:03:54.579355+00:00",
       "title": "کیسه آب گرم برقی مدل عروسکی با ظرفیت 350 میلی لیتر",
       "ts": 1796137427.649552,
-      "video_generation_status": "pending",
-      "youtube_upload_status": "pending"
+      "video_file_name": "offerchin-dkp-21571366.mp4",
+      "video_file_names": {
+        "aparat": "offerchin-dkp-21571366.mp4"
+      },
+      "video_generated_at": "2026-12-01T15:06:45.226869+00:00",
+      "video_generation_status": "generated",
+      "video_style_version": 7,
+      "youtube_last_error": "",
+      "youtube_skip_reason": "credentials_not_configured",
+      "youtube_upload_status": "skipped_unavailable"
     },
     "dkp-21576074": {
       "aparat_upload_started_at": "2026-11-17T22:59:14.829022+00:00",
