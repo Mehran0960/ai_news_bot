@@ -7872,196 +7872,6 @@
   "content_delivery_history": [
     {
       "attempt_count": 1,
-      "content_id": "dkp-3966457",
-      "content_type": "product",
-      "last_attempt_at": "2026-11-25T18:54:27.530777+00:00",
-      "last_detail": "telegram=sent,bale=sent,rubika=sent,eitaa=not_connected",
-      "next_attempt_at": "2026-11-25T18:52:45.385014+00:00",
-      "payload": {
-        "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-3966457%2F",
-        "availability": "in_stock",
-        "availability_source": "digikala_api",
-        "brand": "دبلیو ام اف",
-        "caption_experiment_id": "offerchin-caption-v1",
-        "caption_variant": "A",
-        "catalog_best_selling_category_id": "6362",
-        "catalog_best_selling_category_name": "قیچی آشپزخانه",
-        "catalog_best_selling_rank": 9,
-        "catalog_best_selling_ranks_by_category": {
-          "6362": {
-            "category_name": "قیچی آشپزخانه",
-            "observed_at": "2026-11-25T03:49:38.331471+00:00",
-            "rank": 9,
-            "rank_history": [
-              {
-                "category_name": "قیچی آشپزخانه",
-                "observed_at": "2026-11-25T03:49:38.331471+00:00",
-                "rank": 9
-              }
-            ]
-          }
-        },
-        "catalog_cycle_completed_at": "2026-11-25T04:20:36.570568+00:00",
-        "catalog_cycle_snapshot_rank": 96,
-        "catalog_rank_observed_at": "2026-11-25T03:49:38.331471+00:00",
-        "catalog_sort_mode": "best_selling",
-        "category": "home",
-        "checked_at": "2026-11-25T04:23:39.219829+00:00",
-        "click_count_30d": 0,
-        "content_id": "dkp-3966457",
-        "creative_experiment_id": "offerchin-creative-v1",
-        "creative_variant": "B",
-        "current_demand_verified": false,
-        "current_price": 4182520,
-        "deal_expires_at": "",
-        "demand_observed_at": "",
-        "demand_signal_source": "",
-        "demand_window_hours": 0.0,
-        "discount_attractiveness_evidence": "fresh_independent_history_or_market",
-        "discount_attractiveness_minimum_for_publication": 40.0,
-        "discount_attractiveness_score": 78.33,
-        "discount_percent": 38,
-        "discount_vs_30d_median_pct": 38,
-        "expiry_deadline_verified_directly": false,
-        "expiry_deadline_verified_from_site_card": false,
-        "expiry_estimated": false,
-        "expiry_source": "unavailable",
-        "has_affiliate_link": true,
-        "historical_deal_eligible": true,
-        "historical_discount_savings_toman": 2563480,
-        "history_checked_at": "2026-11-25T04:23:59.302140+00:00",
-        "history_days": 30,
-        "history_end_day": "1405/09/02",
-        "history_high_toman": 6746000,
-        "history_last_price_toman": 4199000,
-        "history_low_toman": 4199000,
-        "history_match_delta_pct": 0,
-        "history_median_toman": 6746000,
-        "history_source": "digikala_price_chart",
-        "history_stable_low_toman": 4199000,
-        "history_start_day": "1405/08/03",
-        "history_status": "verified",
-        "history_variant": "مشکی",
-        "history_variant_match": "label",
-        "image_url": "https://dkstatics-public.digikala.com/digikala-products/0760f7cb9edf1ed05561bae83b3d9197c9bf396c_1607681478.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90",
-        "market_error": "RuntimeError",
-        "market_price_advantage_pct": null,
-        "market_publish_blocked": false,
-        "market_query": "قیچی آشپزخانه دبلیو ام اف مدل R",
-        "market_status": "unavailable",
-        "market_value_status": "unknown",
-        "merchant": "دیجی‌کالا",
-        "offerchin_four_factor": {
-          "balanced_score": 89.05,
-          "dimensions": [
-            "live_demand",
-            "generality",
-            "discount_attractiveness"
-          ],
-          "discount_attractiveness": 78.33,
-          "discount_evidence": "fresh_independent_history_or_market",
-          "generality": 92.0,
-          "generality_group": "kitchen_food",
-          "live_demand": 99.47,
-          "policy_version": "offerchin_three_factor_harmonic_v5",
-          "price_independent": true,
-          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
-          "scored_at": "2026-11-25T04:24:10.067190+00:00",
-          "weakest_factor_score": 78.33
-        },
-        "original_price": 6746000,
-        "pct_above_stable_low": 0,
-        "product_id": "dkp-3966457",
-        "product_url": "https://www.digikala.com/product/dkp-3966457/",
-        "promo_score": 34,
-        "publication_policy": "offerchin_three_factor_harmonic_v5",
-        "qualifies_as_deal": true,
-        "rating": 3.8,
-        "recent_review_growth_7d": 0,
-        "recent_review_growth_window": 0,
-        "review_count": 2,
-        "savings_toman": 2563480,
-        "selection_bestseller_category_count": 1,
-        "selection_bestseller_rank": 9,
-        "selection_bestseller_rank_improvement": 0,
-        "selection_demand_evidence": "digikala_native_bestseller_rank",
-        "selection_demand_quality": "direct_relative_sales_rank_not_units_sold",
-        "selection_demand_scope": "digikala_store_only",
-        "selection_discount_band": "1%+",
-        "selection_discount_floor": 1,
-        "selection_fallback_mode": "normal",
-        "selection_four_factor": {
-          "balanced_score": 89.05,
-          "dimensions": [
-            "live_demand",
-            "generality",
-            "discount_attractiveness"
-          ],
-          "discount_attractiveness": 78.33,
-          "discount_evidence": "fresh_independent_history_or_market",
-          "generality": 92.0,
-          "generality_group": "kitchen_food",
-          "live_demand": 99.47,
-          "policy_version": "offerchin_three_factor_harmonic_v5",
-          "price_independent": true,
-          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
-          "scored_at": "2026-11-25T04:24:10.067190+00:00",
-          "weakest_factor_score": 78.33
-        },
-        "selection_review_growth_evidence": "none",
-        "selection_value_evidence": "independently_verified",
-        "sequence_number": 1844,
-        "title": "قیچی آشپزخانه دبلیو ام اف مدل R",
-        "variant_label": "مشکی"
-      },
-      "platforms": {
-        "aparat": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "bale": {
-          "attempt_started_at": "2026-11-25T18:54:27.530777+00:00",
-          "attempts": 1,
-          "status": "sent",
-          "updated_at": "2026-11-25T18:54:35.678733+00:00"
-        },
-        "eitaa": {
-          "attempts": 0,
-          "last_error": "credentials_not_configured",
-          "status": "not_connected",
-          "updated_at": "2026-11-25T18:54:27.530777+00:00"
-        },
-        "filo": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "rubika": {
-          "attempt_started_at": "2026-11-25T18:54:27.530777+00:00",
-          "attempts": 1,
-          "status": "sent",
-          "updated_at": "2026-11-25T18:54:39.315601+00:00"
-        },
-        "telegram": {
-          "attempt_started_at": "2026-11-25T18:54:27.530777+00:00",
-          "attempts": 1,
-          "status": "sent",
-          "updated_at": "2026-11-25T18:54:34.650802+00:00"
-        },
-        "youtube": {
-          "attempts": 0,
-          "status": "pending"
-        }
-      },
-      "product_id": "dkp-3966457",
-      "product_plan_cycle_id": "2026-11-25T18:14:05.815883+00:00",
-      "scheduled_at": "2026-11-25T18:52:45.385014+00:00",
-      "selected_at": "2026-11-25T04:24:14.575548+00:00",
-      "sequence_number": 1844,
-      "status": "published",
-      "updated_at": "2026-11-25T18:54:39.679524+00:00"
-    },
-    {
-      "attempt_count": 1,
       "content_id": "dkp-21249222",
       "content_type": "product",
       "last_attempt_at": "2026-11-25T19:34:13.682728+00:00",
@@ -45040,6 +44850,193 @@
       "sequence_number": 2043,
       "status": "published",
       "updated_at": "2026-12-01T07:36:43.774489+00:00"
+    },
+    {
+      "attempt_count": 1,
+      "content_id": "dkp-7744683",
+      "content_type": "product",
+      "last_attempt_at": "2026-12-01T08:10:31.749503+00:00",
+      "last_detail": "telegram=sent,bale=sent,rubika=sent,eitaa=not_connected",
+      "next_attempt_at": "2026-12-01T08:09:43.773148+00:00",
+      "payload": {
+        "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-7744683%2F",
+        "availability": "in_stock",
+        "availability_source": "digikala_api",
+        "brand": "انتشارات یوشیتا",
+        "caption_experiment_id": "offerchin-caption-v1",
+        "caption_variant": "B",
+        "catalog_best_selling_category_id": "11599",
+        "catalog_best_selling_category_name": "کتاب موفقیت و رشد فردی",
+        "catalog_best_selling_rank": 3,
+        "catalog_best_selling_ranks_by_category": {
+          "11599": {
+            "category_name": "کتاب موفقیت و رشد فردی",
+            "observed_at": "2026-11-30T21:33:37.648758+00:00",
+            "rank": 3,
+            "rank_history": [
+              {
+                "category_name": "کتاب موفقیت و رشد فردی",
+                "observed_at": "2026-11-30T21:33:37.648758+00:00",
+                "rank": 3
+              }
+            ]
+          }
+        },
+        "catalog_cycle_completed_at": "2026-12-01T03:33:32.378342+00:00",
+        "catalog_cycle_snapshot_rank": 461,
+        "catalog_rank_observed_at": "2026-11-30T21:33:37.648758+00:00",
+        "catalog_sort_mode": "best_selling",
+        "category": "books_stationery",
+        "checked_at": "2026-12-01T06:23:28.227657+00:00",
+        "click_count_30d": 0,
+        "content_id": "dkp-7744683",
+        "creative_experiment_id": "offerchin-creative-v1",
+        "creative_variant": "A",
+        "current_demand_verified": false,
+        "current_price": 175690,
+        "deal_expires_at": "",
+        "demand_observed_at": "",
+        "demand_signal_source": "",
+        "demand_window_hours": 0.0,
+        "discount_attractiveness_evidence": "live_retailer_markdown_only",
+        "discount_attractiveness_minimum_for_publication": 40.0,
+        "discount_attractiveness_score": 66.32,
+        "discount_percent": 71,
+        "discount_vs_30d_median_pct": 0,
+        "expiry_deadline_verified_directly": false,
+        "expiry_deadline_verified_from_site_card": false,
+        "expiry_estimated": false,
+        "expiry_source": "unavailable",
+        "has_affiliate_link": true,
+        "historical_deal_eligible": false,
+        "historical_discount_savings_toman": 0,
+        "history_checked_at": "2026-12-01T06:23:54.905299+00:00",
+        "history_days": 1,
+        "history_end_day": "2026-12-01",
+        "history_high_toman": 175690,
+        "history_low_toman": 175690,
+        "history_median_toman": 175690,
+        "history_source": "radar_daily_snapshots",
+        "history_stable_low_toman": null,
+        "history_start_day": "2026-12-01",
+        "history_status": "pending_history",
+        "image_url": "https://dkstatics-public.digikala.com/digikala-products/2815acc47af6a50ec38de28c5053a104861a0ffe_1643793937.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90",
+        "market_check_cached": true,
+        "market_error": "no_sufficiently_similar_in_stock_product",
+        "market_match_score": 0,
+        "market_price_advantage_pct": null,
+        "market_publish_blocked": false,
+        "market_query": "کتاب اول عاشق خودت باش اثر مارک رکلاو انتشارات یوشیتا",
+        "market_status": "no_confident_match",
+        "market_value_status": "unknown",
+        "merchant": "دیجی‌کالا",
+        "offerchin_four_factor": {
+          "balanced_score": 73.77,
+          "dimensions": [
+            "live_demand",
+            "generality",
+            "discount_attractiveness"
+          ],
+          "discount_attractiveness": 66.32,
+          "discount_evidence": "live_retailer_markdown_only",
+          "generality": 68.0,
+          "generality_group": "books_learning",
+          "live_demand": 91.9,
+          "policy_version": "offerchin_three_factor_harmonic_v5",
+          "price_independent": true,
+          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
+          "scored_at": "2026-12-01T06:24:05.879511+00:00",
+          "weakest_factor_score": 66.32
+        },
+        "original_price": 600000,
+        "pct_above_stable_low": null,
+        "product_id": "dkp-7744683",
+        "product_url": "https://www.digikala.com/product/dkp-7744683/",
+        "promo_score": 51,
+        "publication_policy": "offerchin_three_factor_harmonic_v5",
+        "qualifies_as_deal": true,
+        "rating": 4.6,
+        "recent_review_growth_7d": 0,
+        "recent_review_growth_window": 0,
+        "review_count": 361,
+        "savings_toman": 424310,
+        "selection_bestseller_category_count": 1,
+        "selection_bestseller_rank": 3,
+        "selection_bestseller_rank_improvement": 0,
+        "selection_demand_evidence": "digikala_native_bestseller_rank",
+        "selection_demand_quality": "direct_relative_sales_rank_not_units_sold",
+        "selection_demand_scope": "digikala_store_only",
+        "selection_discount_band": "1%+",
+        "selection_discount_floor": 1,
+        "selection_fallback_mode": "normal",
+        "selection_four_factor": {
+          "balanced_score": 73.77,
+          "dimensions": [
+            "live_demand",
+            "generality",
+            "discount_attractiveness"
+          ],
+          "discount_attractiveness": 66.32,
+          "discount_evidence": "live_retailer_markdown_only",
+          "generality": 68.0,
+          "generality_group": "books_learning",
+          "live_demand": 91.9,
+          "policy_version": "offerchin_three_factor_harmonic_v5",
+          "price_independent": true,
+          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
+          "scored_at": "2026-12-01T06:24:05.879511+00:00",
+          "weakest_factor_score": 66.32
+        },
+        "selection_review_growth_evidence": "none",
+        "selection_value_evidence": "retailer_listed_markdown_only",
+        "sequence_number": 2044,
+        "title": "کتاب اول عاشق خودت باش اثر مارک رکلاو انتشارات یوشیتا"
+      },
+      "platforms": {
+        "aparat": {
+          "attempts": 0,
+          "status": "pending"
+        },
+        "bale": {
+          "attempt_started_at": "2026-12-01T08:10:31.749503+00:00",
+          "attempts": 1,
+          "status": "sent",
+          "updated_at": "2026-12-01T08:10:37.880928+00:00"
+        },
+        "eitaa": {
+          "attempts": 0,
+          "last_error": "credentials_not_configured",
+          "status": "not_connected",
+          "updated_at": "2026-12-01T08:10:31.749503+00:00"
+        },
+        "filo": {
+          "attempts": 0,
+          "status": "pending"
+        },
+        "rubika": {
+          "attempt_started_at": "2026-12-01T08:10:31.749503+00:00",
+          "attempts": 1,
+          "status": "sent",
+          "updated_at": "2026-12-01T08:10:42.582529+00:00"
+        },
+        "telegram": {
+          "attempt_started_at": "2026-12-01T08:10:31.749503+00:00",
+          "attempts": 1,
+          "status": "sent",
+          "updated_at": "2026-12-01T08:10:37.307332+00:00"
+        },
+        "youtube": {
+          "attempts": 0,
+          "status": "pending"
+        }
+      },
+      "product_id": "dkp-7744683",
+      "product_plan_cycle_id": "2026-12-01T03:33:32.378342+00:00",
+      "scheduled_at": "2026-12-01T08:09:43.773148+00:00",
+      "selected_at": "2026-12-01T06:24:09.634428+00:00",
+      "sequence_number": 2044,
+      "status": "published",
+      "updated_at": "2026-12-01T08:10:42.994640+00:00"
     }
   ],
   "content_delivery_last_enqueue_summary": {
@@ -45054,7 +45051,7 @@
       "attempt_count": 0,
       "content_id": "dkp-1957750",
       "content_type": "product",
-      "next_attempt_at": "2026-12-01T09:21:43.773148+00:00",
+      "next_attempt_at": "2026-12-01T09:22:42.993455+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-1957750%2F",
         "availability": "in_stock",
@@ -45244,7 +45241,7 @@
       },
       "product_id": "dkp-1957750",
       "product_plan_cycle_id": "2026-12-01T03:33:32.378342+00:00",
-      "scheduled_at": "2026-12-01T09:21:43.773148+00:00",
+      "scheduled_at": "2026-12-01T09:22:42.993455+00:00",
       "selected_at": "2026-12-01T07:44:49.308548+00:00",
       "sequence_number": 2046,
       "status": "queued"
@@ -45253,7 +45250,7 @@
       "attempt_count": 0,
       "content_id": "dkp-23047596",
       "content_type": "product",
-      "next_attempt_at": "2026-12-01T08:49:43.773148+00:00",
+      "next_attempt_at": "2026-12-01T08:50:42.993455+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-23047596%2F",
         "availability": "in_stock",
@@ -45415,185 +45412,9 @@
       },
       "product_id": "dkp-23047596",
       "product_plan_cycle_id": "2026-12-01T03:33:32.378342+00:00",
-      "scheduled_at": "2026-12-01T08:49:43.773148+00:00",
+      "scheduled_at": "2026-12-01T08:50:42.993455+00:00",
       "selected_at": "2026-12-01T07:22:46.986340+00:00",
       "sequence_number": 2045,
-      "status": "queued"
-    },
-    "dkp-7744683": {
-      "attempt_count": 0,
-      "content_id": "dkp-7744683",
-      "content_type": "product",
-      "next_attempt_at": "2026-12-01T08:09:43.773148+00:00",
-      "payload": {
-        "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-7744683%2F",
-        "availability": "in_stock",
-        "availability_source": "digikala_api",
-        "brand": "انتشارات یوشیتا",
-        "caption_experiment_id": "offerchin-caption-v1",
-        "caption_variant": "B",
-        "catalog_best_selling_category_id": "11599",
-        "catalog_best_selling_category_name": "کتاب موفقیت و رشد فردی",
-        "catalog_best_selling_rank": 3,
-        "catalog_best_selling_ranks_by_category": {
-          "11599": {
-            "category_name": "کتاب موفقیت و رشد فردی",
-            "observed_at": "2026-11-30T21:33:37.648758+00:00",
-            "rank": 3,
-            "rank_history": [
-              {
-                "category_name": "کتاب موفقیت و رشد فردی",
-                "observed_at": "2026-11-30T21:33:37.648758+00:00",
-                "rank": 3
-              }
-            ]
-          }
-        },
-        "catalog_cycle_completed_at": "2026-12-01T03:33:32.378342+00:00",
-        "catalog_cycle_snapshot_rank": 461,
-        "catalog_rank_observed_at": "2026-11-30T21:33:37.648758+00:00",
-        "catalog_sort_mode": "best_selling",
-        "category": "books_stationery",
-        "checked_at": "2026-12-01T06:23:28.227657+00:00",
-        "click_count_30d": 0,
-        "content_id": "dkp-7744683",
-        "creative_experiment_id": "offerchin-creative-v1",
-        "creative_variant": "A",
-        "current_demand_verified": false,
-        "current_price": 175690,
-        "deal_expires_at": "",
-        "demand_observed_at": "",
-        "demand_signal_source": "",
-        "demand_window_hours": 0.0,
-        "discount_attractiveness_evidence": "live_retailer_markdown_only",
-        "discount_attractiveness_minimum_for_publication": 40.0,
-        "discount_attractiveness_score": 66.32,
-        "discount_percent": 71,
-        "discount_vs_30d_median_pct": 0,
-        "expiry_deadline_verified_directly": false,
-        "expiry_deadline_verified_from_site_card": false,
-        "expiry_estimated": false,
-        "expiry_source": "unavailable",
-        "has_affiliate_link": true,
-        "historical_deal_eligible": false,
-        "historical_discount_savings_toman": 0,
-        "history_checked_at": "2026-12-01T06:23:54.905299+00:00",
-        "history_days": 1,
-        "history_end_day": "2026-12-01",
-        "history_high_toman": 175690,
-        "history_low_toman": 175690,
-        "history_median_toman": 175690,
-        "history_source": "radar_daily_snapshots",
-        "history_stable_low_toman": null,
-        "history_start_day": "2026-12-01",
-        "history_status": "pending_history",
-        "image_url": "https://dkstatics-public.digikala.com/digikala-products/2815acc47af6a50ec38de28c5053a104861a0ffe_1643793937.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90",
-        "market_check_cached": true,
-        "market_error": "no_sufficiently_similar_in_stock_product",
-        "market_match_score": 0,
-        "market_price_advantage_pct": null,
-        "market_publish_blocked": false,
-        "market_query": "کتاب اول عاشق خودت باش اثر مارک رکلاو انتشارات یوشیتا",
-        "market_status": "no_confident_match",
-        "market_value_status": "unknown",
-        "merchant": "دیجی‌کالا",
-        "offerchin_four_factor": {
-          "balanced_score": 73.77,
-          "dimensions": [
-            "live_demand",
-            "generality",
-            "discount_attractiveness"
-          ],
-          "discount_attractiveness": 66.32,
-          "discount_evidence": "live_retailer_markdown_only",
-          "generality": 68.0,
-          "generality_group": "books_learning",
-          "live_demand": 91.9,
-          "policy_version": "offerchin_three_factor_harmonic_v5",
-          "price_independent": true,
-          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
-          "scored_at": "2026-12-01T06:24:05.879511+00:00",
-          "weakest_factor_score": 66.32
-        },
-        "original_price": 600000,
-        "pct_above_stable_low": null,
-        "product_id": "dkp-7744683",
-        "product_url": "https://www.digikala.com/product/dkp-7744683/",
-        "promo_score": 51,
-        "publication_policy": "offerchin_three_factor_harmonic_v5",
-        "qualifies_as_deal": true,
-        "rating": 4.6,
-        "recent_review_growth_7d": 0,
-        "recent_review_growth_window": 0,
-        "review_count": 361,
-        "savings_toman": 424310,
-        "selection_bestseller_category_count": 1,
-        "selection_bestseller_rank": 3,
-        "selection_bestseller_rank_improvement": 0,
-        "selection_demand_evidence": "digikala_native_bestseller_rank",
-        "selection_demand_quality": "direct_relative_sales_rank_not_units_sold",
-        "selection_demand_scope": "digikala_store_only",
-        "selection_discount_band": "1%+",
-        "selection_discount_floor": 1,
-        "selection_fallback_mode": "normal",
-        "selection_four_factor": {
-          "balanced_score": 73.77,
-          "dimensions": [
-            "live_demand",
-            "generality",
-            "discount_attractiveness"
-          ],
-          "discount_attractiveness": 66.32,
-          "discount_evidence": "live_retailer_markdown_only",
-          "generality": 68.0,
-          "generality_group": "books_learning",
-          "live_demand": 91.9,
-          "policy_version": "offerchin_three_factor_harmonic_v5",
-          "price_independent": true,
-          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
-          "scored_at": "2026-12-01T06:24:05.879511+00:00",
-          "weakest_factor_score": 66.32
-        },
-        "selection_review_growth_evidence": "none",
-        "selection_value_evidence": "retailer_listed_markdown_only",
-        "sequence_number": 2044,
-        "title": "کتاب اول عاشق خودت باش اثر مارک رکلاو انتشارات یوشیتا"
-      },
-      "platforms": {
-        "aparat": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "bale": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "eitaa": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "filo": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "rubika": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "telegram": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "youtube": {
-          "attempts": 0,
-          "status": "pending"
-        }
-      },
-      "product_id": "dkp-7744683",
-      "product_plan_cycle_id": "2026-12-01T03:33:32.378342+00:00",
-      "scheduled_at": "2026-12-01T08:09:43.773148+00:00",
-      "selected_at": "2026-12-01T06:24:09.634428+00:00",
-      "sequence_number": 2044,
       "status": "queued"
     }
   },
@@ -173210,7 +173031,7 @@
       "body": "برای وسایل خانه، ابتدا فضای نصب و مسیر عبور کالا را اندازه بگیر. عرض در، راه‌پله، آسانسور و محل قرارگیری را هم حساب کن. به ابعاد بسته‌بندی و خود محصول توجه کن؛ عکس‌ها همیشه مقیاس واقعی را نشان نمی‌دهند.",
       "content_fingerprint": "6879b6a9ecb7698c71449134da41ead6988530aa58471a198e4b2c075b49143d",
       "content_id": "editorial:measure-room-size",
-      "delivery_duration_seconds": 1.9,
+      "delivery_duration_seconds": 1.8,
       "delivery_event_id": "editorial:measure-room-size:sequence:1554",
       "destinations": {
         "aparat": {
@@ -173273,8 +173094,8 @@
       "attempt_count": 0,
       "content_id": "editorial:measure-room-size",
       "content_type": "editorial",
-      "delivery_duration_seconds": 1.9,
-      "delivery_started_at": "2026-12-01T07:44:50.731595+00:00",
+      "delivery_duration_seconds": 1.8,
+      "delivery_started_at": "2026-12-01T08:10:44.103710+00:00",
       "next_attempt_at": "2026-11-18T03:07:19.173867+00:00",
       "payload": {
         "body": "برای وسایل خانه، ابتدا فضای نصب و مسیر عبور کالا را اندازه بگیر. عرض در، راه‌پله، آسانسور و محل قرارگیری را هم حساب کن. به ابعاد بسته‌بندی و خود محصول توجه کن؛ عکس‌ها همیشه مقیاس واقعی را نشان نمی‌دهند.",
@@ -173816,13 +173637,13 @@
       }
     }
   },
-  "last_channel_published_at": "2026-12-01T07:36:43.773148+00:00",
+  "last_channel_published_at": "2026-12-01T08:10:42.993455+00:00",
   "last_content_selection_at": "2026-12-01T07:44:49.308548+00:00",
   "last_editorial_attempt_at": "2026-11-18T02:10:38.177140+00:00",
   "last_editorial_confirmed_at": "2026-11-18T02:10:49.933296+00:00",
   "last_editorial_empty_bank_check_at": "2026-11-18T01:24:46.585898+00:00",
-  "last_product_channel_published_at": "2026-12-01T07:36:43.773148+00:00",
-  "last_published_at": "2026-12-01T07:36:43.773148+00:00",
+  "last_product_channel_published_at": "2026-12-01T08:10:42.993455+00:00",
+  "last_published_at": "2026-12-01T08:10:42.993455+00:00",
   "market_price_api_checks": {
     "dkp-10003939": {
       "checked_at": "2026-11-15T16:33:16.406305+00:00",
@@ -233114,8 +232935,8 @@
     }
   },
   "product_publication_cadence": {
-    "calculated_at": "2026-12-01T07:44:49.308548+00:00",
-    "candidate_count": 3,
+    "calculated_at": "2026-12-01T08:10:42.993468+00:00",
+    "candidate_count": 2,
     "catalog_cycle_id": "2026-12-01T03:33:32.378342+00:00",
     "current_cycle_started_at": "2026-12-01T03:33:32.743325+00:00",
     "daily_post_limit": 72,
@@ -233123,42 +232944,41 @@
     "estimated_clean_cycle_seconds": 22786,
     "estimated_next_clean_scan_at": "2026-12-01T09:53:18.743325+00:00",
     "first_slot_due_now": false,
-    "interval_minutes": 45.528,
-    "interval_seconds": 2731.6567256666663,
+    "interval_minutes": 51.298,
+    "interval_seconds": 3077.874935,
     "last_clean_cycle_completed_at": "2026-12-01T03:33:32.378342+00:00",
     "maximum_product_interval_seconds": 3420,
-    "plan_anchor_at": "2026-12-01T07:36:43.773148+00:00",
-    "plan_anchor_kind": "last_product",
-    "planned_product_slots": 3,
+    "plan_anchor_at": "2026-12-01T08:10:42.993455+00:00",
+    "plan_anchor_kind": "last_channel",
+    "planned_product_slots": 2,
     "planned_window_end_at": "2026-12-01T09:53:18.743325+00:00",
-    "policy": "shared_variable_31_to_47_minute_channel_spacing_with_product_max_interval_57_minutes",
+    "policy": "shared_variable_31_to_47_minute_channel_spacing_with_product_max_interval_57_minutes_and_provisional_fallback",
     "scan_eta_is_provisional": false,
     "scan_eta_source": "last_observed_full_cycle_duration",
     "scheduled_product_count": 3,
-    "seconds_from_plan_anchor_to_next_scan": 8194.970177,
-    "seconds_until_estimated_next_clean_scan": 7709.434777
+    "seconds_from_plan_anchor_to_next_scan": 6155.74987,
+    "seconds_until_estimated_next_clean_scan": 6155.749857
   },
-  "product_publication_interval_seconds": 2731.6567256666663,
+  "product_publication_interval_seconds": 3077.874935,
   "product_publication_plan": {
-    "anchor_at": "2026-12-01T07:36:43.773148+00:00",
-    "anchor_kind": "last_product",
+    "anchor_at": "2026-12-01T08:10:42.993455+00:00",
+    "anchor_kind": "last_channel",
     "catalog_cycle_id": "2026-12-01T03:33:32.378342+00:00",
     "first_slot_due_now": false,
-    "interval_minutes": 45.528,
-    "interval_seconds": 2731.6567256666663,
+    "interval_minutes": 51.298,
+    "interval_seconds": 3077.874935,
     "maximum_product_interval_seconds": 3420,
     "next_clean_scan_at": "2026-12-01T09:53:18.743325+00:00",
-    "pending_product_count": 3,
+    "pending_product_count": 2,
     "product_ids": [
-      "dkp-7744683",
       "dkp-23047596",
       "dkp-1957750"
     ],
-    "scheduled_product_count": 3,
-    "updated_at": "2026-12-01T07:44:49.308548+00:00"
+    "scheduled_product_count": 2,
+    "updated_at": "2026-12-01T08:10:42.993468+00:00"
   },
-  "product_publication_plan_anchor_at": "2026-12-01T07:36:43.773148+00:00",
-  "product_publication_plan_anchor_kind": "last_product",
+  "product_publication_plan_anchor_at": "2026-12-01T08:10:42.993455+00:00",
+  "product_publication_plan_anchor_kind": "last_channel",
   "product_publication_plan_cycle_id": "2026-12-01T03:33:32.378342+00:00",
   "publication_diversity_fallback_count": 5307,
   "publication_diversity_fallback_events": [
@@ -460439,6 +460259,134 @@
       "youtube_skip_reason": "selection_outside_freshness_window",
       "youtube_skip_recorded_at": "2026-11-18T21:30:04.118953+00:00",
       "youtube_upload_status": "skipped_stale_after_freshness_window"
+    },
+    "dkp-7744683": {
+      "aparat_upload_status": "pending",
+      "bale_message_id": 2858,
+      "bale_posted_at": "2026-12-01T08:10:37.880928+00:00",
+      "brand": "انتشارات یوشیتا",
+      "caption_deadline_format_version": 14,
+      "caption_experiment_id": "offerchin-caption-v1",
+      "caption_variant": "B",
+      "catalog_best_selling_category_id": "11599",
+      "catalog_best_selling_category_name": "کتاب موفقیت و رشد فردی",
+      "catalog_best_selling_rank": 3,
+      "catalog_best_selling_ranks_by_category": {
+        "11599": {
+          "category_name": "کتاب موفقیت و رشد فردی",
+          "observed_at": "2026-11-30T21:33:37.648758+00:00",
+          "rank": 3,
+          "rank_history": [
+            {
+              "category_name": "کتاب موفقیت و رشد فردی",
+              "observed_at": "2026-11-30T21:33:37.648758+00:00",
+              "rank": 3
+            }
+          ]
+        }
+      },
+      "catalog_category_id": "",
+      "catalog_category_ids": [],
+      "catalog_category_name": "",
+      "catalog_category_path": "",
+      "catalog_cycle_completed_at": "2026-12-01T03:33:32.378342+00:00",
+      "catalog_cycle_snapshot_rank": 461,
+      "catalog_rank_observed_at": "2026-11-30T21:33:37.648758+00:00",
+      "catalog_sort_mode": "best_selling",
+      "click_count_30d": 0,
+      "click_tracking_url": "",
+      "content_id": "dkp-7744683",
+      "content_type": "product",
+      "creative_experiment_id": "offerchin-creative-v1",
+      "creative_variant": "A",
+      "delivery_attempts": {
+        "aparat": 0,
+        "bale": 1,
+        "eitaa": 0,
+        "filo": 0,
+        "rubika": 1,
+        "telegram": 1,
+        "youtube": 0
+      },
+      "delivery_last_attempt_at": "2026-12-01T08:10:42.582667+00:00",
+      "delivery_status": {
+        "bale": "sent",
+        "eitaa": "not_connected",
+        "rubika": "sent",
+        "telegram": "sent"
+      },
+      "delivery_version": 1,
+      "discount_vs_30d_median_pct": 0,
+      "distribution_queue_id": "dkp-7744683:2026-12-01T06:24:09.634428+00:00",
+      "emergency_continuity_baseline_completed_at": "",
+      "emergency_continuity_quality_score": null,
+      "emergency_continuity_snapshot_sha256": "",
+      "expires_at": "",
+      "expiry_deadline_verified_directly": false,
+      "expiry_deadline_verified_from_site_card": false,
+      "expiry_estimated": false,
+      "expiry_source": "unavailable",
+      "filo_upload_status": "pending",
+      "historical_deal_eligible": false,
+      "history_checked_at": "2026-12-01T06:23:54.905299+00:00",
+      "history_days": 1,
+      "history_status": "pending_history",
+      "image_url": "https://dkstatics-public.digikala.com/digikala-products/2815acc47af6a50ec38de28c5053a104861a0ffe_1643793937.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90",
+      "market_price_advantage_pct": null,
+      "market_price_checked_at": "",
+      "market_reference_kind": "",
+      "market_status": "no_confident_match",
+      "platform_message_ids": {
+        "rubika": "1988952747758588651"
+      },
+      "posted_current_price": 175690,
+      "posted_discount_percent": 71,
+      "posted_original_price": 600000,
+      "product_url": "https://www.digikala.com/product/dkp-7744683/",
+      "promo_score": 51,
+      "publication_category": "books_stationery",
+      "publication_family": "digikala_category:11599",
+      "publication_use_case": "books_learning",
+      "review_growth_proxy_count": 0,
+      "review_growth_proxy_observed_at": "",
+      "review_growth_proxy_source": "",
+      "review_growth_proxy_verified": false,
+      "review_growth_proxy_window_hours": 0.0,
+      "rubika_posted_at": "2026-12-01T08:10:42.582529+00:00",
+      "selection_bestseller_category_count": 1,
+      "selection_bestseller_rank": 3,
+      "selection_bestseller_rank_improvement": 0,
+      "selection_continuity_mode": "",
+      "selection_demand_evidence": "digikala_native_bestseller_rank",
+      "selection_demand_quality": "direct_relative_sales_rank_not_units_sold",
+      "selection_discount_band": "1%+",
+      "selection_discount_floor": 1,
+      "selection_four_factor": {
+        "balanced_score": 73.77,
+        "dimensions": [
+          "live_demand",
+          "generality",
+          "discount_attractiveness"
+        ],
+        "discount_attractiveness": 66.32,
+        "discount_evidence": "live_retailer_markdown_only",
+        "generality": 68.0,
+        "generality_group": "books_learning",
+        "live_demand": 91.9,
+        "policy_version": "offerchin_three_factor_harmonic_v5",
+        "price_independent": true,
+        "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
+        "scored_at": "2026-12-01T06:24:05.879511+00:00",
+        "weakest_factor_score": 66.32
+      },
+      "selection_review_growth_evidence": "none",
+      "sequence_number": 2044,
+      "telegram_message_id": 2099,
+      "telegram_posted_at": "2026-12-01T08:10:37.307332+00:00",
+      "title": "کتاب اول عاشق خودت باش اثر مارک رکلاو انتشارات یوشیتا",
+      "ts": 1796112631.749503,
+      "video_generation_status": "pending",
+      "youtube_upload_status": "pending"
     },
     "dkp-7780996": {
       "caption_countdown_refreshed_at": "2026-10-31T23:45:55.882294+00:00",
