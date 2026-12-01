@@ -1,7 +1,7 @@
 {
   "approved_commission": null,
   "caption_experiment_assignment_active": true,
-  "caption_experiment_assignment_coverage_percent": 37.19,
+  "caption_experiment_assignment_coverage_percent": 37.26,
   "caption_experiment_attribution_active": false,
   "caption_experiment_attribution_supported_by_worker": true,
   "caption_experiment_measurement_status": "blocked_live_cta_bypasses_click_tracker",
@@ -21,7 +21,7 @@
       "clicks_per_published_post": null,
       "ctr": null,
       "orders": null,
-      "published_posts": 303,
+      "published_posts": 304,
       "sales_amount": null,
       "tracked_clicks_30d": null
     }
@@ -34,7 +34,7 @@
       "clicks_per_published_post": null,
       "ctr": null,
       "orders": null,
-      "published_posts": 345,
+      "published_posts": 346,
       "sales_amount": null,
       "tracked_clicks_30d": null
     },
@@ -50,13 +50,13 @@
   },
   "ctr": null,
   "experiment_assignment_active": true,
-  "experiment_assignment_coverage_percent": 43.5,
+  "experiment_assignment_coverage_percent": 43.56,
   "experiment_attribution_active": false,
   "experiment_attribution_available": true,
   "experiment_attribution_supported_by_worker": true,
   "experiment_measurement_status": "blocked_live_cta_bypasses_click_tracker",
   "experiment_publication_status": "partially_assigned",
-  "generated_at": "2026-12-01T06:24:05.879511+00:00",
+  "generated_at": "2026-12-01T07:10:45.806692+00:00",
   "impressions": null,
   "interpretation": "Tracked clicks and clicks per published post are descriptive signals, not CTR or causal lift. Live purchase buttons intentionally use direct Affilio URLs and bypass the Cloudflare click tracker; Worker capability and historical tagged events do not establish attribution for current live CTAs. Official Affilio SubID support or an order/report export is required for verified source attribution. Impressions, orders, sales and commission are not inferred from clicks.",
   "live_purchase_attribution_blocker": "requires_official_affilio_subid_or_report_export",
@@ -64,16 +64,16 @@
   "live_purchase_link_mode": "direct_affilio_link",
   "live_purchase_source_attribution_available": false,
   "orders": null,
-  "published_caption_experiment_posts": 572,
-  "published_experiment_posts": 669,
+  "published_caption_experiment_posts": 573,
+  "published_experiment_posts": 670,
   "published_posts_by_caption_variant": {
     "offerchin-caption-v1:A": 269,
-    "offerchin-caption-v1:B": 303
+    "offerchin-caption-v1:B": 304
   },
   "published_posts_by_platform": {
     "aparat": 41,
     "bale": 1529,
-    "rubika": 686,
+    "rubika": 687,
     "telegram": 1536,
     "youtube": 218
   },
@@ -17743,22 +17743,22 @@
       "selection_demand_quality": "direct_relative_sales_rank_not_units_sold"
     },
     "dkp-22671500": {
-      "bestseller_category_count": 0,
-      "bestseller_rank": null,
-      "caption_experiment_id": "",
-      "caption_variant": "",
-      "creative_experiment_id": "",
-      "creative_variant": "",
+      "bestseller_category_count": 1,
+      "bestseller_rank": 1,
+      "caption_experiment_id": "offerchin-caption-v1",
+      "caption_variant": "B",
+      "creative_experiment_id": "offerchin-creative-v1",
+      "creative_variant": "A",
       "delivery_status": {
-        "aparat": "pending",
         "bale": "sent",
-        "telegram": "sent",
-        "youtube": "pending"
+        "eitaa": "not_connected",
+        "rubika": "sent",
+        "telegram": "sent"
       },
       "demand_evidence_scope": "legacy_unknown",
       "discount_percent": 50,
-      "selection_demand_evidence": null,
-      "selection_demand_quality": null
+      "selection_demand_evidence": "digikala_native_bestseller_rank",
+      "selection_demand_quality": "direct_relative_sales_rank_not_units_sold"
     },
     "dkp-22672843": {
       "bestseller_category_count": 0,
@@ -27185,7 +27185,7 @@
     }
   },
   "published_posts_by_variant": {
-    "offerchin-creative-v1:A": 345,
+    "offerchin-creative-v1:A": 346,
     "offerchin-creative-v1:B": 324
   },
   "published_product_count": 1538,
@@ -27236,8 +27236,8 @@
   "tracked_clicks_with_experiment_attribution": 0,
   "tracked_clicks_without_caption_experiment_attribution": 21,
   "tracked_clicks_without_experiment_attribution": 21,
-  "unassigned_caption_experiment_posts": 966,
-  "unassigned_published_posts": 869,
+  "unassigned_caption_experiment_posts": 965,
+  "unassigned_published_posts": 868,
   "window_days": 30,
   "worker_source_attribution_available": true
 }
