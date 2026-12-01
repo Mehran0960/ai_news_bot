@@ -1,7 +1,6 @@
 {
-  "aparat_last_upload_attempt_at": "2026-12-01T20:33:59.275199+00:00",
-  "aparat_last_upload_outcome_unknown_at": "2026-12-01T20:34:16.372904+00:00",
-  "aparat_last_upload_success_at": "2026-12-01T18:36:53.410678+00:00",
+  "aparat_last_upload_attempt_at": "2026-12-01T21:40:36.530355+00:00",
+  "aparat_last_upload_success_at": "2026-12-01T21:40:39.714430+00:00",
   "catalog_sweep_handoff": {
     "deferred_ids": {},
     "last_handoff_at": "2026-12-01T21:28:56.643750+00:00",
@@ -388555,7 +388554,13 @@
       "youtube_upload_status": "skipped_stale_after_freshness_window"
     },
     "dkp-19680526": {
-      "aparat_upload_status": "pending",
+      "aparat_upload_started_at": "2026-12-01T21:40:36.530355+00:00",
+      "aparat_upload_status": "uploaded",
+      "aparat_uploaded_at": "2026-12-01T21:40:39.714430+00:00",
+      "aparat_video_hash": "ahmbx7y",
+      "aparat_video_record_id": "74483994",
+      "aparat_video_url": "https://www.aparat.com/v/ahmbx7y",
+      "aparat_visibility": "public",
       "bale_message_id": 2883,
       "bale_posted_at": "2026-12-01T21:37:59.730427+00:00",
       "brand": "رادیس فیت",
@@ -388679,8 +388684,16 @@
       "telegram_posted_at": "2026-12-01T21:37:59.169143+00:00",
       "title": "کیسه بوکس رادیس فیت مدل BG-10SL ارتفاع 100 سانتی متر",
       "ts": 1796161071.628375,
-      "video_generation_status": "pending",
-      "youtube_upload_status": "pending"
+      "video_file_name": "offerchin-dkp-19680526.mp4",
+      "video_file_names": {
+        "aparat": "offerchin-dkp-19680526.mp4"
+      },
+      "video_generated_at": "2026-12-01T21:40:31.340278+00:00",
+      "video_generation_status": "generated",
+      "video_style_version": 7,
+      "youtube_last_error": "",
+      "youtube_skip_reason": "credentials_not_configured",
+      "youtube_upload_status": "skipped_unavailable"
     },
     "dkp-19689852": {
       "aparat_skip_reason": "selection_outside_freshness_window",
