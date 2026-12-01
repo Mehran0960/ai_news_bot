@@ -213180,10 +213180,11 @@
     "unchanged": 9,
     "updated": 0
   },
-  "filo_last_upload_attempt_at": "2026-12-01T18:37:32.312992+00:00",
-  "filo_last_upload_success_at": "2026-12-01T18:38:06.017788+00:00",
-  "filo_login_verification_attempted_at": "2026-12-01T19:23:29.790305+00:00",
-  "filo_login_verification_status": "failed",
+  "filo_last_upload_attempt_at": "2026-12-01T20:34:26.343206+00:00",
+  "filo_last_upload_success_at": "2026-12-01T20:34:59.159406+00:00",
+  "filo_login_verification_attempted_at": "2026-12-01T20:34:16.691675+00:00",
+  "filo_login_verification_status": "verified",
+  "filo_login_verified_at": "2026-12-01T20:34:16.691675+00:00",
   "filo_upload_interval_policy_version": 3,
   "growth_tracking": {
     "daily_member_counts": {
@@ -420708,8 +420709,14 @@
       "expiry_deadline_verified_from_site_card": false,
       "expiry_estimated": false,
       "expiry_source": "unavailable",
-      "filo_skip_reason": "credentials_or_verified_login_unavailable",
-      "filo_upload_status": "skipped_unavailable",
+      "filo_last_error": "",
+      "filo_review_required": false,
+      "filo_submitted_at": "2026-12-01T20:34:59.159406+00:00",
+      "filo_upload_started_at": "2026-12-01T20:34:26.343206+00:00",
+      "filo_upload_status": "submitted_pending_approval",
+      "filo_video_code": "GSFMUMy",
+      "filo_video_url": "https://ifilo.net/v/GSFMUMy",
+      "filo_visibility": "pending_review",
       "historical_deal_eligible": false,
       "history_checked_at": "2026-12-01T14:32:52.838899+00:00",
       "history_days": 1,
@@ -420770,9 +420777,10 @@
       "ts": 1796152834.09856,
       "video_file_name": "offerchin-dkp-21841610.mp4",
       "video_file_names": {
-        "aparat": "offerchin-dkp-21841610.mp4"
+        "aparat": "offerchin-dkp-21841610.mp4",
+        "filo": "offerchin-dkp-21841610.mp4"
       },
-      "video_generated_at": "2026-12-01T19:22:36.331312+00:00",
+      "video_generated_at": "2026-12-01T20:34:20.156960+00:00",
       "video_generation_status": "generated",
       "video_style_version": 7,
       "youtube_last_error": "",
