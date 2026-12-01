@@ -1,6 +1,6 @@
 {
-  "aparat_last_upload_attempt_at": "2026-12-01T04:04:47.287765+00:00",
-  "aparat_last_upload_success_at": "2026-12-01T04:04:51.746500+00:00",
+  "aparat_last_upload_attempt_at": "2026-12-01T04:50:47.483837+00:00",
+  "aparat_last_upload_success_at": "2026-12-01T04:50:51.180710+00:00",
   "catalog_sweep_handoff": {
     "deferred_ids": {},
     "last_handoff_at": "2026-12-01T03:36:36.566544+00:00",
@@ -313097,7 +313097,13 @@
       "youtube_upload_status": "skipped_stale_after_freshness_window"
     },
     "dkp-14529585": {
-      "aparat_upload_status": "pending",
+      "aparat_upload_started_at": "2026-12-01T04:50:47.483837+00:00",
+      "aparat_upload_status": "uploaded",
+      "aparat_uploaded_at": "2026-12-01T04:50:51.180710+00:00",
+      "aparat_video_hash": "enc54tb",
+      "aparat_video_record_id": "74468077",
+      "aparat_video_url": "https://www.aparat.com/v/enc54tb",
+      "aparat_visibility": "public",
       "bale_message_id": 2852,
       "bale_posted_at": "2026-12-01T04:48:43.905304+00:00",
       "brand": "جت موبیکس",
@@ -313221,8 +313227,16 @@
       "telegram_posted_at": "2026-12-01T04:48:42.887751+00:00",
       "title": "شیکر شارژی جت موبیکس کد A9 گنجایش 600 میلی لیتر",
       "ts": 1796100515.871332,
-      "video_generation_status": "pending",
-      "youtube_upload_status": "pending"
+      "video_file_name": "offerchin-dkp-14529585.mp4",
+      "video_file_names": {
+        "aparat": "offerchin-dkp-14529585.mp4"
+      },
+      "video_generated_at": "2026-12-01T04:50:39.206656+00:00",
+      "video_generation_status": "generated",
+      "video_style_version": 7,
+      "youtube_last_error": "",
+      "youtube_skip_reason": "credentials_not_configured",
+      "youtube_upload_status": "skipped_unavailable"
     },
     "dkp-14550381": {
       "aparat_upload_started_at": "2026-11-27T00:36:18.314997+00:00",
