@@ -1,5 +1,6 @@
 {
-  "aparat_last_upload_attempt_at": "2026-12-01T18:36:45.782145+00:00",
+  "aparat_last_upload_attempt_at": "2026-12-01T19:22:41.799206+00:00",
+  "aparat_last_upload_outcome_unknown_at": "2026-12-01T19:22:58.936696+00:00",
   "aparat_last_upload_success_at": "2026-12-01T18:36:53.410678+00:00",
   "catalog_sweep_handoff": {
     "deferred_ids": {},
@@ -420105,7 +420106,10 @@
       "youtube_upload_status": "skipped_stale_after_freshness_window"
     },
     "dkp-21841610": {
-      "aparat_upload_status": "pending",
+      "aparat_last_error": "ConnectionError",
+      "aparat_review_required": true,
+      "aparat_upload_started_at": "2026-12-01T19:22:41.799206+00:00",
+      "aparat_upload_status": "upload_result_unknown",
       "bale_message_id": 2881,
       "bale_posted_at": "2026-12-01T19:20:41.966657+00:00",
       "brand": "",
@@ -420229,8 +420233,16 @@
       "telegram_posted_at": "2026-12-01T19:20:43.913413+00:00",
       "title": "کفش نوزادی مدل سوتی طرح عروسکی کد A-1211",
       "ts": 1796152834.09856,
-      "video_generation_status": "pending",
-      "youtube_upload_status": "pending"
+      "video_file_name": "offerchin-dkp-21841610.mp4",
+      "video_file_names": {
+        "aparat": "offerchin-dkp-21841610.mp4"
+      },
+      "video_generated_at": "2026-12-01T19:22:36.331312+00:00",
+      "video_generation_status": "generated",
+      "video_style_version": 7,
+      "youtube_last_error": "",
+      "youtube_skip_reason": "credentials_not_configured",
+      "youtube_upload_status": "skipped_unavailable"
     },
     "dkp-21841732": {
       "aparat_skip_reason": "selection_outside_freshness_window",
