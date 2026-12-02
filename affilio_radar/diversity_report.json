@@ -97,7 +97,7 @@
       }
     ]
   },
-  "generated_at": "2026-12-02T23:11:46.098826+00:00",
+  "generated_at": "2026-12-02T23:26:56.401221+00:00",
   "last_24_hours": {
     "catalog_category_post_counts": {
       "آبکش و آبگیر": 1,
@@ -122,7 +122,6 @@
       "هدفون، هدست و هندزفری": 1,
       "پالس اکسیمتر": 1,
       "پد آرایشی و بیوتی بلندر": 1,
-      "پسته": 1,
       "پنکه": 1,
       "پیراهن زنانه": 1,
       "کتاب دانش نامه و دایره المعارف": 1,
@@ -143,37 +142,37 @@
       "home": 3,
       "jewelry": 1,
       "large_appliances": 2,
-      "other": 7,
+      "other": 6,
       "personal_care": 3,
       "sports_outdoor": 1,
       "tools_industrial": 1
     },
     "category_share_percent": {
-      "audio_wearables": 3.1,
-      "automotive": 12.5,
-      "books_stationery": 9.4,
-      "computer_network": 3.1,
-      "fashion": 12.5,
-      "grocery_food": 3.1,
-      "home": 9.4,
-      "jewelry": 3.1,
-      "large_appliances": 6.2,
-      "other": 21.9,
-      "personal_care": 9.4,
-      "sports_outdoor": 3.1,
-      "tools_industrial": 3.1
+      "audio_wearables": 3.2,
+      "automotive": 12.9,
+      "books_stationery": 9.7,
+      "computer_network": 3.2,
+      "fashion": 12.9,
+      "grocery_food": 3.2,
+      "home": 9.7,
+      "jewelry": 3.2,
+      "large_appliances": 6.5,
+      "other": 19.4,
+      "personal_care": 9.7,
+      "sports_outdoor": 3.2,
+      "tools_industrial": 3.2
     },
-    "distinct_catalog_categories": 32,
+    "distinct_catalog_categories": 31,
     "distinct_categories": 13,
-    "distinct_families": 32,
+    "distinct_families": 31,
     "distinct_retailers": 1,
     "distinct_use_cases": 12,
-    "known_brand_posts": 23,
-    "posts": 32,
+    "known_brand_posts": 22,
+    "posts": 31,
     "repeated_brand_count": 0,
     "repeated_brands": {},
     "retailer_post_counts": {
-      "digikala": 32
+      "digikala": 31
     },
     "retailer_share_percent": {
       "digikala": 100.0
@@ -182,7 +181,7 @@
       "audio_visual": 1,
       "automotive": 5,
       "books_learning": 3,
-      "catalog_taxonomy_other": 6,
+      "catalog_taxonomy_other": 5,
       "fashion_lifestyle": 5,
       "grocery_food": 2,
       "home_living": 3,
@@ -494,30 +493,14 @@
     "use_case_repeat_cooldown_hours": 4.0
   },
   "repeat_guard_rejections": {
-    "all_time_count": 1712,
-    "last_7_days_count": 31,
+    "all_time_count": 1713,
+    "last_7_days_count": 32,
     "reason_counts_in_retained_history": {
-      "brand_repeat": 95,
-      "family_repeat": 375,
-      "similarity_repeat": 468
+      "brand_repeat": 96,
+      "family_repeat": 374,
+      "similarity_repeat": 467
     },
     "recent_events": [
-      {
-        "at": "2026-12-02T11:42:31.524338+00:00",
-        "brand": "brand:شیرین_جامه",
-        "catalog_category_id": "9443",
-        "catalog_category_name": "ست لباس راحتی مردانه",
-        "category": "fashion",
-        "compared_to_product_id": "dkp-14470376",
-        "family": "digikala_category:9443",
-        "product_id": "dkp-13361277",
-        "reason": "brand_repeat",
-        "reasons": [
-          "brand_repeat"
-        ],
-        "title": "ست هودی و شلوار مردانه شیرین جامه مدل تدی طرح G BAG",
-        "use_case": "fashion_lifestyle"
-      },
       {
         "at": "2026-12-02T11:56:30.694913+00:00",
         "brand": "brand:شیرین_جامه",
@@ -808,6 +791,22 @@
       },
       {
         "at": "2026-12-02T23:11:46.098826+00:00",
+        "brand": "brand:شیرین_جامه",
+        "catalog_category_id": "9443",
+        "catalog_category_name": "ست لباس راحتی مردانه",
+        "category": "fashion",
+        "compared_to_product_id": "dkp-14470376",
+        "family": "digikala_category:9443",
+        "product_id": "dkp-13361277",
+        "reason": "brand_repeat",
+        "reasons": [
+          "brand_repeat"
+        ],
+        "title": "ست هودی و شلوار مردانه شیرین جامه مدل تدی طرح G BAG",
+        "use_case": "fashion_lifestyle"
+      },
+      {
+        "at": "2026-12-02T23:26:56.401221+00:00",
         "brand": "brand:شیرین_جامه",
         "catalog_category_id": "9443",
         "catalog_category_name": "ست لباس راحتی مردانه",
