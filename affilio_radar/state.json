@@ -1,6 +1,6 @@
 {
-  "aparat_last_upload_attempt_at": "2026-12-02T13:00:53.753795+00:00",
-  "aparat_last_upload_success_at": "2026-12-02T13:00:59.849663+00:00",
+  "aparat_last_upload_attempt_at": "2026-12-02T13:32:51.255052+00:00",
+  "aparat_last_upload_success_at": "2026-12-02T13:32:55.965842+00:00",
   "catalog_sweep_handoff": {
     "deferred_ids": {},
     "last_handoff_at": "2026-12-02T13:20:39.708539+00:00",
@@ -494808,7 +494808,13 @@
       "youtube_upload_status": "pending"
     },
     "dkp-22758091": {
-      "aparat_upload_status": "pending",
+      "aparat_upload_started_at": "2026-12-02T13:32:51.255052+00:00",
+      "aparat_upload_status": "uploaded",
+      "aparat_uploaded_at": "2026-12-02T13:32:55.965842+00:00",
+      "aparat_video_hash": "qgw559a",
+      "aparat_video_record_id": "74495766",
+      "aparat_video_url": "https://www.aparat.com/v/qgw559a",
+      "aparat_visibility": "public",
       "bale_message_id": 2913,
       "bale_posted_at": "2026-12-02T13:30:50.216564+00:00",
       "brand": "",
@@ -494932,8 +494938,16 @@
       "telegram_posted_at": "2026-12-02T13:30:49.261061+00:00",
       "title": "ست سویشرت و شلوار دخترانه دورس طرح عروسکی مدل لبوبو",
       "ts": 1796218241.073099,
-      "video_generation_status": "pending",
-      "youtube_upload_status": "pending"
+      "video_file_name": "offerchin-dkp-22758091.mp4",
+      "video_file_names": {
+        "aparat": "offerchin-dkp-22758091.mp4"
+      },
+      "video_generated_at": "2026-12-02T13:32:43.030246+00:00",
+      "video_generation_status": "generated",
+      "video_style_version": 7,
+      "youtube_last_error": "",
+      "youtube_skip_reason": "credentials_not_configured",
+      "youtube_upload_status": "skipped_unavailable"
     },
     "dkp-22764162": {
       "aparat_skip_reason": "selection_outside_freshness_window",
