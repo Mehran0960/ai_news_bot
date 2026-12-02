@@ -1,6 +1,6 @@
 {
-  "aparat_last_upload_attempt_at": "2026-12-02T06:02:52.015478+00:00",
-  "aparat_last_upload_success_at": "2026-12-02T06:02:55.729555+00:00",
+  "aparat_last_upload_attempt_at": "2026-12-02T06:40:43.338195+00:00",
+  "aparat_last_upload_success_at": "2026-12-02T06:40:50.176187+00:00",
   "catalog_sweep_handoff": {
     "deferred_ids": {},
     "last_handoff_at": "2026-12-02T06:07:03.446400+00:00",
@@ -446541,7 +446541,13 @@
       "youtube_upload_status": "skipped_stale_after_freshness_window"
     },
     "dkp-22265707": {
-      "aparat_upload_status": "pending",
+      "aparat_upload_started_at": "2026-12-02T06:40:43.338195+00:00",
+      "aparat_upload_status": "uploaded",
+      "aparat_uploaded_at": "2026-12-02T06:40:50.176187+00:00",
+      "aparat_video_hash": "kiv83u2",
+      "aparat_video_record_id": "74487971",
+      "aparat_video_url": "https://www.aparat.com/v/kiv83u2",
+      "aparat_visibility": "public",
       "bale_message_id": 2904,
       "bale_posted_at": "2026-12-02T06:38:49.315294+00:00",
       "brand": "رومئو",
@@ -446742,8 +446748,16 @@
       "telegram_posted_at": "2026-12-02T06:38:49.004596+00:00",
       "title": "جارو شارژی خودرو رومئو مدل RM-1030",
       "ts": 1796193523.713303,
-      "video_generation_status": "pending",
-      "youtube_upload_status": "pending"
+      "video_file_name": "offerchin-dkp-22265707.mp4",
+      "video_file_names": {
+        "aparat": "offerchin-dkp-22265707.mp4"
+      },
+      "video_generated_at": "2026-12-02T06:40:35.999434+00:00",
+      "video_generation_status": "generated",
+      "video_style_version": 7,
+      "youtube_last_error": "",
+      "youtube_skip_reason": "credentials_not_configured",
+      "youtube_upload_status": "skipped_unavailable"
     },
     "dkp-22276014": {
       "aparat_shorts_queue_reason": "generic_web_upload_does_not_guarantee_shorts_placement",
