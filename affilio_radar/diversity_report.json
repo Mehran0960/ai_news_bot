@@ -97,7 +97,7 @@
       }
     ]
   },
-  "generated_at": "2026-12-02T17:28:10.393965+00:00",
+  "generated_at": "2026-12-02T17:43:48.764580+00:00",
   "last_24_hours": {
     "catalog_category_post_counts": {
       "آبکش و آبگیر": 1,
@@ -489,30 +489,14 @@
     "use_case_repeat_cooldown_hours": 4.0
   },
   "repeat_guard_rejections": {
-    "all_time_count": 1706,
-    "last_7_days_count": 25,
+    "all_time_count": 1707,
+    "last_7_days_count": 26,
     "reason_counts_in_retained_history": {
-      "brand_repeat": 89,
-      "family_repeat": 381,
-      "similarity_repeat": 474
+      "brand_repeat": 90,
+      "family_repeat": 380,
+      "similarity_repeat": 473
     },
     "recent_events": [
-      {
-        "at": "2026-12-02T06:14:42.091247+00:00",
-        "brand": "brand:شیرین_جامه",
-        "catalog_category_id": "9443",
-        "catalog_category_name": "ست لباس راحتی مردانه",
-        "category": "fashion",
-        "compared_to_product_id": "dkp-14470376",
-        "family": "digikala_category:9443",
-        "product_id": "dkp-13361277",
-        "reason": "brand_repeat",
-        "reasons": [
-          "brand_repeat"
-        ],
-        "title": "ست هودی و شلوار مردانه شیرین جامه مدل تدی طرح G BAG",
-        "use_case": "fashion_lifestyle"
-      },
       {
         "at": "2026-12-02T06:14:42.091247+00:00",
         "brand": "",
@@ -804,6 +788,22 @@
       },
       {
         "at": "2026-12-02T17:28:10.393965+00:00",
+        "brand": "brand:شیرین_جامه",
+        "catalog_category_id": "9443",
+        "catalog_category_name": "ست لباس راحتی مردانه",
+        "category": "fashion",
+        "compared_to_product_id": "dkp-14470376",
+        "family": "digikala_category:9443",
+        "product_id": "dkp-13361277",
+        "reason": "brand_repeat",
+        "reasons": [
+          "brand_repeat"
+        ],
+        "title": "ست هودی و شلوار مردانه شیرین جامه مدل تدی طرح G BAG",
+        "use_case": "fashion_lifestyle"
+      },
+      {
+        "at": "2026-12-02T17:43:48.764580+00:00",
         "brand": "brand:شیرین_جامه",
         "catalog_category_id": "9443",
         "catalog_category_name": "ست لباس راحتی مردانه",
