@@ -1,6 +1,6 @@
 {
-  "aparat_last_upload_attempt_at": "2026-12-02T13:32:51.255052+00:00",
-  "aparat_last_upload_success_at": "2026-12-02T13:32:55.965842+00:00",
+  "aparat_last_upload_attempt_at": "2026-12-02T14:37:02.224975+00:00",
+  "aparat_last_upload_success_at": "2026-12-02T14:37:06.068229+00:00",
   "catalog_sweep_handoff": {
     "deferred_ids": {},
     "last_handoff_at": "2026-12-02T14:22:57.733387+00:00",
@@ -431749,7 +431749,13 @@
       "youtube_upload_status": "skipped_stale_after_freshness_window"
     },
     "dkp-13621223": {
-      "aparat_upload_status": "pending",
+      "aparat_upload_started_at": "2026-12-02T14:37:02.224975+00:00",
+      "aparat_upload_status": "uploaded",
+      "aparat_uploaded_at": "2026-12-02T14:37:06.068229+00:00",
+      "aparat_video_hash": "ynjmol2",
+      "aparat_video_record_id": "74496859",
+      "aparat_video_url": "https://www.aparat.com/v/ynjmol2",
+      "aparat_visibility": "public",
       "bale_message_id": 2914,
       "bale_posted_at": "2026-12-02T14:34:14.973878+00:00",
       "brand": "پلیسینگ",
@@ -431873,8 +431879,16 @@
       "telegram_posted_at": "2026-12-02T14:34:14.411131+00:00",
       "title": "کیلس و دزدگیر استارتر پلیسینگ مدل pk7000",
       "ts": 1796222047.170396,
-      "video_generation_status": "pending",
-      "youtube_upload_status": "pending"
+      "video_file_name": "offerchin-dkp-13621223.mp4",
+      "video_file_names": {
+        "aparat": "offerchin-dkp-13621223.mp4"
+      },
+      "video_generated_at": "2026-12-02T14:36:55.935256+00:00",
+      "video_generation_status": "generated",
+      "video_style_version": 7,
+      "youtube_last_error": "",
+      "youtube_skip_reason": "credentials_not_configured",
+      "youtube_upload_status": "skipped_unavailable"
     },
     "dkp-13626206": {
       "aparat_skip_reason": "selection_outside_freshness_window",
