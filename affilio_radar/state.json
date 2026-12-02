@@ -1,6 +1,6 @@
 {
-  "aparat_last_upload_attempt_at": "2026-12-02T06:40:43.338195+00:00",
-  "aparat_last_upload_success_at": "2026-12-02T06:40:50.176187+00:00",
+  "aparat_last_upload_attempt_at": "2026-12-02T07:42:47.423782+00:00",
+  "aparat_last_upload_success_at": "2026-12-02T07:42:51.198280+00:00",
   "catalog_sweep_handoff": {
     "deferred_ids": {},
     "last_handoff_at": "2026-12-02T07:30:43.006846+00:00",
@@ -364475,7 +364475,13 @@
       "youtube_upload_status": "skipped_stale_after_freshness_window"
     },
     "dkp-14470376": {
-      "aparat_upload_status": "pending",
+      "aparat_upload_started_at": "2026-12-02T07:42:47.423782+00:00",
+      "aparat_upload_status": "uploaded",
+      "aparat_uploaded_at": "2026-12-02T07:42:51.198280+00:00",
+      "aparat_video_hash": "lqsvz31",
+      "aparat_video_record_id": "74489206",
+      "aparat_video_url": "https://www.aparat.com/v/lqsvz31",
+      "aparat_visibility": "public",
       "bale_message_id": 2905,
       "bale_posted_at": "2026-12-02T07:40:59.025551+00:00",
       "brand": "شیرین جامه",
@@ -364599,8 +364605,16 @@
       "telegram_posted_at": "2026-12-02T07:40:58.278998+00:00",
       "title": "پیراهن زنانه شیرین جامه مدل دلربا",
       "ts": 1796197250.327864,
-      "video_generation_status": "pending",
-      "youtube_upload_status": "pending"
+      "video_file_name": "offerchin-dkp-14470376.mp4",
+      "video_file_names": {
+        "aparat": "offerchin-dkp-14470376.mp4"
+      },
+      "video_generated_at": "2026-12-02T07:42:41.174691+00:00",
+      "video_generation_status": "generated",
+      "video_style_version": 7,
+      "youtube_last_error": "",
+      "youtube_skip_reason": "credentials_not_configured",
+      "youtube_upload_status": "skipped_unavailable"
     },
     "dkp-1451908": {
       "aparat_upload_started_at": "2026-11-23T18:18:56.507265+00:00",
