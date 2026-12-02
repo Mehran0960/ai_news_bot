@@ -97,7 +97,7 @@
       }
     ]
   },
-  "generated_at": "2026-12-02T14:34:02.231598+00:00",
+  "generated_at": "2026-12-02T14:52:13.708657+00:00",
   "last_24_hours": {
     "catalog_category_post_counts": {
       "آبکش و آبگیر": 1,
@@ -110,6 +110,7 @@
       "خوشبوکننده و تصفیه کننده هوای خودرو": 1,
       "در باز کن": 1,
       "دریل": 1,
+      "دزدگیر خودرو": 1,
       "دستگاه بخور و رطوبت ساز": 1,
       "سایر لوازم خودرو": 1,
       "ست لباس راحتی دخترانه": 1,
@@ -133,7 +134,7 @@
     },
     "category_post_counts": {
       "audio_wearables": 1,
-      "automotive": 3,
+      "automotive": 4,
       "books_stationery": 1,
       "computer_network": 1,
       "fashion": 6,
@@ -146,37 +147,37 @@
       "sports_outdoor": 1
     },
     "category_share_percent": {
-      "audio_wearables": 3.3,
-      "automotive": 10.0,
-      "books_stationery": 3.3,
-      "computer_network": 3.3,
-      "fashion": 20.0,
-      "home": 10.0,
-      "home_cleaning": 3.3,
-      "kids_sports": 6.7,
-      "large_appliances": 6.7,
-      "other": 23.3,
-      "personal_care": 6.7,
-      "sports_outdoor": 3.3
+      "audio_wearables": 3.2,
+      "automotive": 12.9,
+      "books_stationery": 3.2,
+      "computer_network": 3.2,
+      "fashion": 19.4,
+      "home": 9.7,
+      "home_cleaning": 3.2,
+      "kids_sports": 6.5,
+      "large_appliances": 6.5,
+      "other": 22.6,
+      "personal_care": 6.5,
+      "sports_outdoor": 3.2
     },
-    "distinct_catalog_categories": 30,
+    "distinct_catalog_categories": 31,
     "distinct_categories": 12,
-    "distinct_families": 30,
+    "distinct_families": 31,
     "distinct_retailers": 1,
     "distinct_use_cases": 12,
-    "known_brand_posts": 18,
-    "posts": 30,
+    "known_brand_posts": 19,
+    "posts": 31,
     "repeated_brand_count": 0,
     "repeated_brands": {},
     "retailer_post_counts": {
-      "digikala": 30
+      "digikala": 31
     },
     "retailer_share_percent": {
       "digikala": 100.0
     },
     "use_case_post_counts": {
       "audio_visual": 1,
-      "automotive": 4,
+      "automotive": 5,
       "baby_care": 3,
       "books_learning": 1,
       "catalog_taxonomy_other": 6,
@@ -234,6 +235,7 @@
       "دئودورانت": 2,
       "در باز کن": 2,
       "دریل": 2,
+      "دزدگیر خودرو": 1,
       "دسته بازی": 1,
       "دستگاه بخور و رطوبت ساز": 2,
       "دمبل": 1,
@@ -370,7 +372,7 @@
     },
     "category_post_counts": {
       "audio_wearables": 4,
-      "automotive": 4,
+      "automotive": 5,
       "beauty_fragrance": 1,
       "books_stationery": 8,
       "computer_network": 8,
@@ -391,12 +393,12 @@
     },
     "category_share_percent": {
       "audio_wearables": 1.8,
-      "automotive": 1.8,
+      "automotive": 2.2,
       "beauty_fragrance": 0.4,
       "books_stationery": 3.6,
       "computer_network": 3.6,
       "digital_accessories": 0.9,
-      "fashion": 13.5,
+      "fashion": 13.4,
       "grocery_food": 10.3,
       "home": 14.3,
       "home_cleaning": 2.2,
@@ -404,19 +406,19 @@
       "large_appliances": 3.1,
       "lighting": 0.4,
       "mobile_devices": 0.9,
-      "other": 23.8,
-      "personal_care": 8.1,
+      "other": 23.7,
+      "personal_care": 8.0,
       "power_backup": 0.4,
       "sports_outdoor": 5.8,
       "tools_industrial": 0.4
     },
-    "distinct_catalog_categories": 176,
+    "distinct_catalog_categories": 177,
     "distinct_categories": 19,
-    "distinct_families": 176,
+    "distinct_families": 177,
     "distinct_retailers": 1,
     "distinct_use_cases": 19,
-    "known_brand_posts": 142,
-    "posts": 223,
+    "known_brand_posts": 143,
+    "posts": 224,
     "repeated_brand_count": 27,
     "repeated_brands": {
       "brand:آزتک": 2,
@@ -443,14 +445,14 @@
       "shahsavand": 4
     },
     "retailer_post_counts": {
-      "digikala": 223
+      "digikala": 224
     },
     "retailer_share_percent": {
       "digikala": 100.0
     },
     "use_case_post_counts": {
       "audio_visual": 3,
-      "automotive": 7,
+      "automotive": 8,
       "baby_care": 12,
       "books_learning": 7,
       "catalog_taxonomy_other": 33,
@@ -486,32 +488,14 @@
     "use_case_repeat_cooldown_hours": 4.0
   },
   "repeat_guard_rejections": {
-    "all_time_count": 1699,
-    "last_7_days_count": 18,
+    "all_time_count": 1700,
+    "last_7_days_count": 19,
     "reason_counts_in_retained_history": {
-      "brand_repeat": 82,
-      "family_repeat": 388,
-      "similarity_repeat": 481
+      "brand_repeat": 83,
+      "family_repeat": 387,
+      "similarity_repeat": 480
     },
     "recent_events": [
-      {
-        "at": "2026-11-21T04:01:12.558892+00:00",
-        "brand": "brand:زدفون",
-        "catalog_category_id": "6139",
-        "catalog_category_name": "عطر و ادکلن مردانه",
-        "category": "beauty_fragrance",
-        "compared_to_product_id": "dkp-21090992",
-        "family": "digikala_category:6139",
-        "product_id": "dkp-18333637",
-        "reason": "family_repeat,brand_repeat,similarity_repeat",
-        "reasons": [
-          "family_repeat",
-          "brand_repeat",
-          "similarity_repeat"
-        ],
-        "title": "ادو پرفیوم مردانه زدفون مدل بلو د شنل با رایحه خنک حجم 100 میلی لیتر",
-        "use_case": "personal_care"
-      },
       {
         "at": "2026-11-23T13:04:37.252857+00:00",
         "brand": "samsung",
@@ -805,6 +789,22 @@
       },
       {
         "at": "2026-12-02T14:34:02.231598+00:00",
+        "brand": "brand:شیرین_جامه",
+        "catalog_category_id": "9443",
+        "catalog_category_name": "ست لباس راحتی مردانه",
+        "category": "fashion",
+        "compared_to_product_id": "dkp-14470376",
+        "family": "digikala_category:9443",
+        "product_id": "dkp-13361277",
+        "reason": "brand_repeat",
+        "reasons": [
+          "brand_repeat"
+        ],
+        "title": "ست هودی و شلوار مردانه شیرین جامه مدل تدی طرح G BAG",
+        "use_case": "fashion_lifestyle"
+      },
+      {
+        "at": "2026-12-02T14:52:13.708657+00:00",
         "brand": "brand:شیرین_جامه",
         "catalog_category_id": "9443",
         "catalog_category_name": "ست لباس راحتی مردانه",
