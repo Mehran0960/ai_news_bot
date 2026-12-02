@@ -1,6 +1,6 @@
 {
-  "aparat_last_upload_attempt_at": "2026-12-02T21:36:45.424199+00:00",
-  "aparat_last_upload_success_at": "2026-12-02T21:36:49.278341+00:00",
+  "aparat_last_upload_attempt_at": "2026-12-02T22:12:43.563157+00:00",
+  "aparat_last_upload_success_at": "2026-12-02T22:12:47.329085+00:00",
   "catalog_sweep_handoff": {
     "deferred_ids": {},
     "last_handoff_at": "2026-12-02T21:52:46.368446+00:00",
@@ -500184,7 +500184,13 @@
       "youtube_upload_status": "skipped_stale_after_freshness_window"
     },
     "dkp-20693258": {
-      "aparat_upload_status": "pending",
+      "aparat_upload_started_at": "2026-12-02T22:12:43.563157+00:00",
+      "aparat_upload_status": "uploaded",
+      "aparat_uploaded_at": "2026-12-02T22:12:47.329085+00:00",
+      "aparat_video_hash": "fpms8pv",
+      "aparat_video_record_id": "74503225",
+      "aparat_video_url": "https://www.aparat.com/v/fpms8pv",
+      "aparat_visibility": "public",
       "bale_message_id": 2928,
       "bale_posted_at": "2026-12-02T22:10:51.832418+00:00",
       "brand": "سرمد",
@@ -500308,8 +500314,16 @@
       "telegram_posted_at": "2026-12-02T22:10:51.211806+00:00",
       "title": "حبه عناب رژیمی سرمد - 1 کیلوگرم",
       "ts": 1796249443.605246,
-      "video_generation_status": "pending",
-      "youtube_upload_status": "pending"
+      "video_file_name": "offerchin-dkp-20693258.mp4",
+      "video_file_names": {
+        "aparat": "offerchin-dkp-20693258.mp4"
+      },
+      "video_generated_at": "2026-12-02T22:12:38.009211+00:00",
+      "video_generation_status": "generated",
+      "video_style_version": 7,
+      "youtube_last_error": "",
+      "youtube_skip_reason": "credentials_not_configured",
+      "youtube_upload_status": "skipped_unavailable"
     },
     "dkp-20693513": {
       "aparat_skip_reason": "selection_outside_freshness_window",
