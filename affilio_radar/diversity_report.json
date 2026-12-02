@@ -97,7 +97,7 @@
       }
     ]
   },
-  "generated_at": "2026-12-02T06:14:42.091247+00:00",
+  "generated_at": "2026-12-02T06:50:11.822980+00:00",
   "last_24_hours": {
     "catalog_category_post_counts": {
       "آبکش و آبگیر": 1,
@@ -112,6 +112,7 @@
       "در باز کن": 1,
       "دستگاه بخور و رطوبت ساز": 1,
       "سایر تجهیزات فروشگاهی": 1,
+      "سایر لوازم خودرو": 1,
       "سفره": 1,
       "سویشرت و هودی پسرانه": 1,
       "شلوار و سرهمی ورزشی زنانه": 1,
@@ -134,7 +135,7 @@
       "یخچال خودرو": 1
     },
     "category_post_counts": {
-      "automotive": 2,
+      "automotive": 3,
       "books_stationery": 2,
       "computer_network": 1,
       "fashion": 3,
@@ -148,36 +149,36 @@
       "sports_outdoor": 3
     },
     "category_share_percent": {
-      "automotive": 6.2,
-      "books_stationery": 6.2,
-      "computer_network": 3.1,
-      "fashion": 9.4,
-      "grocery_food": 3.1,
-      "home": 12.5,
-      "home_cleaning": 3.1,
-      "kids_sports": 6.2,
-      "large_appliances": 6.2,
-      "other": 31.2,
-      "personal_care": 3.1,
-      "sports_outdoor": 9.4
+      "automotive": 9.1,
+      "books_stationery": 6.1,
+      "computer_network": 3.0,
+      "fashion": 9.1,
+      "grocery_food": 3.0,
+      "home": 12.1,
+      "home_cleaning": 3.0,
+      "kids_sports": 6.1,
+      "large_appliances": 6.1,
+      "other": 30.3,
+      "personal_care": 3.0,
+      "sports_outdoor": 9.1
     },
-    "distinct_catalog_categories": 32,
+    "distinct_catalog_categories": 33,
     "distinct_categories": 12,
-    "distinct_families": 32,
+    "distinct_families": 33,
     "distinct_retailers": 1,
     "distinct_use_cases": 12,
-    "known_brand_posts": 18,
-    "posts": 32,
+    "known_brand_posts": 19,
+    "posts": 33,
     "repeated_brand_count": 0,
     "repeated_brands": {},
     "retailer_post_counts": {
-      "digikala": 32
+      "digikala": 33
     },
     "retailer_share_percent": {
       "digikala": 100.0
     },
     "use_case_post_counts": {
-      "automotive": 3,
+      "automotive": 4,
       "baby_care": 3,
       "books_learning": 2,
       "catalog_taxonomy_other": 9,
@@ -254,6 +255,7 @@
       "سایر لوازم تزئینی": 1,
       "سایر لوازم جانبی آلات موسیقی": 1,
       "سایر لوازم جانبی لپ تاپ": 2,
+      "سایر لوازم خودرو": 1,
       "ست جهیزیه عروس": 2,
       "ست لباس راحتی دخترانه": 2,
       "ست لباس راحتی مردانه": 1,
@@ -265,7 +267,7 @@
       "سویشرت و هودی پسرانه": 1,
       "سیستم صوتی خانگی": 1,
       "شال مردانه": 1,
-      "شامپو مو": 2,
+      "شامپو مو": 1,
       "شلوار مردانه": 1,
       "شلوار و سرهمی ورزشی زنانه": 3,
       "شلوار ورزشی مردانه": 2,
@@ -371,7 +373,7 @@
     },
     "category_post_counts": {
       "audio_wearables": 3,
-      "automotive": 3,
+      "automotive": 4,
       "beauty_fragrance": 1,
       "books_stationery": 9,
       "computer_network": 8,
@@ -385,14 +387,14 @@
       "lighting": 1,
       "mobile_devices": 2,
       "other": 54,
-      "personal_care": 20,
+      "personal_care": 19,
       "power_backup": 1,
       "sports_outdoor": 13,
       "tools_industrial": 1
     },
     "category_share_percent": {
       "audio_wearables": 1.3,
-      "automotive": 1.3,
+      "automotive": 1.8,
       "beauty_fragrance": 0.4,
       "books_stationery": 4.0,
       "computer_network": 3.6,
@@ -406,14 +408,14 @@
       "lighting": 0.4,
       "mobile_devices": 0.9,
       "other": 24.0,
-      "personal_care": 8.9,
+      "personal_care": 8.4,
       "power_backup": 0.4,
       "sports_outdoor": 5.8,
       "tools_industrial": 0.4
     },
-    "distinct_catalog_categories": 175,
+    "distinct_catalog_categories": 176,
     "distinct_categories": 19,
-    "distinct_families": 175,
+    "distinct_families": 176,
     "distinct_retailers": 1,
     "distinct_use_cases": 19,
     "known_brand_posts": 144,
@@ -453,13 +455,13 @@
     },
     "use_case_post_counts": {
       "audio_visual": 2,
-      "automotive": 6,
+      "automotive": 7,
       "baby_care": 12,
       "books_learning": 8,
       "catalog_taxonomy_other": 34,
       "fashion_lifestyle": 18,
       "gaming": 1,
-      "grocery_food": 42,
+      "grocery_food": 41,
       "health_wellness": 2,
       "home_cleaning": 4,
       "home_living": 29,
@@ -489,32 +491,14 @@
     "use_case_repeat_cooldown_hours": 4.0
   },
   "repeat_guard_rejections": {
-    "all_time_count": 1688,
-    "last_7_days_count": 7,
+    "all_time_count": 1689,
+    "last_7_days_count": 8,
     "reason_counts_in_retained_history": {
-      "brand_repeat": 71,
+      "brand_repeat": 72,
       "family_repeat": 398,
-      "similarity_repeat": 492
+      "similarity_repeat": 491
     },
     "recent_events": [
-      {
-        "at": "2026-11-21T00:13:21.591132+00:00",
-        "brand": "brand:زدفون",
-        "catalog_category_id": "6139",
-        "catalog_category_name": "عطر و ادکلن مردانه",
-        "category": "beauty_fragrance",
-        "compared_to_product_id": "dkp-21090992",
-        "family": "digikala_category:6139",
-        "product_id": "dkp-18333637",
-        "reason": "family_repeat,brand_repeat,similarity_repeat",
-        "reasons": [
-          "family_repeat",
-          "brand_repeat",
-          "similarity_repeat"
-        ],
-        "title": "ادو پرفیوم مردانه زدفون مدل بلو د شنل با رایحه خنک حجم 100 میلی لیتر",
-        "use_case": "personal_care"
-      },
       {
         "at": "2026-11-21T00:20:56.635011+00:00",
         "brand": "brand:زدفون",
@@ -843,6 +827,22 @@
         ],
         "title": "میت مدل پنجه ای چرمی حرفه ای",
         "use_case": "catalog_taxonomy_other"
+      },
+      {
+        "at": "2026-12-02T06:50:11.822980+00:00",
+        "brand": "brand:شیرین_جامه",
+        "catalog_category_id": "9666",
+        "catalog_category_name": "سویشرت و هودی دخترانه",
+        "category": "fashion",
+        "compared_to_product_id": "dkp-13361277",
+        "family": "digikala_category:9666",
+        "product_id": "dkp-12487431",
+        "reason": "brand_repeat",
+        "reasons": [
+          "brand_repeat"
+        ],
+        "title": "هودی دخترانه شیرین جامه مدل گوش دار به همراه کیف",
+        "use_case": "fashion_lifestyle"
       }
     ]
   }
