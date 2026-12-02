@@ -97,7 +97,7 @@
       }
     ]
   },
-  "generated_at": "2026-12-02T21:47:46.720270+00:00",
+  "generated_at": "2026-12-02T22:07:58.464549+00:00",
   "last_24_hours": {
     "catalog_category_post_counts": {
       "آبکش و آبگیر": 1,
@@ -308,7 +308,6 @@
       "مجموعه لوازم جانبی": 1,
       "مداد چشم": 1,
       "منقل و تک شعله": 1,
-      "مژه مصنوعی": 1,
       "میت": 2,
       "نخود محلی و ارگانیک": 1,
       "نوشیدنی ورزشی و انرژی‌زا": 1,
@@ -385,7 +384,7 @@
       "computer_network": 7,
       "digital_accessories": 2,
       "fashion": 30,
-      "grocery_food": 24,
+      "grocery_food": 23,
       "home": 31,
       "home_cleaning": 5,
       "jewelry": 1,
@@ -407,27 +406,27 @@
       "computer_network": 3.1,
       "digital_accessories": 0.9,
       "fashion": 13.2,
-      "grocery_food": 10.5,
-      "home": 13.6,
+      "grocery_food": 10.1,
+      "home": 13.7,
       "home_cleaning": 2.2,
       "jewelry": 0.4,
       "kids_sports": 4.4,
       "large_appliances": 3.1,
       "lighting": 0.4,
       "mobile_devices": 0.4,
-      "other": 23.2,
+      "other": 23.3,
       "personal_care": 7.9,
       "power_backup": 0.4,
-      "sports_outdoor": 6.1,
+      "sports_outdoor": 6.2,
       "tools_industrial": 0.9
     },
-    "distinct_catalog_categories": 179,
+    "distinct_catalog_categories": 178,
     "distinct_categories": 20,
-    "distinct_families": 179,
+    "distinct_families": 178,
     "distinct_retailers": 1,
     "distinct_use_cases": 19,
-    "known_brand_posts": 144,
-    "posts": 228,
+    "known_brand_posts": 143,
+    "posts": 227,
     "repeated_brand_count": 27,
     "repeated_brands": {
       "brand:آزتک": 2,
@@ -454,7 +453,7 @@
       "shahsavand": 4
     },
     "retailer_post_counts": {
-      "digikala": 228
+      "digikala": 227
     },
     "retailer_share_percent": {
       "digikala": 100.0
@@ -475,7 +474,7 @@
       "lighting_electrical": 1,
       "mobile_productivity": 16,
       "office_study": 2,
-      "personal_care": 19,
+      "personal_care": 18,
       "sports_fitness": 13,
       "tabletop_games": 1,
       "tools_industrial": 2
@@ -497,30 +496,14 @@
     "use_case_repeat_cooldown_hours": 4.0
   },
   "repeat_guard_rejections": {
-    "all_time_count": 1709,
-    "last_7_days_count": 28,
+    "all_time_count": 1710,
+    "last_7_days_count": 29,
     "reason_counts_in_retained_history": {
-      "brand_repeat": 92,
-      "family_repeat": 378,
-      "similarity_repeat": 471
+      "brand_repeat": 93,
+      "family_repeat": 377,
+      "similarity_repeat": 470
     },
     "recent_events": [
-      {
-        "at": "2026-12-02T09:21:23.261236+00:00",
-        "brand": "brand:شیرین_جامه",
-        "catalog_category_id": "9443",
-        "catalog_category_name": "ست لباس راحتی مردانه",
-        "category": "fashion",
-        "compared_to_product_id": "dkp-14470376",
-        "family": "digikala_category:9443",
-        "product_id": "dkp-13361277",
-        "reason": "brand_repeat",
-        "reasons": [
-          "brand_repeat"
-        ],
-        "title": "ست هودی و شلوار مردانه شیرین جامه مدل تدی طرح G BAG",
-        "use_case": "fashion_lifestyle"
-      },
       {
         "at": "2026-12-02T10:24:17.607383+00:00",
         "brand": "brand:شیرین_جامه",
@@ -811,6 +794,22 @@
       },
       {
         "at": "2026-12-02T21:47:46.720270+00:00",
+        "brand": "brand:شیرین_جامه",
+        "catalog_category_id": "9443",
+        "catalog_category_name": "ست لباس راحتی مردانه",
+        "category": "fashion",
+        "compared_to_product_id": "dkp-14470376",
+        "family": "digikala_category:9443",
+        "product_id": "dkp-13361277",
+        "reason": "brand_repeat",
+        "reasons": [
+          "brand_repeat"
+        ],
+        "title": "ست هودی و شلوار مردانه شیرین جامه مدل تدی طرح G BAG",
+        "use_case": "fashion_lifestyle"
+      },
+      {
+        "at": "2026-12-02T22:07:58.464549+00:00",
         "brand": "brand:شیرین_جامه",
         "catalog_category_id": "9443",
         "catalog_category_name": "ست لباس راحتی مردانه",
