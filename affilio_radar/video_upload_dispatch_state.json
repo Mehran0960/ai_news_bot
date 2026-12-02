@@ -24,14 +24,14 @@
   "filo_login_verified_at": "2026-12-02T13:33:09.663078+00:00",
   "filo_next_upload_at": null,
   "filo_upload_interval_policy_version": 3,
-  "generated_at": "2026-12-02T14:17:25.298799+00:00",
-  "last_channel_published_at": "2026-12-02T13:30:55.599730+00:00",
-  "last_product_channel_published_at": "2026-12-02T13:30:55.599730+00:00",
-  "next_channel_content_due_at": "2026-12-02T14:44:55.599730+00:00",
+  "generated_at": "2026-12-02T14:34:21.400117+00:00",
+  "last_channel_published_at": "2026-12-02T14:34:17.232434+00:00",
+  "last_product_channel_published_at": "2026-12-02T14:34:17.232434+00:00",
+  "next_channel_content_due_at": "2026-12-02T15:06:17.232434+00:00",
   "next_editorial_planning_at": "2026-11-18T03:07:19.173867+00:00",
   "pending_product_queue_count": 2,
   "product_publication_cadence_cycle_id": "2026-12-02T10:13:33.079530+00:00",
-  "product_publication_interval_seconds": 3250.9554596666662,
+  "product_publication_interval_seconds": 2975.6168375,
   "product_publication_plan_cycle_id": "2026-12-02T10:13:33.079530+00:00",
   "published": {
     "dkp-10258633": {
@@ -61,6 +61,30 @@
       "ts": 1796150072.934141,
       "video_dispatch_eligible": true,
       "video_generation_status": "generated",
+      "youtube_upload_status": "pending"
+    },
+    "dkp-13621223": {
+      "aparat_upload_status": "pending",
+      "bale_message_id": 2914,
+      "content_id": "dkp-13621223",
+      "content_type": "product",
+      "delivery_status": {
+        "bale": "sent",
+        "eitaa": "not_connected",
+        "rubika": "sent",
+        "telegram": "sent"
+      },
+      "distribution_queue_id": "dkp-13621223:2026-12-02T14:04:40.353688+00:00",
+      "expiry_deadline_verified_directly": false,
+      "expiry_deadline_verified_from_site_card": false,
+      "expiry_estimated": false,
+      "expiry_source": "unavailable",
+      "filo_upload_status": "pending",
+      "sequence_number": 2094,
+      "telegram_message_id": 2138,
+      "ts": 1796222047.170396,
+      "video_dispatch_eligible": true,
+      "video_generation_status": "pending",
       "youtube_upload_status": "pending"
     },
     "dkp-13693773": {
