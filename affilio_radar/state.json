@@ -1,6 +1,6 @@
 {
-  "aparat_last_upload_attempt_at": "2026-12-02T05:14:48.571560+00:00",
-  "aparat_last_upload_success_at": "2026-12-02T05:14:52.621133+00:00",
+  "aparat_last_upload_attempt_at": "2026-12-02T06:02:52.015478+00:00",
+  "aparat_last_upload_success_at": "2026-12-02T06:02:55.729555+00:00",
   "catalog_sweep_handoff": {
     "deferred_ids": {},
     "last_handoff_at": "2026-12-02T05:18:45.199419+00:00",
@@ -391873,7 +391873,13 @@
       "youtube_upload_status": "skipped_stale_after_freshness_window"
     },
     "dkp-19004533": {
-      "aparat_upload_status": "pending",
+      "aparat_upload_started_at": "2026-12-02T06:02:52.015478+00:00",
+      "aparat_upload_status": "uploaded",
+      "aparat_uploaded_at": "2026-12-02T06:02:55.729555+00:00",
+      "aparat_video_hash": "pqv4zx6",
+      "aparat_video_record_id": "74487271",
+      "aparat_video_url": "https://www.aparat.com/v/pqv4zx6",
+      "aparat_visibility": "public",
       "bale_message_id": 2902,
       "bale_posted_at": "2026-12-02T06:00:54.983753+00:00",
       "brand": "داتیس",
@@ -391997,8 +392003,16 @@
       "telegram_posted_at": "2026-12-02T06:00:53.872947+00:00",
       "title": "فر برقی 46 لیتری داتیس مدل DT-740",
       "ts": 1796191246.0021,
-      "video_generation_status": "pending",
-      "youtube_upload_status": "pending"
+      "video_file_name": "offerchin-dkp-19004533.mp4",
+      "video_file_names": {
+        "aparat": "offerchin-dkp-19004533.mp4"
+      },
+      "video_generated_at": "2026-12-02T06:02:44.222089+00:00",
+      "video_generation_status": "generated",
+      "video_style_version": 7,
+      "youtube_last_error": "",
+      "youtube_skip_reason": "credentials_not_configured",
+      "youtube_upload_status": "skipped_unavailable"
     },
     "dkp-19005437": {
       "aparat_upload_started_at": "2026-11-17T18:30:33.093144+00:00",
