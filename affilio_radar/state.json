@@ -1,6 +1,6 @@
 {
-  "aparat_last_upload_attempt_at": "2026-12-02T11:28:43.812568+00:00",
-  "aparat_last_upload_success_at": "2026-12-02T11:28:47.337922+00:00",
+  "aparat_last_upload_attempt_at": "2026-12-02T12:12:50.935058+00:00",
+  "aparat_last_upload_success_at": "2026-12-02T12:12:54.986984+00:00",
   "catalog_sweep_handoff": {
     "deferred_ids": {},
     "last_handoff_at": "2026-12-02T12:00:58.614002+00:00",
@@ -519364,7 +519364,13 @@
       "youtube_upload_status": "skipped_stale_after_freshness_window"
     },
     "dkp-3207353": {
-      "aparat_upload_status": "pending",
+      "aparat_upload_started_at": "2026-12-02T12:12:50.935058+00:00",
+      "aparat_upload_status": "uploaded",
+      "aparat_uploaded_at": "2026-12-02T12:12:54.986984+00:00",
+      "aparat_video_hash": "hjwgqn7",
+      "aparat_video_record_id": "74494407",
+      "aparat_video_url": "https://www.aparat.com/v/hjwgqn7",
+      "aparat_visibility": "public",
       "bale_message_id": 2911,
       "bale_posted_at": "2026-12-02T12:09:49.253537+00:00",
       "brand": "باس",
@@ -519488,8 +519494,16 @@
       "telegram_posted_at": "2026-12-02T12:09:48.619183+00:00",
       "title": "دریل بتن کن باس مدل BS26SRE",
       "ts": 1796213381.591578,
-      "video_generation_status": "pending",
-      "youtube_upload_status": "pending"
+      "video_file_name": "offerchin-dkp-3207353.mp4",
+      "video_file_names": {
+        "aparat": "offerchin-dkp-3207353.mp4"
+      },
+      "video_generated_at": "2026-12-02T12:12:43.131708+00:00",
+      "video_generation_status": "generated",
+      "video_style_version": 7,
+      "youtube_last_error": "",
+      "youtube_skip_reason": "credentials_not_configured",
+      "youtube_upload_status": "skipped_unavailable"
     },
     "dkp-3279500": {
       "aparat_upload_started_at": "2026-11-18T01:36:23.574677+00:00",
