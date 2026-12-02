@@ -1,6 +1,6 @@
 {
-  "aparat_last_upload_attempt_at": "2026-12-02T04:40:50.590903+00:00",
-  "aparat_last_upload_success_at": "2026-12-02T04:40:54.562047+00:00",
+  "aparat_last_upload_attempt_at": "2026-12-02T05:14:48.571560+00:00",
+  "aparat_last_upload_success_at": "2026-12-02T05:14:52.621133+00:00",
   "catalog_sweep_handoff": {
     "deferred_ids": {},
     "last_handoff_at": "2026-12-02T04:14:40.080605+00:00",
@@ -475427,7 +475427,13 @@
       "youtube_upload_status": "skipped_stale_after_freshness_window"
     },
     "dkp-22960740": {
-      "aparat_upload_status": "pending",
+      "aparat_upload_started_at": "2026-12-02T05:14:48.571560+00:00",
+      "aparat_upload_status": "uploaded",
+      "aparat_uploaded_at": "2026-12-02T05:14:52.621133+00:00",
+      "aparat_video_hash": "lahi6se",
+      "aparat_video_record_id": "74486512",
+      "aparat_video_url": "https://www.aparat.com/v/lahi6se",
+      "aparat_visibility": "public",
       "bale_message_id": 2900,
       "bale_posted_at": "2026-12-02T05:12:50.911281+00:00",
       "brand": "سیماران",
@@ -475551,8 +475557,16 @@
       "telegram_posted_at": "2026-12-02T05:12:50.397496+00:00",
       "title": "مانیتور دربازکن سیماران مدل 100d-HD تحت شبکه 10 اینچی تمام لمسی بدون گوشی با حافظه داخلی و قابلیت اتصال تا 32 دوربین",
       "ts": 1796188363.365076,
-      "video_generation_status": "pending",
-      "youtube_upload_status": "pending"
+      "video_file_name": "offerchin-dkp-22960740.mp4",
+      "video_file_names": {
+        "aparat": "offerchin-dkp-22960740.mp4"
+      },
+      "video_generated_at": "2026-12-02T05:14:41.858086+00:00",
+      "video_generation_status": "generated",
+      "video_style_version": 7,
+      "youtube_last_error": "",
+      "youtube_skip_reason": "credentials_not_configured",
+      "youtube_upload_status": "skipped_unavailable"
     },
     "dkp-22962257": {
       "aparat_upload_started_at": "2026-11-17T20:03:49.568579+00:00",
