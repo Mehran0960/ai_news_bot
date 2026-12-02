@@ -1,6 +1,6 @@
 {
-  "aparat_last_upload_attempt_at": "2026-12-02T00:09:05.713931+00:00",
-  "aparat_last_upload_success_at": "2026-12-02T00:09:10.381169+00:00",
+  "aparat_last_upload_attempt_at": "2026-12-02T00:43:52.297017+00:00",
+  "aparat_last_upload_success_at": "2026-12-02T00:43:56.717996+00:00",
   "catalog_sweep_handoff": {
     "deferred_ids": {},
     "last_handoff_at": "2026-12-02T00:10:49.250488+00:00",
@@ -386806,7 +386806,13 @@
       "youtube_visual_repair_completed_at": ""
     },
     "dkp-19010020": {
-      "aparat_upload_status": "pending",
+      "aparat_upload_started_at": "2026-12-02T00:43:52.297017+00:00",
+      "aparat_upload_status": "uploaded",
+      "aparat_uploaded_at": "2026-12-02T00:43:56.717996+00:00",
+      "aparat_video_hash": "okh8293",
+      "aparat_video_record_id": "74485026",
+      "aparat_video_url": "https://www.aparat.com/v/okh8293",
+      "aparat_visibility": "public",
       "bale_message_id": 2889,
       "bale_posted_at": "2026-12-02T00:42:36.021934+00:00",
       "brand": "بست",
@@ -386930,8 +386936,16 @@
       "telegram_posted_at": "2026-12-02T00:42:34.915098+00:00",
       "title": "ماشین لباسشویی 7 کیلوگرم اتوماتیک بست مدل BW-711-10",
       "ts": 1796172149.346438,
-      "video_generation_status": "pending",
-      "youtube_upload_status": "pending"
+      "video_file_name": "offerchin-dkp-19010020.mp4",
+      "video_file_names": {
+        "aparat": "offerchin-dkp-19010020.mp4"
+      },
+      "video_generated_at": "2026-12-02T00:43:43.824842+00:00",
+      "video_generation_status": "generated",
+      "video_style_version": 7,
+      "youtube_last_error": "",
+      "youtube_skip_reason": "credentials_not_configured",
+      "youtube_upload_status": "skipped_unavailable"
     },
     "dkp-1901503": {
       "aparat_skip_reason": "selection_outside_freshness_window",
