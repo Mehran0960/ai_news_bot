@@ -97,7 +97,7 @@
       }
     ]
   },
-  "generated_at": "2026-12-02T13:29:29.913495+00:00",
+  "generated_at": "2026-12-02T13:47:29.306682+00:00",
   "last_24_hours": {
     "catalog_category_post_counts": {
       "آبکش و آبگیر": 1,
@@ -112,9 +112,9 @@
       "دریل": 1,
       "دستگاه بخور و رطوبت ساز": 1,
       "سایر لوازم خودرو": 1,
+      "ست لباس راحتی دخترانه": 1,
       "سویشرت و هودی پسرانه": 1,
       "شلوار و سرهمی ورزشی زنانه": 1,
-      "شلوار ورزشی مردانه": 1,
       "شورت دخترانه": 1,
       "فر": 1,
       "ماشین لباسشویی": 1,
@@ -137,35 +137,35 @@
       "automotive": 3,
       "books_stationery": 1,
       "computer_network": 1,
-      "fashion": 5,
+      "fashion": 6,
       "home": 3,
       "home_cleaning": 1,
       "kids_sports": 2,
       "large_appliances": 2,
       "other": 8,
       "personal_care": 2,
-      "sports_outdoor": 2
+      "sports_outdoor": 1
     },
     "category_share_percent": {
       "audio_wearables": 3.2,
       "automotive": 9.7,
       "books_stationery": 3.2,
       "computer_network": 3.2,
-      "fashion": 16.1,
+      "fashion": 19.4,
       "home": 9.7,
       "home_cleaning": 3.2,
       "kids_sports": 6.5,
       "large_appliances": 6.5,
       "other": 25.8,
       "personal_care": 6.5,
-      "sports_outdoor": 6.5
+      "sports_outdoor": 3.2
     },
     "distinct_catalog_categories": 31,
     "distinct_categories": 12,
     "distinct_families": 31,
     "distinct_retailers": 1,
     "distinct_use_cases": 12,
-    "known_brand_posts": 19,
+    "known_brand_posts": 18,
     "posts": 31,
     "repeated_brand_count": 0,
     "repeated_brands": {},
@@ -181,13 +181,13 @@
       "baby_care": 3,
       "books_learning": 1,
       "catalog_taxonomy_other": 7,
-      "fashion_lifestyle": 4,
+      "fashion_lifestyle": 5,
       "home_cleaning": 1,
       "home_living": 3,
       "kitchen_food": 1,
       "mobile_productivity": 2,
       "personal_care": 2,
-      "sports_fitness": 2
+      "sports_fitness": 1
     }
   },
   "last_7_days": {
@@ -255,7 +255,7 @@
       "سایر لوازم جانبی لپ تاپ": 2,
       "سایر لوازم خودرو": 1,
       "ست جهیزیه عروس": 2,
-      "ست لباس راحتی دخترانه": 2,
+      "ست لباس راحتی دخترانه": 3,
       "ست لباس راحتی مردانه": 1,
       "ست لباس راحتی پسرانه": 1,
       "ست لباس زیر زنانه": 1,
@@ -377,7 +377,7 @@
       "books_stationery": 8,
       "computer_network": 8,
       "digital_accessories": 2,
-      "fashion": 29,
+      "fashion": 30,
       "grocery_food": 24,
       "home": 32,
       "home_cleaning": 5,
@@ -398,16 +398,16 @@
       "books_stationery": 3.6,
       "computer_network": 3.6,
       "digital_accessories": 0.9,
-      "fashion": 13.0,
-      "grocery_food": 10.8,
+      "fashion": 13.4,
+      "grocery_food": 10.7,
       "home": 14.3,
       "home_cleaning": 2.2,
       "kids_sports": 4.5,
       "large_appliances": 3.1,
       "lighting": 0.4,
       "mobile_devices": 0.9,
-      "other": 23.8,
-      "personal_care": 8.1,
+      "other": 23.7,
+      "personal_care": 8.0,
       "power_backup": 0.4,
       "sports_outdoor": 5.8,
       "tools_industrial": 0.4
@@ -418,7 +418,7 @@
     "distinct_retailers": 1,
     "distinct_use_cases": 19,
     "known_brand_posts": 143,
-    "posts": 223,
+    "posts": 224,
     "repeated_brand_count": 27,
     "repeated_brands": {
       "brand:آزتک": 2,
@@ -445,7 +445,7 @@
       "shahsavand": 4
     },
     "retailer_post_counts": {
-      "digikala": 223
+      "digikala": 224
     },
     "retailer_share_percent": {
       "digikala": 100.0
@@ -456,7 +456,7 @@
       "baby_care": 12,
       "books_learning": 7,
       "catalog_taxonomy_other": 33,
-      "fashion_lifestyle": 20,
+      "fashion_lifestyle": 21,
       "gaming": 1,
       "grocery_food": 39,
       "health_wellness": 2,
@@ -488,32 +488,14 @@
     "use_case_repeat_cooldown_hours": 4.0
   },
   "repeat_guard_rejections": {
-    "all_time_count": 1695,
-    "last_7_days_count": 14,
+    "all_time_count": 1696,
+    "last_7_days_count": 15,
     "reason_counts_in_retained_history": {
-      "brand_repeat": 78,
-      "family_repeat": 392,
-      "similarity_repeat": 485
+      "brand_repeat": 79,
+      "family_repeat": 391,
+      "similarity_repeat": 484
     },
     "recent_events": [
-      {
-        "at": "2026-11-21T02:07:29.733927+00:00",
-        "brand": "brand:زدفون",
-        "catalog_category_id": "6139",
-        "catalog_category_name": "عطر و ادکلن مردانه",
-        "category": "beauty_fragrance",
-        "compared_to_product_id": "dkp-21090992",
-        "family": "digikala_category:6139",
-        "product_id": "dkp-18333637",
-        "reason": "family_repeat,brand_repeat,similarity_repeat",
-        "reasons": [
-          "family_repeat",
-          "brand_repeat",
-          "similarity_repeat"
-        ],
-        "title": "ادو پرفیوم مردانه زدفون مدل بلو د شنل با رایحه خنک حجم 100 میلی لیتر",
-        "use_case": "personal_care"
-      },
       {
         "at": "2026-11-21T02:37:04.867421+00:00",
         "brand": "brand:زدفون",
@@ -815,6 +797,22 @@
       },
       {
         "at": "2026-12-02T13:29:29.913495+00:00",
+        "brand": "brand:شیرین_جامه",
+        "catalog_category_id": "9443",
+        "catalog_category_name": "ست لباس راحتی مردانه",
+        "category": "fashion",
+        "compared_to_product_id": "dkp-14470376",
+        "family": "digikala_category:9443",
+        "product_id": "dkp-13361277",
+        "reason": "brand_repeat",
+        "reasons": [
+          "brand_repeat"
+        ],
+        "title": "ست هودی و شلوار مردانه شیرین جامه مدل تدی طرح G BAG",
+        "use_case": "fashion_lifestyle"
+      },
+      {
+        "at": "2026-12-02T13:47:29.306682+00:00",
         "brand": "brand:شیرین_جامه",
         "catalog_category_id": "9443",
         "catalog_category_name": "ست لباس راحتی مردانه",
