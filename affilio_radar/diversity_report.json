@@ -97,7 +97,7 @@
       }
     ]
   },
-  "generated_at": "2026-12-02T17:17:49.081680+00:00",
+  "generated_at": "2026-12-02T17:28:10.393965+00:00",
   "last_24_hours": {
     "catalog_category_post_counts": {
       "آبکش و آبگیر": 1,
@@ -125,6 +125,7 @@
       "پسته": 1,
       "پیراهن زنانه": 1,
       "کتاب دانش نامه و دایره المعارف": 1,
+      "کتاب شعر": 1,
       "کفش تخت نوزاد": 1,
       "کفپوش خودرو": 1,
       "کیسه بوکس": 1,
@@ -133,7 +134,7 @@
     "category_post_counts": {
       "audio_wearables": 1,
       "automotive": 5,
-      "books_stationery": 1,
+      "books_stationery": 2,
       "computer_network": 1,
       "fashion": 4,
       "home": 3,
@@ -145,30 +146,30 @@
       "personal_care": 2
     },
     "category_share_percent": {
-      "audio_wearables": 3.4,
-      "automotive": 17.2,
-      "books_stationery": 3.4,
-      "computer_network": 3.4,
-      "fashion": 13.8,
-      "home": 10.3,
-      "home_cleaning": 3.4,
-      "jewelry": 3.4,
-      "kids_sports": 3.4,
-      "large_appliances": 6.9,
-      "other": 24.1,
-      "personal_care": 6.9
+      "audio_wearables": 3.3,
+      "automotive": 16.7,
+      "books_stationery": 6.7,
+      "computer_network": 3.3,
+      "fashion": 13.3,
+      "home": 10.0,
+      "home_cleaning": 3.3,
+      "jewelry": 3.3,
+      "kids_sports": 3.3,
+      "large_appliances": 6.7,
+      "other": 23.3,
+      "personal_care": 6.7
     },
-    "distinct_catalog_categories": 29,
+    "distinct_catalog_categories": 30,
     "distinct_categories": 12,
-    "distinct_families": 29,
+    "distinct_families": 30,
     "distinct_retailers": 1,
     "distinct_use_cases": 11,
-    "known_brand_posts": 20,
-    "posts": 29,
+    "known_brand_posts": 21,
+    "posts": 30,
     "repeated_brand_count": 0,
     "repeated_brands": {},
     "retailer_post_counts": {
-      "digikala": 29
+      "digikala": 30
     },
     "retailer_share_percent": {
       "digikala": 100.0
@@ -177,7 +178,7 @@
       "audio_visual": 1,
       "automotive": 6,
       "baby_care": 1,
-      "books_learning": 1,
+      "books_learning": 2,
       "catalog_taxonomy_other": 6,
       "fashion_lifestyle": 5,
       "home_cleaning": 1,
@@ -336,6 +337,7 @@
       "کت رسمی زنانه": 1,
       "کتاب تاریخ و جغرافیا": 1,
       "کتاب دانش نامه و دایره المعارف": 1,
+      "کتاب شعر": 1,
       "کتاب عکاسی": 1,
       "کتاب فرهنگ و آداب و رسوم": 1,
       "کتاب فلسفه": 1,
@@ -371,7 +373,7 @@
       "audio_wearables": 4,
       "automotive": 6,
       "beauty_fragrance": 1,
-      "books_stationery": 8,
+      "books_stationery": 9,
       "computer_network": 8,
       "digital_accessories": 2,
       "fashion": 29,
@@ -393,31 +395,31 @@
       "audio_wearables": 1.8,
       "automotive": 2.7,
       "beauty_fragrance": 0.4,
-      "books_stationery": 3.6,
+      "books_stationery": 4.0,
       "computer_network": 3.6,
       "digital_accessories": 0.9,
       "fashion": 12.9,
-      "grocery_food": 10.3,
-      "home": 14.3,
+      "grocery_food": 10.2,
+      "home": 14.2,
       "home_cleaning": 2.2,
       "jewelry": 0.4,
-      "kids_sports": 4.5,
+      "kids_sports": 4.4,
       "large_appliances": 3.1,
       "lighting": 0.4,
       "mobile_devices": 0.9,
-      "other": 23.2,
+      "other": 23.1,
       "personal_care": 8.0,
       "power_backup": 0.4,
       "sports_outdoor": 5.8,
       "tools_industrial": 0.4
     },
-    "distinct_catalog_categories": 177,
+    "distinct_catalog_categories": 178,
     "distinct_categories": 20,
-    "distinct_families": 177,
+    "distinct_families": 178,
     "distinct_retailers": 1,
     "distinct_use_cases": 19,
-    "known_brand_posts": 142,
-    "posts": 224,
+    "known_brand_posts": 143,
+    "posts": 225,
     "repeated_brand_count": 27,
     "repeated_brands": {
       "brand:آزتک": 2,
@@ -444,7 +446,7 @@
       "shahsavand": 4
     },
     "retailer_post_counts": {
-      "digikala": 224
+      "digikala": 225
     },
     "retailer_share_percent": {
       "digikala": 100.0
@@ -453,7 +455,7 @@
       "audio_visual": 3,
       "automotive": 9,
       "baby_care": 12,
-      "books_learning": 7,
+      "books_learning": 8,
       "catalog_taxonomy_other": 32,
       "fashion_lifestyle": 22,
       "gaming": 1,
@@ -487,32 +489,14 @@
     "use_case_repeat_cooldown_hours": 4.0
   },
   "repeat_guard_rejections": {
-    "all_time_count": 1705,
-    "last_7_days_count": 24,
+    "all_time_count": 1706,
+    "last_7_days_count": 25,
     "reason_counts_in_retained_history": {
-      "brand_repeat": 88,
-      "family_repeat": 382,
-      "similarity_repeat": 475
+      "brand_repeat": 89,
+      "family_repeat": 381,
+      "similarity_repeat": 474
     },
     "recent_events": [
-      {
-        "at": "2026-11-28T05:20:02.851195+00:00",
-        "brand": "brand:دلیجان",
-        "catalog_category_id": "6808",
-        "catalog_category_name": "ساک لوازم کودک و نوزاد",
-        "category": "kids_sports",
-        "compared_to_product_id": "dkp-17930368",
-        "family": "digikala_category:6808",
-        "product_id": "dkp-10467657",
-        "reason": "family_repeat,brand_repeat,similarity_repeat",
-        "reasons": [
-          "family_repeat",
-          "brand_repeat",
-          "similarity_repeat"
-        ],
-        "title": "ساک لوازم کودک و نوزاد دلیجان مدل رز",
-        "use_case": "baby_care"
-      },
       {
         "at": "2026-12-02T06:14:42.091247+00:00",
         "brand": "brand:شیرین_جامه",
@@ -804,6 +788,22 @@
       },
       {
         "at": "2026-12-02T17:17:49.081680+00:00",
+        "brand": "brand:شیرین_جامه",
+        "catalog_category_id": "9443",
+        "catalog_category_name": "ست لباس راحتی مردانه",
+        "category": "fashion",
+        "compared_to_product_id": "dkp-14470376",
+        "family": "digikala_category:9443",
+        "product_id": "dkp-13361277",
+        "reason": "brand_repeat",
+        "reasons": [
+          "brand_repeat"
+        ],
+        "title": "ست هودی و شلوار مردانه شیرین جامه مدل تدی طرح G BAG",
+        "use_case": "fashion_lifestyle"
+      },
+      {
+        "at": "2026-12-02T17:28:10.393965+00:00",
         "brand": "brand:شیرین_جامه",
         "catalog_category_id": "9443",
         "catalog_category_name": "ست لباس راحتی مردانه",
