@@ -12108,190 +12108,6 @@
   "content_delivery_history": [
     {
       "attempt_count": 1,
-      "content_id": "dkp-17363741",
-      "content_type": "product",
-      "last_attempt_at": "2026-11-26T22:36:18.838133+00:00",
-      "last_detail": "telegram=sent,bale=sent,rubika=sent,eitaa=not_connected",
-      "next_attempt_at": "2026-11-26T22:35:31.153124+00:00",
-      "payload": {
-        "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-17363741%2F",
-        "availability": "in_stock",
-        "availability_source": "digikala_api",
-        "brand": "نوتریکوک",
-        "caption_experiment_id": "offerchin-caption-v1",
-        "caption_variant": "B",
-        "catalog_best_selling_category_id": "5792",
-        "catalog_best_selling_category_name": "بخارپز، تخم مرغ پز، نان پز، مولتی کوکر",
-        "catalog_best_selling_rank": 17,
-        "catalog_best_selling_ranks_by_category": {
-          "5792": {
-            "category_name": "بخارپز، تخم مرغ پز، نان پز، مولتی کوکر",
-            "observed_at": "2026-11-26T12:50:10.006080+00:00",
-            "rank": 17,
-            "rank_history": [
-              {
-                "category_name": "بخارپز، تخم مرغ پز، نان پز، مولتی کوکر",
-                "observed_at": "2026-11-26T12:50:10.006080+00:00",
-                "rank": 17
-              }
-            ]
-          }
-        },
-        "catalog_cycle_completed_at": "2026-11-26T14:06:01.791839+00:00",
-        "catalog_cycle_snapshot_rank": 497,
-        "catalog_rank_observed_at": "2026-11-26T12:50:10.006080+00:00",
-        "catalog_sort_mode": "best_selling",
-        "category": "grocery_food",
-        "checked_at": "2026-11-26T14:57:59.347176+00:00",
-        "click_count_30d": 0,
-        "content_id": "dkp-17363741",
-        "creative_experiment_id": "offerchin-creative-v1",
-        "creative_variant": "B",
-        "current_demand_verified": false,
-        "current_price": 4300000,
-        "deal_expires_at": "",
-        "demand_observed_at": "",
-        "demand_signal_source": "",
-        "demand_window_hours": 0.0,
-        "discount_attractiveness_evidence": "live_retailer_markdown_only",
-        "discount_attractiveness_minimum_for_publication": 40.0,
-        "discount_attractiveness_score": 57.59,
-        "discount_percent": 31,
-        "discount_vs_30d_median_pct": 0,
-        "expiry_deadline_verified_directly": false,
-        "expiry_deadline_verified_from_site_card": false,
-        "expiry_estimated": false,
-        "expiry_source": "unavailable",
-        "has_affiliate_link": true,
-        "historical_deal_eligible": false,
-        "historical_discount_savings_toman": 0,
-        "history_checked_at": "2026-11-26T14:58:20.892267+00:00",
-        "history_days": 1,
-        "history_end_day": "2026-11-26",
-        "history_high_toman": 4300000,
-        "history_low_toman": 4300000,
-        "history_median_toman": 4300000,
-        "history_source": "radar_daily_snapshots",
-        "history_stable_low_toman": null,
-        "history_start_day": "2026-11-26",
-        "history_status": "pending_history",
-        "image_url": "https://dkstatics-public.digikala.com/digikala-products/58b203a233f46a0848eb57393b7c6daba630d327_1731418341.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90",
-        "market_price_advantage_pct": null,
-        "market_publish_blocked": false,
-        "market_status": "not_checked",
-        "market_value_status": "unknown",
-        "merchant": "دیجی‌کالا",
-        "offerchin_four_factor": {
-          "balanced_score": 74.99,
-          "dimensions": [
-            "live_demand",
-            "generality",
-            "discount_attractiveness"
-          ],
-          "discount_attractiveness": 57.59,
-          "discount_evidence": "live_retailer_markdown_only",
-          "generality": 94.0,
-          "generality_group": "grocery_food",
-          "live_demand": 83.33,
-          "policy_version": "offerchin_three_factor_harmonic_v5",
-          "price_independent": true,
-          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
-          "scored_at": "2026-11-26T14:58:40.167330+00:00",
-          "weakest_factor_score": 57.59
-        },
-        "original_price": 6261000,
-        "pct_above_stable_low": null,
-        "product_id": "dkp-17363741",
-        "product_url": "https://www.digikala.com/product/dkp-17363741/",
-        "promo_score": 29,
-        "publication_policy": "offerchin_three_factor_harmonic_v5",
-        "qualifies_as_deal": true,
-        "rating": 4.46,
-        "recent_review_growth_7d": 0,
-        "recent_review_growth_window": 0,
-        "review_count": 26,
-        "savings_toman": 1961000,
-        "selection_bestseller_category_count": 1,
-        "selection_bestseller_rank": 17,
-        "selection_bestseller_rank_improvement": 0,
-        "selection_demand_evidence": "digikala_native_bestseller_rank",
-        "selection_demand_quality": "direct_relative_sales_rank_not_units_sold",
-        "selection_demand_scope": "digikala_store_only",
-        "selection_discount_band": "1%+",
-        "selection_discount_floor": 1,
-        "selection_fallback_mode": "normal",
-        "selection_four_factor": {
-          "balanced_score": 74.99,
-          "dimensions": [
-            "live_demand",
-            "generality",
-            "discount_attractiveness"
-          ],
-          "discount_attractiveness": 57.59,
-          "discount_evidence": "live_retailer_markdown_only",
-          "generality": 94.0,
-          "generality_group": "grocery_food",
-          "live_demand": 83.33,
-          "policy_version": "offerchin_three_factor_harmonic_v5",
-          "price_independent": true,
-          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
-          "scored_at": "2026-11-26T14:58:40.167330+00:00",
-          "weakest_factor_score": 57.59
-        },
-        "selection_review_growth_evidence": "none",
-        "selection_value_evidence": "retailer_listed_markdown_only",
-        "sequence_number": 1887,
-        "title": "تخم مرغ پز نوتریکوک مدل ‎NC-EC360",
-        "variant_label": "استیل"
-      },
-      "platforms": {
-        "aparat": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "bale": {
-          "attempt_started_at": "2026-11-26T22:36:18.838133+00:00",
-          "attempts": 1,
-          "status": "sent",
-          "updated_at": "2026-11-26T22:36:24.204228+00:00"
-        },
-        "eitaa": {
-          "attempts": 0,
-          "last_error": "credentials_not_configured",
-          "status": "not_connected",
-          "updated_at": "2026-11-26T22:36:18.838133+00:00"
-        },
-        "filo": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "rubika": {
-          "attempt_started_at": "2026-11-26T22:36:18.838133+00:00",
-          "attempts": 1,
-          "status": "sent",
-          "updated_at": "2026-11-26T22:36:27.760779+00:00"
-        },
-        "telegram": {
-          "attempt_started_at": "2026-11-26T22:36:18.838133+00:00",
-          "attempts": 1,
-          "status": "sent",
-          "updated_at": "2026-11-26T22:36:23.834138+00:00"
-        },
-        "youtube": {
-          "attempts": 0,
-          "status": "pending"
-        }
-      },
-      "product_id": "dkp-17363741",
-      "product_plan_cycle_id": "2026-11-26T21:22:08.462187+00:00",
-      "scheduled_at": "2026-11-26T22:35:31.153124+00:00",
-      "selected_at": "2026-11-26T14:58:44.783208+00:00",
-      "sequence_number": 1887,
-      "status": "published",
-      "updated_at": "2026-11-26T22:36:28.028673+00:00"
-    },
-    {
-      "attempt_count": 1,
       "content_id": "dkp-21257114",
       "content_type": "product",
       "last_attempt_at": "2026-11-26T23:14:22.796720+00:00",
@@ -49198,20 +49014,13 @@
       "sequence_number": 2086,
       "status": "published",
       "updated_at": "2026-12-02T09:55:09.265683+00:00"
-    }
-  ],
-  "content_delivery_last_enqueue_summary": {
-    "added": 2,
-    "at": "2026-12-02T10:12:20.111081+00:00",
-    "queue_evicted": 0,
-    "queue_size": 4,
-    "skipped": 0
-  },
-  "content_delivery_queue": {
-    "dkp-16200986": {
-      "attempt_count": 0,
+    },
+    {
+      "attempt_count": 1,
       "content_id": "dkp-16200986",
       "content_type": "product",
+      "last_attempt_at": "2026-12-02T10:36:33.691733+00:00",
+      "last_detail": "telegram=sent,bale=sent,rubika=sent,eitaa=not_connected",
       "next_attempt_at": "2026-12-02T10:35:09.264363+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-16200986%2F",
@@ -49354,24 +49163,32 @@
           "status": "pending"
         },
         "bale": {
-          "attempts": 0,
-          "status": "pending"
+          "attempt_started_at": "2026-12-02T10:36:33.691733+00:00",
+          "attempts": 1,
+          "status": "sent",
+          "updated_at": "2026-12-02T10:36:41.024040+00:00"
         },
         "eitaa": {
           "attempts": 0,
-          "status": "pending"
+          "last_error": "credentials_not_configured",
+          "status": "not_connected",
+          "updated_at": "2026-12-02T10:36:33.691733+00:00"
         },
         "filo": {
           "attempts": 0,
           "status": "pending"
         },
         "rubika": {
-          "attempts": 0,
-          "status": "pending"
+          "attempt_started_at": "2026-12-02T10:36:33.691733+00:00",
+          "attempts": 1,
+          "status": "sent",
+          "updated_at": "2026-12-02T10:36:50.608478+00:00"
         },
         "telegram": {
-          "attempts": 0,
-          "status": "pending"
+          "attempt_started_at": "2026-12-02T10:36:33.691733+00:00",
+          "attempts": 1,
+          "status": "sent",
+          "updated_at": "2026-12-02T10:36:40.680453+00:00"
         },
         "youtube": {
           "attempts": 0,
@@ -49383,13 +49200,23 @@
       "scheduled_at": "2026-12-02T10:35:09.264363+00:00",
       "selected_at": "2026-12-02T09:21:28.796902+00:00",
       "sequence_number": 2087,
-      "status": "queued"
-    },
+      "status": "published",
+      "updated_at": "2026-12-02T10:36:51.086036+00:00"
+    }
+  ],
+  "content_delivery_last_enqueue_summary": {
+    "added": 2,
+    "at": "2026-12-02T10:12:20.111081+00:00",
+    "queue_evicted": 0,
+    "queue_size": 4,
+    "skipped": 0
+  },
+  "content_delivery_queue": {
     "dkp-2832734": {
       "attempt_count": 0,
       "content_id": "dkp-2832734",
       "content_type": "product",
-      "next_attempt_at": "2026-12-02T11:45:09.264363+00:00",
+      "next_attempt_at": "2026-12-02T11:46:51.084886+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-2832734%2F",
         "availability": "in_stock",
@@ -49552,7 +49379,7 @@
       },
       "product_id": "dkp-2832734",
       "product_plan_cycle_id": "2026-12-02T10:13:33.079530+00:00",
-      "scheduled_at": "2026-12-02T11:45:09.264363+00:00",
+      "scheduled_at": "2026-12-02T11:46:51.084886+00:00",
       "selected_at": "2026-12-02T10:12:20.111081+00:00",
       "sequence_number": 2089,
       "status": "queued"
@@ -49561,7 +49388,7 @@
       "attempt_count": 0,
       "content_id": "dkp-3207353",
       "content_type": "product",
-      "next_attempt_at": "2026-12-02T12:27:09.264363+00:00",
+      "next_attempt_at": "2026-12-02T12:28:51.084886+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-3207353%2F",
         "availability": "in_stock",
@@ -49724,7 +49551,7 @@
       },
       "product_id": "dkp-3207353",
       "product_plan_cycle_id": "2026-12-02T10:13:33.079530+00:00",
-      "scheduled_at": "2026-12-02T12:27:09.264363+00:00",
+      "scheduled_at": "2026-12-02T12:28:51.084886+00:00",
       "selected_at": "2026-12-02T10:12:20.111081+00:00",
       "sequence_number": 2090,
       "status": "queued"
@@ -49733,7 +49560,7 @@
       "attempt_count": 0,
       "content_id": "dkp-9113418",
       "content_type": "product",
-      "next_attempt_at": "2026-12-02T11:11:09.264363+00:00",
+      "next_attempt_at": "2026-12-02T11:12:51.084886+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-9113418%2F",
         "availability": "in_stock",
@@ -49896,7 +49723,7 @@
       },
       "product_id": "dkp-9113418",
       "product_plan_cycle_id": "2026-12-02T10:13:33.079530+00:00",
-      "scheduled_at": "2026-12-02T11:11:09.264363+00:00",
+      "scheduled_at": "2026-12-02T11:12:51.084886+00:00",
       "selected_at": "2026-12-02T09:21:28.796902+00:00",
       "sequence_number": 2088,
       "status": "queued"
@@ -247201,7 +247028,7 @@
       "body": "برای وسایل خانه، ابتدا فضای نصب و مسیر عبور کالا را اندازه بگیر. عرض در، راه‌پله، آسانسور و محل قرارگیری را هم حساب کن. به ابعاد بسته‌بندی و خود محصول توجه کن؛ عکس‌ها همیشه مقیاس واقعی را نشان نمی‌دهند.",
       "content_fingerprint": "6879b6a9ecb7698c71449134da41ead6988530aa58471a198e4b2c075b49143d",
       "content_id": "editorial:measure-room-size",
-      "delivery_duration_seconds": 2.1,
+      "delivery_duration_seconds": 2.4,
       "delivery_event_id": "editorial:measure-room-size:sequence:1554",
       "destinations": {
         "aparat": {
@@ -247264,8 +247091,8 @@
       "attempt_count": 0,
       "content_id": "editorial:measure-room-size",
       "content_type": "editorial",
-      "delivery_duration_seconds": 2.1,
-      "delivery_started_at": "2026-12-02T10:24:22.185851+00:00",
+      "delivery_duration_seconds": 2.4,
+      "delivery_started_at": "2026-12-02T10:36:52.643128+00:00",
       "next_attempt_at": "2026-11-18T03:07:19.173867+00:00",
       "payload": {
         "body": "برای وسایل خانه، ابتدا فضای نصب و مسیر عبور کالا را اندازه بگیر. عرض در، راه‌پله، آسانسور و محل قرارگیری را هم حساب کن. به ابعاد بسته‌بندی و خود محصول توجه کن؛ عکس‌ها همیشه مقیاس واقعی را نشان نمی‌دهند.",
@@ -247817,13 +247644,13 @@
       }
     }
   },
-  "last_channel_published_at": "2026-12-02T09:55:09.264363+00:00",
+  "last_channel_published_at": "2026-12-02T10:36:51.084886+00:00",
   "last_content_selection_at": "2026-12-02T10:12:20.111081+00:00",
   "last_editorial_attempt_at": "2026-11-18T02:10:38.177140+00:00",
   "last_editorial_confirmed_at": "2026-11-18T02:10:49.933296+00:00",
   "last_editorial_empty_bank_check_at": "2026-11-18T01:24:46.585898+00:00",
-  "last_product_channel_published_at": "2026-12-02T09:55:09.264363+00:00",
-  "last_published_at": "2026-12-02T09:55:09.264363+00:00",
+  "last_product_channel_published_at": "2026-12-02T10:36:51.084886+00:00",
+  "last_published_at": "2026-12-02T10:36:51.084886+00:00",
   "market_price_api_checks": {
     "dkp-10003939": {
       "checked_at": "2026-11-15T16:33:16.406305+00:00",
@@ -308597,8 +308424,8 @@
     }
   },
   "product_publication_cadence": {
-    "calculated_at": "2026-12-02T10:24:20.503814+00:00",
-    "candidate_count": 4,
+    "calculated_at": "2026-12-02T10:36:51.084892+00:00",
+    "candidate_count": 3,
     "catalog_cycle_id": "2026-12-02T10:13:33.079530+00:00",
     "current_cycle_started_at": "2026-12-02T10:13:33.466109+00:00",
     "daily_post_limit": 72,
@@ -308610,39 +308437,38 @@
     "interval_seconds": 3420.0,
     "last_clean_cycle_completed_at": "2026-12-02T10:13:33.079530+00:00",
     "maximum_product_interval_seconds": 3420,
-    "plan_anchor_at": "2026-12-02T09:55:09.264363+00:00",
-    "plan_anchor_kind": "last_product",
-    "planned_product_slots": 4,
+    "plan_anchor_at": "2026-12-02T10:36:51.084886+00:00",
+    "plan_anchor_kind": "last_channel",
+    "planned_product_slots": 3,
     "planned_window_end_at": "2026-12-02T16:13:28.466109+00:00",
-    "policy": "shared_variable_31_to_47_minute_channel_spacing_with_product_max_interval_57_minutes",
+    "policy": "shared_variable_31_to_47_minute_channel_spacing_with_product_max_interval_57_minutes_and_provisional_fallback",
     "scan_eta_is_provisional": false,
     "scan_eta_source": "last_observed_full_cycle_duration",
     "scheduled_product_count": 4,
-    "seconds_from_plan_anchor_to_next_scan": 22699.201746,
-    "seconds_until_estimated_next_clean_scan": 20947.962295
+    "seconds_from_plan_anchor_to_next_scan": 20197.381223,
+    "seconds_until_estimated_next_clean_scan": 20197.381217
   },
   "product_publication_interval_seconds": 3420.0,
   "product_publication_plan": {
-    "anchor_at": "2026-12-02T09:55:09.264363+00:00",
-    "anchor_kind": "last_product",
+    "anchor_at": "2026-12-02T10:36:51.084886+00:00",
+    "anchor_kind": "last_channel",
     "catalog_cycle_id": "2026-12-02T10:13:33.079530+00:00",
     "first_slot_due_now": false,
     "interval_minutes": 57.0,
     "interval_seconds": 3420.0,
     "maximum_product_interval_seconds": 3420,
     "next_clean_scan_at": "2026-12-02T16:13:28.466109+00:00",
-    "pending_product_count": 4,
+    "pending_product_count": 3,
     "product_ids": [
-      "dkp-16200986",
       "dkp-9113418",
       "dkp-2832734",
       "dkp-3207353"
     ],
-    "scheduled_product_count": 4,
-    "updated_at": "2026-12-02T10:24:20.503814+00:00"
+    "scheduled_product_count": 3,
+    "updated_at": "2026-12-02T10:36:51.084892+00:00"
   },
-  "product_publication_plan_anchor_at": "2026-12-02T09:55:09.264363+00:00",
-  "product_publication_plan_anchor_kind": "last_product",
+  "product_publication_plan_anchor_at": "2026-12-02T10:36:51.084886+00:00",
+  "product_publication_plan_anchor_kind": "last_channel",
   "product_publication_plan_cycle_id": "2026-12-02T10:13:33.079530+00:00",
   "publication_diversity_fallback_count": 5307,
   "publication_diversity_fallback_events": [
@@ -400040,83 +399866,213 @@
       "youtube_upload_status": "skipped_stale_after_freshness_window"
     },
     "dkp-16200986": {
-      "aparat_skip_reason": "selection_outside_freshness_window",
-      "aparat_skip_recorded_at": "2026-11-18T21:25:40.291642+00:00",
-      "aparat_upload_status": "skipped_stale_after_freshness_window",
-      "bale_expired_deleted_at": "2026-11-03T16:03:21.199765+00:00",
-      "bale_expiry_status": "deleted",
-      "bale_message_id": 1278,
+      "aparat_upload_status": "pending",
+      "bale_message_id": 2908,
+      "bale_posted_at": "2026-12-02T10:36:41.024040+00:00",
+      "brand": "انکر",
       "caption_deadline_format_version": 14,
+      "caption_experiment_id": "offerchin-caption-v1",
+      "caption_variant": "B",
+      "catalog_best_selling_category_id": "211",
+      "catalog_best_selling_category_name": "هدفون، هدست و هندزفری",
+      "catalog_best_selling_rank": 2,
+      "catalog_best_selling_ranks_by_category": {
+        "211": {
+          "category_name": "هدفون، هدست و هندزفری",
+          "observed_at": "2026-12-01T22:14:25.988547+00:00",
+          "rank": 2,
+          "rank_history": [
+            {
+              "category_name": "هدفون، هدست و هندزفری",
+              "observed_at": "2026-12-01T22:14:25.988547+00:00",
+              "rank": 2
+            }
+          ]
+        }
+      },
+      "catalog_category_id": "",
+      "catalog_category_ids": [],
+      "catalog_category_name": "",
+      "catalog_category_path": "",
+      "catalog_cycle_completed_at": "2026-12-02T04:13:37.505045+00:00",
+      "catalog_cycle_snapshot_rank": 1649,
+      "catalog_rank_observed_at": "2026-12-01T22:14:25.988547+00:00",
+      "catalog_sort_mode": "best_selling",
       "click_count_30d": 0,
       "click_tracking_url": "",
-      "current_demand_score": 39,
-      "current_demand_verified": false,
+      "content_id": "dkp-16200986",
+      "content_type": "product",
+      "creative_experiment_id": "offerchin-creative-v1",
+      "creative_variant": "A",
       "delivery_attempts": {
         "aparat": 0,
         "bale": 1,
+        "eitaa": 0,
+        "filo": 0,
+        "rubika": 1,
         "telegram": 1,
         "youtube": 0
       },
+      "delivery_last_attempt_at": "2026-12-02T10:36:50.608500+00:00",
       "delivery_status": {
-        "aparat": "pending",
         "bale": "sent",
-        "telegram": "sent",
-        "youtube": "pending"
+        "eitaa": "not_connected",
+        "rubika": "sent",
+        "telegram": "sent"
       },
       "delivery_version": 1,
-      "demand_observed_at": "",
-      "demand_score": 39,
-      "demand_signal_source": "",
-      "demand_window_hours": 0.0,
-      "distribution_queue_id": "dkp-16200986:2026-11-01T23:03:40.760887+00:00",
-      "expired_deleted_at": "2026-11-03T16:03:21.199765+00:00",
-      "expires_at": "2026-11-03T16:02:55.587977+00:00",
-      "expiry_deadline_verified_directly": true,
+      "discount_vs_30d_median_pct": 9,
+      "distribution_queue_id": "dkp-16200986:2026-12-02T09:21:28.796902+00:00",
+      "emergency_continuity_baseline_completed_at": "",
+      "emergency_continuity_quality_score": null,
+      "emergency_continuity_snapshot_sha256": "",
+      "expires_at": "",
+      "expiry_deadline_verified_directly": false,
       "expiry_deadline_verified_from_site_card": false,
       "expiry_estimated": false,
-      "expiry_last_direct_verification_at": "2026-11-03T16:02:55.587977+00:00",
-      "expiry_last_removal_check_at": "2026-11-03T16:02:55.587977+00:00",
-      "expiry_last_removal_check_result": "confirmed",
-      "expiry_reason": "price_mismatch",
-      "expiry_source": "live_product_stock_or_price",
-      "expiry_status": "deleted",
-      "filo_skip_reason": "selection_outside_freshness_window",
-      "filo_skip_recorded_at": "2026-11-18T21:35:17.788690+00:00",
-      "filo_upload_status": "skipped_stale_after_freshness_window",
-      "historical_popularity_score": 39,
+      "expiry_source": "unavailable",
+      "filo_upload_status": "pending",
+      "historical_deal_eligible": true,
+      "history_checked_at": "2026-12-02T09:21:12.714257+00:00",
+      "history_days": 30,
+      "history_status": "verified",
       "image_url": "https://dkstatics-public.digikala.com/digikala-products/f0cc2b8d3d94b3256c2fd82437900fbe7461fc0d_1786571878.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90",
-      "last_seen_current_price": 4299000,
-      "last_seen_in_stock": true,
-      "last_seen_original_price": 6287700,
-      "posted_current_price": 3980000,
-      "posted_discount_percent": 38,
-      "posted_original_price": 6373400,
-      "price_audit_invalidated_at": "2026-11-03T16:02:55.587977+00:00",
-      "price_audit_last_checked_at": "2026-11-03T16:02:55.587977+00:00",
-      "price_audit_live_original_price": 6287700,
-      "price_audit_live_price": 4299000,
-      "price_audit_mismatch_fields": [
-        "current_price",
-        "original_price",
-        "discount_percent"
+      "market_price_advantage_pct": null,
+      "market_price_checked_at": "",
+      "market_reference_kind": "",
+      "market_status": "not_checked",
+      "platform_message_ids": {
+        "rubika": "1990282390657588651"
+      },
+      "post_history": [
+        {
+          "aparat_skip_reason": "selection_outside_freshness_window",
+          "aparat_skip_recorded_at": "2026-11-18T21:25:40.291642+00:00",
+          "aparat_upload_status": "skipped_stale_after_freshness_window",
+          "bale_expired_deleted_at": "2026-11-03T16:03:21.199765+00:00",
+          "bale_expiry_status": "deleted",
+          "bale_message_id": 1278,
+          "caption_deadline_format_version": 14,
+          "click_count_30d": 0,
+          "click_tracking_url": "",
+          "current_demand_score": 39,
+          "current_demand_verified": false,
+          "delivery_attempts": {
+            "aparat": 0,
+            "bale": 1,
+            "telegram": 1,
+            "youtube": 0
+          },
+          "delivery_status": {
+            "aparat": "pending",
+            "bale": "sent",
+            "telegram": "sent",
+            "youtube": "pending"
+          },
+          "delivery_version": 1,
+          "demand_observed_at": "",
+          "demand_score": 39,
+          "demand_signal_source": "",
+          "demand_window_hours": 0.0,
+          "distribution_queue_id": "dkp-16200986:2026-11-01T23:03:40.760887+00:00",
+          "expired_deleted_at": "2026-11-03T16:03:21.199765+00:00",
+          "expires_at": "2026-11-03T16:02:55.587977+00:00",
+          "expiry_deadline_verified_directly": true,
+          "expiry_deadline_verified_from_site_card": false,
+          "expiry_estimated": false,
+          "expiry_last_direct_verification_at": "2026-11-03T16:02:55.587977+00:00",
+          "expiry_last_removal_check_at": "2026-11-03T16:02:55.587977+00:00",
+          "expiry_last_removal_check_result": "confirmed",
+          "expiry_reason": "price_mismatch",
+          "expiry_source": "live_product_stock_or_price",
+          "expiry_status": "deleted",
+          "filo_skip_reason": "selection_outside_freshness_window",
+          "filo_skip_recorded_at": "2026-11-18T21:35:17.788690+00:00",
+          "filo_upload_status": "skipped_stale_after_freshness_window",
+          "historical_popularity_score": 39,
+          "image_url": "https://dkstatics-public.digikala.com/digikala-products/f0cc2b8d3d94b3256c2fd82437900fbe7461fc0d_1786571878.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90",
+          "last_seen_current_price": 4299000,
+          "last_seen_in_stock": true,
+          "last_seen_original_price": 6287700,
+          "posted_current_price": 3980000,
+          "posted_discount_percent": 38,
+          "posted_original_price": 6373400,
+          "price_audit_invalidated_at": "2026-11-03T16:02:55.587977+00:00",
+          "price_audit_last_checked_at": "2026-11-03T16:02:55.587977+00:00",
+          "price_audit_live_original_price": 6287700,
+          "price_audit_live_price": 4299000,
+          "price_audit_mismatch_fields": [
+            "current_price",
+            "original_price",
+            "discount_percent"
+          ],
+          "price_audit_next_check_at": "2026-11-03T16:07:55.587977+00:00",
+          "price_audit_posted_original_price": 6373400,
+          "price_audit_posted_price": 3980000,
+          "price_audit_reason": "price_mismatch",
+          "price_audit_status": "invalidated",
+          "product_url": "https://www.digikala.com/product/dkp-16200986/",
+          "promo_score": 34,
+          "recent_review_growth_7d": 0,
+          "selection_discount_band": "1%+",
+          "selection_discount_floor": 1,
+          "telegram_message_id": 999,
+          "title": "هدفون بلوتوثی انکر مدل R50i NC با حذف نویز فعال (ANC)، درگاه شارژ USB Type-C، باتری قابل شارژ تا 45 ساعت، مقاوم در برابر پاشش آب و گرد و غبار",
+          "ts": 1793574221.185917,
+          "video_generation_status": "skipped_expiring_soon",
+          "youtube_skip_reason": "selection_outside_freshness_window",
+          "youtube_skip_recorded_at": "2026-11-18T21:30:04.118953+00:00",
+          "youtube_upload_status": "skipped_stale_after_freshness_window"
+        }
       ],
-      "price_audit_next_check_at": "2026-11-03T16:07:55.587977+00:00",
-      "price_audit_posted_original_price": 6373400,
-      "price_audit_posted_price": 3980000,
-      "price_audit_reason": "price_mismatch",
-      "price_audit_status": "invalidated",
+      "posted_current_price": 4047000,
+      "posted_discount_percent": 15,
+      "posted_original_price": 4761100,
       "product_url": "https://www.digikala.com/product/dkp-16200986/",
-      "promo_score": 34,
-      "recent_review_growth_7d": 0,
+      "promo_score": 15,
+      "publication_category": "audio_wearables",
+      "publication_family": "digikala_category:211",
+      "publication_use_case": "audio_visual",
+      "review_growth_proxy_count": 6,
+      "review_growth_proxy_observed_at": "2026-12-02T09:21:12.118755+00:00",
+      "review_growth_proxy_source": "digikala_recent_review_growth",
+      "review_growth_proxy_verified": true,
+      "review_growth_proxy_window_hours": 12.6,
+      "rubika_posted_at": "2026-12-02T10:36:50.608478+00:00",
+      "selection_bestseller_category_count": 1,
+      "selection_bestseller_rank": 2,
+      "selection_bestseller_rank_improvement": 0,
+      "selection_continuity_mode": "",
+      "selection_demand_evidence": "digikala_native_bestseller_rank",
+      "selection_demand_quality": "direct_relative_sales_rank_not_units_sold",
       "selection_discount_band": "1%+",
       "selection_discount_floor": 1,
-      "telegram_message_id": 999,
+      "selection_four_factor": {
+        "balanced_score": 73.29,
+        "dimensions": [
+          "live_demand",
+          "generality",
+          "discount_attractiveness"
+        ],
+        "discount_attractiveness": 58.9,
+        "discount_evidence": "fresh_independent_history_or_market",
+        "generality": 78.0,
+        "generality_group": "audio_visual",
+        "live_demand": 89.81,
+        "policy_version": "offerchin_three_factor_harmonic_v5",
+        "price_independent": true,
+        "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
+        "scored_at": "2026-12-02T09:21:23.261236+00:00",
+        "weakest_factor_score": 58.9
+      },
+      "selection_review_growth_evidence": "verified_indirect_proxy_not_sales",
+      "sequence_number": 2087,
+      "telegram_message_id": 2133,
+      "telegram_posted_at": "2026-12-02T10:36:40.680453+00:00",
       "title": "هدفون بلوتوثی انکر مدل R50i NC با حذف نویز فعال (ANC)، درگاه شارژ USB Type-C، باتری قابل شارژ تا 45 ساعت، مقاوم در برابر پاشش آب و گرد و غبار",
-      "ts": 1793574221.185917,
-      "video_generation_status": "skipped_expiring_soon",
-      "youtube_skip_reason": "selection_outside_freshness_window",
-      "youtube_skip_recorded_at": "2026-11-18T21:30:04.118953+00:00",
-      "youtube_upload_status": "skipped_stale_after_freshness_window"
+      "ts": 1796207793.691733,
+      "video_generation_status": "pending",
+      "youtube_upload_status": "pending"
     },
     "dkp-16206478": {
       "aparat_skip_reason": "selection_outside_freshness_window",
