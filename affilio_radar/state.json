@@ -1,6 +1,6 @@
 {
-  "aparat_last_upload_attempt_at": "2026-12-02T14:37:02.224975+00:00",
-  "aparat_last_upload_success_at": "2026-12-02T14:37:06.068229+00:00",
+  "aparat_last_upload_attempt_at": "2026-12-02T15:11:01.871141+00:00",
+  "aparat_last_upload_success_at": "2026-12-02T15:11:06.070565+00:00",
   "catalog_sweep_handoff": {
     "deferred_ids": {},
     "last_handoff_at": "2026-12-02T14:38:57.599838+00:00",
@@ -445423,7 +445423,13 @@
       "youtube_visual_repair_completed_at": ""
     },
     "dkp-12851261": {
-      "aparat_upload_status": "pending",
+      "aparat_upload_started_at": "2026-12-02T15:11:01.871141+00:00",
+      "aparat_upload_status": "uploaded",
+      "aparat_uploaded_at": "2026-12-02T15:11:06.070565+00:00",
+      "aparat_video_hash": "fbasrsh",
+      "aparat_video_record_id": "74497453",
+      "aparat_video_url": "https://www.aparat.com/v/fbasrsh",
+      "aparat_visibility": "public",
       "bale_message_id": 2916,
       "bale_posted_at": "2026-12-02T15:08:59.509577+00:00",
       "brand": "",
@@ -445547,8 +445553,16 @@
       "telegram_posted_at": "2026-12-02T15:08:58.728589+00:00",
       "title": "دستبند طلا 18 عیار زنانه مدل قلب و بینهایت",
       "ts": 1796224132.133109,
-      "video_generation_status": "pending",
-      "youtube_upload_status": "pending"
+      "video_file_name": "offerchin-dkp-12851261.mp4",
+      "video_file_names": {
+        "aparat": "offerchin-dkp-12851261.mp4"
+      },
+      "video_generated_at": "2026-12-02T15:10:53.721847+00:00",
+      "video_generation_status": "generated",
+      "video_style_version": 7,
+      "youtube_last_error": "",
+      "youtube_skip_reason": "credentials_not_configured",
+      "youtube_upload_status": "skipped_unavailable"
     },
     "dkp-12914389": {
       "aparat_upload_started_at": "2026-11-29T02:30:25.583074+00:00",
