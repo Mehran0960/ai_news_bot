@@ -97,7 +97,7 @@
       }
     ]
   },
-  "generated_at": "2026-12-02T11:42:31.524338+00:00",
+  "generated_at": "2026-12-02T11:56:30.694913+00:00",
   "last_24_hours": {
     "catalog_category_post_counts": {
       "آبکش و آبگیر": 1,
@@ -486,32 +486,14 @@
     "use_case_repeat_cooldown_hours": 4.0
   },
   "repeat_guard_rejections": {
-    "all_time_count": 1693,
-    "last_7_days_count": 12,
+    "all_time_count": 1694,
+    "last_7_days_count": 13,
     "reason_counts_in_retained_history": {
-      "brand_repeat": 76,
-      "family_repeat": 394,
-      "similarity_repeat": 487
+      "brand_repeat": 77,
+      "family_repeat": 393,
+      "similarity_repeat": 486
     },
     "recent_events": [
-      {
-        "at": "2026-11-21T01:13:36.243994+00:00",
-        "brand": "brand:زدفون",
-        "catalog_category_id": "6139",
-        "catalog_category_name": "عطر و ادکلن مردانه",
-        "category": "beauty_fragrance",
-        "compared_to_product_id": "dkp-21090992",
-        "family": "digikala_category:6139",
-        "product_id": "dkp-18333637",
-        "reason": "family_repeat,brand_repeat,similarity_repeat",
-        "reasons": [
-          "family_repeat",
-          "brand_repeat",
-          "similarity_repeat"
-        ],
-        "title": "ادو پرفیوم مردانه زدفون مدل بلو د شنل با رایحه خنک حجم 100 میلی لیتر",
-        "use_case": "personal_care"
-      },
       {
         "at": "2026-11-21T01:42:32.196265+00:00",
         "brand": "brand:زدفون",
@@ -817,6 +799,22 @@
       },
       {
         "at": "2026-12-02T11:42:31.524338+00:00",
+        "brand": "brand:شیرین_جامه",
+        "catalog_category_id": "9443",
+        "catalog_category_name": "ست لباس راحتی مردانه",
+        "category": "fashion",
+        "compared_to_product_id": "dkp-14470376",
+        "family": "digikala_category:9443",
+        "product_id": "dkp-13361277",
+        "reason": "brand_repeat",
+        "reasons": [
+          "brand_repeat"
+        ],
+        "title": "ست هودی و شلوار مردانه شیرین جامه مدل تدی طرح G BAG",
+        "use_case": "fashion_lifestyle"
+      },
+      {
+        "at": "2026-12-02T11:56:30.694913+00:00",
         "brand": "brand:شیرین_جامه",
         "catalog_category_id": "9443",
         "catalog_category_name": "ست لباس راحتی مردانه",
