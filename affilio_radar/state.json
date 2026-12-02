@@ -1,6 +1,6 @@
 {
-  "aparat_last_upload_attempt_at": "2026-12-02T19:39:04.422802+00:00",
-  "aparat_last_upload_success_at": "2026-12-02T19:39:10.616362+00:00",
+  "aparat_last_upload_attempt_at": "2026-12-02T20:19:04.730104+00:00",
+  "aparat_last_upload_success_at": "2026-12-02T20:19:08.558367+00:00",
   "catalog_sweep_handoff": {
     "deferred_ids": {},
     "last_handoff_at": "2026-12-02T19:42:51.311619+00:00",
@@ -621895,7 +621895,13 @@
       "youtube_upload_status": "skipped_stale_after_freshness_window"
     },
     "dkp-9894662": {
-      "aparat_upload_status": "pending",
+      "aparat_upload_started_at": "2026-12-02T20:19:04.730104+00:00",
+      "aparat_upload_status": "uploaded",
+      "aparat_uploaded_at": "2026-12-02T20:19:08.558367+00:00",
+      "aparat_video_hash": "fot2n25",
+      "aparat_video_record_id": "74502211",
+      "aparat_video_url": "https://www.aparat.com/v/fot2n25",
+      "aparat_visibility": "public",
       "bale_message_id": 2924,
       "bale_posted_at": "2026-12-02T20:17:06.024273+00:00",
       "brand": "دوخط",
@@ -622031,8 +622037,16 @@
       "telegram_posted_at": "2026-12-02T20:17:04.465492+00:00",
       "title": "کفش پیاده روی دوخط مدل Air Jordan 1 Denim",
       "ts": 1796242615.4722,
-      "video_generation_status": "pending",
-      "youtube_upload_status": "pending"
+      "video_file_name": "offerchin-dkp-9894662.mp4",
+      "video_file_names": {
+        "aparat": "offerchin-dkp-9894662.mp4"
+      },
+      "video_generated_at": "2026-12-02T20:18:58.090824+00:00",
+      "video_generation_status": "generated",
+      "video_style_version": 7,
+      "youtube_last_error": "",
+      "youtube_skip_reason": "credentials_not_configured",
+      "youtube_upload_status": "skipped_unavailable"
     },
     "dkp-9917831": {
       "aparat_skip_reason": "selection_outside_freshness_window",
