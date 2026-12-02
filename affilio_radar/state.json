@@ -1,6 +1,6 @@
 {
-  "aparat_last_upload_attempt_at": "2026-12-02T01:18:50.482690+00:00",
-  "aparat_last_upload_success_at": "2026-12-02T01:18:54.912263+00:00",
+  "aparat_last_upload_attempt_at": "2026-12-02T01:56:54.056953+00:00",
+  "aparat_last_upload_success_at": "2026-12-02T01:56:59.528977+00:00",
   "catalog_sweep_handoff": {
     "deferred_ids": {},
     "last_handoff_at": "2026-12-02T01:22:55.247382+00:00",
@@ -357313,7 +357313,13 @@
       "youtube_upload_status": "skipped_stale_after_freshness_window"
     },
     "dkp-13693773": {
-      "aparat_upload_status": "pending",
+      "aparat_upload_started_at": "2026-12-02T01:56:54.056953+00:00",
+      "aparat_upload_status": "uploaded",
+      "aparat_uploaded_at": "2026-12-02T01:56:59.528977+00:00",
+      "aparat_video_hash": "mbxg876",
+      "aparat_video_record_id": "74485207",
+      "aparat_video_url": "https://www.aparat.com/v/mbxg876",
+      "aparat_visibility": "public",
       "bale_message_id": 2893,
       "bale_posted_at": "2026-12-02T01:54:43.995815+00:00",
       "brand": "",
@@ -357437,8 +357443,16 @@
       "telegram_posted_at": "2026-12-02T01:54:43.181013+00:00",
       "title": "دستگاه بخور گرم آنی ساز مدل MF2010",
       "ts": 1796176476.891321,
-      "video_generation_status": "pending",
-      "youtube_upload_status": "pending"
+      "video_file_name": "offerchin-dkp-13693773.mp4",
+      "video_file_names": {
+        "aparat": "offerchin-dkp-13693773.mp4"
+      },
+      "video_generated_at": "2026-12-02T01:56:46.027855+00:00",
+      "video_generation_status": "generated",
+      "video_style_version": 7,
+      "youtube_last_error": "",
+      "youtube_skip_reason": "credentials_not_configured",
+      "youtube_upload_status": "skipped_unavailable"
     },
     "dkp-13701855": {
       "aparat_upload_started_at": "2026-11-27T16:52:25.240247+00:00",
