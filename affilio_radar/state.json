@@ -1,6 +1,6 @@
 {
-  "aparat_last_upload_attempt_at": "2026-12-02T12:12:50.935058+00:00",
-  "aparat_last_upload_success_at": "2026-12-02T12:12:54.986984+00:00",
+  "aparat_last_upload_attempt_at": "2026-12-02T13:00:53.753795+00:00",
+  "aparat_last_upload_success_at": "2026-12-02T13:00:59.849663+00:00",
   "catalog_sweep_handoff": {
     "deferred_ids": {},
     "last_handoff_at": "2026-12-02T12:00:58.614002+00:00",
@@ -493075,7 +493075,13 @@
       "youtube_upload_status": "skipped_stale_after_freshness_window"
     },
     "dkp-22741821": {
-      "aparat_upload_status": "pending",
+      "aparat_upload_started_at": "2026-12-02T13:00:53.753795+00:00",
+      "aparat_upload_status": "uploaded",
+      "aparat_uploaded_at": "2026-12-02T13:00:59.849663+00:00",
+      "aparat_video_hash": "lbd3m9t",
+      "aparat_video_record_id": "74495168",
+      "aparat_video_url": "https://www.aparat.com/v/lbd3m9t",
+      "aparat_visibility": "public",
       "bale_message_id": 2912,
       "bale_posted_at": "2026-12-02T12:58:45.481062+00:00",
       "brand": "نشر سایان",
@@ -493279,8 +493285,16 @@
       "telegram_posted_at": "2026-12-02T12:58:44.778566+00:00",
       "title": "کتاب دانش نامه مصور شاهنامه اثر یاسر مالی نسخه مشترک دیجی کالا و نشر سایان",
       "ts": 1796216316.983892,
-      "video_generation_status": "pending",
-      "youtube_upload_status": "pending"
+      "video_file_name": "offerchin-dkp-22741821.mp4",
+      "video_file_names": {
+        "aparat": "offerchin-dkp-22741821.mp4"
+      },
+      "video_generated_at": "2026-12-02T13:00:48.464596+00:00",
+      "video_generation_status": "generated",
+      "video_style_version": 7,
+      "youtube_last_error": "",
+      "youtube_skip_reason": "credentials_not_configured",
+      "youtube_upload_status": "skipped_unavailable"
     },
     "dkp-22741822": {
       "aparat_skip_reason": "selection_outside_freshness_window",
