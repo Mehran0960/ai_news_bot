@@ -97,15 +97,15 @@
       }
     ]
   },
-  "generated_at": "2026-12-02T23:42:47.217695+00:00",
+  "generated_at": "2026-12-03T00:22:44.661501+00:00",
   "last_24_hours": {
     "catalog_category_post_counts": {
       "آبکش و آبگیر": 1,
       "بادام": 1,
       "تی شرت دخترانه": 1,
       "جاشمعی، جاعودی و آباژور": 1,
-      "جامپ استارتر": 1,
       "خاک و کود": 1,
+      "دامن دخترانه": 1,
       "در باز کن": 1,
       "دریل": 1,
       "دزدگیر خودرو": 1,
@@ -135,10 +135,10 @@
     },
     "category_post_counts": {
       "audio_wearables": 1,
-      "automotive": 4,
+      "automotive": 3,
       "books_stationery": 4,
       "computer_network": 1,
-      "fashion": 4,
+      "fashion": 5,
       "grocery_food": 1,
       "home": 3,
       "jewelry": 1,
@@ -150,10 +150,10 @@
     },
     "category_share_percent": {
       "audio_wearables": 3.1,
-      "automotive": 12.5,
+      "automotive": 9.4,
       "books_stationery": 12.5,
       "computer_network": 3.1,
-      "fashion": 12.5,
+      "fashion": 15.6,
       "grocery_food": 3.1,
       "home": 9.4,
       "jewelry": 3.1,
@@ -168,7 +168,7 @@
     "distinct_families": 32,
     "distinct_retailers": 1,
     "distinct_use_cases": 12,
-    "known_brand_posts": 23,
+    "known_brand_posts": 22,
     "posts": 32,
     "repeated_brand_count": 0,
     "repeated_brands": {},
@@ -180,12 +180,12 @@
     },
     "use_case_post_counts": {
       "audio_visual": 1,
-      "automotive": 5,
+      "automotive": 4,
       "books_learning": 4,
       "catalog_taxonomy_other": 5,
       "fashion_lifestyle": 5,
       "grocery_food": 2,
-      "home_living": 3,
+      "home_living": 4,
       "kitchen_food": 1,
       "mobile_productivity": 2,
       "personal_care": 2,
@@ -236,6 +236,7 @@
       "خاک و کود": 1,
       "خوشبوکننده و تصفیه کننده هوای خودرو": 1,
       "دئودورانت": 2,
+      "دامن دخترانه": 1,
       "در باز کن": 2,
       "دریل": 2,
       "دزدگیر خودرو": 1,
@@ -381,7 +382,7 @@
       "books_stationery": 11,
       "computer_network": 7,
       "digital_accessories": 2,
-      "fashion": 30,
+      "fashion": 31,
       "grocery_food": 22,
       "home": 31,
       "home_cleaning": 5,
@@ -401,30 +402,30 @@
       "automotive": 2.6,
       "beauty_fragrance": 0.4,
       "books_stationery": 4.8,
-      "computer_network": 3.1,
+      "computer_network": 3.0,
       "digital_accessories": 0.9,
-      "fashion": 13.1,
+      "fashion": 13.5,
       "grocery_food": 9.6,
       "home": 13.5,
       "home_cleaning": 2.2,
       "jewelry": 0.4,
-      "kids_sports": 4.4,
-      "large_appliances": 3.1,
+      "kids_sports": 4.3,
+      "large_appliances": 3.0,
       "lighting": 0.4,
       "mobile_devices": 0.4,
-      "other": 23.6,
+      "other": 23.5,
       "personal_care": 8.3,
       "power_backup": 0.4,
       "sports_outdoor": 6.1,
       "tools_industrial": 0.9
     },
-    "distinct_catalog_categories": 178,
+    "distinct_catalog_categories": 179,
     "distinct_categories": 20,
-    "distinct_families": 178,
+    "distinct_families": 179,
     "distinct_retailers": 1,
     "distinct_use_cases": 19,
     "known_brand_posts": 145,
-    "posts": 229,
+    "posts": 230,
     "repeated_brand_count": 28,
     "repeated_brands": {
       "brand:آزتک": 2,
@@ -452,7 +453,7 @@
       "shahsavand": 4
     },
     "retailer_post_counts": {
-      "digikala": 229
+      "digikala": 230
     },
     "retailer_share_percent": {
       "digikala": 100.0
@@ -468,7 +469,7 @@
       "grocery_food": 38,
       "health_wellness": 2,
       "home_cleaning": 4,
-      "home_living": 28,
+      "home_living": 29,
       "kitchen_food": 12,
       "lighting_electrical": 1,
       "mobile_productivity": 16,
@@ -495,30 +496,14 @@
     "use_case_repeat_cooldown_hours": 4.0
   },
   "repeat_guard_rejections": {
-    "all_time_count": 1713,
-    "last_7_days_count": 32,
+    "all_time_count": 1714,
+    "last_7_days_count": 33,
     "reason_counts_in_retained_history": {
-      "brand_repeat": 96,
-      "family_repeat": 374,
-      "similarity_repeat": 467
+      "brand_repeat": 97,
+      "family_repeat": 373,
+      "similarity_repeat": 466
     },
     "recent_events": [
-      {
-        "at": "2026-12-02T11:56:30.694913+00:00",
-        "brand": "brand:شیرین_جامه",
-        "catalog_category_id": "9443",
-        "catalog_category_name": "ست لباس راحتی مردانه",
-        "category": "fashion",
-        "compared_to_product_id": "dkp-14470376",
-        "family": "digikala_category:9443",
-        "product_id": "dkp-13361277",
-        "reason": "brand_repeat",
-        "reasons": [
-          "brand_repeat"
-        ],
-        "title": "ست هودی و شلوار مردانه شیرین جامه مدل تدی طرح G BAG",
-        "use_case": "fashion_lifestyle"
-      },
       {
         "at": "2026-12-02T13:29:29.913495+00:00",
         "brand": "brand:شیرین_جامه",
@@ -809,6 +794,22 @@
       },
       {
         "at": "2026-12-02T23:26:56.401221+00:00",
+        "brand": "brand:شیرین_جامه",
+        "catalog_category_id": "9443",
+        "catalog_category_name": "ست لباس راحتی مردانه",
+        "category": "fashion",
+        "compared_to_product_id": "dkp-14470376",
+        "family": "digikala_category:9443",
+        "product_id": "dkp-13361277",
+        "reason": "brand_repeat",
+        "reasons": [
+          "brand_repeat"
+        ],
+        "title": "ست هودی و شلوار مردانه شیرین جامه مدل تدی طرح G BAG",
+        "use_case": "fashion_lifestyle"
+      },
+      {
+        "at": "2026-12-03T00:22:44.661501+00:00",
         "brand": "brand:شیرین_جامه",
         "catalog_category_id": "9443",
         "catalog_category_name": "ست لباس راحتی مردانه",
