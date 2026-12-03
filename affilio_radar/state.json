@@ -1,6 +1,6 @@
 {
-  "aparat_last_upload_attempt_at": "2026-12-03T20:50:58.190805+00:00",
-  "aparat_last_upload_success_at": "2026-12-03T20:51:02.027907+00:00",
+  "aparat_last_upload_attempt_at": "2026-12-03T21:33:53.574521+00:00",
+  "aparat_last_upload_success_at": "2026-12-03T21:33:57.597384+00:00",
   "catalog_sweep_handoff": {
     "deferred_ids": {},
     "last_handoff_at": "2026-12-03T21:24:35.740821+00:00",
@@ -529387,7 +529387,13 @@
       "youtube_upload_status": "skipped_stale_after_freshness_window"
     },
     "dkp-22522145": {
-      "aparat_upload_status": "pending",
+      "aparat_upload_started_at": "2026-12-03T21:33:53.574521+00:00",
+      "aparat_upload_status": "uploaded",
+      "aparat_uploaded_at": "2026-12-03T21:33:57.597384+00:00",
+      "aparat_video_hash": "hys1osy",
+      "aparat_video_record_id": "74519190",
+      "aparat_video_url": "https://www.aparat.com/v/hys1osy",
+      "aparat_visibility": "public",
       "bale_message_id": 2959,
       "bale_posted_at": "2026-12-03T21:32:43.225989+00:00",
       "brand": "",
@@ -529511,8 +529517,16 @@
       "telegram_posted_at": "2026-12-03T21:32:42.342632+00:00",
       "title": "تب سنج دیجیتال گوشی الفوس مدل E01",
       "ts": 1796333555.906474,
-      "video_generation_status": "pending",
-      "youtube_upload_status": "pending"
+      "video_file_name": "offerchin-dkp-22522145.mp4",
+      "video_file_names": {
+        "aparat": "offerchin-dkp-22522145.mp4"
+      },
+      "video_generated_at": "2026-12-03T21:33:45.833833+00:00",
+      "video_generation_status": "generated",
+      "video_style_version": 7,
+      "youtube_last_error": "",
+      "youtube_skip_reason": "credentials_not_configured",
+      "youtube_upload_status": "skipped_unavailable"
     },
     "dkp-22524995": {
       "aparat_skip_reason": "selection_outside_freshness_window",
