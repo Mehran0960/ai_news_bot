@@ -16004,190 +16004,6 @@
   "content_delivery_history": [
     {
       "attempt_count": 1,
-      "content_id": "dkp-2305355",
-      "content_type": "product",
-      "last_attempt_at": "2026-11-27T14:10:14.519683+00:00",
-      "last_detail": "telegram=sent,bale=sent,rubika=sent,eitaa=not_connected",
-      "next_attempt_at": "2026-11-27T14:08:45.689449+00:00",
-      "payload": {
-        "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-2305355%2F",
-        "availability": "in_stock",
-        "availability_source": "digikala_api",
-        "brand": "استیل البرز",
-        "caption_experiment_id": "offerchin-caption-v1",
-        "caption_variant": "B",
-        "catalog_best_selling_category_id": "8283",
-        "catalog_best_selling_category_name": "گاز صفحه ای",
-        "catalog_best_selling_rank": 5,
-        "catalog_best_selling_ranks_by_category": {
-          "8283": {
-            "category_name": "گاز صفحه ای",
-            "observed_at": "2026-11-27T08:22:11.661293+00:00",
-            "rank": 5,
-            "rank_history": [
-              {
-                "category_name": "گاز صفحه ای",
-                "observed_at": "2026-11-27T08:22:11.661293+00:00",
-                "rank": 5
-              }
-            ]
-          }
-        },
-        "catalog_cycle_completed_at": "2026-11-27T09:38:02.339260+00:00",
-        "catalog_cycle_snapshot_rank": 470,
-        "catalog_rank_observed_at": "2026-11-27T08:22:11.661293+00:00",
-        "catalog_sort_mode": "best_selling",
-        "category": "other",
-        "checked_at": "2026-11-27T10:44:19.663844+00:00",
-        "click_count_30d": 0,
-        "content_id": "dkp-2305355",
-        "creative_experiment_id": "offerchin-creative-v1",
-        "creative_variant": "A",
-        "current_demand_verified": false,
-        "current_price": 31990000,
-        "deal_expires_at": "",
-        "demand_observed_at": "",
-        "demand_signal_source": "",
-        "demand_window_hours": 0.0,
-        "discount_attractiveness_evidence": "live_retailer_markdown_only",
-        "discount_attractiveness_minimum_for_publication": 40.0,
-        "discount_attractiveness_score": 53.35,
-        "discount_percent": 21,
-        "discount_vs_30d_median_pct": 1,
-        "expiry_deadline_verified_directly": false,
-        "expiry_deadline_verified_from_site_card": false,
-        "expiry_estimated": false,
-        "expiry_source": "unavailable",
-        "has_affiliate_link": true,
-        "historical_deal_eligible": false,
-        "historical_discount_savings_toman": 456900,
-        "history_checked_at": "2026-11-27T10:44:40.349833+00:00",
-        "history_days": 2,
-        "history_end_day": "2026-11-27",
-        "history_high_toman": 32903800,
-        "history_low_toman": 31990000,
-        "history_median_toman": 32446900,
-        "history_source": "radar_daily_snapshots",
-        "history_stable_low_toman": 32903800,
-        "history_start_day": "2026-11-23",
-        "history_status": "pending_history",
-        "image_url": "https://dkstatics-public.digikala.com/digikala-products/b2fe86b1b4a8f16063643c94b7acc65fb2c1af3c_1787422370.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90",
-        "market_price_advantage_pct": null,
-        "market_publish_blocked": false,
-        "market_status": "not_checked",
-        "market_value_status": "unknown",
-        "merchant": "دیجی‌کالا",
-        "offerchin_four_factor": {
-          "balanced_score": 35.49,
-          "dimensions": [
-            "live_demand",
-            "generality",
-            "discount_attractiveness"
-          ],
-          "discount_attractiveness": 53.35,
-          "discount_evidence": "live_retailer_markdown_only",
-          "generality": 18.0,
-          "generality_group": "catalog_taxonomy_other",
-          "live_demand": 97.82,
-          "policy_version": "offerchin_three_factor_harmonic_v5",
-          "price_independent": true,
-          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
-          "scored_at": "2026-11-27T10:44:50.469369+00:00",
-          "weakest_factor_score": 18.0
-        },
-        "original_price": 40683800,
-        "pct_above_stable_low": -3,
-        "product_id": "dkp-2305355",
-        "product_url": "https://www.digikala.com/product/dkp-2305355/",
-        "promo_score": 26,
-        "publication_policy": "offerchin_three_factor_harmonic_v5",
-        "qualifies_as_deal": true,
-        "rating": 4.24,
-        "recent_review_growth_7d": 0,
-        "recent_review_growth_window": 0,
-        "review_count": 140,
-        "savings_toman": 8693800,
-        "selection_bestseller_category_count": 1,
-        "selection_bestseller_rank": 5,
-        "selection_bestseller_rank_improvement": 0,
-        "selection_demand_evidence": "digikala_native_bestseller_rank",
-        "selection_demand_quality": "direct_relative_sales_rank_not_units_sold",
-        "selection_demand_scope": "digikala_store_only",
-        "selection_discount_band": "1%+",
-        "selection_discount_floor": 1,
-        "selection_fallback_mode": "normal",
-        "selection_four_factor": {
-          "balanced_score": 35.49,
-          "dimensions": [
-            "live_demand",
-            "generality",
-            "discount_attractiveness"
-          ],
-          "discount_attractiveness": 53.35,
-          "discount_evidence": "live_retailer_markdown_only",
-          "generality": 18.0,
-          "generality_group": "catalog_taxonomy_other",
-          "live_demand": 97.82,
-          "policy_version": "offerchin_three_factor_harmonic_v5",
-          "price_independent": true,
-          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
-          "scored_at": "2026-11-27T10:44:50.469369+00:00",
-          "weakest_factor_score": 18.0
-        },
-        "selection_review_growth_evidence": "none",
-        "selection_value_evidence": "retailer_listed_markdown_only",
-        "sequence_number": 1911,
-        "title": "گاز صفحه ای استیل البرز کد S5960",
-        "variant_label": "استیل"
-      },
-      "platforms": {
-        "aparat": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "bale": {
-          "attempt_started_at": "2026-11-27T14:10:14.519683+00:00",
-          "attempts": 1,
-          "status": "sent",
-          "updated_at": "2026-11-27T14:10:22.355123+00:00"
-        },
-        "eitaa": {
-          "attempts": 0,
-          "last_error": "credentials_not_configured",
-          "status": "not_connected",
-          "updated_at": "2026-11-27T14:10:14.519683+00:00"
-        },
-        "filo": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "rubika": {
-          "attempt_started_at": "2026-11-27T14:10:14.519683+00:00",
-          "attempts": 1,
-          "status": "sent",
-          "updated_at": "2026-11-27T14:10:27.703929+00:00"
-        },
-        "telegram": {
-          "attempt_started_at": "2026-11-27T14:10:14.519683+00:00",
-          "attempts": 1,
-          "status": "sent",
-          "updated_at": "2026-11-27T14:10:20.996849+00:00"
-        },
-        "youtube": {
-          "attempts": 0,
-          "status": "pending"
-        }
-      },
-      "product_id": "dkp-2305355",
-      "product_plan_cycle_id": "2026-11-27T13:14:12.888219+00:00",
-      "scheduled_at": "2026-11-27T14:08:45.689449+00:00",
-      "selected_at": "2026-11-27T10:44:54.470526+00:00",
-      "sequence_number": 1911,
-      "status": "published",
-      "updated_at": "2026-11-27T14:10:28.001587+00:00"
-    },
-    {
-      "attempt_count": 1,
       "content_id": "dkp-2151135",
       "content_type": "product",
       "last_attempt_at": "2026-11-27T14:58:18.838065+00:00",
@@ -53052,6 +52868,190 @@
       "sequence_number": 2110,
       "status": "published",
       "updated_at": "2026-12-03T01:22:56.618770+00:00"
+    },
+    {
+      "attempt_count": 1,
+      "content_id": "dkp-2737495",
+      "content_type": "product",
+      "last_attempt_at": "2026-12-03T02:06:54.473701+00:00",
+      "last_detail": "telegram=sent,bale=sent,rubika=sent,eitaa=not_connected",
+      "next_attempt_at": "2026-12-03T02:05:56.617901+00:00",
+      "payload": {
+        "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-2737495%2F",
+        "availability": "in_stock",
+        "availability_source": "digikala_api",
+        "brand": "فیسکو",
+        "caption_experiment_id": "offerchin-caption-v1",
+        "caption_variant": "B",
+        "catalog_best_selling_category_id": "6170",
+        "catalog_best_selling_category_name": "متر",
+        "catalog_best_selling_rank": 3,
+        "catalog_best_selling_ranks_by_category": {
+          "6170": {
+            "category_name": "متر",
+            "observed_at": "2026-12-02T16:13:45.146612+00:00",
+            "rank": 3,
+            "rank_history": [
+              {
+                "category_name": "متر",
+                "observed_at": "2026-12-02T16:13:45.146612+00:00",
+                "rank": 3
+              }
+            ]
+          }
+        },
+        "catalog_cycle_completed_at": "2026-12-02T22:13:45.306635+00:00",
+        "catalog_cycle_snapshot_rank": 1212,
+        "catalog_rank_observed_at": "2026-12-02T16:13:45.146612+00:00",
+        "catalog_sort_mode": "best_selling",
+        "category": "other",
+        "checked_at": "2026-12-03T00:35:24.963180+00:00",
+        "click_count_30d": 0,
+        "content_id": "dkp-2737495",
+        "creative_experiment_id": "offerchin-creative-v1",
+        "creative_variant": "B",
+        "current_demand_verified": false,
+        "current_price": 230000,
+        "deal_expires_at": "",
+        "demand_observed_at": "",
+        "demand_signal_source": "",
+        "demand_window_hours": 0.0,
+        "discount_attractiveness_evidence": "live_retailer_markdown_only",
+        "discount_attractiveness_minimum_for_publication": 40.0,
+        "discount_attractiveness_score": 64.46,
+        "discount_percent": 62,
+        "discount_vs_30d_median_pct": 0,
+        "expiry_deadline_verified_directly": false,
+        "expiry_deadline_verified_from_site_card": false,
+        "expiry_estimated": false,
+        "expiry_source": "unavailable",
+        "has_affiliate_link": true,
+        "historical_deal_eligible": false,
+        "historical_discount_savings_toman": 0,
+        "history_checked_at": "2026-12-03T00:35:45.490753+00:00",
+        "history_days": 1,
+        "history_end_day": "2026-12-03",
+        "history_high_toman": 230000,
+        "history_low_toman": 230000,
+        "history_median_toman": 230000,
+        "history_source": "radar_daily_snapshots",
+        "history_stable_low_toman": null,
+        "history_start_day": "2026-12-03",
+        "history_status": "pending_history",
+        "image_url": "https://dkstatics-public.digikala.com/digikala-products/120713128.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90",
+        "market_price_advantage_pct": null,
+        "market_publish_blocked": false,
+        "market_status": "not_checked",
+        "market_value_status": "unknown",
+        "merchant": "دیجی‌کالا",
+        "offerchin_four_factor": {
+          "balanced_score": 36.63,
+          "dimensions": [
+            "live_demand",
+            "generality",
+            "discount_attractiveness"
+          ],
+          "discount_attractiveness": 64.46,
+          "discount_evidence": "live_retailer_markdown_only",
+          "generality": 18.0,
+          "generality_group": "catalog_taxonomy_other",
+          "live_demand": 92.33,
+          "policy_version": "offerchin_three_factor_harmonic_v5",
+          "price_independent": true,
+          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
+          "scored_at": "2026-12-03T00:35:45.492842+00:00",
+          "weakest_factor_score": 18.0
+        },
+        "original_price": 600000,
+        "pct_above_stable_low": null,
+        "product_id": "dkp-2737495",
+        "product_url": "https://www.digikala.com/product/dkp-2737495/",
+        "promo_score": 45,
+        "publication_policy": "offerchin_three_factor_harmonic_v5",
+        "qualifies_as_deal": true,
+        "rating": 4.01,
+        "recent_review_growth_7d": 0,
+        "recent_review_growth_window": 0,
+        "review_count": 200,
+        "savings_toman": 370000,
+        "selection_bestseller_category_count": 1,
+        "selection_bestseller_rank": 3,
+        "selection_bestseller_rank_improvement": 0,
+        "selection_demand_evidence": "digikala_native_bestseller_rank",
+        "selection_demand_quality": "direct_relative_sales_rank_not_units_sold",
+        "selection_demand_scope": "digikala_store_only",
+        "selection_discount_band": "1%+",
+        "selection_discount_floor": 1,
+        "selection_fallback_mode": "normal",
+        "selection_four_factor": {
+          "balanced_score": 36.63,
+          "dimensions": [
+            "live_demand",
+            "generality",
+            "discount_attractiveness"
+          ],
+          "discount_attractiveness": 64.46,
+          "discount_evidence": "live_retailer_markdown_only",
+          "generality": 18.0,
+          "generality_group": "catalog_taxonomy_other",
+          "live_demand": 92.33,
+          "policy_version": "offerchin_three_factor_harmonic_v5",
+          "price_independent": true,
+          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
+          "scored_at": "2026-12-03T00:35:45.492842+00:00",
+          "weakest_factor_score": 18.0
+        },
+        "selection_review_growth_evidence": "none",
+        "selection_value_evidence": "retailer_listed_markdown_only",
+        "sequence_number": 2111,
+        "title": "متر 5 متری فیسکو مدل Uni-Matic_00",
+        "variant_label": "سفید"
+      },
+      "platforms": {
+        "aparat": {
+          "attempts": 0,
+          "status": "pending"
+        },
+        "bale": {
+          "attempt_started_at": "2026-12-03T02:06:54.473701+00:00",
+          "attempts": 1,
+          "status": "sent",
+          "updated_at": "2026-12-03T02:07:00.581872+00:00"
+        },
+        "eitaa": {
+          "attempts": 0,
+          "last_error": "credentials_not_configured",
+          "status": "not_connected",
+          "updated_at": "2026-12-03T02:06:54.473701+00:00"
+        },
+        "filo": {
+          "attempts": 0,
+          "status": "pending"
+        },
+        "rubika": {
+          "attempt_started_at": "2026-12-03T02:06:54.473701+00:00",
+          "attempts": 1,
+          "status": "sent",
+          "updated_at": "2026-12-03T02:07:04.453083+00:00"
+        },
+        "telegram": {
+          "attempt_started_at": "2026-12-03T02:06:54.473701+00:00",
+          "attempts": 1,
+          "status": "sent",
+          "updated_at": "2026-12-03T02:07:00.304987+00:00"
+        },
+        "youtube": {
+          "attempts": 0,
+          "status": "pending"
+        }
+      },
+      "product_id": "dkp-2737495",
+      "product_plan_cycle_id": "2026-12-02T22:13:45.306635+00:00",
+      "scheduled_at": "2026-12-03T02:05:56.617901+00:00",
+      "selected_at": "2026-12-03T00:35:48.792931+00:00",
+      "sequence_number": 2111,
+      "status": "published",
+      "updated_at": "2026-12-03T02:07:04.896328+00:00"
     }
   ],
   "content_delivery_last_enqueue_summary": {
@@ -53066,7 +53066,7 @@
       "attempt_count": 0,
       "content_id": "dkp-12296545",
       "content_type": "product",
-      "next_attempt_at": "2026-12-03T04:03:56.617901+00:00",
+      "next_attempt_at": "2026-12-03T04:05:04.895256+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-12296545%2F",
         "availability": "in_stock",
@@ -53230,7 +53230,7 @@
       },
       "product_id": "dkp-12296545",
       "product_plan_cycle_id": "2026-12-02T22:13:45.306635+00:00",
-      "scheduled_at": "2026-12-03T04:03:56.617901+00:00",
+      "scheduled_at": "2026-12-03T04:05:04.895256+00:00",
       "selected_at": "2026-12-03T01:40:49.515109+00:00",
       "sequence_number": 2114,
       "status": "queued"
@@ -53239,7 +53239,7 @@
       "attempt_count": 0,
       "content_id": "dkp-21739652",
       "content_type": "product",
-      "next_attempt_at": "2026-12-03T03:22:56.617901+00:00",
+      "next_attempt_at": "2026-12-03T03:24:04.895256+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-21739652%2F",
         "availability": "in_stock",
@@ -53406,189 +53406,16 @@
       },
       "product_id": "dkp-21739652",
       "product_plan_cycle_id": "2026-12-02T22:13:45.306635+00:00",
-      "scheduled_at": "2026-12-03T03:22:56.617901+00:00",
+      "scheduled_at": "2026-12-03T03:24:04.895256+00:00",
       "selected_at": "2026-12-03T01:40:49.515109+00:00",
       "sequence_number": 2113,
-      "status": "queued"
-    },
-    "dkp-2737495": {
-      "attempt_count": 0,
-      "content_id": "dkp-2737495",
-      "content_type": "product",
-      "next_attempt_at": "2026-12-03T02:05:56.617901+00:00",
-      "payload": {
-        "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-2737495%2F",
-        "availability": "in_stock",
-        "availability_source": "digikala_api",
-        "brand": "فیسکو",
-        "caption_experiment_id": "offerchin-caption-v1",
-        "caption_variant": "B",
-        "catalog_best_selling_category_id": "6170",
-        "catalog_best_selling_category_name": "متر",
-        "catalog_best_selling_rank": 3,
-        "catalog_best_selling_ranks_by_category": {
-          "6170": {
-            "category_name": "متر",
-            "observed_at": "2026-12-02T16:13:45.146612+00:00",
-            "rank": 3,
-            "rank_history": [
-              {
-                "category_name": "متر",
-                "observed_at": "2026-12-02T16:13:45.146612+00:00",
-                "rank": 3
-              }
-            ]
-          }
-        },
-        "catalog_cycle_completed_at": "2026-12-02T22:13:45.306635+00:00",
-        "catalog_cycle_snapshot_rank": 1212,
-        "catalog_rank_observed_at": "2026-12-02T16:13:45.146612+00:00",
-        "catalog_sort_mode": "best_selling",
-        "category": "other",
-        "checked_at": "2026-12-03T00:35:24.963180+00:00",
-        "click_count_30d": 0,
-        "content_id": "dkp-2737495",
-        "creative_experiment_id": "offerchin-creative-v1",
-        "creative_variant": "B",
-        "current_demand_verified": false,
-        "current_price": 230000,
-        "deal_expires_at": "",
-        "demand_observed_at": "",
-        "demand_signal_source": "",
-        "demand_window_hours": 0.0,
-        "discount_attractiveness_evidence": "live_retailer_markdown_only",
-        "discount_attractiveness_minimum_for_publication": 40.0,
-        "discount_attractiveness_score": 64.46,
-        "discount_percent": 62,
-        "discount_vs_30d_median_pct": 0,
-        "expiry_deadline_verified_directly": false,
-        "expiry_deadline_verified_from_site_card": false,
-        "expiry_estimated": false,
-        "expiry_source": "unavailable",
-        "has_affiliate_link": true,
-        "historical_deal_eligible": false,
-        "historical_discount_savings_toman": 0,
-        "history_checked_at": "2026-12-03T00:35:45.490753+00:00",
-        "history_days": 1,
-        "history_end_day": "2026-12-03",
-        "history_high_toman": 230000,
-        "history_low_toman": 230000,
-        "history_median_toman": 230000,
-        "history_source": "radar_daily_snapshots",
-        "history_stable_low_toman": null,
-        "history_start_day": "2026-12-03",
-        "history_status": "pending_history",
-        "image_url": "https://dkstatics-public.digikala.com/digikala-products/120713128.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90",
-        "market_price_advantage_pct": null,
-        "market_publish_blocked": false,
-        "market_status": "not_checked",
-        "market_value_status": "unknown",
-        "merchant": "دیجی‌کالا",
-        "offerchin_four_factor": {
-          "balanced_score": 36.63,
-          "dimensions": [
-            "live_demand",
-            "generality",
-            "discount_attractiveness"
-          ],
-          "discount_attractiveness": 64.46,
-          "discount_evidence": "live_retailer_markdown_only",
-          "generality": 18.0,
-          "generality_group": "catalog_taxonomy_other",
-          "live_demand": 92.33,
-          "policy_version": "offerchin_three_factor_harmonic_v5",
-          "price_independent": true,
-          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
-          "scored_at": "2026-12-03T00:35:45.492842+00:00",
-          "weakest_factor_score": 18.0
-        },
-        "original_price": 600000,
-        "pct_above_stable_low": null,
-        "product_id": "dkp-2737495",
-        "product_url": "https://www.digikala.com/product/dkp-2737495/",
-        "promo_score": 45,
-        "publication_policy": "offerchin_three_factor_harmonic_v5",
-        "qualifies_as_deal": true,
-        "rating": 4.01,
-        "recent_review_growth_7d": 0,
-        "recent_review_growth_window": 0,
-        "review_count": 200,
-        "savings_toman": 370000,
-        "selection_bestseller_category_count": 1,
-        "selection_bestseller_rank": 3,
-        "selection_bestseller_rank_improvement": 0,
-        "selection_demand_evidence": "digikala_native_bestseller_rank",
-        "selection_demand_quality": "direct_relative_sales_rank_not_units_sold",
-        "selection_demand_scope": "digikala_store_only",
-        "selection_discount_band": "1%+",
-        "selection_discount_floor": 1,
-        "selection_fallback_mode": "normal",
-        "selection_four_factor": {
-          "balanced_score": 36.63,
-          "dimensions": [
-            "live_demand",
-            "generality",
-            "discount_attractiveness"
-          ],
-          "discount_attractiveness": 64.46,
-          "discount_evidence": "live_retailer_markdown_only",
-          "generality": 18.0,
-          "generality_group": "catalog_taxonomy_other",
-          "live_demand": 92.33,
-          "policy_version": "offerchin_three_factor_harmonic_v5",
-          "price_independent": true,
-          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
-          "scored_at": "2026-12-03T00:35:45.492842+00:00",
-          "weakest_factor_score": 18.0
-        },
-        "selection_review_growth_evidence": "none",
-        "selection_value_evidence": "retailer_listed_markdown_only",
-        "sequence_number": 2111,
-        "title": "متر 5 متری فیسکو مدل Uni-Matic_00",
-        "variant_label": "سفید"
-      },
-      "platforms": {
-        "aparat": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "bale": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "eitaa": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "filo": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "rubika": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "telegram": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "youtube": {
-          "attempts": 0,
-          "status": "pending"
-        }
-      },
-      "product_id": "dkp-2737495",
-      "product_plan_cycle_id": "2026-12-02T22:13:45.306635+00:00",
-      "scheduled_at": "2026-12-03T02:05:56.617901+00:00",
-      "selected_at": "2026-12-03T00:35:48.792931+00:00",
-      "sequence_number": 2111,
       "status": "queued"
     },
     "dkp-4523827": {
       "attempt_count": 0,
       "content_id": "dkp-4523827",
       "content_type": "product",
-      "next_attempt_at": "2026-12-03T02:40:56.617901+00:00",
+      "next_attempt_at": "2026-12-03T02:42:04.895256+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-4523827%2F",
         "availability": "in_stock",
@@ -53750,7 +53577,7 @@
       },
       "product_id": "dkp-4523827",
       "product_plan_cycle_id": "2026-12-02T22:13:45.306635+00:00",
-      "scheduled_at": "2026-12-03T02:40:56.617901+00:00",
+      "scheduled_at": "2026-12-03T02:42:04.895256+00:00",
       "selected_at": "2026-12-03T00:35:48.792931+00:00",
       "sequence_number": 2112,
       "status": "queued"
@@ -274625,7 +274452,7 @@
       "body": "برای وسایل خانه، ابتدا فضای نصب و مسیر عبور کالا را اندازه بگیر. عرض در، راه‌پله، آسانسور و محل قرارگیری را هم حساب کن. به ابعاد بسته‌بندی و خود محصول توجه کن؛ عکس‌ها همیشه مقیاس واقعی را نشان نمی‌دهند.",
       "content_fingerprint": "6879b6a9ecb7698c71449134da41ead6988530aa58471a198e4b2c075b49143d",
       "content_id": "editorial:measure-room-size",
-      "delivery_duration_seconds": 3.1,
+      "delivery_duration_seconds": 2.1,
       "delivery_event_id": "editorial:measure-room-size:sequence:1554",
       "destinations": {
         "aparat": {
@@ -274688,8 +274515,8 @@
       "attempt_count": 0,
       "content_id": "editorial:measure-room-size",
       "content_type": "editorial",
-      "delivery_duration_seconds": 3.1,
-      "delivery_started_at": "2026-12-03T01:40:51.949761+00:00",
+      "delivery_duration_seconds": 2.1,
+      "delivery_started_at": "2026-12-03T02:07:06.203023+00:00",
       "next_attempt_at": "2026-11-18T03:07:19.173867+00:00",
       "payload": {
         "body": "برای وسایل خانه، ابتدا فضای نصب و مسیر عبور کالا را اندازه بگیر. عرض در، راه‌پله، آسانسور و محل قرارگیری را هم حساب کن. به ابعاد بسته‌بندی و خود محصول توجه کن؛ عکس‌ها همیشه مقیاس واقعی را نشان نمی‌دهند.",
@@ -275251,13 +275078,13 @@
       }
     }
   },
-  "last_channel_published_at": "2026-12-03T01:22:56.617901+00:00",
+  "last_channel_published_at": "2026-12-03T02:07:04.895256+00:00",
   "last_content_selection_at": "2026-12-03T01:40:49.515109+00:00",
   "last_editorial_attempt_at": "2026-11-18T02:10:38.177140+00:00",
   "last_editorial_confirmed_at": "2026-11-18T02:10:49.933296+00:00",
   "last_editorial_empty_bank_check_at": "2026-11-18T01:24:46.585898+00:00",
-  "last_product_channel_published_at": "2026-12-03T01:22:56.617901+00:00",
-  "last_published_at": "2026-12-03T01:22:56.617901+00:00",
+  "last_product_channel_published_at": "2026-12-03T02:07:04.895256+00:00",
+  "last_published_at": "2026-12-03T02:07:04.895256+00:00",
   "market_price_api_checks": {
     "dkp-10003939": {
       "checked_at": "2026-11-15T16:33:16.406305+00:00",
@@ -337394,8 +337221,8 @@
     }
   },
   "product_publication_cadence": {
-    "calculated_at": "2026-12-03T01:40:49.515109+00:00",
-    "candidate_count": 4,
+    "calculated_at": "2026-12-03T02:07:04.895261+00:00",
+    "candidate_count": 3,
     "catalog_cycle_id": "2026-12-02T22:13:45.306635+00:00",
     "current_cycle_started_at": "2026-12-02T22:13:45.627134+00:00",
     "daily_post_limit": 72,
@@ -337403,43 +337230,42 @@
     "estimated_clean_cycle_seconds": 21608,
     "estimated_next_clean_scan_at": "2026-12-03T04:13:53.627134+00:00",
     "first_slot_due_now": false,
-    "interval_minutes": 42.738,
-    "interval_seconds": 2564.25230825,
+    "interval_minutes": 42.271,
+    "interval_seconds": 2536.2439593333334,
     "last_clean_cycle_completed_at": "2026-12-02T22:13:45.306635+00:00",
     "maximum_product_interval_seconds": 3420,
-    "plan_anchor_at": "2026-12-03T01:22:56.617901+00:00",
-    "plan_anchor_kind": "last_product",
-    "planned_product_slots": 4,
+    "plan_anchor_at": "2026-12-03T02:07:04.895256+00:00",
+    "plan_anchor_kind": "last_channel",
+    "planned_product_slots": 3,
     "planned_window_end_at": "2026-12-03T04:13:53.627134+00:00",
-    "policy": "shared_variable_31_to_47_minute_channel_spacing_with_product_max_interval_57_minutes",
+    "policy": "shared_variable_31_to_47_minute_channel_spacing_with_product_max_interval_57_minutes_and_provisional_fallback",
     "scan_eta_is_provisional": false,
     "scan_eta_source": "last_observed_full_cycle_duration",
     "scheduled_product_count": 4,
-    "seconds_from_plan_anchor_to_next_scan": 10257.009233,
-    "seconds_until_estimated_next_clean_scan": 9184.112025
+    "seconds_from_plan_anchor_to_next_scan": 7608.731878,
+    "seconds_until_estimated_next_clean_scan": 7608.731873
   },
-  "product_publication_interval_seconds": 2564.25230825,
+  "product_publication_interval_seconds": 2536.2439593333334,
   "product_publication_plan": {
-    "anchor_at": "2026-12-03T01:22:56.617901+00:00",
-    "anchor_kind": "last_product",
+    "anchor_at": "2026-12-03T02:07:04.895256+00:00",
+    "anchor_kind": "last_channel",
     "catalog_cycle_id": "2026-12-02T22:13:45.306635+00:00",
     "first_slot_due_now": false,
-    "interval_minutes": 42.738,
-    "interval_seconds": 2564.25230825,
+    "interval_minutes": 42.271,
+    "interval_seconds": 2536.2439593333334,
     "maximum_product_interval_seconds": 3420,
     "next_clean_scan_at": "2026-12-03T04:13:53.627134+00:00",
-    "pending_product_count": 4,
+    "pending_product_count": 3,
     "product_ids": [
-      "dkp-2737495",
       "dkp-4523827",
       "dkp-21739652",
       "dkp-12296545"
     ],
-    "scheduled_product_count": 4,
-    "updated_at": "2026-12-03T01:40:49.515109+00:00"
+    "scheduled_product_count": 3,
+    "updated_at": "2026-12-03T02:07:04.895261+00:00"
   },
-  "product_publication_plan_anchor_at": "2026-12-03T01:22:56.617901+00:00",
-  "product_publication_plan_anchor_kind": "last_product",
+  "product_publication_plan_anchor_at": "2026-12-03T02:07:04.895256+00:00",
+  "product_publication_plan_anchor_kind": "last_channel",
   "product_publication_plan_cycle_id": "2026-12-02T22:13:45.306635+00:00",
   "publication_diversity_fallback_count": 5307,
   "publication_diversity_fallback_events": [
@@ -546461,6 +546287,134 @@
       "youtube_skip_reason": "selection_outside_freshness_window",
       "youtube_skip_recorded_at": "2026-11-18T21:30:04.118953+00:00",
       "youtube_upload_status": "skipped_stale_after_freshness_window"
+    },
+    "dkp-2737495": {
+      "aparat_upload_status": "pending",
+      "bale_message_id": 2934,
+      "bale_posted_at": "2026-12-03T02:07:00.581872+00:00",
+      "brand": "فیسکو",
+      "caption_deadline_format_version": 14,
+      "caption_experiment_id": "offerchin-caption-v1",
+      "caption_variant": "B",
+      "catalog_best_selling_category_id": "6170",
+      "catalog_best_selling_category_name": "متر",
+      "catalog_best_selling_rank": 3,
+      "catalog_best_selling_ranks_by_category": {
+        "6170": {
+          "category_name": "متر",
+          "observed_at": "2026-12-02T16:13:45.146612+00:00",
+          "rank": 3,
+          "rank_history": [
+            {
+              "category_name": "متر",
+              "observed_at": "2026-12-02T16:13:45.146612+00:00",
+              "rank": 3
+            }
+          ]
+        }
+      },
+      "catalog_category_id": "",
+      "catalog_category_ids": [],
+      "catalog_category_name": "",
+      "catalog_category_path": "",
+      "catalog_cycle_completed_at": "2026-12-02T22:13:45.306635+00:00",
+      "catalog_cycle_snapshot_rank": 1212,
+      "catalog_rank_observed_at": "2026-12-02T16:13:45.146612+00:00",
+      "catalog_sort_mode": "best_selling",
+      "click_count_30d": 0,
+      "click_tracking_url": "",
+      "content_id": "dkp-2737495",
+      "content_type": "product",
+      "creative_experiment_id": "offerchin-creative-v1",
+      "creative_variant": "B",
+      "delivery_attempts": {
+        "aparat": 0,
+        "bale": 1,
+        "eitaa": 0,
+        "filo": 0,
+        "rubika": 1,
+        "telegram": 1,
+        "youtube": 0
+      },
+      "delivery_last_attempt_at": "2026-12-03T02:07:04.453111+00:00",
+      "delivery_status": {
+        "bale": "sent",
+        "eitaa": "not_connected",
+        "rubika": "sent",
+        "telegram": "sent"
+      },
+      "delivery_version": 1,
+      "discount_vs_30d_median_pct": 0,
+      "distribution_queue_id": "dkp-2737495:2026-12-03T00:35:48.792931+00:00",
+      "emergency_continuity_baseline_completed_at": "",
+      "emergency_continuity_quality_score": null,
+      "emergency_continuity_snapshot_sha256": "",
+      "expires_at": "",
+      "expiry_deadline_verified_directly": false,
+      "expiry_deadline_verified_from_site_card": false,
+      "expiry_estimated": false,
+      "expiry_source": "unavailable",
+      "filo_upload_status": "pending",
+      "historical_deal_eligible": false,
+      "history_checked_at": "2026-12-03T00:35:45.490753+00:00",
+      "history_days": 1,
+      "history_status": "pending_history",
+      "image_url": "https://dkstatics-public.digikala.com/digikala-products/120713128.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90",
+      "market_price_advantage_pct": null,
+      "market_price_checked_at": "",
+      "market_reference_kind": "",
+      "market_status": "not_checked",
+      "platform_message_ids": {
+        "rubika": "1991158806227588651"
+      },
+      "posted_current_price": 230000,
+      "posted_discount_percent": 62,
+      "posted_original_price": 600000,
+      "product_url": "https://www.digikala.com/product/dkp-2737495/",
+      "promo_score": 45,
+      "publication_category": "other",
+      "publication_family": "digikala_category:6170",
+      "publication_use_case": "catalog_taxonomy_other",
+      "review_growth_proxy_count": 0,
+      "review_growth_proxy_observed_at": "",
+      "review_growth_proxy_source": "",
+      "review_growth_proxy_verified": false,
+      "review_growth_proxy_window_hours": 0.0,
+      "rubika_posted_at": "2026-12-03T02:07:04.453083+00:00",
+      "selection_bestseller_category_count": 1,
+      "selection_bestseller_rank": 3,
+      "selection_bestseller_rank_improvement": 0,
+      "selection_continuity_mode": "",
+      "selection_demand_evidence": "digikala_native_bestseller_rank",
+      "selection_demand_quality": "direct_relative_sales_rank_not_units_sold",
+      "selection_discount_band": "1%+",
+      "selection_discount_floor": 1,
+      "selection_four_factor": {
+        "balanced_score": 36.63,
+        "dimensions": [
+          "live_demand",
+          "generality",
+          "discount_attractiveness"
+        ],
+        "discount_attractiveness": 64.46,
+        "discount_evidence": "live_retailer_markdown_only",
+        "generality": 18.0,
+        "generality_group": "catalog_taxonomy_other",
+        "live_demand": 92.33,
+        "policy_version": "offerchin_three_factor_harmonic_v5",
+        "price_independent": true,
+        "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
+        "scored_at": "2026-12-03T00:35:45.492842+00:00",
+        "weakest_factor_score": 18.0
+      },
+      "selection_review_growth_evidence": "none",
+      "sequence_number": 2111,
+      "telegram_message_id": 2154,
+      "telegram_posted_at": "2026-12-03T02:07:00.304987+00:00",
+      "title": "متر 5 متری فیسکو مدل Uni-Matic_00",
+      "ts": 1796263614.473701,
+      "video_generation_status": "pending",
+      "youtube_upload_status": "pending"
     },
     "dkp-274934": {
       "aparat_skip_reason": "selection_outside_freshness_window",
