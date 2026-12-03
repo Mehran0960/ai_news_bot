@@ -97,7 +97,7 @@
       }
     ]
   },
-  "generated_at": "2026-12-03T03:14:01.192221+00:00",
+  "generated_at": "2026-12-03T03:43:17.919313+00:00",
   "last_24_hours": {
     "catalog_category_post_counts": {
       "آچار": 1,
@@ -106,12 +106,12 @@
       "تبر، بیل و کلنگ": 1,
       "تی شرت دخترانه": 1,
       "جاشمعی، جاعودی و آباژور": 1,
-      "خاک و کود": 1,
       "دامن دخترانه": 1,
       "در باز کن": 1,
       "دریل": 1,
       "دزدگیر خودرو": 1,
       "دستبند طلا زنانه": 1,
+      "دوچرخه": 1,
       "سایر غلات صبحانه": 1,
       "سایر لوازم خودرو": 1,
       "ست لباس راحتی دخترانه": 1,
@@ -140,12 +140,12 @@
       "computer_network": 1,
       "fashion": 5,
       "grocery_food": 1,
-      "home": 2,
+      "home": 1,
       "jewelry": 1,
       "large_appliances": 1,
       "other": 9,
       "personal_care": 2,
-      "sports_outdoor": 1,
+      "sports_outdoor": 2,
       "tools_industrial": 1
     },
     "category_share_percent": {
@@ -155,12 +155,12 @@
       "computer_network": 3.1,
       "fashion": 15.6,
       "grocery_food": 3.1,
-      "home": 6.2,
+      "home": 3.1,
       "jewelry": 3.1,
       "large_appliances": 3.1,
       "other": 28.1,
       "personal_care": 6.2,
-      "sports_outdoor": 3.1,
+      "sports_outdoor": 6.2,
       "tools_industrial": 3.1
     },
     "distinct_catalog_categories": 32,
@@ -168,7 +168,7 @@
     "distinct_families": 32,
     "distinct_retailers": 1,
     "distinct_use_cases": 11,
-    "known_brand_posts": 20,
+    "known_brand_posts": 21,
     "posts": 32,
     "repeated_brand_count": 0,
     "repeated_brands": {},
@@ -185,10 +185,10 @@
       "catalog_taxonomy_other": 9,
       "fashion_lifestyle": 5,
       "grocery_food": 2,
-      "home_living": 3,
+      "home_living": 2,
       "mobile_productivity": 1,
       "personal_care": 1,
-      "sports_fitness": 1,
+      "sports_fitness": 2,
       "tools_industrial": 1
     }
   },
@@ -246,7 +246,7 @@
       "دمبل": 1,
       "دمنوش": 2,
       "دمپایی": 1,
-      "دوچرخه": 1,
+      "دوچرخه": 2,
       "ذرت": 1,
       "روغن آفتاب": 1,
       "رومیزی و رانر": 1,
@@ -302,7 +302,7 @@
       "ماش": 1,
       "ماشین لباسشویی": 1,
       "ماوس پد": 2,
-      "مایکروویو، مایکروفر": 2,
+      "مایکروویو، مایکروفر": 1,
       "متر": 1,
       "متر لیزری": 1,
       "مجموعه لوازم جانبی": 1,
@@ -388,13 +388,13 @@
       "home_cleaning": 5,
       "jewelry": 1,
       "kids_sports": 10,
-      "large_appliances": 7,
+      "large_appliances": 6,
       "lighting": 1,
       "mobile_devices": 1,
       "other": 56,
       "personal_care": 19,
       "power_backup": 1,
-      "sports_outdoor": 14,
+      "sports_outdoor": 15,
       "tools_industrial": 2
     },
     "category_share_percent": {
@@ -410,13 +410,13 @@
       "home_cleaning": 2.2,
       "jewelry": 0.4,
       "kids_sports": 4.3,
-      "large_appliances": 3.0,
+      "large_appliances": 2.6,
       "lighting": 0.4,
       "mobile_devices": 0.4,
       "other": 24.2,
       "personal_care": 8.2,
       "power_backup": 0.4,
-      "sports_outdoor": 6.1,
+      "sports_outdoor": 6.5,
       "tools_industrial": 0.9
     },
     "distinct_catalog_categories": 180,
@@ -426,7 +426,7 @@
     "distinct_use_cases": 19,
     "known_brand_posts": 144,
     "posts": 231,
-    "repeated_brand_count": 26,
+    "repeated_brand_count": 25,
     "repeated_brands": {
       "brand:اخوان": 3,
       "brand:جاب": 2,
@@ -438,7 +438,6 @@
       "brand:نبض_آوا": 2,
       "brand:نشر_سایان": 2,
       "brand:نوزده_نودیک": 3,
-      "brand:هایبورگ": 2,
       "brand:هوکیا": 2,
       "brand:هیسکا": 2,
       "brand:ویتالیر": 2,
@@ -467,13 +466,13 @@
       "grocery_food": 36,
       "health_wellness": 2,
       "home_cleaning": 4,
-      "home_living": 29,
+      "home_living": 28,
       "kitchen_food": 12,
       "lighting_electrical": 1,
       "mobile_productivity": 16,
       "office_study": 2,
       "personal_care": 18,
-      "sports_fitness": 13,
+      "sports_fitness": 14,
       "tabletop_games": 1,
       "tools_industrial": 2
     }
@@ -494,30 +493,14 @@
     "use_case_repeat_cooldown_hours": 4.0
   },
   "repeat_guard_rejections": {
-    "all_time_count": 1717,
-    "last_7_days_count": 34,
+    "all_time_count": 1718,
+    "last_7_days_count": 35,
     "reason_counts_in_retained_history": {
-      "brand_repeat": 100,
-      "family_repeat": 370,
-      "similarity_repeat": 463
+      "brand_repeat": 101,
+      "family_repeat": 369,
+      "similarity_repeat": 462
     },
     "recent_events": [
-      {
-        "at": "2026-12-02T14:17:14.714600+00:00",
-        "brand": "brand:شیرین_جامه",
-        "catalog_category_id": "9443",
-        "catalog_category_name": "ست لباس راحتی مردانه",
-        "category": "fashion",
-        "compared_to_product_id": "dkp-14470376",
-        "family": "digikala_category:9443",
-        "product_id": "dkp-13361277",
-        "reason": "brand_repeat",
-        "reasons": [
-          "brand_repeat"
-        ],
-        "title": "ست هودی و شلوار مردانه شیرین جامه مدل تدی طرح G BAG",
-        "use_case": "fashion_lifestyle"
-      },
       {
         "at": "2026-12-02T14:34:02.231598+00:00",
         "brand": "brand:شیرین_جامه",
@@ -808,6 +791,22 @@
       },
       {
         "at": "2026-12-03T03:14:01.192221+00:00",
+        "brand": "brand:شیرین_جامه",
+        "catalog_category_id": "9443",
+        "catalog_category_name": "ست لباس راحتی مردانه",
+        "category": "fashion",
+        "compared_to_product_id": "dkp-14470376",
+        "family": "digikala_category:9443",
+        "product_id": "dkp-13361277",
+        "reason": "brand_repeat",
+        "reasons": [
+          "brand_repeat"
+        ],
+        "title": "ست هودی و شلوار مردانه شیرین جامه مدل تدی طرح G BAG",
+        "use_case": "fashion_lifestyle"
+      },
+      {
+        "at": "2026-12-03T03:43:17.919313+00:00",
         "brand": "brand:شیرین_جامه",
         "catalog_category_id": "9443",
         "catalog_category_name": "ست لباس راحتی مردانه",
