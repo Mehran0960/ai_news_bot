@@ -1,6 +1,6 @@
 {
-  "aparat_last_upload_attempt_at": "2026-12-03T10:17:08.790755+00:00",
-  "aparat_last_upload_success_at": "2026-12-03T10:17:14.547401+00:00",
+  "aparat_last_upload_attempt_at": "2026-12-03T10:54:48.458881+00:00",
+  "aparat_last_upload_success_at": "2026-12-03T10:54:51.747027+00:00",
   "catalog_sweep_handoff": {
     "deferred_ids": {},
     "last_handoff_at": "2026-12-03T10:40:42.880902+00:00",
@@ -598944,7 +598944,13 @@
       "youtube_visual_repair_completed_at": ""
     },
     "dkp-90146": {
-      "aparat_upload_status": "pending",
+      "aparat_upload_started_at": "2026-12-03T10:54:48.458881+00:00",
+      "aparat_upload_status": "uploaded",
+      "aparat_uploaded_at": "2026-12-03T10:54:51.747027+00:00",
+      "aparat_video_hash": "xnb7rl8",
+      "aparat_video_record_id": "74509981",
+      "aparat_video_url": "https://www.aparat.com/v/xnb7rl8",
+      "aparat_visibility": "public",
       "bale_message_id": 2952,
       "bale_posted_at": "2026-12-03T10:53:03.092188+00:00",
       "brand": "ایران پتک",
@@ -599068,8 +599074,16 @@
       "telegram_posted_at": "2026-12-03T10:53:02.423639+00:00",
       "title": "گیره رومیزی ایران پتک مدل KA 1810 سایز 180 میلی متر",
       "ts": 1796295174.248697,
-      "video_generation_status": "pending",
-      "youtube_upload_status": "pending"
+      "video_file_name": "offerchin-dkp-90146.mp4",
+      "video_file_names": {
+        "aparat": "offerchin-dkp-90146.mp4"
+      },
+      "video_generated_at": "2026-12-03T10:54:40.567109+00:00",
+      "video_generation_status": "generated",
+      "video_style_version": 7,
+      "youtube_last_error": "",
+      "youtube_skip_reason": "credentials_not_configured",
+      "youtube_upload_status": "skipped_unavailable"
     },
     "dkp-9018429": {
       "aparat_skip_reason": "selection_outside_freshness_window",
@@ -623499,6 +623513,5 @@
   "snappshop_consecutive_failures": 9,
   "snappshop_retry_after": "2026-12-03T21:46:19.288331+00:00",
   "youtube_last_upload_success_at": "2026-12-03T02:39:24.746034+00:00",
-  "youtube_next_upload_at": "2026-12-03T10:54:24.746034+00:00",
   "youtube_upload_pause_diagnostic_migrated": true
 }
