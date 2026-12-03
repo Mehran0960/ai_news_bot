@@ -97,7 +97,7 @@
       }
     ]
   },
-  "generated_at": "2026-12-03T00:22:44.661501+00:00",
+  "generated_at": "2026-12-03T00:35:45.492842+00:00",
   "last_24_hours": {
     "catalog_category_post_counts": {
       "آبکش و آبگیر": 1,
@@ -362,7 +362,6 @@
       "کفش ورزشی پسرانه": 1,
       "کفش پاشنه دار زنانه": 2,
       "کفپوش خودرو": 1,
-      "کنسرو سایر حبوبات و سبزیجات": 1,
       "کنسرو نخود فرنگی": 1,
       "کوسن": 1,
       "کیت تمیز کننده": 1,
@@ -383,7 +382,7 @@
       "computer_network": 7,
       "digital_accessories": 2,
       "fashion": 31,
-      "grocery_food": 22,
+      "grocery_food": 21,
       "home": 31,
       "home_cleaning": 5,
       "jewelry": 1,
@@ -402,31 +401,31 @@
       "automotive": 2.6,
       "beauty_fragrance": 0.4,
       "books_stationery": 4.8,
-      "computer_network": 3.0,
+      "computer_network": 3.1,
       "digital_accessories": 0.9,
       "fashion": 13.5,
-      "grocery_food": 9.6,
+      "grocery_food": 9.2,
       "home": 13.5,
       "home_cleaning": 2.2,
       "jewelry": 0.4,
-      "kids_sports": 4.3,
-      "large_appliances": 3.0,
+      "kids_sports": 4.4,
+      "large_appliances": 3.1,
       "lighting": 0.4,
       "mobile_devices": 0.4,
-      "other": 23.5,
+      "other": 23.6,
       "personal_care": 8.3,
       "power_backup": 0.4,
       "sports_outdoor": 6.1,
       "tools_industrial": 0.9
     },
-    "distinct_catalog_categories": 179,
+    "distinct_catalog_categories": 178,
     "distinct_categories": 20,
-    "distinct_families": 179,
+    "distinct_families": 178,
     "distinct_retailers": 1,
     "distinct_use_cases": 19,
-    "known_brand_posts": 145,
-    "posts": 230,
-    "repeated_brand_count": 28,
+    "known_brand_posts": 144,
+    "posts": 229,
+    "repeated_brand_count": 27,
     "repeated_brands": {
       "brand:آزتک": 2,
       "brand:اخوان": 3,
@@ -436,7 +435,6 @@
       "brand:سریتا": 2,
       "brand:سما_طب_پاکان": 2,
       "brand:سیماران": 2,
-      "brand:شامینه": 2,
       "brand:نبض_آوا": 2,
       "brand:نشر_سایان": 2,
       "brand:نوزده_نودیک": 3,
@@ -453,7 +451,7 @@
       "shahsavand": 4
     },
     "retailer_post_counts": {
-      "digikala": 230
+      "digikala": 229
     },
     "retailer_share_percent": {
       "digikala": 100.0
@@ -466,7 +464,7 @@
       "catalog_taxonomy_other": 34,
       "fashion_lifestyle": 23,
       "gaming": 1,
-      "grocery_food": 38,
+      "grocery_food": 37,
       "health_wellness": 2,
       "home_cleaning": 4,
       "home_living": 29,
@@ -496,30 +494,14 @@
     "use_case_repeat_cooldown_hours": 4.0
   },
   "repeat_guard_rejections": {
-    "all_time_count": 1714,
-    "last_7_days_count": 33,
+    "all_time_count": 1715,
+    "last_7_days_count": 34,
     "reason_counts_in_retained_history": {
-      "brand_repeat": 97,
-      "family_repeat": 373,
-      "similarity_repeat": 466
+      "brand_repeat": 98,
+      "family_repeat": 372,
+      "similarity_repeat": 465
     },
     "recent_events": [
-      {
-        "at": "2026-12-02T13:29:29.913495+00:00",
-        "brand": "brand:شیرین_جامه",
-        "catalog_category_id": "9443",
-        "catalog_category_name": "ست لباس راحتی مردانه",
-        "category": "fashion",
-        "compared_to_product_id": "dkp-14470376",
-        "family": "digikala_category:9443",
-        "product_id": "dkp-13361277",
-        "reason": "brand_repeat",
-        "reasons": [
-          "brand_repeat"
-        ],
-        "title": "ست هودی و شلوار مردانه شیرین جامه مدل تدی طرح G BAG",
-        "use_case": "fashion_lifestyle"
-      },
       {
         "at": "2026-12-02T13:47:29.306682+00:00",
         "brand": "brand:شیرین_جامه",
@@ -810,6 +792,22 @@
       },
       {
         "at": "2026-12-03T00:22:44.661501+00:00",
+        "brand": "brand:شیرین_جامه",
+        "catalog_category_id": "9443",
+        "catalog_category_name": "ست لباس راحتی مردانه",
+        "category": "fashion",
+        "compared_to_product_id": "dkp-14470376",
+        "family": "digikala_category:9443",
+        "product_id": "dkp-13361277",
+        "reason": "brand_repeat",
+        "reasons": [
+          "brand_repeat"
+        ],
+        "title": "ست هودی و شلوار مردانه شیرین جامه مدل تدی طرح G BAG",
+        "use_case": "fashion_lifestyle"
+      },
+      {
+        "at": "2026-12-03T00:35:45.492842+00:00",
         "brand": "brand:شیرین_جامه",
         "catalog_category_id": "9443",
         "catalog_category_name": "ست لباس راحتی مردانه",
