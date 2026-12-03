@@ -1,6 +1,6 @@
 {
-  "aparat_last_upload_attempt_at": "2026-12-03T07:36:51.590377+00:00",
-  "aparat_last_upload_success_at": "2026-12-03T07:36:55.657730+00:00",
+  "aparat_last_upload_attempt_at": "2026-12-03T08:16:56.148841+00:00",
+  "aparat_last_upload_success_at": "2026-12-03T08:16:59.799207+00:00",
   "catalog_sweep_handoff": {
     "deferred_ids": {},
     "last_handoff_at": "2026-12-03T07:40:54.448167+00:00",
@@ -549170,7 +549170,13 @@
       "youtube_upload_status": "skipped_stale_after_freshness_window"
     },
     "dkp-22989197": {
-      "aparat_upload_status": "pending",
+      "aparat_upload_started_at": "2026-12-03T08:16:56.148841+00:00",
+      "aparat_upload_status": "uploaded",
+      "aparat_uploaded_at": "2026-12-03T08:16:59.799207+00:00",
+      "aparat_video_hash": "tac288q",
+      "aparat_video_record_id": "74507191",
+      "aparat_video_url": "https://www.aparat.com/v/tac288q",
+      "aparat_visibility": "public",
       "bale_message_id": 2946,
       "bale_posted_at": "2026-12-03T08:13:57.800169+00:00",
       "brand": "",
@@ -549294,8 +549300,16 @@
       "telegram_posted_at": "2026-12-03T08:13:56.376607+00:00",
       "title": "ست 3 تکه لباس پسرانه کتان طرح عروسکی",
       "ts": 1796285629.273112,
-      "video_generation_status": "pending",
-      "youtube_upload_status": "pending"
+      "video_file_name": "offerchin-dkp-22989197.mp4",
+      "video_file_names": {
+        "aparat": "offerchin-dkp-22989197.mp4"
+      },
+      "video_generated_at": "2026-12-03T08:16:48.623276+00:00",
+      "video_generation_status": "generated",
+      "video_style_version": 7,
+      "youtube_last_error": "",
+      "youtube_skip_reason": "credentials_not_configured",
+      "youtube_upload_status": "skipped_unavailable"
     },
     "dkp-22990232": {
       "aparat_skip_reason": "selection_outside_freshness_window",
