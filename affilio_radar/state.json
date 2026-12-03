@@ -1,6 +1,6 @@
 {
-  "aparat_last_upload_attempt_at": "2026-12-03T10:54:48.458881+00:00",
-  "aparat_last_upload_success_at": "2026-12-03T10:54:51.747027+00:00",
+  "aparat_last_upload_attempt_at": "2026-12-03T13:28:46.723612+00:00",
+  "aparat_last_upload_success_at": "2026-12-03T13:28:50.550198+00:00",
   "catalog_sweep_handoff": {
     "deferred_ids": {},
     "last_handoff_at": "2026-12-03T13:13:48.906340+00:00",
@@ -574503,7 +574503,13 @@
       "youtube_upload_status": "skipped_stale_after_freshness_window"
     },
     "dkp-407488": {
-      "aparat_upload_status": "pending",
+      "aparat_upload_started_at": "2026-12-03T13:28:46.723612+00:00",
+      "aparat_upload_status": "uploaded",
+      "aparat_uploaded_at": "2026-12-03T13:28:50.550198+00:00",
+      "aparat_video_hash": "zwr4iq7",
+      "aparat_video_record_id": "74512298",
+      "aparat_video_url": "https://www.aparat.com/v/zwr4iq7",
+      "aparat_visibility": "public",
       "bale_message_id": 2953,
       "bale_posted_at": "2026-12-03T13:27:18.006666+00:00",
       "brand": "بلک اند دکر",
@@ -574627,8 +574633,16 @@
       "telegram_posted_at": "2026-12-03T13:27:12.674409+00:00",
       "title": "جارو شارژی دستی بلک اند دکر مدل PV1420 با باتری لیتیوم 14.4 ولت، ظرفیت مخزن 0.44 لیتر، فیلتر قابل شست‌وشو، دسته تاشو، قدرت موتور 27.5 وات و وزن 1.3 کیلوگرم",
       "ts": 1796304423.857428,
-      "video_generation_status": "pending",
-      "youtube_upload_status": "pending"
+      "video_file_name": "offerchin-dkp-407488.mp4",
+      "video_file_names": {
+        "aparat": "offerchin-dkp-407488.mp4"
+      },
+      "video_generated_at": "2026-12-03T13:28:40.167560+00:00",
+      "video_generation_status": "generated",
+      "video_style_version": 7,
+      "youtube_last_error": "",
+      "youtube_skip_reason": "credentials_not_configured",
+      "youtube_upload_status": "skipped_unavailable"
     },
     "dkp-4081199": {
       "aparat_upload_started_at": "2026-11-29T01:42:18.461284+00:00",
