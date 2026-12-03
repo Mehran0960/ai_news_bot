@@ -408693,7 +408693,9 @@
       "video_generation_status": "generated",
       "video_style_version": 7,
       "youtube_last_error": "",
-      "youtube_upload_status": "pending"
+      "youtube_skip_reason": "selection_outside_freshness_window",
+      "youtube_skip_recorded_at": "2026-12-03T19:25:40.838906+00:00",
+      "youtube_upload_status": "skipped_stale_after_freshness_window"
     },
     "dkp-10343941": {
       "aparat_skip_reason": "selection_outside_freshness_window",
@@ -411295,7 +411297,9 @@
       "video_generation_status": "generated",
       "video_style_version": 7,
       "youtube_last_error": "",
-      "youtube_upload_status": "pending"
+      "youtube_skip_reason": "selection_outside_freshness_window",
+      "youtube_skip_recorded_at": "2026-12-03T19:25:40.838906+00:00",
+      "youtube_upload_status": "skipped_stale_after_freshness_window"
     },
     "dkp-10825536": {
       "aparat_skip_reason": "selection_outside_freshness_window",
@@ -423072,7 +423076,9 @@
       "video_generation_status": "generated",
       "video_style_version": 7,
       "youtube_last_error": "",
-      "youtube_upload_status": "pending"
+      "youtube_skip_reason": "selection_outside_freshness_window",
+      "youtube_skip_recorded_at": "2026-12-03T19:25:40.838906+00:00",
+      "youtube_upload_status": "skipped_stale_after_freshness_window"
     },
     "dkp-12914389": {
       "aparat_upload_started_at": "2026-11-29T02:30:25.583074+00:00",
@@ -425838,7 +425844,9 @@
       "video_generation_status": "generated",
       "video_style_version": 7,
       "youtube_last_error": "",
-      "youtube_upload_status": "pending"
+      "youtube_skip_reason": "selection_outside_freshness_window",
+      "youtube_skip_recorded_at": "2026-12-03T19:25:40.838906+00:00",
+      "youtube_upload_status": "skipped_stale_after_freshness_window"
     },
     "dkp-13626206": {
       "aparat_skip_reason": "selection_outside_freshness_window",
@@ -441231,13 +441239,21 @@
       "video_file_name": "offerchin-dkp-16004881.mp4",
       "video_file_names": {
         "aparat": "offerchin-dkp-16004881.mp4",
-        "filo": "offerchin-dkp-16004881.mp4"
+        "filo": "offerchin-dkp-16004881.mp4",
+        "youtube": "offerchin-dkp-16004881.mp4"
       },
-      "video_generated_at": "2026-12-02T19:39:37.514669+00:00",
+      "video_generated_at": "2026-12-03T19:25:43.767466+00:00",
       "video_generation_status": "generated",
       "video_style_version": 7,
-      "youtube_last_error": "",
-      "youtube_upload_status": "pending"
+      "youtube_description_version": 5,
+      "youtube_review_required": false,
+      "youtube_upload_started_at": "2026-12-03T19:25:50.868507+00:00",
+      "youtube_upload_status": "uploaded",
+      "youtube_uploaded_at": "2026-12-03T19:25:53.897148+00:00",
+      "youtube_video_id": "0fugMjst-Fk",
+      "youtube_video_renderer_version": 2,
+      "youtube_video_url": "https://www.youtube.com/shorts/0fugMjst-Fk",
+      "youtube_visual_repair_completed_at": ""
     },
     "dkp-16007004": {
       "aparat_skip_reason": "selection_outside_freshness_window",
@@ -442968,7 +442984,9 @@
       "video_generation_status": "generated",
       "video_style_version": 7,
       "youtube_last_error": "",
-      "youtube_upload_status": "pending"
+      "youtube_skip_reason": "selection_outside_freshness_window",
+      "youtube_skip_recorded_at": "2026-12-03T19:25:40.838906+00:00",
+      "youtube_upload_status": "skipped_stale_after_freshness_window"
     },
     "dkp-1628844": {
       "aparat_upload_started_at": "2026-11-26T10:06:24.111497+00:00",
@@ -535398,7 +535416,9 @@
       "video_generation_status": "generated",
       "video_style_version": 7,
       "youtube_last_error": "",
-      "youtube_upload_status": "pending"
+      "youtube_skip_reason": "selection_outside_freshness_window",
+      "youtube_skip_recorded_at": "2026-12-03T19:25:40.838906+00:00",
+      "youtube_upload_status": "skipped_stale_after_freshness_window"
     },
     "dkp-22741822": {
       "aparat_skip_reason": "selection_outside_freshness_window",
@@ -536880,7 +536900,9 @@
       "video_generation_status": "generated",
       "video_style_version": 7,
       "youtube_last_error": "",
-      "youtube_upload_status": "pending"
+      "youtube_skip_reason": "selection_outside_freshness_window",
+      "youtube_skip_recorded_at": "2026-12-03T19:25:40.838906+00:00",
+      "youtube_upload_status": "skipped_stale_after_freshness_window"
     },
     "dkp-22764162": {
       "aparat_skip_reason": "selection_outside_freshness_window",
@@ -562507,7 +562529,9 @@
       "video_generation_status": "generated",
       "video_style_version": 7,
       "youtube_last_error": "",
-      "youtube_upload_status": "pending"
+      "youtube_skip_reason": "selection_outside_freshness_window",
+      "youtube_skip_recorded_at": "2026-12-03T19:25:40.838906+00:00",
+      "youtube_upload_status": "skipped_stale_after_freshness_window"
     },
     "dkp-3279500": {
       "aparat_upload_started_at": "2026-11-18T01:36:23.574677+00:00",
@@ -567519,8 +567543,7 @@
       "video_generation_status": "generated",
       "video_style_version": 7,
       "youtube_last_error": "",
-      "youtube_skip_reason": "credentials_not_configured",
-      "youtube_upload_status": "skipped_unavailable"
+      "youtube_upload_status": "pending"
     },
     "dkp-4081199": {
       "aparat_upload_started_at": "2026-11-29T01:42:18.461284+00:00",
@@ -585920,7 +585943,9 @@
       "video_generation_status": "generated",
       "video_style_version": 7,
       "youtube_last_error": "",
-      "youtube_upload_status": "pending"
+      "youtube_skip_reason": "selection_outside_freshness_window",
+      "youtube_skip_recorded_at": "2026-12-03T19:25:40.838906+00:00",
+      "youtube_upload_status": "skipped_stale_after_freshness_window"
     },
     "dkp-7596627": {
       "aparat_upload_started_at": "2026-11-30T19:38:56.259848+00:00",
@@ -586977,8 +587002,7 @@
       "video_generation_status": "generated",
       "video_style_version": 7,
       "youtube_last_error": "",
-      "youtube_skip_reason": "credentials_not_configured",
-      "youtube_upload_status": "skipped_unavailable"
+      "youtube_upload_status": "pending"
     },
     "dkp-7696150": {
       "aparat_upload_started_at": "2026-11-17T18:42:00.951630+00:00",
@@ -617811,6 +617835,7 @@
   },
   "snappshop_consecutive_failures": 9,
   "snappshop_retry_after": "2026-12-03T21:46:19.288331+00:00",
-  "youtube_last_upload_success_at": "2026-12-03T11:03:09.225509+00:00",
+  "youtube_last_upload_success_at": "2026-12-03T19:25:53.897148+00:00",
+  "youtube_next_upload_at": "2026-12-04T03:40:53.897148+00:00",
   "youtube_upload_pause_diagnostic_migrated": true
 }
