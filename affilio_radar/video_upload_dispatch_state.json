@@ -24,14 +24,14 @@
   "filo_login_verified_at": "2026-12-03T10:55:13.525513+00:00",
   "filo_next_upload_at": null,
   "filo_upload_interval_policy_version": 3,
-  "generated_at": "2026-12-03T13:09:18.736804+00:00",
-  "last_channel_published_at": "2026-12-03T10:53:18.640273+00:00",
-  "last_product_channel_published_at": "2026-12-03T10:53:18.640273+00:00",
+  "generated_at": "2026-12-03T13:27:24.576642+00:00",
+  "last_channel_published_at": "2026-12-03T13:27:18.664188+00:00",
+  "last_product_channel_published_at": "2026-12-03T13:27:18.664188+00:00",
   "next_channel_content_due_at": null,
   "next_editorial_planning_at": "2026-11-18T03:07:19.173867+00:00",
   "pending_product_queue_count": 0,
   "product_publication_cadence_cycle_id": "2026-12-03T10:13:41.708532+00:00",
-  "product_publication_interval_seconds": 0.0,
+  "product_publication_interval_seconds": 3420.0,
   "product_publication_plan_cycle_id": "2026-12-03T10:13:41.708532+00:00",
   "published": {
     "dkp-10330982": {
@@ -816,6 +816,30 @@
       "ts": 1796213381.591578,
       "video_dispatch_eligible": true,
       "video_generation_status": "generated",
+      "youtube_upload_status": "pending"
+    },
+    "dkp-407488": {
+      "aparat_upload_status": "pending",
+      "bale_message_id": 2953,
+      "content_id": "dkp-407488",
+      "content_type": "product",
+      "delivery_status": {
+        "bale": "sent",
+        "eitaa": "not_connected",
+        "rubika": "sent",
+        "telegram": "sent"
+      },
+      "distribution_queue_id": "dkp-407488:2026-12-03T13:27:02.594187+00:00",
+      "expiry_deadline_verified_directly": false,
+      "expiry_deadline_verified_from_site_card": false,
+      "expiry_estimated": false,
+      "expiry_source": "unavailable",
+      "filo_upload_status": "pending",
+      "sequence_number": 2126,
+      "telegram_message_id": 2168,
+      "ts": 1796304423.857428,
+      "video_dispatch_eligible": true,
+      "video_generation_status": "pending",
       "youtube_upload_status": "pending"
     },
     "dkp-4523827": {
