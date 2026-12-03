@@ -1,6 +1,6 @@
 {
-  "aparat_last_upload_attempt_at": "2026-12-03T00:08:58.050235+00:00",
-  "aparat_last_upload_success_at": "2026-12-03T00:09:01.440401+00:00",
+  "aparat_last_upload_attempt_at": "2026-12-03T00:43:56.037950+00:00",
+  "aparat_last_upload_success_at": "2026-12-03T00:43:59.879811+00:00",
   "catalog_sweep_handoff": {
     "deferred_ids": {},
     "last_handoff_at": "2026-12-03T00:28:42.165169+00:00",
@@ -514947,7 +514947,13 @@
       "youtube_visual_repair_completed_at": ""
     },
     "dkp-22457122": {
-      "aparat_upload_status": "pending",
+      "aparat_upload_started_at": "2026-12-03T00:43:56.037950+00:00",
+      "aparat_upload_status": "uploaded",
+      "aparat_uploaded_at": "2026-12-03T00:43:59.879811+00:00",
+      "aparat_video_hash": "gag9l37",
+      "aparat_video_record_id": "74503954",
+      "aparat_video_url": "https://www.aparat.com/v/gag9l37",
+      "aparat_visibility": "public",
       "bale_message_id": 2932,
       "bale_posted_at": "2026-12-03T00:42:53.585421+00:00",
       "brand": "",
@@ -515139,8 +515145,16 @@
       "telegram_posted_at": "2026-12-03T00:42:52.995190+00:00",
       "title": "تبر چندکاره آیدی تولز مدل تاکتیکال",
       "ts": 1796258564.660353,
-      "video_generation_status": "pending",
-      "youtube_upload_status": "pending"
+      "video_file_name": "offerchin-dkp-22457122.mp4",
+      "video_file_names": {
+        "aparat": "offerchin-dkp-22457122.mp4"
+      },
+      "video_generated_at": "2026-12-03T00:43:48.289308+00:00",
+      "video_generation_status": "generated",
+      "video_style_version": 7,
+      "youtube_last_error": "",
+      "youtube_skip_reason": "credentials_not_configured",
+      "youtube_upload_status": "skipped_unavailable"
     },
     "dkp-22457912": {
       "aparat_skip_reason": "selection_outside_freshness_window",
