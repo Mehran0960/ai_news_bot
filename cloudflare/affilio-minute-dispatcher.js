@@ -250,7 +250,7 @@ export function hasActiveChannelPublicationWork(state) {
   return editorialQueue.length > 0;
 }
 
-export const MIN_CHANNEL_POST_INTERVAL_MS = 31 * 60 * 1000;
+export const MIN_CHANNEL_POST_INTERVAL_MS = 36 * 60 * 1000;
 
 export function nextPublisherDueAt(state) {
   // The dispatch sidecar can outlive the queue snapshot that produced it. Ignore
@@ -270,9 +270,9 @@ export function nextPublisherDueAt(state) {
   if (!plannedTimes.length) return null;
 
   // Mirror the Python publisher's hard shared-channel floor. The planner keeps
-  // the deterministic 31–47 minute slot; this check prevents Cloudflare from
+  // the deterministic 36–47 minute slot; this check prevents Cloudflare from
   // dispatching a publisher run before the last confirmed public channel receipt
-  // has cleared the 31-minute floor. It does not change the planned slot.
+  // has cleared the 36-minute floor. It does not change the planned slot.
   const plannedDueAt = Math.min(...plannedTimes);
   const earliestAllowedAt = lastPublishedAt === null
     ? null
