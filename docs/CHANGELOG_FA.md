@@ -3495,7 +3495,7 @@ affilio_radar/editorial_publisher.py، affilio_radar/test_editorial_publisher.py
 
 **تغییر/اقدام:** کف فاصلهٔ مشترک کانال OfferChin از ۳۱ به ۳۶ دقیقه تغییر کرد و سقف آن ۴۷ دقیقه حفظ شد؛ سقف برنامه‌ریزی محصول و fallback نیز از ۵۷ به ۴۷ دقیقه کاهش یافت. تلاش مجدد کشف بدون صف از ۳ به ۲ دقیقه تغییر کرد. بررسی موعدها هر ۲ دقیقه، اسکن کاتالوگ هر ۴ دقیقه و ممیزی مستقل هر ۵ دقیقه باقی ماندند. زمان‌بندی native Filo در Goushibaaz همان ۴۰ دقیقه حفظ شد و سقف ۳۶ عملیات rolling-24h دست‌نخورده ماند.
 
-**فایل‌ها/سامانه‌ها:** `affilio_radar/publication_policy.py`، `affilio_radar/content_delivery.py`، `affilio_radar/test_content_delivery.py`، `cloudflare/affilio-minute-dispatcher.js`، `cloudflare/affilio-minute-dispatcher.test.mjs`، `cloudflare/wrangler.toml`، `.github/workflows/offerchin-video-fanout-validation.yml`، سیاست شناور، handbook و همین changelog.
+**فایل‌ها/سامانه‌ها:** `affilio_radar/publication_policy.py`، `affilio_radar/content_delivery.py`، `affilio_radar/test_content_delivery.py`، `cloudflare/affilio-minute-dispatcher.js`، `cloudflare/affilio-minute-dispatcher.test.mjs`، `cloudflare/wrangler.toml`، `.github/workflows/offerchin-video-fanout-validation.yml`، `.github/workflows/offerchin-editorial-contract.yml`، سیاست شناور، handbook و همین changelog.
 
 **آزمون و نتیجه:** در PR باید Python regression tests، تست‌های Worker برای polling دو‌دقیقه‌ای و audit پنج‌دقیقه‌ای، تست cadence و Wrangler dry-run اجرا شوند؛ نتیجهٔ نهایی پس از CI و deployment در همین ورودی تکمیل می‌شود.
 
