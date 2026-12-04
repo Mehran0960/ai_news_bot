@@ -3472,3 +3472,19 @@ affilio_radar/editorial_publisher.py، affilio_radar/test_editorial_publisher.py
 **ریسک/بازگشت:** در صورت ناپایداری، تنظیمات Cron قبلی و نسخهٔ قبلی Worker قابل بازیابی‌اند؛ سه Workflow جانبی با حفظ `workflow_dispatch` به‌صورت دستی قابل اجرا هستند.
 
 **وضعیت:** آمادهٔ اعتبارسنجی و استقرار.
+
+## 2026-12-04 — تثبیت cadence انتشار و حذف دیسپچ تکراری Filo
+
+**هدف:** حفظ تداوم انتشار با اتکا به سابقهٔ موفق واقعی، رعایت دقیق سقف ۳۶ بازنشر/انتشار Filo در هر ۲۴ ساعت و جلوگیری از رقابت زمان‌بندهای دو پروژه.
+
+**تغییر/اقدام:** حذف دیسپچ Filo از Worker مشترک OfferChin؛ واگذاری کامل Filo به Workflow بومی با فاصلهٔ ۴۰ دقیقه و سقف متحرک ۳۶ عملیات/۲۴ ساعت؛ حذف Cron اضافی مرتبط با دیسپچ Filo؛ حفظ بررسی موعد OfferChin در بازهٔ حداکثر دو دقیقه، فاصلهٔ متغیر انتشار محصول ۳۱–۴۷ دقیقه، اسکن چهاردقیقه‌ای کاتالوگ و ممیزی پنج‌دقیقه‌ای.
+
+**فایل‌ها/سامانه‌ها:** `cloudflare/affilio-minute-dispatcher.js`، `cloudflare/wrangler.toml`، `docs/OFFERCHIN_PROJECT_HANDBOOK_FA.md` و همین Change Log؛ زمان‌بندی بومی `Goushibaaz/.github/workflows/filo-native-republish.yml` بدون تغییر حفظ شد.
+
+**آزمون و نتیجه:** بررسی ۸۰ انتشار موفق اخیر OfferChin: میانهٔ فاصله ۴۲٫۲ دقیقه و صدک ۷۵ حدود ۴۷٫۹ دقیقه؛ آزمون‌های Worker و Dry-run Wrangler در Pull Request؛ کنترل جداگانهٔ محدودیت rolling 24h در آزمون cadence بومی Filo.
+
+**شواهد/شناسه:** تاریخچهٔ `affilio_radar/state.json` در 2026-12-04، سیاست متغیر ۳۱–۴۷ دقیقه و سقف محصول ۵۷ دقیقه؛ `scripts/filo_publication_cadence.cjs` با حداقل ۴۰ دقیقه و سقف ۳۶.
+
+**ریسک/بازگشت:** بازگشت Worker و Cron از نسخهٔ قبلی در Git ممکن است؛ زمان‌بند بومی Filo مستقل می‌ماند و برای rollback به Worker وابسته نیست.
+
+**وضعیت:** آمادهٔ اعتبارسنجی و استقرار.
