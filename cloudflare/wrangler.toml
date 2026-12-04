@@ -7,11 +7,12 @@ no_bundle = true
 keep_vars = true
 
 [triggers]
-# Even-minute due checks; four-minute catalog scans; five-minute Filo dispatch/audit slots.
+# Due checks stay within a two-minute window; catalog scans run every four minutes;
+# the independent OfferChin audit runs every five minutes. Filo uses its own
+# 40-minute schedule in Goushibaaz and is never cross-dispatched from this Worker.
 crons = [
   "*/2 * * * *",
   "1-57/4 * * * *",
-  "3,23,43 * * * *",
   "7,27,47 * * * *",
 ]
 
