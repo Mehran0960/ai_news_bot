@@ -1,6 +1,6 @@
 {
-  "aparat_last_upload_attempt_at": "2026-12-04T10:27:29.579012+00:00",
-  "aparat_last_upload_success_at": "2026-12-04T10:27:35.451800+00:00",
+  "aparat_last_upload_attempt_at": "2026-12-04T11:07:10.008647+00:00",
+  "aparat_last_upload_success_at": "2026-12-04T11:07:14.063129+00:00",
   "catalog_sweep_handoff": {
     "deferred_ids": {},
     "last_handoff_at": "2026-12-04T08:48:35.787332+00:00",
@@ -440402,7 +440402,13 @@
       "youtube_upload_status": "skipped_stale_after_freshness_window"
     },
     "dkp-1487229": {
-      "aparat_upload_status": "pending",
+      "aparat_upload_started_at": "2026-12-04T11:07:10.008647+00:00",
+      "aparat_upload_status": "uploaded",
+      "aparat_uploaded_at": "2026-12-04T11:07:14.063129+00:00",
+      "aparat_video_hash": "rdr7u6x",
+      "aparat_video_record_id": "74525635",
+      "aparat_video_url": "https://www.aparat.com/v/rdr7u6x",
+      "aparat_visibility": "public",
       "bale_message_id": 2965,
       "bale_posted_at": "2026-12-04T11:05:18.307623+00:00",
       "brand": "سرلاک",
@@ -440526,8 +440532,16 @@
       "telegram_posted_at": "2026-12-04T11:05:17.388218+00:00",
       "title": "غذای کودک گندم و موز سرلاک - 400 گرم",
       "ts": 1796382308.983498,
-      "video_generation_status": "pending",
-      "youtube_upload_status": "pending"
+      "video_file_name": "offerchin-dkp-1487229.mp4",
+      "video_file_names": {
+        "aparat": "offerchin-dkp-1487229.mp4"
+      },
+      "video_generated_at": "2026-12-04T11:07:04.982604+00:00",
+      "video_generation_status": "generated",
+      "video_style_version": 7,
+      "youtube_last_error": "",
+      "youtube_skip_reason": "credentials_not_configured",
+      "youtube_upload_status": "skipped_unavailable"
     },
     "dkp-1487307": {
       "aparat_skip_reason": "selection_outside_freshness_window",
