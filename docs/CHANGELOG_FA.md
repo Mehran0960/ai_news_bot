@@ -3569,4 +3569,8 @@ affilio_radar/editorial_publisher.py، affilio_radar/test_editorial_publisher.py
 
 **آزمون و نتیجه:** تست تشخیص Cron مستقل و Wrangler dry-run در PR اجرا می‌شود؛ استقرار production فقط پس از موفقیت CI انجام می‌شود. Health endpoint نیز cadence مجزای Filo را گزارش می‌کند.
 
+**شواهد/شناسه:** PR #272؛ شاخهٔ `ops/restore-filo-isolated-sampler-20261204`؛ head commit `928e7cf5d10f758d20cc024df3bdad189af21369`. اجرای اولیهٔ Documentation Gate به دلیل نبود دو فیلد ساختاری این ورودی fail شد؛ این اصلاح برای اجرای مجدد Gate است.
+
+**ریسک/بازگشت:** اگر binding اختصاصی `FILO_GITHUB_TOKEN` موجود/مجاز نباشد، Filo-only tick فقط خطای غیرحساس ثبت می‌کند و OfferChin را لمس نمی‌کند. بازگشت با revert همین PR و حذف Cron مستقل از `wrangler.toml` انجام می‌شود؛ state/ledger Goushibaaz و Cronهای OfferChin نباید reset شوند.
+
 **وضعیت:** در PR برای اعتبارسنجی و سپس deploy خودکار از مسیر GitHub Actions.
