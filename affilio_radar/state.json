@@ -429728,7 +429728,8 @@
       "aparat_video_record_id": "74525635",
       "aparat_video_url": "https://www.aparat.com/v/rdr7u6x",
       "aparat_visibility": "public",
-      "bale_expiry_status": "unknown",
+      "bale_expired_deleted_at": "2026-12-04T20:22:58.205465+00:00",
+      "bale_expiry_status": "already_absent",
       "bale_message_id": 2965,
       "bale_posted_at": "2026-12-04T11:05:18.307623+00:00",
       "brand": "سرلاک",
@@ -429788,12 +429789,17 @@
       "emergency_continuity_baseline_completed_at": "",
       "emergency_continuity_quality_score": null,
       "emergency_continuity_snapshot_sha256": "",
-      "expires_at": "",
-      "expiry_deadline_verified_directly": false,
+      "expired_deleted_at": "2026-12-04T20:22:58.205465+00:00",
+      "expires_at": "2026-12-04T19:48:37.320073+00:00",
+      "expiry_deadline_verified_directly": true,
       "expiry_deadline_verified_from_site_card": false,
       "expiry_estimated": false,
-      "expiry_source": "unavailable",
-      "expiry_status": "unknown",
+      "expiry_last_direct_verification_at": "2026-12-04T19:48:37.320073+00:00",
+      "expiry_last_removal_check_at": "2026-12-04T19:48:37.320073+00:00",
+      "expiry_last_removal_check_result": "confirmed",
+      "expiry_reason": "price_mismatch",
+      "expiry_source": "live_product_stock_or_price",
+      "expiry_status": "already_absent",
       "filo_last_error": "",
       "filo_review_required": false,
       "filo_submitted_at": "2026-12-04T11:08:31.396591+00:00",
@@ -429807,6 +429813,9 @@
       "history_days": 4,
       "history_status": "pending_history",
       "image_url": "https://dkstatics-public.digikala.com/digikala-products/d297511374f4b1f284656d7f2d7956dad5b3ec00_1650444377.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90",
+      "last_seen_current_price": 800000,
+      "last_seen_in_stock": true,
+      "last_seen_original_price": 990000,
       "market_price_advantage_pct": null,
       "market_price_checked_at": "",
       "market_reference_kind": "",
@@ -429817,6 +429826,19 @@
       "posted_current_price": 495000,
       "posted_discount_percent": 50,
       "posted_original_price": 990000,
+      "price_audit_invalidated_at": "2026-12-04T19:48:37.320073+00:00",
+      "price_audit_last_checked_at": "2026-12-04T19:48:37.320073+00:00",
+      "price_audit_live_original_price": 990000,
+      "price_audit_live_price": 800000,
+      "price_audit_mismatch_fields": [
+        "current_price",
+        "discount_percent"
+      ],
+      "price_audit_next_check_at": "2026-12-04T19:53:37.320073+00:00",
+      "price_audit_posted_original_price": 990000,
+      "price_audit_posted_price": 495000,
+      "price_audit_reason": "price_mismatch",
+      "price_audit_status": "invalidated",
       "product_url": "https://www.digikala.com/product/dkp-1487229/",
       "promo_score": 37,
       "publication_category": "kids_sports",
@@ -445721,8 +445743,7 @@
       "video_generation_status": "generated",
       "video_style_version": 7,
       "youtube_last_error": "",
-      "youtube_skip_reason": "credentials_not_configured",
-      "youtube_upload_status": "skipped_unavailable"
+      "youtube_upload_status": "pending"
     },
     "dkp-17247934": {
       "aparat_skip_reason": "selection_outside_freshness_window",
@@ -463822,9 +463843,13 @@
       "aparat_video_record_id": "74418574",
       "aparat_video_url": "https://www.aparat.com/v/lptc4yi",
       "aparat_visibility": "public",
-      "bale_expiry_status": "deleted",
+      "bale_expiry_status": "unknown",
       "bale_message_id": 2683,
       "bale_posted_at": "2026-11-27T17:28:21.106388+00:00",
+      "bale_retention_deleted_at": "2026-12-04T20:10:19.187272+00:00",
+      "bale_retention_last_attempt_at": "2026-12-04T20:10:19.187272+00:00",
+      "bale_retention_started_at": "2026-12-04T20:10:19.187272+00:00",
+      "bale_retention_status": "deleted",
       "brand": "به ویت",
       "caption_deadline_format_version": 14,
       "caption_experiment_id": "offerchin-caption-v1",
@@ -463964,11 +463989,7 @@
       "youtube_last_error": "",
       "youtube_skip_reason": "selection_outside_freshness_window",
       "youtube_skip_recorded_at": "2026-11-28T22:19:42.362559+00:00",
-      "youtube_upload_status": "skipped_stale_after_freshness_window",
-      "bale_retention_status": "deleted",
-      "bale_retention_started_at": "2026-12-04T20:10:19.187272+00:00",
-      "bale_retention_deleted_at": "2026-12-04T20:10:19.187272+00:00",
-      "bale_retention_last_attempt_at": "2026-12-04T20:10:19.187272+00:00"
+      "youtube_upload_status": "skipped_stale_after_freshness_window"
     },
     "dkp-19873348": {
       "aparat_upload_started_at": "2026-11-17T18:50:00.344019+00:00",
@@ -484043,8 +484064,7 @@
       "video_generation_status": "generated",
       "video_style_version": 7,
       "youtube_last_error": "",
-      "youtube_skip_reason": "credentials_not_configured",
-      "youtube_upload_status": "skipped_unavailable"
+      "youtube_upload_status": "pending"
     },
     "dkp-21172326": {
       "aparat_upload_started_at": "2026-11-17T19:08:47.029578+00:00",
@@ -500354,7 +500374,9 @@
       "video_generation_status": "generated",
       "video_style_version": 7,
       "youtube_last_error": "",
-      "youtube_upload_status": "pending"
+      "youtube_skip_reason": "selection_outside_freshness_window",
+      "youtube_skip_recorded_at": "2026-12-04T20:33:18.382030+00:00",
+      "youtube_upload_status": "skipped_stale_after_freshness_window"
     },
     "dkp-21855329": {
       "aparat_skip_reason": "selection_outside_freshness_window",
@@ -504720,8 +504742,7 @@
       "video_generation_status": "generated",
       "video_style_version": 7,
       "youtube_last_error": "",
-      "youtube_skip_reason": "credentials_not_configured",
-      "youtube_upload_status": "skipped_unavailable"
+      "youtube_upload_status": "pending"
     },
     "dkp-21961802": {
       "aparat_skip_reason": "selection_outside_freshness_window",
@@ -510478,8 +510499,8 @@
       "title": "شلوار جین زنانه واید بگ مدل زیر زانو McNair",
       "ts": 1796402468.509166,
       "video_file_name": "offerchin-dkp-22133594.mp4",
-      "video_generation_status": "generated",
-      "youtube_upload_status": "skipped_unavailable"
+      "video_generation_status": "pending",
+      "youtube_upload_status": "pending"
     },
     "dkp-22135160": {
       "aparat_skip_reason": "selection_outside_freshness_window",
@@ -524078,8 +524099,7 @@
       "video_generation_status": "generated",
       "video_style_version": 7,
       "youtube_last_error": "",
-      "youtube_skip_reason": "credentials_not_configured",
-      "youtube_upload_status": "skipped_unavailable"
+      "youtube_upload_status": "pending"
     },
     "dkp-22475245": {
       "aparat_upload_attempts": 1,
@@ -533674,8 +533694,7 @@
       "video_generation_status": "generated",
       "video_style_version": 7,
       "youtube_last_error": "",
-      "youtube_skip_reason": "credentials_not_configured",
-      "youtube_upload_status": "skipped_unavailable"
+      "youtube_upload_status": "pending"
     },
     "dkp-22689922": {
       "aparat_upload_started_at": "2026-11-17T19:12:21.546185+00:00",
@@ -541899,8 +541918,7 @@
       "video_generation_status": "generated",
       "video_style_version": 7,
       "youtube_last_error": "",
-      "youtube_skip_reason": "credentials_not_configured",
-      "youtube_upload_status": "skipped_unavailable"
+      "youtube_upload_status": "pending"
     },
     "dkp-22861022": {
       "aparat_skip_reason": "selection_outside_freshness_window",
@@ -542857,8 +542875,7 @@
       "video_generation_status": "generated",
       "video_style_version": 7,
       "youtube_last_error": "",
-      "youtube_skip_reason": "credentials_not_configured",
-      "youtube_upload_status": "skipped_unavailable"
+      "youtube_upload_status": "pending"
     },
     "dkp-22892000": {
       "aparat_upload_started_at": "2026-11-29T04:26:28.933865+00:00",
@@ -554014,9 +554031,13 @@
       "aparat_video_record_id": "74412215",
       "aparat_video_url": "https://www.aparat.com/v/lqr9dy6",
       "aparat_visibility": "public",
-      "bale_expiry_status": "deleted",
+      "bale_expiry_status": "unknown",
       "bale_message_id": 2667,
       "bale_posted_at": "2026-11-27T09:54:34.450897+00:00",
+      "bale_retention_deleted_at": "2026-12-04T20:10:19.187272+00:00",
+      "bale_retention_last_attempt_at": "2026-12-04T20:10:19.187272+00:00",
+      "bale_retention_started_at": "2026-12-04T20:10:19.187272+00:00",
+      "bale_retention_status": "deleted",
       "brand": "",
       "caption_deadline_format_version": 14,
       "caption_experiment_id": "offerchin-caption-v1",
@@ -554157,11 +554178,7 @@
       "youtube_last_error": "",
       "youtube_skip_reason": "selection_outside_freshness_window",
       "youtube_skip_recorded_at": "2026-11-28T13:59:00.861711+00:00",
-      "youtube_upload_status": "skipped_stale_after_freshness_window",
-      "bale_retention_status": "deleted",
-      "bale_retention_started_at": "2026-12-04T20:10:19.187272+00:00",
-      "bale_retention_deleted_at": "2026-12-04T20:10:19.187272+00:00",
-      "bale_retention_last_attempt_at": "2026-12-04T20:10:19.187272+00:00"
+      "youtube_upload_status": "skipped_stale_after_freshness_window"
     },
     "dkp-23047346": {
       "aparat_skip_reason": "selection_outside_freshness_window",
@@ -557096,6 +557113,8 @@
       "aparat_uploaded_at": "2026-12-04T19:23:31.153515+00:00",
       "aparat_video_hash": "dej540z",
       "aparat_video_url": "https://www.aparat.com/v/dej540z",
+      "aparat_visibility": "public",
+      "bale_expiry_status": "unknown",
       "bale_message_id": 2982,
       "brand": "",
       "caption_deadline_format_version": 14,
@@ -557159,6 +557178,7 @@
       "expiry_deadline_verified_from_site_card": false,
       "expiry_estimated": false,
       "expiry_source": "unavailable",
+      "expiry_status": "unknown",
       "filo_review_required": false,
       "filo_submitted_at": "2026-12-04T19:24:59.918415+00:00",
       "filo_upload_status": "submitted_pending_approval",
@@ -557223,8 +557243,8 @@
       "title": "نمگیر کنار سینک مدل چهارخانه و پاپیون",
       "ts": 1796412067.091043,
       "video_file_name": "offerchin-dkp-23127372.mp4",
-      "video_generation_status": "generated",
-      "youtube_upload_status": "skipped_unavailable"
+      "video_generation_status": "pending",
+      "youtube_upload_status": "pending"
     },
     "dkp-23128833": {
       "aparat_upload_started_at": "2026-11-27T23:38:19.099034+00:00",
@@ -558850,13 +558870,21 @@
       "video_file_name": "offerchin-dkp-23242959.mp4",
       "video_file_names": {
         "aparat": "offerchin-dkp-23242959.mp4",
-        "filo": "offerchin-dkp-23242959.mp4"
+        "filo": "offerchin-dkp-23242959.mp4",
+        "youtube": "offerchin-dkp-23242959.mp4"
       },
-      "video_generated_at": "2026-12-03T20:54:55.015747+00:00",
+      "video_generated_at": "2026-12-04T20:33:21.609142+00:00",
       "video_generation_status": "generated",
       "video_style_version": 7,
-      "youtube_last_error": "",
-      "youtube_upload_status": "pending"
+      "youtube_description_version": 5,
+      "youtube_review_required": false,
+      "youtube_upload_started_at": "2026-12-04T20:33:30.327238+00:00",
+      "youtube_upload_status": "uploaded",
+      "youtube_uploaded_at": "2026-12-04T20:33:33.046729+00:00",
+      "youtube_video_id": "SwC8gxpgMCk",
+      "youtube_video_renderer_version": 2,
+      "youtube_video_url": "https://www.youtube.com/shorts/SwC8gxpgMCk",
+      "youtube_visual_repair_completed_at": ""
     },
     "dkp-23258931": {
       "aparat_upload_started_at": "2026-11-22T22:33:51.139180+00:00",
@@ -569733,7 +569761,9 @@
       "video_generation_status": "generated",
       "video_style_version": 7,
       "youtube_last_error": "",
-      "youtube_upload_status": "pending"
+      "youtube_skip_reason": "selection_outside_freshness_window",
+      "youtube_skip_recorded_at": "2026-12-04T20:33:18.382030+00:00",
+      "youtube_upload_status": "skipped_stale_after_freshness_window"
     },
     "dkp-4081199": {
       "aparat_upload_started_at": "2026-11-29T01:42:18.461284+00:00",
@@ -595670,8 +595700,7 @@
       "video_generation_status": "generated",
       "video_style_version": 7,
       "youtube_last_error": "",
-      "youtube_skip_reason": "credentials_not_configured",
-      "youtube_upload_status": "skipped_unavailable"
+      "youtube_upload_status": "pending"
     },
     "dkp-895893": {
       "aparat_upload_started_at": "2026-11-24T03:44:49.711093+00:00",
@@ -621108,7 +621137,7 @@
   },
   "snappshop_consecutive_failures": 10,
   "snappshop_retry_after": "2026-12-04T21:48:16.720033+00:00",
-  "youtube_last_upload_success_at": "2026-12-04T12:11:32.386808+00:00",
-  "youtube_next_upload_at": "2026-12-04T20:26:32.386808+00:00",
+  "youtube_last_upload_success_at": "2026-12-04T20:33:33.046729+00:00",
+  "youtube_next_upload_at": "2026-12-05T04:48:33.046729+00:00",
   "youtube_upload_pause_diagnostic_migrated": true
 }
