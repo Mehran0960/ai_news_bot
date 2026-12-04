@@ -70,7 +70,9 @@ jobs:
             affilio_radar/aparat_uploader.py \
             affilio_radar/filo_uploader.py \
             affilio_radar/video_queue_maintenance.py \
-            affilio_radar/offerchin_four_factor.py
+            affilio_radar/offerchin_four_factor.py \
+            affilio_radar/content_delivery.py \
+            affilio_radar/publication_policy.py
 
       - name: Run unified FIFO, retry, platform and four-factor regressions
         working-directory: affilio_radar
@@ -82,7 +84,8 @@ jobs:
             test_filo_uploader.py \
             test_video_queue_maintenance.py \
             test_short_video.py \
-            test_offerchin_four_factor.py
+            test_offerchin_four_factor.py \
+            test_content_delivery.py
 
       - name: Validate workflow wiring and absence of legacy video pacing
         run: |
