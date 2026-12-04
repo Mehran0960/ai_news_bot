@@ -210,7 +210,7 @@ export function isInitialCatalogWarmup(status) {
 
 // This throttle schedules discovery retries only when no content slot exists.
 // It is never applied to a product or editorial publication timestamp.
-export const PUBLISHER_DISCOVERY_RETRY_MS = 2 * 60 * 1000;
+export const PUBLISHER_DISCOVERY_RETRY_MS = 15 * 60 * 1000;
 export const PUBLISHER_DISCOVERY_QUEUE_LOW_WATERMARK = 2;
 
 export function shouldReplenishPublisherQueue(state, latestAttempt, now = Date.now()) {
@@ -421,7 +421,7 @@ async function dispatchPublisherWhenDue(env, tick, state) {
         "OFFERCHIN_PUBLISHER_EMERGENCY_CONTINUITY_FALLBACK " +
         "snapshot_lead_only=true live_price_stock_discount_affiliate_recheck_required=true " +
         "baseline=" + String(state.emergency_continuity_baseline_completed_at) +
-        " retry_gap_minutes=2"
+        " retry_gap_minutes=15"
       );
     } else {
       console.log(
@@ -474,7 +474,7 @@ async function dispatchPublisherWhenDue(env, tick, state) {
       "OFFERCHIN_PRODUCT_QUEUE_REPLENISHMENT_DUE " +
       "pending_products=" + String(state.pending_product_queue_count) +
       " next_product_slot=" + new Date(nextDueAt).toISOString() +
-      " discovery_retry_minutes=3 product_slot_delay=false"
+      " discovery_retry_minutes=15 product_slot_delay=false"
     );
   }
   // Throttle unscheduled discovery retries only. A due publication and an early
