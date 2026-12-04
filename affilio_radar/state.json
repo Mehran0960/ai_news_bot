@@ -1,6 +1,6 @@
 {
-  "aparat_last_upload_attempt_at": "2026-12-04T09:48:31.300873+00:00",
-  "aparat_last_upload_success_at": "2026-12-04T09:48:35.039326+00:00",
+  "aparat_last_upload_attempt_at": "2026-12-04T10:27:29.579012+00:00",
+  "aparat_last_upload_success_at": "2026-12-04T10:27:35.451800+00:00",
   "catalog_sweep_handoff": {
     "deferred_ids": {},
     "last_handoff_at": "2026-12-04T08:48:35.787332+00:00",
@@ -508266,7 +508266,13 @@
       "youtube_upload_status": "skipped_stale_after_freshness_window"
     },
     "dkp-21775652": {
-      "aparat_upload_status": "pending",
+      "aparat_upload_started_at": "2026-12-04T10:27:29.579012+00:00",
+      "aparat_upload_status": "uploaded",
+      "aparat_uploaded_at": "2026-12-04T10:27:35.451800+00:00",
+      "aparat_video_hash": "tdo72v7",
+      "aparat_video_record_id": "74524997",
+      "aparat_video_url": "https://www.aparat.com/v/tdo72v7",
+      "aparat_visibility": "public",
       "bale_message_id": 2964,
       "bale_posted_at": "2026-12-04T10:25:07.077276+00:00",
       "brand": "",
@@ -508390,8 +508396,16 @@
       "telegram_posted_at": "2026-12-04T10:25:06.345187+00:00",
       "title": "شارژر موبایل موتور سیکلت مدل 100",
       "ts": 1796379900.728472,
-      "video_generation_status": "pending",
-      "youtube_upload_status": "pending"
+      "video_file_name": "offerchin-dkp-21775652.mp4",
+      "video_file_names": {
+        "aparat": "offerchin-dkp-21775652.mp4"
+      },
+      "video_generated_at": "2026-12-04T10:27:24.139874+00:00",
+      "video_generation_status": "generated",
+      "video_style_version": 7,
+      "youtube_last_error": "",
+      "youtube_skip_reason": "credentials_not_configured",
+      "youtube_upload_status": "skipped_unavailable"
     },
     "dkp-21784978": {
       "aparat_upload_started_at": "2026-11-26T01:26:33.012564+00:00",
