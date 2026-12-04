@@ -1430,6 +1430,16 @@ class ContentDeliveryQueueTests(unittest.TestCase):
         self.assertLessEqual(first, MAX_CHANNEL_POST_INTERVAL_SECONDS)
         self.assertEqual(first % 60, 0)
 
+    def test_shared_channel_floor_and_ceiling_match_recent_successful_cadence(self):
+        self.assertEqual(MIN_CHANNEL_POST_INTERVAL_SECONDS, 36 * 60)
+        self.assertEqual(MAX_CHANNEL_POST_INTERVAL_SECONDS, 47 * 60)
+        samples = [
+            channel_post_interval_seconds(f"product:{index}:dkp-{index}")
+            for index in range(1, 200)
+        ]
+        self.assertGreaterEqual(min(samples), 36 * 60)
+        self.assertLessEqual(max(samples), 47 * 60)
+
     def test_product_reflow_keeps_reserved_editorial_before_related_product(self):
         editorial_at = self.now + timedelta(minutes=35)
         state = {
