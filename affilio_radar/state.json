@@ -51726,7 +51726,7 @@
       "attempt_count": 0,
       "content_id": "dkp-18165031",
       "content_type": "product",
-      "next_attempt_at": "2026-12-04T20:03:27.342647+00:00",
+      "next_attempt_at": "2026-12-04T20:05:34.184950+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-18165031%2F",
         "availability": "in_stock",
@@ -51912,7 +51912,7 @@
       },
       "product_id": "dkp-18165031",
       "product_plan_cycle_id": "2026-12-04T13:41:37.858855+00:00",
-      "scheduled_at": "2026-12-04T20:03:27.342647+00:00",
+      "scheduled_at": "2026-12-04T20:05:34.184950+00:00",
       "selected_at": "2026-12-04T18:27:48.612269+00:00",
       "sequence_number": 2147,
       "status": "queued"
@@ -51921,7 +51921,7 @@
       "attempt_count": 0,
       "content_id": "dkp-21325330",
       "content_type": "product",
-      "next_attempt_at": "2026-12-04T20:41:27.342647+00:00",
+      "next_attempt_at": "2026-12-04T20:43:34.184950+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-21325330%2F",
         "availability": "in_stock",
@@ -52086,7 +52086,7 @@
       },
       "product_id": "dkp-21325330",
       "product_plan_cycle_id": "2026-12-04T13:41:37.858855+00:00",
-      "scheduled_at": "2026-12-04T20:41:27.342647+00:00",
+      "scheduled_at": "2026-12-04T20:43:34.184950+00:00",
       "selected_at": "2026-12-04T19:11:51.224357+00:00",
       "sequence_number": 2148,
       "status": "queued"
@@ -52095,7 +52095,7 @@
       "attempt_count": 0,
       "content_id": "dkp-22411189",
       "content_type": "product",
-      "next_attempt_at": "2026-12-04T21:27:27.342647+00:00",
+      "next_attempt_at": "2026-12-04T21:29:34.184950+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-22411189%2F",
         "availability": "in_stock",
@@ -52258,7 +52258,7 @@
       },
       "product_id": "dkp-22411189",
       "product_plan_cycle_id": "2026-12-04T13:41:37.858855+00:00",
-      "scheduled_at": "2026-12-04T21:27:27.342647+00:00",
+      "scheduled_at": "2026-12-04T21:29:34.184950+00:00",
       "selected_at": "2026-12-04T19:11:51.224357+00:00",
       "sequence_number": 2149,
       "status": "queued"
@@ -52267,7 +52267,7 @@
       "attempt_count": 0,
       "content_id": "dkp-22928823",
       "content_type": "product",
-      "next_attempt_at": "2026-12-04T22:06:27.342647+00:00",
+      "next_attempt_at": "2026-12-04T22:08:34.184950+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-22928823%2F",
         "availability": "in_stock",
@@ -52430,16 +52430,18 @@
       },
       "product_id": "dkp-22928823",
       "product_plan_cycle_id": "2026-12-04T13:41:37.858855+00:00",
-      "scheduled_at": "2026-12-04T22:06:27.342647+00:00",
+      "scheduled_at": "2026-12-04T22:08:34.184950+00:00",
       "selected_at": "2026-12-04T19:11:51.224357+00:00",
       "sequence_number": 2150,
       "status": "queued"
     },
     "dkp-23127372": {
-      "attempt_count": 0,
+      "attempt_count": 1,
       "content_id": "dkp-23127372",
       "content_type": "product",
-      "next_attempt_at": "2026-12-04T19:19:27.342647+00:00",
+      "last_attempt_at": "2026-12-04T19:21:07.091043+00:00",
+      "last_detail": "optional_unresolved=rubika",
+      "next_attempt_at": "2026-12-04T19:31:33.765992+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-23127372%2F",
         "availability": "in_stock",
@@ -52601,24 +52603,33 @@
           "status": "pending"
         },
         "bale": {
-          "attempts": 0,
-          "status": "pending"
+          "attempt_started_at": "2026-12-04T19:21:07.091043+00:00",
+          "attempts": 1,
+          "status": "sent",
+          "updated_at": "2026-12-04T19:21:16.664986+00:00"
         },
         "eitaa": {
           "attempts": 0,
-          "status": "pending"
+          "last_error": "credentials_not_configured",
+          "status": "not_connected",
+          "updated_at": "2026-12-04T19:21:07.091043+00:00"
         },
         "filo": {
           "attempts": 0,
           "status": "pending"
         },
         "rubika": {
-          "attempts": 0,
-          "status": "pending"
+          "attempt_started_at": "2026-12-04T19:21:07.091043+00:00",
+          "attempts": 2,
+          "last_error": "RuntimeError: Rubika image upload: network failure",
+          "next_attempt_at": "2026-12-04T19:31:33.765992+00:00",
+          "status": "failed"
         },
         "telegram": {
-          "attempts": 0,
-          "status": "pending"
+          "attempt_started_at": "2026-12-04T19:21:07.091043+00:00",
+          "attempts": 1,
+          "status": "sent",
+          "updated_at": "2026-12-04T19:21:14.259968+00:00"
         },
         "youtube": {
           "attempts": 0,
@@ -52630,7 +52641,7 @@
       "scheduled_at": "2026-12-04T19:19:27.342647+00:00",
       "selected_at": "2026-12-04T17:45:49.460823+00:00",
       "sequence_number": 2146,
-      "status": "queued"
+      "status": "partial"
     }
   },
   "current_demand_observations": {
@@ -276284,7 +276295,7 @@
       "body": "برای وسایل خانه، ابتدا فضای نصب و مسیر عبور کالا را اندازه بگیر. عرض در، راه‌پله، آسانسور و محل قرارگیری را هم حساب کن. به ابعاد بسته‌بندی و خود محصول توجه کن؛ عکس‌ها همیشه مقیاس واقعی را نشان نمی‌دهند.",
       "content_fingerprint": "6879b6a9ecb7698c71449134da41ead6988530aa58471a198e4b2c075b49143d",
       "content_id": "editorial:measure-room-size",
-      "delivery_duration_seconds": 3.1,
+      "delivery_duration_seconds": 2.5,
       "delivery_event_id": "editorial:measure-room-size:sequence:1554",
       "destinations": {
         "aparat": {
@@ -276347,8 +276358,8 @@
       "attempt_count": 0,
       "content_id": "editorial:measure-room-size",
       "content_type": "editorial",
-      "delivery_duration_seconds": 3.1,
-      "delivery_started_at": "2026-12-04T19:11:53.750344+00:00",
+      "delivery_duration_seconds": 2.5,
+      "delivery_started_at": "2026-12-04T19:21:35.763797+00:00",
       "next_attempt_at": "2026-11-18T03:07:19.173867+00:00",
       "payload": {
         "body": "برای وسایل خانه، ابتدا فضای نصب و مسیر عبور کالا را اندازه بگیر. عرض در، راه‌پله، آسانسور و محل قرارگیری را هم حساب کن. به ابعاد بسته‌بندی و خود محصول توجه کن؛ عکس‌ها همیشه مقیاس واقعی را نشان نمی‌دهند.",
@@ -276920,13 +276931,13 @@
       }
     }
   },
-  "last_channel_published_at": "2026-12-04T18:41:27.342647+00:00",
+  "last_channel_published_at": "2026-12-04T19:21:34.184950+00:00",
   "last_content_selection_at": "2026-12-04T19:11:51.224357+00:00",
   "last_editorial_attempt_at": "2026-11-18T02:10:38.177140+00:00",
   "last_editorial_confirmed_at": "2026-11-18T02:10:49.933296+00:00",
   "last_editorial_empty_bank_check_at": "2026-11-18T01:24:46.585898+00:00",
-  "last_product_channel_published_at": "2026-12-04T18:41:27.342647+00:00",
-  "last_published_at": "2026-12-04T18:41:27.342647+00:00",
+  "last_product_channel_published_at": "2026-12-04T19:21:34.184950+00:00",
+  "last_published_at": "2026-12-04T19:21:34.184950+00:00",
   "market_price_api_checks": {
     "dkp-10003939": {
       "checked_at": "2026-11-15T16:33:16.406305+00:00",
@@ -341944,8 +341955,8 @@
     }
   },
   "product_publication_cadence": {
-    "calculated_at": "2026-12-04T19:11:51.224357+00:00",
-    "candidate_count": 5,
+    "calculated_at": "2026-12-04T19:21:34.184957+00:00",
+    "candidate_count": 4,
     "catalog_cycle_id": "2026-12-04T13:41:37.858855+00:00",
     "current_cycle_started_at": "2026-12-04T13:41:38.237847+00:00",
     "daily_post_limit": 72,
@@ -341957,40 +341968,39 @@
     "interval_seconds": 2820.0,
     "last_clean_cycle_completed_at": "2026-12-04T13:41:37.858855+00:00",
     "maximum_product_interval_seconds": 2820,
-    "plan_anchor_at": "2026-12-04T18:41:27.342647+00:00",
-    "plan_anchor_kind": "last_product_provisional",
-    "planned_product_slots": 5,
-    "planned_window_end_at": "2026-12-04T23:06:51.224357+00:00",
-    "policy": "shared_variable_36_to_47_minute_channel_spacing_with_product_max_interval_47_minutes",
+    "plan_anchor_at": "2026-12-04T19:21:34.184950+00:00",
+    "plan_anchor_kind": "last_channel_provisional",
+    "planned_product_slots": 4,
+    "planned_window_end_at": "2026-12-04T22:29:34.184950+00:00",
+    "policy": "shared_variable_36_to_47_minute_channel_spacing_with_product_max_interval_47_minutes_and_provisional_fallback",
     "scan_eta_is_provisional": true,
-    "scan_eta_source": "last_observed_full_cycle_duration_provisional_max_interval",
+    "scan_eta_source": "provisional_max_interval_after_overdue_or_missing_scan_eta",
     "scheduled_product_count": 5,
-    "seconds_from_plan_anchor_to_next_scan": 15923.88171,
+    "seconds_from_plan_anchor_to_next_scan": 11280,
     "seconds_until_estimated_next_clean_scan": 0.0
   },
   "product_publication_interval_seconds": 2820.0,
   "product_publication_plan": {
-    "anchor_at": "2026-12-04T18:41:27.342647+00:00",
-    "anchor_kind": "last_product_provisional",
+    "anchor_at": "2026-12-04T19:21:34.184950+00:00",
+    "anchor_kind": "last_channel_provisional",
     "catalog_cycle_id": "2026-12-04T13:41:37.858855+00:00",
     "first_slot_due_now": false,
     "interval_minutes": 47.0,
     "interval_seconds": 2820.0,
     "maximum_product_interval_seconds": 2820,
     "next_clean_scan_at": "",
-    "pending_product_count": 5,
+    "pending_product_count": 4,
     "product_ids": [
-      "dkp-23127372",
       "dkp-18165031",
       "dkp-21325330",
       "dkp-22411189",
       "dkp-22928823"
     ],
-    "scheduled_product_count": 5,
-    "updated_at": "2026-12-04T19:11:51.224357+00:00"
+    "scheduled_product_count": 4,
+    "updated_at": "2026-12-04T19:21:34.184957+00:00"
   },
-  "product_publication_plan_anchor_at": "2026-12-04T18:41:27.342647+00:00",
-  "product_publication_plan_anchor_kind": "last_product_provisional",
+  "product_publication_plan_anchor_at": "2026-12-04T19:21:34.184950+00:00",
+  "product_publication_plan_anchor_kind": "last_channel_provisional",
   "product_publication_plan_cycle_id": "2026-12-04T13:41:37.858855+00:00",
   "publication_diversity_fallback_count": 5307,
   "publication_diversity_fallback_events": [
@@ -556416,6 +556426,133 @@
       "youtube_video_renderer_version": 2,
       "youtube_video_url": "https://www.youtube.com/shorts/1sY5_Zppbl8",
       "youtube_visual_repair_completed_at": ""
+    },
+    "dkp-23127372": {
+      "aparat_upload_status": "pending",
+      "bale_message_id": 2982,
+      "bale_posted_at": "2026-12-04T19:21:16.664986+00:00",
+      "brand": "",
+      "caption_deadline_format_version": 14,
+      "caption_experiment_id": "offerchin-caption-v1",
+      "caption_variant": "A",
+      "catalog_best_selling_category_id": "10140",
+      "catalog_best_selling_category_name": "محافظ و آبگیر کنار سینک",
+      "catalog_best_selling_rank": 10,
+      "catalog_best_selling_ranks_by_category": {
+        "10140": {
+          "category_name": "محافظ و آبگیر کنار سینک",
+          "observed_at": "2026-12-04T08:14:12.780939+00:00",
+          "rank": 10,
+          "rank_history": [
+            {
+              "category_name": "محافظ و آبگیر کنار سینک",
+              "observed_at": "2026-12-04T08:14:12.780939+00:00",
+              "rank": 10
+            }
+          ]
+        }
+      },
+      "catalog_category_id": "",
+      "catalog_category_ids": [],
+      "catalog_category_name": "",
+      "catalog_category_path": "",
+      "catalog_cycle_completed_at": "2026-12-04T13:41:37.858855+00:00",
+      "catalog_cycle_snapshot_rank": 57,
+      "catalog_rank_observed_at": "2026-12-04T08:14:12.780939+00:00",
+      "catalog_sort_mode": "best_selling",
+      "click_count_30d": 0,
+      "click_tracking_url": "",
+      "content_id": "dkp-23127372",
+      "content_type": "product",
+      "creative_experiment_id": "offerchin-creative-v1",
+      "creative_variant": "A",
+      "delivery_attempts": {
+        "aparat": 0,
+        "bale": 1,
+        "eitaa": 0,
+        "filo": 0,
+        "rubika": 2,
+        "telegram": 1,
+        "youtube": 0
+      },
+      "delivery_last_attempt_at": "2026-12-04T19:21:33.766024+00:00",
+      "delivery_status": {
+        "aparat": "pending",
+        "bale": "sent",
+        "eitaa": "not_connected",
+        "filo": "pending",
+        "rubika": "failed",
+        "telegram": "sent",
+        "youtube": "pending"
+      },
+      "delivery_version": 1,
+      "discount_vs_30d_median_pct": 30,
+      "distribution_queue_id": "dkp-23127372:2026-12-04T17:45:49.460823+00:00",
+      "emergency_continuity_baseline_completed_at": "",
+      "emergency_continuity_quality_score": null,
+      "emergency_continuity_snapshot_sha256": "",
+      "expires_at": "",
+      "expiry_deadline_verified_directly": false,
+      "expiry_deadline_verified_from_site_card": false,
+      "expiry_estimated": false,
+      "expiry_source": "unavailable",
+      "filo_upload_status": "pending",
+      "historical_deal_eligible": true,
+      "history_checked_at": "2026-12-04T17:45:29.631155+00:00",
+      "history_days": 30,
+      "history_status": "verified",
+      "image_url": "https://dkstatics-public.digikala.com/digikala-products/9e3658515bfa14db464f0689bf2464936066779f_1793618461.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90",
+      "market_price_advantage_pct": null,
+      "market_price_checked_at": "",
+      "market_reference_kind": "",
+      "market_status": "no_confident_match",
+      "posted_current_price": 529000,
+      "posted_discount_percent": 47,
+      "posted_original_price": 999000,
+      "product_url": "https://www.digikala.com/product/dkp-23127372/",
+      "promo_score": 35,
+      "publication_category": "home",
+      "publication_family": "digikala_category:10140",
+      "publication_use_case": "kitchen_food",
+      "review_growth_proxy_count": 0,
+      "review_growth_proxy_observed_at": "",
+      "review_growth_proxy_source": "",
+      "review_growth_proxy_verified": false,
+      "review_growth_proxy_window_hours": 0.0,
+      "selection_bestseller_category_count": 1,
+      "selection_bestseller_rank": 10,
+      "selection_bestseller_rank_improvement": 0,
+      "selection_continuity_mode": "",
+      "selection_demand_evidence": "digikala_native_bestseller_rank",
+      "selection_demand_quality": "direct_relative_sales_rank_not_units_sold",
+      "selection_discount_band": "1%+",
+      "selection_discount_floor": 1,
+      "selection_four_factor": {
+        "balanced_score": 86.47,
+        "dimensions": [
+          "live_demand",
+          "generality",
+          "discount_attractiveness"
+        ],
+        "discount_attractiveness": 77.72,
+        "discount_evidence": "fresh_independent_history_or_market",
+        "generality": 92.0,
+        "generality_group": "kitchen_food",
+        "live_demand": 91.26,
+        "policy_version": "offerchin_three_factor_harmonic_v5",
+        "price_independent": true,
+        "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
+        "scored_at": "2026-12-04T17:45:44.984517+00:00",
+        "weakest_factor_score": 77.72
+      },
+      "selection_review_growth_evidence": "none",
+      "sequence_number": 2146,
+      "telegram_message_id": 2188,
+      "telegram_posted_at": "2026-12-04T19:21:14.259968+00:00",
+      "title": "نمگیر کنار سینک مدل چهارخانه و پاپیون",
+      "ts": 1796412067.091043,
+      "video_generation_status": "pending",
+      "youtube_upload_status": "pending"
     },
     "dkp-23128833": {
       "aparat_upload_started_at": "2026-11-27T23:38:19.099034+00:00",
