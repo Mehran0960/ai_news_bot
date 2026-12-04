@@ -1,6 +1,6 @@
 {
-  "aparat_last_upload_attempt_at": "2026-12-04T13:45:18.280047+00:00",
-  "aparat_last_upload_success_at": "2026-12-04T13:45:22.034081+00:00",
+  "aparat_last_upload_attempt_at": "2026-12-04T14:28:33.694579+00:00",
+  "aparat_last_upload_success_at": "2026-12-04T14:28:37.635128+00:00",
   "catalog_sweep_handoff": {
     "deferred_ids": {},
     "last_handoff_at": "2026-12-04T13:45:23.357052+00:00",
@@ -482435,7 +482435,13 @@
       "youtube_upload_status": "skipped_stale_after_freshness_window"
     },
     "dkp-21164049": {
-      "aparat_upload_status": "pending",
+      "aparat_upload_started_at": "2026-12-04T14:28:33.694579+00:00",
+      "aparat_upload_status": "uploaded",
+      "aparat_uploaded_at": "2026-12-04T14:28:37.635128+00:00",
+      "aparat_video_hash": "upa462c",
+      "aparat_video_record_id": "74528780",
+      "aparat_video_url": "https://www.aparat.com/v/upa462c",
+      "aparat_visibility": "public",
       "bale_message_id": 2972,
       "bale_posted_at": "2026-12-04T14:27:09.720984+00:00",
       "brand": "هانوکس",
@@ -482559,8 +482565,16 @@
       "telegram_posted_at": "2026-12-04T14:27:08.746409+00:00",
       "title": "فرش ماشینی 1000 شانه هانوکس زمینه خاکستری حاشیه طوسی مدل آشپزخانه کد AHC-1614-1",
       "ts": 1796394420.890369,
-      "video_generation_status": "pending",
-      "youtube_upload_status": "pending"
+      "video_file_name": "offerchin-dkp-21164049.mp4",
+      "video_file_names": {
+        "aparat": "offerchin-dkp-21164049.mp4"
+      },
+      "video_generated_at": "2026-12-04T14:28:26.134659+00:00",
+      "video_generation_status": "generated",
+      "video_style_version": 7,
+      "youtube_last_error": "",
+      "youtube_skip_reason": "credentials_not_configured",
+      "youtube_upload_status": "skipped_unavailable"
     },
     "dkp-21172326": {
       "aparat_upload_started_at": "2026-11-17T19:08:47.029578+00:00",
