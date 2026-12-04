@@ -1360,8 +1360,8 @@ class ContentDeliveryQueueTests(unittest.TestCase):
         self.assertLess(dense["interval_seconds"], sparse["interval_seconds"])
         self.assertGreater(dense["interval_seconds"], 0)
         self.assertGreater(sparse["interval_seconds"], 0)
-        self.assertEqual(sparse["interval_seconds"], 57 * 60)
-        self.assertEqual(sparse["maximum_product_interval_seconds"], 57 * 60)
+        self.assertEqual(sparse["interval_seconds"], 47 * 60)
+        self.assertEqual(sparse["maximum_product_interval_seconds"], 47 * 60)
         self.assertTrue(sparse["first_slot_due_now"])
         expected_scan = current_scan_started + timedelta(seconds=cycle_seconds)
         self.assertEqual(
@@ -1393,7 +1393,7 @@ class ContentDeliveryQueueTests(unittest.TestCase):
         self.assertEqual(result["planned_product_slots"], 3)
         self.assertTrue(result["scan_eta_is_provisional"])
         self.assertEqual(result["estimated_next_clean_scan_at"], "")
-        self.assertEqual(result["interval_seconds"], 57 * 60)
+        self.assertEqual(result["interval_seconds"], 47 * 60)
         self.assertTrue(result["first_slot_due_now"])
 
     def test_missing_scan_eta_uses_provisional_57_minute_product_window(self):
@@ -1402,7 +1402,7 @@ class ContentDeliveryQueueTests(unittest.TestCase):
         )
         self.assertTrue(result["scan_eta_is_provisional"])
         self.assertEqual(result["estimated_next_clean_scan_at"], "")
-        self.assertEqual(result["interval_seconds"], 57 * 60)
+        self.assertEqual(result["interval_seconds"], 47 * 60)
         self.assertTrue(result["first_slot_due_now"])
 
     def test_product_cadence_is_not_capped_at_six_hours_for_sparse_cycles(self):
@@ -1418,8 +1418,8 @@ class ContentDeliveryQueueTests(unittest.TestCase):
         result = calculate_product_publication_cadence(
             {}, status, 2, now=self.now, max_daily_posts=72
         )
-        self.assertEqual(result["interval_seconds"], 57 * 60)
-        self.assertEqual(result["maximum_product_interval_seconds"], 57 * 60)
+        self.assertEqual(result["interval_seconds"], 47 * 60)
+        self.assertEqual(result["maximum_product_interval_seconds"], 47 * 60)
         self.assertEqual(result["planned_product_slots"], 2)
         self.assertTrue(result["first_slot_due_now"])
 
@@ -1463,7 +1463,7 @@ class ContentDeliveryQueueTests(unittest.TestCase):
                 }
             },
             "product_publication_cadence": {
-                "interval_seconds": 57 * 60,
+                "interval_seconds": 47 * 60,
                 "estimated_next_clean_scan_at": (self.now + timedelta(hours=3)).isoformat(),
                 "catalog_cycle_id": "cycle",
                 "first_slot_due_now": False,
@@ -1505,7 +1505,7 @@ class ContentDeliveryQueueTests(unittest.TestCase):
             },
         }
         cadence = {
-            "interval_seconds": 57 * 60,
+            "interval_seconds": 47 * 60,
             "first_slot_due_now": True,
             "catalog_cycle_id": "cycle",
         }
@@ -1539,7 +1539,7 @@ class ContentDeliveryQueueTests(unittest.TestCase):
         self.assertEqual(result["plan_anchor_kind"], "cycle_start")
         self.assertEqual(result["plan_anchor_at"], self.now.isoformat())
 
-    def test_new_cycle_with_product_older_than_57_minutes_makes_next_slot_due_now(self):
+    def test_new_cycle_with_product_older_than_47_minutes_makes_next_slot_due_now(self):
         clean_started = self.now - timedelta(hours=42)
         clean_completed = self.now - timedelta(hours=8)
         current_scan_started = self.now - timedelta(hours=6)
@@ -1565,10 +1565,10 @@ class ContentDeliveryQueueTests(unittest.TestCase):
         self.assertEqual(result["plan_anchor_at"], self.now.isoformat())
         self.assertEqual(result["estimated_next_clean_scan_at"], expected_next_scan.isoformat())
         self.assertEqual(result["planned_product_slots"], 4)
-        self.assertEqual(result["interval_seconds"], 57 * 60)
+        self.assertEqual(result["interval_seconds"], 47 * 60)
         self.assertTrue(result["first_slot_due_now"])
 
-    def test_reflow_after_expired_scan_eta_keeps_products_moving_at_57_minutes(self):
+    def test_reflow_after_expired_scan_eta_keeps_products_moving_at_47_minutes(self):
         last_product = self.now - timedelta(hours=2)
         state = {
             "last_product_channel_published_at": last_product.isoformat(),
@@ -1595,7 +1595,7 @@ class ContentDeliveryQueueTests(unittest.TestCase):
         second = datetime.fromisoformat(
             state["content_delivery_queue"]["dkp-reflow-later"]["scheduled_at"]
         )
-        self.assertEqual(result["interval_seconds"], 57 * 60)
+        self.assertEqual(result["interval_seconds"], 47 * 60)
         self.assertEqual(first, self.now)
         self.assertEqual(
             second,
