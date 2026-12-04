@@ -3520,3 +3520,19 @@ affilio_radar/editorial_publisher.py، affilio_radar/test_editorial_publisher.py
 **ریسک/بازگشت:** بازکوشی دیرتر ممکن است کشف دوبارهٔ گزینه‌های جدید را تا ۱۵ دقیقه عقب بیندازد؛ slot انتشار موعدرسیده و صف از پیش انتخاب‌شده مشمول این تأخیر نیستند. بازگشت با revert کردن تغییر Worker و تست انجام شود؛ فایل‌های state، ledger و صف‌ها نباید reset شوند.
 
 **وضعیت:** تغییر و آزمون در PR #270 ثبت شده؛ استقرار production تا پایان CI و ادغام انجام نشده است.
+
+## ۲۰۲۶-۱۲-۰۴ — ادغام و استقرار موفق بازکوشی ۱۵دقیقه‌ای OfferChin
+
+**هدف:** ثبت نتیجهٔ production و بستن چرخهٔ تغییر زمان‌بندی کشف ناشر پس از تأیید CI.
+
+**تغییر/اقدام:** PR #270 با روش squash ادغام شد. backoff بازکوشی کشف/پرکردن صف در نبود موعد از ۲ به ۱۵ دقیقه افزایش یافت؛ polling موعدهای واقعی هر دو دقیقه و cadence انتشار محصول ۳۶–۴۷ دقیقه بدون تغییر باقی ماند.
+
+**فایل‌ها/سامانه‌ها:** `cloudflare/affilio-minute-dispatcher.js`، `cloudflare/affilio-minute-dispatcher.test.mjs`، مستندات Handbook و Change Log؛ Cloudflare Worker با نام `affilio-minute-dispatcher`.
+
+**آزمون و نتیجه:** بررسی‌های PR شامل syntax و منطق dispatch، تست دروازهٔ انتشار، Wrangler dry-run، تست Unified Video Fan-out و Documentation Gate موفق شدند. اجرای Deploy روی `main` نیز با نتیجهٔ success پایان یافت.
+
+**شواهد/شناسه:** PR #270؛ merge commit `79cea62c0d67c81ebc8908a5e92a55aa1fbc47bf`؛ GitHub Actions run `47290326156`؛ Cloudflare Worker Version ID `9e201c15-125d-4e4e-bdda-b8474429af77`.
+
+**ریسک/بازگشت:** این تغییر فقط بازکوشی بدون موعد را کندتر می‌کند؛ slot موعدرسیده و صف از پیش انتخاب‌شده همچنان بدون انتظار برای retry dispatch می‌شوند. در صورت بروز تأخیر ناخواسته، revert کردن PR #270 و deploy نسخهٔ قبلی Worker کافی است؛ state و ledger انتشار نباید reset شوند.
+
+**وضعیت:** ادغام‌شده و در production مستقر شده است.
