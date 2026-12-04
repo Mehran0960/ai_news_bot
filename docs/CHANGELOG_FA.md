@@ -3574,3 +3574,20 @@ affilio_radar/editorial_publisher.py، affilio_radar/test_editorial_publisher.py
 **ریسک/بازگشت:** اگر binding اختصاصی `FILO_GITHUB_TOKEN` موجود/مجاز نباشد، Filo-only tick فقط خطای غیرحساس ثبت می‌کند و OfferChin را لمس نمی‌کند. بازگشت با revert همین PR و حذف Cron مستقل از `wrangler.toml` انجام می‌شود؛ state/ledger Goushibaaz و Cronهای OfferChin نباید reset شوند.
 
 **وضعیت:** در PR برای اعتبارسنجی و سپس deploy خودکار از مسیر GitHub Actions.
+
+
+## ۲۰۲۶-۱۲-۰۴ — افزایش ظرفیت بررسی نامزدهای محصول در OfferChin
+
+**هدف:** افزایش ظرفیت کشف و بازبینی گزینه‌های قابل‌انتشار و کاهش احتمال خالی‌ماندن صف به‌علت محدودیت تعداد بررسی در هر اجرا؛ بدون تغییر cadence موفق انتشار یا شل‌کردن معیارهای کیفیت.
+
+**تغییر/اقدام:** مقدار AFFILIO_MAX_PRODUCT_CHECKS در workflow ناشر از ۱۰۰ به ۲۵۰ و مقدار AFFILIO_MAX_DISCOVERY_QUEUE_CHECKS نیز از ۱۰۰ به ۲۵۰ افزایش یافت. هر دو مقدار سقف فنی از پیش پشتیبانی‌شده در کد هستند. فاصلهٔ انتشار محصول ۳۶ تا ۴۷ دقیقه، سقف ۷۲ پست روزانه، polling موعدها و تمام گیت‌های تقاضا، تخفیف، قیمت زنده، موجودی، مهلت، لینک افیلیت، ایمنی و ضدتکرار بدون تغییر ماندند. سقف‌های enrichment قیمت تاریخی/مقایسهٔ بازار به‌دلیل challenge اخیر Torob افزایش نیافتند.
+
+**فایل‌ها/سامانه‌ها:** .github/workflows/offerchin-publisher.yml، docs/OFFERCHIN_PROJECT_HANDBOOK_FA.md و همین docs/CHANGELOG_FA.md.
+
+**آزمون و نتیجه:** اجرای اعتبارسنجی workflow و تست‌های رادار در GitHub Actions run 47298200872 موفق شد. اجرای ناشر ناشی از push با run 47298387707 به‌صورت skipped خاتمه یافت؛ هیچ انتشار زنده‌ای صرفاً برای آزمودن تغییر آغاز نشد. Documentation Gate اجرای اول (47298387534) به‌دلیل نبود ثبت در Handbook و Change Log شکست خورد؛ پس از افزودن این ورودی‌ها باید اجرای مجدد Gate بررسی شود.
+
+**شواهد/شناسه:** commit تغییر workflow: caabde49294a368d818f2aa1c4186c44041574c6؛ blob SHA فایل workflow پس از تغییر: eaf5ff8fa999f767e907d544c8830c6a220c1883؛ run اعتبارسنجی رادار: 47298200872؛ run Documentation Gate اولیه: 47298387534.
+
+**ریسک/بازگشت:** سقف بررسی بیشتر می‌تواند مصرف Runner و درخواست‌های API را افزایش دهد و احتمال rate-limit را بالا ببرد؛ رفتار adaptive crawler و backoff ارائه‌دهندگان حفظ شده است. برای rollback هر دو مقدار را به ۱۰۰ بازگردانید؛ state، صف و ledger انتشار را reset نکنید.
+
+**وضعیت:** تغییر workflow روی شاخهٔ اصلی ثبت شده؛ Handbook و Change Log به‌روزرسانی شدند. نتیجهٔ اجرای مجدد Documentation Gate در انتظار تأیید است.
