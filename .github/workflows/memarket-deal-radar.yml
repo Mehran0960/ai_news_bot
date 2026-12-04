@@ -1,9 +1,8 @@
 name: MeMarket Deal Radar
 
 on:
+  # Scheduled execution paused: this legacy radar is outside Filo and OfferChin.
   workflow_dispatch:
-  schedule:
-    - cron: "7,22,37,52 * * * *"
 
 permissions:
   contents: write

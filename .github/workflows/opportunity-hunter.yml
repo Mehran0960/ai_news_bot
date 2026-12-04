@@ -6,8 +6,7 @@ on:
     paths:
       - 'opportunity_hunter/**'
       - '.github/workflows/opportunity-hunter.yml'
-  schedule:
-    - cron: '15 5 * * *'
+  # Scheduled execution paused: this independent scanner is outside Filo and OfferChin.
 
 permissions:
   contents: read

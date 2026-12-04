@@ -2,8 +2,7 @@ name: Dayan Affiliate Relay (live)
 # v5.1: push-triggered live stock-markup diagnostic (no post); corrected parser and text normalization.
 
 on:
-  schedule:
-    - cron: "0 * * * *"
+  # Scheduled execution paused: this legacy relay is outside Filo and OfferChin.
   workflow_dispatch:
   push:
     paths:

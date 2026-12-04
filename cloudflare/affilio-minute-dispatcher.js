@@ -864,16 +864,18 @@ async function runScheduledCheck(env, scheduledTime) {
       console.error("OFFERCHIN_CATALOG_SWEEP_DISPATCH_FAILED", String(error).slice(0, 900));
     }
   
-    // Integrity audit retains its independent five-minute slot.
-    if (offset === 2) {
-      try {
-        await dispatchWorkflowIfIdle(AUDIT_API, env.GITHUB_TOKEN, AUDIT_WORKFLOW, 8, 4);
-      } catch (error) {
-        console.error("OFFERCHIN_INTEGRITY_AUDIT_DISPATCH_FAILED", String(error).slice(0, 900));
-      }
-    }
   } else {
     console.log("OFFERCHIN_CATALOG_SWEEP_DEFERRED reason=resource_aware_cadence interval_minutes=" + CATALOG_SWEEP_INTERVAL_MINUTES);
+  }
+
+  // Run the integrity audit on its own five-minute slot; it must not be gated
+  // by the four-minute catalog-sweep boundary above.
+  if (offset === 2) {
+    try {
+      await dispatchWorkflowIfIdle(AUDIT_API, env.GITHUB_TOKEN, AUDIT_WORKFLOW, 8, 4);
+    } catch (error) {
+      console.error("OFFERCHIN_INTEGRITY_AUDIT_DISPATCH_FAILED", String(error).slice(0, 900));
+    }
   }
 
   let publisherProtected = false;

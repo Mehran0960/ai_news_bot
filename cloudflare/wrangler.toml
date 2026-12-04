@@ -7,7 +7,13 @@ no_bundle = true
 keep_vars = true
 
 [triggers]
-crons = ["1-59/2 * * * *"]
+# Even-minute due checks; four-minute catalog scans; five-minute Filo dispatch/audit slots.
+crons = [
+  "*/2 * * * *",
+  "1-57/4 * * * *",
+  "3,23,43 * * * *",
+  "7,27,47 * * * *",
+]
 
 [observability]
 enabled = true
