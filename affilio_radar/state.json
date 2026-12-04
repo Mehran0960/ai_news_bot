@@ -1,6 +1,6 @@
 {
-  "aparat_last_upload_attempt_at": "2026-12-04T22:15:14.040450+00:00",
-  "aparat_last_upload_success_at": "2026-12-04T22:15:17.770704+00:00",
+  "aparat_last_upload_attempt_at": "2026-12-04T23:37:20.577871+00:00",
+  "aparat_last_upload_success_at": "2026-12-04T23:37:27.375605+00:00",
   "catalog_sweep_handoff": {
     "deferred_ids": {},
     "last_handoff_at": "2026-12-04T19:45:18.334399+00:00",
@@ -518670,7 +518670,13 @@
       "youtube_upload_status": "skipped_stale_after_freshness_window"
     },
     "dkp-22376841": {
-      "aparat_upload_status": "pending",
+      "aparat_upload_started_at": "2026-12-04T23:37:20.577871+00:00",
+      "aparat_upload_status": "uploaded",
+      "aparat_uploaded_at": "2026-12-04T23:37:27.375605+00:00",
+      "aparat_video_hash": "pxmtl75",
+      "aparat_video_record_id": "74537669",
+      "aparat_video_url": "https://www.aparat.com/v/pxmtl75",
+      "aparat_visibility": "public",
       "bale_message_id": 2989,
       "bale_posted_at": "2026-12-04T23:35:09.400584+00:00",
       "brand": "",
@@ -518794,8 +518800,16 @@
       "telegram_posted_at": "2026-12-04T23:35:08.420450+00:00",
       "title": "کنسرو نخود سبز اصل سلامت - 380 گرم بسته 12 عددی",
       "ts": 1796427299.882568,
-      "video_generation_status": "pending",
-      "youtube_upload_status": "pending"
+      "video_file_name": "offerchin-dkp-22376841.mp4",
+      "video_file_names": {
+        "aparat": "offerchin-dkp-22376841.mp4"
+      },
+      "video_generated_at": "2026-12-04T23:37:13.330658+00:00",
+      "video_generation_status": "generated",
+      "video_style_version": 7,
+      "youtube_last_error": "",
+      "youtube_skip_reason": "credentials_not_configured",
+      "youtube_upload_status": "skipped_unavailable"
     },
     "dkp-22377299": {
       "aparat_skip_reason": "selection_outside_freshness_window",
