@@ -21,6 +21,16 @@ const FILO_REPO = "Goushibaaz";
 const FILO_WORKFLOW = "filo-native-republish.yml";
 const FILO_API = `https://api.github.com/repos/${OWNER}/${FILO_REPO}/actions/workflows/${FILO_WORKFLOW}`;
 export const FILO_DISPATCH_CRON = "3,13,23,33,43,53 * * * *";
+// The native Filo workflow has a 40-minute job timeout. Keep stale recovery beyond it,
+// so a healthy but slow run is not cancelled by the ten-minute dispatch poll.
+export const FILO_RUNNING_STALE_MINUTES = 45;
+export const FILO_QUEUED_STALE_MINUTES = 15;
+
+export function isWorkflowRunStale(status, ageMinutes, runningLimitMinutes, queuedLimitMinutes) {
+  const age = Number(ageMinutes);
+  const limit = Number(status === "in_progress" ? runningLimitMinutes : queuedLimitMinutes);
+  return Number.isFinite(age) && Number.isFinite(limit) && age >= limit;
+}
 
 export function isFiloDispatchCron(cron) {
   return String(cron || "") === FILO_DISPATCH_CRON;
@@ -74,7 +84,7 @@ async function recoverStaleWorkflow(
   if (!run.id || !Number.isFinite(started)) return active;
   const ageMinutes = (Date.now() - started) / 60000;
   const limit = active.status === "in_progress" ? runningLimitMinutes : queuedLimitMinutes;
-  if (ageMinutes < limit) return active;
+  if (!isWorkflowRunStale(active.status, ageMinutes, runningLimitMinutes, queuedLimitMinutes)) return active;
 
   const runsApi = api.replace(/\/workflows\/[^/]+$/, "/runs");
 
@@ -831,7 +841,13 @@ async function runScheduledCheck(env, scheduledTime, scheduledCron) {
       return;
     }
     try {
-      await dispatchWorkflowIfIdle(FILO_API, env.FILO_GITHUB_TOKEN, FILO_WORKFLOW, 27, 8);
+      await dispatchWorkflowIfIdle(
+        FILO_API,
+        env.FILO_GITHUB_TOKEN,
+        FILO_WORKFLOW,
+        FILO_RUNNING_STALE_MINUTES,
+        FILO_QUEUED_STALE_MINUTES
+      );
     } catch (error) {
       console.error("GOUSHIBAAZ_FILO_DISPATCH_FAILED", String(error).slice(0, 900));
     }

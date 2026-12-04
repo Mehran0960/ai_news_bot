@@ -3591,3 +3591,20 @@ affilio_radar/editorial_publisher.py، affilio_radar/test_editorial_publisher.py
 **ریسک/بازگشت:** سقف بررسی بیشتر می‌تواند مصرف Runner و درخواست‌های API را افزایش دهد و احتمال rate-limit را بالا ببرد؛ رفتار adaptive crawler و backoff ارائه‌دهندگان حفظ شده است. برای rollback هر دو مقدار را به ۱۰۰ بازگردانید؛ state، صف و ledger انتشار را reset نکنید.
 
 **وضعیت:** تغییر workflow روی شاخهٔ اصلی ثبت شده؛ Handbook و Change Log به‌روزرسانی شدند. نتیجهٔ اجرای مجدد Documentation Gate در انتظار تأیید است.
+
+
+## ۲۰۲۶-۱۲-۰۴ — جلوگیری از لغو زودهنگام اجرای سالم زمان‌بند Filo
+
+**هدف:** جلوگیری از لغو اسکن یا انتشار Filo که هنوز در محدودهٔ timeout رسمی GitHub در حال اجراست؛ حفظ صف و افزایش احتمال تکمیل اجرای کند اما سالم.
+
+**تغییر/اقدام:** آستانهٔ stale recovery فقط برای dispatch بومی Filo در Worker از ۲۷ به ۴۵ دقیقه برای اجرای فعال و از ۸ به ۱۵ دقیقه برای اجرای در صف تغییر کرد. Workflow بومی Goushibaaz timeout برابر ۴۰ دقیقه دارد؛ بنابراین dispatcher اکنون پنج دقیقه بیش از timeout رسمی برای تشخیص اجرای واقعاً گیرکرده صبر می‌کند. تابع مستقل تشخیص stale و ثابت‌های جدید به Worker افزوده و regression test برای مرزهای دقیق زمان اضافه شد. Cron مستقل ۱۰دقیقه‌ای، پشتیبان ۴۰دقیقه‌ای GitHub Actions، حداقل فاصلهٔ انتشار ۴۰ دقیقه و سقف rolling 36/24h بدون تغییر باقی ماندند.
+
+**فایل‌ها/سامانه‌ها:** cloudflare/affilio-minute-dispatcher.js، cloudflare/affilio-minute-dispatcher.test.mjs، docs/OFFERCHIN_PROJECT_HANDBOOK_FA.md و همین Change Log؛ Worker affilio-minute-dispatcher که مسیر اختصاصی dispatch بومی Goushibaaz Filo را میزبانی می‌کند.
+
+**آزمون و نتیجه:** در اعتبارسنجی اولیهٔ PR، ۵۱ تست Worker موفق (۵۱/۵۱)، Wrangler dry-run موفق و تست مستقل Unified Video Fan-out موفق شدند. Documentation Gate در اجرای نخست فقط به‌علت نبود ورودی‌های Handbook و Change Log fail شد؛ این دو مدخل اکنون در همین PR اضافه شده‌اند و نتیجهٔ اجرای مجدد Gate در انتظار است.
+
+**شواهد/شناسه:** PR #273؛ شاخهٔ fix/filo-dispatch-stale-timeouts؛ head SHA 22e3e2c1de84ee3f609b9139e1abfc37043f6801؛ Worker validation run 47362093385؛ Unified Video Fan-out run 47362093411؛ اجرای اولیهٔ Documentation Gate 47362093344.
+
+**ریسک/بازگشت:** اجرای واقعاً گیرکرده ممکن است تا ۴۵ دقیقه قفل dispatch را نگه دارد؛ این سقف فقط یک بازهٔ بازیابی است و timeout رسمی ۴۰ دقیقه‌ای GitHub همچنان فعال می‌ماند. مهلت بیشتر صف می‌تواند تأخیر dispatch را در ازدحام Runner افزایش دهد، اما از لغو زودهنگام اجرای سالم جلوگیری می‌کند. rollback با revert همین تغییر Worker و تست انجام شود؛ Cronها، secrets، state و ledger Goushibaaz نباید reset شوند.
+
+**وضعیت:** کد و regression test در PR ثبت شده؛ تست‌های Worker و dry-run موفق‌اند؛ تأیید نهایی Documentation Gate، ادغام و deploy production در انتظار.
