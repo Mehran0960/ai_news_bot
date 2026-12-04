@@ -24,7 +24,8 @@ def channel_post_interval_seconds(seed: Any) -> int:
 
     A deterministic hash keeps every workflow in sync when the same slot is
     recalculated, while distinct content IDs/sequences produce a varied cadence.
-    This is scheduling jitter, not a rate-limit bypass: 36 minutes remains a hard floor.
+    The 36–47 minute range follows recent successful regular channel gaps. This is
+    scheduling jitter, not a rate-limit bypass: 36 minutes remains a hard floor.
     """
     material = str(seed if seed is not None else "offerchin-shared-channel-slot").encode("utf-8")
     digest = hashlib.blake2s(material, digest_size=4).digest()
