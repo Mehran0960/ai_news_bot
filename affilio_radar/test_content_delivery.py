@@ -1382,7 +1382,7 @@ class ContentDeliveryQueueTests(unittest.TestCase):
         self.assertEqual(result["interval_seconds"], 0)
 
 
-    def test_expired_scan_eta_uses_provisional_57_minute_product_window(self):
+    def test_expired_scan_eta_uses_provisional_47_minute_product_window(self):
         status = {
             "estimated_next_clean_scan_at": (self.now - timedelta(minutes=1)).isoformat(),
         }
@@ -1396,7 +1396,7 @@ class ContentDeliveryQueueTests(unittest.TestCase):
         self.assertEqual(result["interval_seconds"], 47 * 60)
         self.assertTrue(result["first_slot_due_now"])
 
-    def test_missing_scan_eta_uses_provisional_57_minute_product_window(self):
+    def test_missing_scan_eta_uses_provisional_47_minute_product_window(self):
         result = calculate_product_publication_cadence(
             {}, {}, 2, now=self.now, max_daily_posts=72
         )
