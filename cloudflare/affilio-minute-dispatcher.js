@@ -17,6 +17,14 @@ const OFFERCHIN_FILO_VIDEO_API = `https://api.github.com/repos/${OWNER}/${REPO}/
 const EDITORIAL_CHANNEL_WORKFLOW = "offerchin-editorial-channel-upload.yml";
 const EDITORIAL_CHANNEL_API = `https://api.github.com/repos/${OWNER}/${REPO}/actions/workflows/${EDITORIAL_CHANNEL_WORKFLOW}`;
 const RUNS_API = `https://api.github.com/repos/${OWNER}/${REPO}/actions/runs`;
+const FILO_REPO = "Goushibaaz";
+const FILO_WORKFLOW = "filo-native-republish.yml";
+const FILO_API = `https://api.github.com/repos/${OWNER}/${FILO_REPO}/actions/workflows/${FILO_WORKFLOW}`;
+export const FILO_DISPATCH_CRON = "3,13,23,33,43,53 * * * *";
+
+export function isFiloDispatchCron(cron) {
+  return String(cron || "") === FILO_DISPATCH_CRON;
+}
 
 function response(payload, status = 200) {
   return new Response(JSON.stringify(payload), {
@@ -812,17 +820,30 @@ export function isIntegrityAuditDispatchMinute(minuteValue) {
     minute % 5 === 2;
 }
 
-async function runScheduledCheck(env, scheduledTime) {
+async function runScheduledCheck(env, scheduledTime, scheduledCron) {
+  const tick = Number.isFinite(Number(scheduledTime)) ? new Date(Number(scheduledTime)) : new Date();
+
+  // This exact Cron is isolated: it dispatches only the native Goushibaaz Filo
+  // scan and returns before reading or dispatching any OfferChin state.
+  if (isFiloDispatchCron(scheduledCron)) {
+    if (!env.FILO_GITHUB_TOKEN) {
+      console.error("GOUSHIBAAZ_FILO_DISPATCH_BLOCKED: FILO_GITHUB_TOKEN is not configured.");
+      return;
+    }
+    try {
+      await dispatchWorkflowIfIdle(FILO_API, env.FILO_GITHUB_TOKEN, FILO_WORKFLOW, 27, 8);
+    } catch (error) {
+      console.error("GOUSHIBAAZ_FILO_DISPATCH_FAILED", String(error).slice(0, 900));
+    }
+    return;
+  }
+
   const hasOfferChinToken = Boolean(env.GITHUB_TOKEN);
   if (!hasOfferChinToken) {
     console.error("SCHEDULED_DISPATCH_BLOCKED: GITHUB_TOKEN is not configured for OfferChin.");
     return;
   }
 
-  const tick = Number.isFinite(Number(scheduledTime)) ? new Date(Number(scheduledTime)) : new Date();
-
-  // Filo owns its own exact 40-minute GitHub Actions schedule and rolling
-  // 36-per-24-hour cap. This shared Worker must never dispatch Filo runs.
   const state = await readOfferChinState(env.GITHUB_TOKEN);
 
   if (isCatalogSweepDispatchMinute(tick.getUTCMinutes())) {
@@ -895,7 +916,7 @@ async function runScheduledCheck(env, scheduledTime) {
 
 export default {
   async scheduled(controller, env, ctx) {
-    await runScheduledCheck(env, controller.scheduledTime);
+    await runScheduledCheck(env, controller.scheduledTime, controller.cron);
   },
   async fetch(request, env) {
     const url = new URL(request.url);
@@ -903,8 +924,9 @@ export default {
       return response({
         ok: true,
         service: "affilio-minute-dispatcher",
-        filoDispatchedByWorker: false,
-        filoScheduleOwner: "goushibaaz-native-40m-workflow",
+        filoDispatchedByWorker: true,
+        filoScheduleOwner: "isolated-filo-sampler-cron",
+        filoDispatchCron: FILO_DISPATCH_CRON,
         offerChinCredentialConfigured: Boolean(env.GITHUB_TOKEN)
       });
     }

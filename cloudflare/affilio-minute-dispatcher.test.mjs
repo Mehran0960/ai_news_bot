@@ -24,6 +24,8 @@ import {
   CATALOG_SWEEP_INTERVAL_MINUTES,
   isCatalogSweepDispatchMinute,
   isIntegrityAuditDispatchMinute,
+  FILO_DISPATCH_CRON,
+  isFiloDispatchCron,
 } from "./affilio-minute-dispatcher.mjs";
 
 const categoryIds = Array.from({ length: 4917 }, (_, index) => String(index + 1));
@@ -927,4 +929,17 @@ test("integrity audit has an independent five-minute dispatch cadence", () => {
   for (const minute of [0, 1, 3, 5, 6, 8, 10, 59, -1, 60]) {
     assert.equal(isIntegrityAuditDispatchMinute(minute), false);
   }
+});
+
+
+test("Filo uses an isolated ten-minute Cron distinct from every OfferChin schedule", () => {
+  assert.equal(FILO_DISPATCH_CRON, "3,13,23,33,43,53 * * * *");
+  const slots = Array.from({ length: 60 }, (_, minute) => minute)
+    .filter(minute => minute % 10 === 3);
+  assert.deepEqual(slots, [3, 13, 23, 33, 43, 53]);
+  assert.equal(isFiloDispatchCron(FILO_DISPATCH_CRON), true);
+  assert.equal(isFiloDispatchCron("*/2 * * * *"), false);
+  assert.equal(isFiloDispatchCron("1,21,41 * * * *"), false);
+  assert.equal(isFiloDispatchCron("7,17,27,37,47,57 * * * *"), false);
+  assert.equal(isFiloDispatchCron(undefined), false);
 });

@@ -3553,3 +3553,20 @@ affilio_radar/editorial_publisher.py، affilio_radar/test_editorial_publisher.py
 **ریسک/بازگشت:** پوشش زمانی کل کاتالوگ کندتر می‌شود؛ pagination، checkpoint، صف retry و تعداد صفحات هر اجرا تغییر نمی‌کنند. در صورت افت تازگی نامزدها، cadence را بر مبنای آمار چرخه‌ها به ۱۰ دقیقه بازگردانید. rollback با revert تغییر Worker و Wrangler به cadence چهار‌دقیقه‌ای ممکن است؛ state یا صف‌ها را reset نکنید.
 
 **وضعیت:** تغییر کد و تست در PR #271 ثبت شده؛ merge و deploy production تا تکمیل CI در انتظار است.
+
+
+## 2026-12-04 — بازگرداندن trigger مستقل ده‌دقیقه‌ای Filo با جداسازی کامل OfferChin
+
+**هدف:** تأمین نمونه‌برداری منظم برای سنجش رشد نامزدهای Filo، بدون وابسته‌کردن کیفیت انتشار به یک Cron چهردقیقه‌ای/چهل‌دقیقه‌ای و بدون اجرای دوبارهٔ منطق OfferChin.
+
+**مشاهده:** در commit قبلی `1bef4e235a447d3bb9ab88358a531c00f4491ed3`، dispatch فیلو از Worker مشترک حذف شد و آن Worker فقط وظایف OfferChin را اجرا می‌کرد. پس از آن، تاریخچهٔ GitHub در پنجرهٔ بررسی‌شده کاهش شدید رویدادهای `workflow_dispatch` فیلو را نشان داد. Workflow بومی Goushibaaz همچنان مرجع اصلی انتشار و سقف ۳۶ عملیات باقی ماند.
+
+**تغییر/اقدام:** Cron مستقل `3,13,23,33,43,53 * * * *` به Worker اضافه شد. اگر `controller.cron` دقیقاً با این الگو برابر باشد، Worker فقط `filo-native-republish.yml` را با `FILO_GITHUB_TOKEN` dispatch می‌کند و پیش از خواندن state یا اجرای هر بخش OfferChin برمی‌گردد. در نتیجه هر ۱۰ دقیقه یک فرصت نمونه‌برداری مستقل فراهم می‌شود؛ در ۲۰ دقیقه سه مشاهدهٔ مستقل قابل جمع‌آوری است و slotهای انتشار ۴۰دقیقه‌ای native پابرجا می‌مانند.
+
+**مرزهای محافظتی:** زمان‌بندی جاری OfferChin (polling دو‌دقیقه‌ای، کاتالوگ ۲۰دقیقه‌ای و ممیزی پنج‌دقیقه‌ای) تغییر نکرد. توکن‌های `FILO_GITHUB_TOKEN` و `GITHUB_TOKEN` مستقل‌اند و هیچ مقداری از secrets خوانده یا چاپ نمی‌شود. سقف rolling 36/24h، حداقل فاصلهٔ ۴۰ دقیقه، گیت مجوز/صدا/درآمدزایی/ایمنی و دفتر مشترک native/external فقط در Goushibaaz enforce می‌شوند.
+
+**فایل‌ها/سامانه‌ها:** `cloudflare/affilio-minute-dispatcher.js`، `cloudflare/wrangler.toml`، تست Worker، Handbook و همین Change Log.
+
+**آزمون و نتیجه:** تست تشخیص Cron مستقل و Wrangler dry-run در PR اجرا می‌شود؛ استقرار production فقط پس از موفقیت CI انجام می‌شود. Health endpoint نیز cadence مجزای Filo را گزارش می‌کند.
+
+**وضعیت:** در PR برای اعتبارسنجی و سپس deploy خودکار از مسیر GitHub Actions.
