@@ -25,6 +25,9 @@ import {
   isCatalogSweepDispatchMinute,
   isIntegrityAuditDispatchMinute,
   FILO_DISPATCH_CRON,
+  FILO_RUNNING_STALE_MINUTES,
+  FILO_QUEUED_STALE_MINUTES,
+  isWorkflowRunStale,
   isFiloDispatchCron,
 } from "./affilio-minute-dispatcher.mjs";
 
@@ -942,4 +945,14 @@ test("Filo uses an isolated ten-minute Cron distinct from every OfferChin schedu
   assert.equal(isFiloDispatchCron("1,21,41 * * * *"), false);
   assert.equal(isFiloDispatchCron("7,17,27,37,47,57 * * * *"), false);
   assert.equal(isFiloDispatchCron(undefined), false);
+});
+
+test("Filo dispatcher does not cancel healthy jobs before their own 40-minute timeout", () => {
+  assert.equal(FILO_RUNNING_STALE_MINUTES, 45);
+  assert.equal(FILO_QUEUED_STALE_MINUTES, 15);
+  assert.equal(isWorkflowRunStale("in_progress", 39, FILO_RUNNING_STALE_MINUTES, FILO_QUEUED_STALE_MINUTES), false);
+  assert.equal(isWorkflowRunStale("in_progress", 40, FILO_RUNNING_STALE_MINUTES, FILO_QUEUED_STALE_MINUTES), false);
+  assert.equal(isWorkflowRunStale("in_progress", 45, FILO_RUNNING_STALE_MINUTES, FILO_QUEUED_STALE_MINUTES), true);
+  assert.equal(isWorkflowRunStale("queued", 14, FILO_RUNNING_STALE_MINUTES, FILO_QUEUED_STALE_MINUTES), false);
+  assert.equal(isWorkflowRunStale("queued", 15, FILO_RUNNING_STALE_MINUTES, FILO_QUEUED_STALE_MINUTES), true);
 });
