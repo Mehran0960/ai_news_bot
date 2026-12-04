@@ -795,11 +795,11 @@ async function dispatchEditorialChannelUploadsWhenDue(env, tick, state, publishe
   );
 }
 
-export const CATALOG_SWEEP_INTERVAL_MINUTES = 4;
+export const CATALOG_SWEEP_INTERVAL_MINUTES = 20;
 
 // The dispatcher Worker still wakes every two minutes for publication and audit
 // deadlines. The expensive full-catalog GitHub workflow is intentionally throttled
-// to one start every four minutes (UTC minutes 1, 5, 9, ...).
+// to one start every twenty minutes (UTC minutes 1, 21, 41, ...).
 export function isCatalogSweepDispatchMinute(minuteValue) {
   const minute = Number(minuteValue);
   return Number.isInteger(minute) && minute >= 0 && minute < 60 &&
@@ -826,7 +826,7 @@ async function runScheduledCheck(env, scheduledTime) {
   const state = await readOfferChinState(env.GITHUB_TOKEN);
 
   if (isCatalogSweepDispatchMinute(tick.getUTCMinutes())) {
-    // Continue persisted catalog pages on the four-minute catalog slot. If category discovery is in
+    // Continue persisted catalog pages on the twenty-minute catalog slot. If category discovery is in
     // backoff and no work remains, wait for its retry_after rather than launching a
     // failing full workflow every minute. Catalog status is used only for catalog
     // dispatch; video fan-out has an independent gate and never waits for this scan.
@@ -859,7 +859,7 @@ async function runScheduledCheck(env, scheduledTime) {
   }
 
   // Run the integrity audit on its own five-minute slot; it must not be gated
-  // by the four-minute catalog-sweep boundary above.
+  // by the twenty-minute catalog-sweep boundary above.
   if (isIntegrityAuditDispatchMinute(tick.getUTCMinutes())) {
     try {
       await dispatchWorkflowIfIdle(AUDIT_API, env.GITHUB_TOKEN, AUDIT_WORKFLOW, 8, 4);
