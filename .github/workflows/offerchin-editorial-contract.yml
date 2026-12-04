@@ -127,10 +127,11 @@ jobs:
           assert "EDITORIAL_PRODUCT_SLOT_RESERVED" in publisher
           assert "editorial_frequency_allowed(state)" in publisher
           assert "_release_failed_editorial_product_reservation" in publisher
-          editorial_policy = Path("docs/OFFERCHIN_FLOATING_PUBLICATION_POLICY_FA.md").read_text(encoding="utf-8")
+          editorial_policy = Path("docs/OFFERCHIN_DIGIKALA_MAG_SOURCE_POLICY_FA.md").read_text(encoding="utf-8")
+cadence_policy = Path("docs/OFFERCHIN_FLOATING_PUBLICATION_POLICY_FA.md").read_text(encoding="utf-8")
           assert "لینک مقاله/ناشر" in editorial_policy
           assert "تحریریه هیچ CTA خرید" in editorial_policy
-          assert "۳۶ تا ۴۷ دقیقه" in editorial_policy
+          assert "۳۶ تا ۴۷ دقیقه" in cadence_policy
           assert "if not next_product:" in publisher
           editorial_module = Path("affilio_radar/editorial_publisher.py").read_text(encoding="utf-8")
           for public_render in ("_editorial_source_rows", "_editorial_affiliate_url", "_editorial_reply_markup"):
