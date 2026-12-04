@@ -17,9 +17,6 @@ const OFFERCHIN_FILO_VIDEO_API = `https://api.github.com/repos/${OWNER}/${REPO}/
 const EDITORIAL_CHANNEL_WORKFLOW = "offerchin-editorial-channel-upload.yml";
 const EDITORIAL_CHANNEL_API = `https://api.github.com/repos/${OWNER}/${REPO}/actions/workflows/${EDITORIAL_CHANNEL_WORKFLOW}`;
 const RUNS_API = `https://api.github.com/repos/${OWNER}/${REPO}/actions/runs`;
-const FILO_REPO = "Goushibaaz";
-const FILO_WORKFLOW = "filo-native-republish.yml";
-const FILO_API = `https://api.github.com/repos/${OWNER}/${FILO_REPO}/actions/workflows/${FILO_WORKFLOW}`;
 
 function response(payload, status = 200) {
   return new Response(JSON.stringify(payload), {
@@ -811,28 +808,16 @@ export function isCatalogSweepDispatchMinute(minuteValue) {
 
 async function runScheduledCheck(env, scheduledTime) {
   const hasOfferChinToken = Boolean(env.GITHUB_TOKEN);
-  const hasFiloToken = Boolean(env.FILO_GITHUB_TOKEN);
-  if (!hasOfferChinToken && !hasFiloToken) {
-    console.error("SCHEDULED_DISPATCH_BLOCKED: neither GITHUB_TOKEN nor FILO_GITHUB_TOKEN Worker secret is configured.");
+  if (!hasOfferChinToken) {
+    console.error("SCHEDULED_DISPATCH_BLOCKED: GITHUB_TOKEN is not configured for OfferChin.");
     return;
   }
 
   const tick = Number.isFinite(Number(scheduledTime)) ? new Date(Number(scheduledTime)) : new Date();
   const offset = tick.getUTCMinutes() % 5;
 
-  // Keep Filo independent: its dedicated credential must work even if OfferChin
-  // credentials are absent or restricted. OfferChin uses only GITHUB_TOKEN.
-  if (hasFiloToken && offset === 3) {
-    try {
-      await dispatchWorkflowIfIdle(FILO_API, env.FILO_GITHUB_TOKEN, FILO_WORKFLOW, 27, 8);
-    } catch (error) {
-      console.error("GOUSHIBAAZ_FILO_DISPATCH_FAILED", String(error).slice(0, 900));
-    }
-  } else if (offset === 3) {
-    console.error("GOUSHIBAAZ_FILO_DISPATCH_BLOCKED: FILO_GITHUB_TOKEN is not configured.");
-  }
-
-  if (!hasOfferChinToken) return;
+  // Filo owns its own exact 40-minute GitHub Actions schedule and rolling
+  // 36-per-24-hour cap. This shared Worker must never dispatch Filo runs.
   const state = await readOfferChinState(env.GITHUB_TOKEN);
 
   if (isCatalogSweepDispatchMinute(tick.getUTCMinutes())) {
@@ -913,8 +898,8 @@ export default {
       return response({
         ok: true,
         service: "affilio-minute-dispatcher",
-        scheduledFiloDispatcher: true,
-        filoCredentialConfigured: Boolean(env.FILO_GITHUB_TOKEN),
+        filoDispatchedByWorker: false,
+        filoScheduleOwner: "goushibaaz-native-40m-workflow",
         offerChinCredentialConfigured: Boolean(env.GITHUB_TOKEN)
       });
     }
