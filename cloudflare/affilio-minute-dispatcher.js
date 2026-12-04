@@ -820,7 +820,6 @@ async function runScheduledCheck(env, scheduledTime) {
   }
 
   const tick = Number.isFinite(Number(scheduledTime)) ? new Date(Number(scheduledTime)) : new Date();
-  const offset = tick.getUTCMinutes() % 5;
 
   // Filo owns its own exact 40-minute GitHub Actions schedule and rolling
   // 36-per-24-hour cap. This shared Worker must never dispatch Filo runs.
