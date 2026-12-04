@@ -23,6 +23,7 @@ import {
   readLastChannelPublicationAt,
   CATALOG_SWEEP_INTERVAL_MINUTES,
   isCatalogSweepDispatchMinute,
+  isIntegrityAuditDispatchMinute,
 } from "./affilio-minute-dispatcher.mjs";
 
 const categoryIds = Array.from({ length: 4917 }, (_, index) => String(index + 1));
@@ -238,7 +239,7 @@ test("publisher replenishes a low product queue before the next scheduled slot",
   const staleAttempt = { updated_at: new Date(now - 4 * 60 * 1000).toISOString() };
   const scheduled = {
     pending_product_queue_count: PUBLISHER_DISCOVERY_QUEUE_LOW_WATERMARK,
-    next_channel_content_due_at: new Date(now + 57 * 60 * 1000).toISOString(),
+    next_channel_content_due_at: new Date(now + 47 * 60 * 1000).toISOString(),
   };
   assert.equal(shouldReplenishPublisherQueue(scheduled, recentAttempt, now), false);
   assert.equal(shouldReplenishPublisherQueue(scheduled, staleAttempt, now), true);
@@ -260,8 +261,8 @@ test("stale publication timestamps are ignored when the projected queues are emp
   assert.equal(hasActiveChannelPublicationWork(state), false);
   assert.equal(nextPublisherDueAt(state), null);
   assert.equal(hasDueScheduledPublication(state, now), false);
-  assert.equal(PUBLISHER_DISCOVERY_RETRY_MS, 3 * 60 * 1000,
-    "three minutes is only an unscheduled discovery retry throttle");
+  assert.equal(PUBLISHER_DISCOVERY_RETRY_MS, 2 * 60 * 1000,
+    "two minutes is only an unscheduled discovery retry throttle");
 });
 
 test("publisher dispatch waits for the hard shared-channel floor after a confirmed send", () => {
@@ -916,4 +917,14 @@ test("catalog sweep dispatch is throttled to every four minutes without slowing 
   }
   assert.equal(isCatalogSweepDispatchMinute(-3), false);
   assert.equal(isCatalogSweepDispatchMinute(60), false);
+});
+
+
+test("integrity audit has an independent five-minute dispatch cadence", () => {
+  const slots = Array.from({ length: 60 }, (_, minute) => minute)
+    .filter(isIntegrityAuditDispatchMinute);
+  assert.deepEqual(slots, [2, 7, 12, 17, 22, 27, 32, 37, 42, 47, 52, 57]);
+  for (const minute of [0, 1, 3, 5, 6, 8, 10, 59, -1, 60]) {
+    assert.equal(isIntegrityAuditDispatchMinute(minute), false);
+  }
 });

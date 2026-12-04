@@ -26,8 +26,8 @@ TERMINAL_PLATFORM_STATUSES = {"sent", "not_connected", "manual_review"}
 PENDING_PLATFORM_STATUSES = {"pending", "failed", "retry"}
 
 # Product slots are distributed over the observed scan window, while each confirmed
-# public channel post (product or editorial) uses a stable, non-round 31–47 minute gap.
-MAX_PRODUCT_PUBLICATION_INTERVAL_SECONDS = 57 * 60
+# public channel post (product or editorial) uses a stable, non-round 36–47 minute gap.
+MAX_PRODUCT_PUBLICATION_INTERVAL_SECONDS = 47 * 60
 PRODUCT_ID_PATTERN = re.compile(r"^(?:dkp|snp)-\d{1,12}$", re.IGNORECASE)
 
 
@@ -171,10 +171,10 @@ def calculate_product_publication_cadence(
     now: datetime | None = None,
     max_daily_posts: int = 72,
 ) -> dict:
-    """Distribute selected products across the scan window with a 57-minute ceiling.
+    """Distribute selected products across the scan window with a 47-minute ceiling.
 
     Short windows remain evenly spaced. Long or sparse windows never schedule a
-    product more than 57 minutes after the previous product when a slot is available.
+    product more than 47 minutes after the previous product when a slot is available.
     Editorial items are independent and fit into the gaps between product slots.
     """
     current = now or datetime.now(timezone.utc)
@@ -302,7 +302,7 @@ def calculate_product_publication_cadence(
         "interval_minutes": round(interval_seconds / 60, 3),
         "maximum_product_interval_seconds": MAX_PRODUCT_PUBLICATION_INTERVAL_SECONDS,
         "first_slot_due_now": first_slot_due_now,
-        "policy": "shared_variable_31_to_47_minute_channel_spacing_with_product_max_interval_57_minutes",
+        "policy": "shared_variable_36_to_47_minute_channel_spacing_with_product_max_interval_47_minutes",
     }
     state["product_publication_interval_seconds"] = interval_seconds
     state["product_publication_cadence"] = result
@@ -315,7 +315,7 @@ def reschedule_product_queue_evenly(
     *,
     now: datetime | None = None,
 ) -> dict:
-    """Reflow unsent products with an exact equal share capped at 57 minutes."""
+    """Reflow unsent products with an exact equal share capped at 47 minutes."""
     current = now or datetime.now(timezone.utc)
     if current.tzinfo is None:
         current = current.replace(tzinfo=timezone.utc)
@@ -389,7 +389,7 @@ def reschedule_product_queue_evenly(
             active_editorials_by_product[related_product_id] = editorial_at
 
     # The observed scan ETA remains planning telemetry. Actual content slots use
-    # deterministic per-item jitter, so each adjacent public post is 31–47 minutes apart.
+    # deterministic per-item jitter, so each adjacent public post is 36–47 minutes apart.
     deferred = 0
     if interval <= 0:
         for _sequence, _product_id, entry in pending:
@@ -448,7 +448,7 @@ def reflow_product_queue_after_delivery(
     *,
     now: datetime | None = None,
 ) -> dict:
-    """Recalculate remaining product slots; use a provisional 57-minute clock if scan ETA expires."""
+    """Recalculate remaining product slots; use a provisional 47-minute clock if scan ETA expires."""
     current = now or datetime.now(timezone.utc)
     if current.tzinfo is None:
         current = current.replace(tzinfo=timezone.utc)
@@ -535,7 +535,7 @@ def reflow_product_queue_after_delivery(
         "interval_seconds": interval_seconds,
         "interval_minutes": round(interval_seconds / 60, 3),
         "maximum_product_interval_seconds": MAX_PRODUCT_PUBLICATION_INTERVAL_SECONDS,
-        "policy": "shared_variable_31_to_47_minute_channel_spacing_with_product_max_interval_57_minutes_and_provisional_fallback",
+        "policy": "shared_variable_36_to_47_minute_channel_spacing_with_product_max_interval_47_minutes_and_provisional_fallback",
     })
     state["product_publication_cadence"] = updated_cadence
     state["product_publication_interval_seconds"] = interval_seconds

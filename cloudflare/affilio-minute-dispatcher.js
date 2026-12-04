@@ -210,7 +210,7 @@ export function isInitialCatalogWarmup(status) {
 
 // This throttle schedules discovery retries only when no content slot exists.
 // It is never applied to a product or editorial publication timestamp.
-export const PUBLISHER_DISCOVERY_RETRY_MS = 3 * 60 * 1000;
+export const PUBLISHER_DISCOVERY_RETRY_MS = 2 * 60 * 1000;
 export const PUBLISHER_DISCOVERY_QUEUE_LOW_WATERMARK = 2;
 
 export function shouldReplenishPublisherQueue(state, latestAttempt, now = Date.now()) {
@@ -250,7 +250,7 @@ export function hasActiveChannelPublicationWork(state) {
   return editorialQueue.length > 0;
 }
 
-export const MIN_CHANNEL_POST_INTERVAL_MS = 31 * 60 * 1000;
+export const MIN_CHANNEL_POST_INTERVAL_MS = 36 * 60 * 1000;
 
 export function nextPublisherDueAt(state) {
   // The dispatch sidecar can outlive the queue snapshot that produced it. Ignore
@@ -270,9 +270,9 @@ export function nextPublisherDueAt(state) {
   if (!plannedTimes.length) return null;
 
   // Mirror the Python publisher's hard shared-channel floor. The planner keeps
-  // the deterministic 31–47 minute slot; this check prevents Cloudflare from
+  // the deterministic 36–47 minute slot; this check prevents Cloudflare from
   // dispatching a publisher run before the last confirmed public channel receipt
-  // has cleared the 31-minute floor. It does not change the planned slot.
+  // has cleared the 36-minute floor. It does not change the planned slot.
   const plannedDueAt = Math.min(...plannedTimes);
   const earliestAllowedAt = lastPublishedAt === null
     ? null
@@ -421,7 +421,7 @@ async function dispatchPublisherWhenDue(env, tick, state) {
         "OFFERCHIN_PUBLISHER_EMERGENCY_CONTINUITY_FALLBACK " +
         "snapshot_lead_only=true live_price_stock_discount_affiliate_recheck_required=true " +
         "baseline=" + String(state.emergency_continuity_baseline_completed_at) +
-        " retry_gap_minutes=3"
+        " retry_gap_minutes=2"
       );
     } else {
       console.log(
@@ -806,6 +806,12 @@ export function isCatalogSweepDispatchMinute(minuteValue) {
     minute % CATALOG_SWEEP_INTERVAL_MINUTES === 1;
 }
 
+export function isIntegrityAuditDispatchMinute(minuteValue) {
+  const minute = Number(minuteValue);
+  return Number.isInteger(minute) && minute >= 0 && minute < 60 &&
+    minute % 5 === 2;
+}
+
 async function runScheduledCheck(env, scheduledTime) {
   const hasOfferChinToken = Boolean(env.GITHUB_TOKEN);
   if (!hasOfferChinToken) {
@@ -814,7 +820,6 @@ async function runScheduledCheck(env, scheduledTime) {
   }
 
   const tick = Number.isFinite(Number(scheduledTime)) ? new Date(Number(scheduledTime)) : new Date();
-  const offset = tick.getUTCMinutes() % 5;
 
   // Filo owns its own exact 40-minute GitHub Actions schedule and rolling
   // 36-per-24-hour cap. This shared Worker must never dispatch Filo runs.
@@ -855,7 +860,7 @@ async function runScheduledCheck(env, scheduledTime) {
 
   // Run the integrity audit on its own five-minute slot; it must not be gated
   // by the four-minute catalog-sweep boundary above.
-  if (offset === 2) {
+  if (isIntegrityAuditDispatchMinute(tick.getUTCMinutes())) {
     try {
       await dispatchWorkflowIfIdle(AUDIT_API, env.GITHUB_TOKEN, AUDIT_WORKFLOW, 8, 4);
     } catch (error) {
