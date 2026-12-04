@@ -235,8 +235,8 @@ test("already-due selected content is dispatched independently of catalog snapsh
 
 test("publisher replenishes a low product queue before the next scheduled slot", () => {
   const now = Date.now();
-  const recentAttempt = { updated_at: new Date(now - 60 * 1000).toISOString() };
-  const staleAttempt = { updated_at: new Date(now - 4 * 60 * 1000).toISOString() };
+  const recentAttempt = { updated_at: new Date(now - 14 * 60 * 1000).toISOString() };
+  const staleAttempt = { updated_at: new Date(now - 16 * 60 * 1000).toISOString() };
   const scheduled = {
     pending_product_queue_count: PUBLISHER_DISCOVERY_QUEUE_LOW_WATERMARK,
     next_channel_content_due_at: new Date(now + 47 * 60 * 1000).toISOString(),
@@ -261,8 +261,8 @@ test("stale publication timestamps are ignored when the projected queues are emp
   assert.equal(hasActiveChannelPublicationWork(state), false);
   assert.equal(nextPublisherDueAt(state), null);
   assert.equal(hasDueScheduledPublication(state, now), false);
-  assert.equal(PUBLISHER_DISCOVERY_RETRY_MS, 2 * 60 * 1000,
-    "two minutes is only an unscheduled discovery retry throttle");
+  assert.equal(PUBLISHER_DISCOVERY_RETRY_MS, 15 * 60 * 1000,
+    "fifteen minutes is only an unscheduled discovery retry throttle");
 });
 
 test("publisher dispatch waits for the hard shared-channel floor after a confirmed send", () => {
