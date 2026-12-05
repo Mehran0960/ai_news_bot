@@ -7,12 +7,14 @@ no_bundle = true
 keep_vars = true
 
 [triggers]
-# Existing OfferChin due, catalog and audit schedules remain independent.
-# This separate ten-minute Cron invokes only the native Goushibaaz Filo scan.
+# OfferChin dispatcher checks due publisher/video work every two minutes.
+# The separate 20-minute offset slot is required for catalog sweeps.
+# The third schedule is isolated and dispatches only the native Goushibaaz Filo scan.
+# The old 7,17,27,37,47,57 slot was redundant: it repeated the same due checks
+# already performed by the two-minute dispatcher and had no independent minute gate.
 crons = [
   "*/2 * * * *",
   "1,21,41 * * * *",
-  "7,17,27,37,47,57 * * * *",
   "3,13,23,33,43,53 * * * *",
 ]
 
