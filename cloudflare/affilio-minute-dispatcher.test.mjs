@@ -916,8 +916,8 @@ test("catalog sweep dispatch is throttled to every twenty minutes without slowin
   assert.equal(CATALOG_SWEEP_INTERVAL_MINUTES, 20);
   const slots = Array.from({ length: 60 }, (_, minute) => minute)
     .filter(isCatalogSweepDispatchMinute);
-  assert.deepEqual(slots, [1, 21, 41]);
-  for (const minute of [0, 2, 5, 9, 20, 22, 40, 42, 59]) {
+  assert.deepEqual(slots, [0, 20, 40]);
+  for (const minute of [1, 2, 5, 9, 21, 22, 41, 42, 59]) {
     assert.equal(isCatalogSweepDispatchMinute(minute), false);
   }
   assert.equal(isCatalogSweepDispatchMinute(-3), false);
