@@ -1,6 +1,6 @@
 {
-  "aparat_last_upload_attempt_at": "2026-12-05T07:41:13.637428+00:00",
-  "aparat_last_upload_success_at": "2026-12-05T07:41:17.562649+00:00",
+  "aparat_last_upload_attempt_at": "2026-12-05T08:23:27.629031+00:00",
+  "aparat_last_upload_success_at": "2026-12-05T08:23:32.559452+00:00",
   "catalog_sweep_handoff": {
     "deferred_ids": {},
     "last_handoff_at": "2026-12-05T03:03:22.985303+00:00",
@@ -389829,7 +389829,13 @@
       "youtube_visual_repair_completed_at": ""
     },
     "dkp-17473714": {
-      "aparat_upload_status": "pending",
+      "aparat_upload_started_at": "2026-12-05T08:23:27.629031+00:00",
+      "aparat_upload_status": "uploaded",
+      "aparat_uploaded_at": "2026-12-05T08:23:32.559452+00:00",
+      "aparat_video_hash": "gzszfq2",
+      "aparat_video_record_id": "74544031",
+      "aparat_video_url": "https://www.aparat.com/v/gzszfq2",
+      "aparat_visibility": "public",
       "bale_message_id": 3005,
       "bale_posted_at": "2026-12-05T08:21:39.714666+00:00",
       "brand": "پاد آفرین",
@@ -389953,8 +389959,16 @@
       "telegram_posted_at": "2026-12-05T08:21:13.360596+00:00",
       "title": "تی شرت آستین کوتاه مردانه پاد آفرین مدل اسپرت طرح هدفون کد 016",
       "ts": 1796458865.671565,
-      "video_generation_status": "pending",
-      "youtube_upload_status": "pending"
+      "video_file_name": "offerchin-dkp-17473714.mp4",
+      "video_file_names": {
+        "aparat": "offerchin-dkp-17473714.mp4"
+      },
+      "video_generated_at": "2026-12-05T08:23:18.843289+00:00",
+      "video_generation_status": "generated",
+      "video_style_version": 7,
+      "youtube_last_error": "",
+      "youtube_skip_reason": "credentials_not_configured",
+      "youtube_upload_status": "skipped_unavailable"
     },
     "dkp-17486986": {
       "aparat_skip_reason": "selection_outside_freshness_window",
