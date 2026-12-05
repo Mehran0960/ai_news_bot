@@ -1,6 +1,6 @@
 {
-  "aparat_last_upload_attempt_at": "2026-12-05T03:13:22.220598+00:00",
-  "aparat_last_upload_success_at": "2026-12-05T03:13:25.712306+00:00",
+  "aparat_last_upload_attempt_at": "2026-12-05T04:01:15.018246+00:00",
+  "aparat_last_upload_success_at": "2026-12-05T04:01:19.578116+00:00",
   "catalog_sweep_handoff": {
     "deferred_ids": {},
     "last_handoff_at": "2026-12-05T03:03:22.985303+00:00",
@@ -412318,7 +412318,13 @@
       "youtube_upload_status": "skipped_stale_after_freshness_window"
     },
     "dkp-20422049": {
-      "aparat_upload_status": "pending",
+      "aparat_upload_started_at": "2026-12-05T04:01:15.018246+00:00",
+      "aparat_upload_status": "uploaded",
+      "aparat_uploaded_at": "2026-12-05T04:01:19.578116+00:00",
+      "aparat_video_hash": "smo863e",
+      "aparat_video_record_id": "74538891",
+      "aparat_video_url": "https://www.aparat.com/v/smo863e",
+      "aparat_visibility": "public",
       "bale_message_id": 2998,
       "bale_posted_at": "2026-12-05T03:58:26.967501+00:00",
       "brand": "اپل",
@@ -412519,8 +412525,16 @@
       "telegram_posted_at": "2026-12-05T03:58:26.120687+00:00",
       "title": "هدفون بلوتوثی اپل مدل AirPods Pro 3 با نویز کنسلینگ فعال، قابلیت پخش صدای محیطی، عمر باتری 10 ساعت، مقاوم در برابر رطوبت و عرق",
       "ts": 1796443099.289613,
-      "video_generation_status": "pending",
-      "youtube_upload_status": "pending"
+      "video_file_name": "offerchin-dkp-20422049.mp4",
+      "video_file_names": {
+        "aparat": "offerchin-dkp-20422049.mp4"
+      },
+      "video_generated_at": "2026-12-05T04:01:07.421292+00:00",
+      "video_generation_status": "generated",
+      "video_style_version": 7,
+      "youtube_last_error": "",
+      "youtube_skip_reason": "credentials_not_configured",
+      "youtube_upload_status": "skipped_unavailable"
     },
     "dkp-20428381": {
       "aparat_skip_reason": "selection_outside_freshness_window",
