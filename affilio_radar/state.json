@@ -1,6 +1,6 @@
 {
-  "aparat_last_upload_attempt_at": "2026-12-04T23:37:20.577871+00:00",
-  "aparat_last_upload_success_at": "2026-12-04T23:37:27.375605+00:00",
+  "aparat_last_upload_attempt_at": "2026-12-05T01:03:22.588114+00:00",
+  "aparat_last_upload_success_at": "2026-12-05T01:03:27.433925+00:00",
   "catalog_sweep_handoff": {
     "deferred_ids": {},
     "last_handoff_at": "2026-12-05T00:53:09.983876+00:00",
@@ -477532,7 +477532,13 @@
       "youtube_upload_status": "skipped_stale_after_freshness_window"
     },
     "dkp-2122020": {
-      "aparat_upload_status": "pending",
+      "aparat_upload_started_at": "2026-12-05T01:03:22.588114+00:00",
+      "aparat_upload_status": "uploaded",
+      "aparat_uploaded_at": "2026-12-05T01:03:27.433925+00:00",
+      "aparat_video_hash": "sfev4d7",
+      "aparat_video_record_id": "74538062",
+      "aparat_video_url": "https://www.aparat.com/v/sfev4d7",
+      "aparat_visibility": "public",
       "bale_message_id": 2991,
       "bale_posted_at": "2026-12-05T01:02:04.379392+00:00",
       "brand": "آذر سبزینه",
@@ -477656,8 +477662,16 @@
       "telegram_posted_at": "2026-12-05T01:02:03.396060+00:00",
       "title": "بذر تربچه میکس آذر سبزینه مدل T29",
       "ts": 1796432516.382196,
-      "video_generation_status": "pending",
-      "youtube_upload_status": "pending"
+      "video_file_name": "offerchin-dkp-2122020.mp4",
+      "video_file_names": {
+        "aparat": "offerchin-dkp-2122020.mp4"
+      },
+      "video_generated_at": "2026-12-05T01:03:14.712036+00:00",
+      "video_generation_status": "generated",
+      "video_style_version": 7,
+      "youtube_last_error": "",
+      "youtube_skip_reason": "credentials_not_configured",
+      "youtube_upload_status": "skipped_unavailable"
     },
     "dkp-21220964": {
       "aparat_upload_started_at": "2026-11-25T10:08:31.114862+00:00",
