@@ -345365,7 +345365,7 @@
       "aparat_video_record_id": "74422704",
       "aparat_video_url": "https://www.aparat.com/v/lmsgb4j",
       "aparat_visibility": "public",
-      "bale_expiry_status": "unknown",
+      "bale_expiry_status": "deleted",
       "bale_message_id": 2703,
       "bale_posted_at": "2026-11-28T04:34:36.209237+00:00",
       "brand": "",
@@ -345520,7 +345520,11 @@
       "youtube_last_error": "",
       "youtube_skip_reason": "selection_outside_freshness_window",
       "youtube_skip_recorded_at": "2026-11-29T06:45:52.176992+00:00",
-      "youtube_upload_status": "skipped_stale_after_freshness_window"
+      "youtube_upload_status": "skipped_stale_after_freshness_window",
+      "bale_retention_status": "deleted",
+      "bale_retention_started_at": "2026-12-05T05:13:00.311881+00:00",
+      "bale_retention_deleted_at": "2026-12-05T05:13:00.311881+00:00",
+      "bale_retention_last_attempt_at": "2026-12-05T05:13:00.311881+00:00"
     },
     "dkp-10004400": {
       "aparat_upload_started_at": "2026-11-23T08:27:48.453703+00:00",
