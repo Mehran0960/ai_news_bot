@@ -24,14 +24,14 @@
   "filo_login_verified_at": "2026-12-05T20:36:30.895201+00:00",
   "filo_next_upload_at": null,
   "filo_upload_interval_policy_version": 3,
-  "generated_at": "2026-12-05T21:47:10.691291+00:00",
-  "last_channel_published_at": "2026-12-05T20:33:18.888380+00:00",
-  "last_product_channel_published_at": "2026-12-05T20:33:18.888380+00:00",
-  "next_channel_content_due_at": "2026-12-05T21:45:18.888380+00:00",
+  "generated_at": "2026-12-05T21:48:42.544837+00:00",
+  "last_channel_published_at": "2026-12-05T21:48:39.330850+00:00",
+  "last_product_channel_published_at": "2026-12-05T21:48:39.330850+00:00",
+  "next_channel_content_due_at": "2026-12-05T22:47:02.560049+00:00",
   "next_editorial_planning_at": "2026-11-18T03:07:19.173867+00:00",
-  "pending_product_queue_count": 8,
+  "pending_product_queue_count": 7,
   "product_publication_cadence_cycle_id": "2026-12-05T21:01:39.838680+00:00",
-  "product_publication_interval_seconds": 2820.0,
+  "product_publication_interval_seconds": 2683.268555142857,
   "product_publication_plan_cycle_id": "2026-12-05T21:01:39.838680+00:00",
   "published": {
     "dkp-11278365": {
@@ -579,6 +579,30 @@
       "ts": 1796502786.539155,
       "video_dispatch_eligible": true,
       "video_generation_status": "generated",
+      "youtube_upload_status": "pending"
+    },
+    "dkp-3631508": {
+      "aparat_upload_status": "pending",
+      "bale_message_id": 3028,
+      "content_id": "dkp-3631508",
+      "content_type": "product",
+      "delivery_status": {
+        "bale": "sent",
+        "eitaa": "not_connected",
+        "rubika": "sent",
+        "telegram": "sent"
+      },
+      "distribution_queue_id": "dkp-3631508:2026-12-05T14:13:44.158471+00:00",
+      "expiry_deadline_verified_directly": false,
+      "expiry_deadline_verified_from_site_card": false,
+      "expiry_estimated": false,
+      "expiry_source": "unavailable",
+      "filo_upload_status": "pending",
+      "sequence_number": 2182,
+      "telegram_message_id": 2219,
+      "ts": 1796507307.402115,
+      "video_dispatch_eligible": true,
+      "video_generation_status": "pending",
       "youtube_upload_status": "pending"
     },
     "dkp-6816486": {
