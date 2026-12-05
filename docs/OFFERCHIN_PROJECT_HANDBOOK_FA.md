@@ -3334,3 +3334,19 @@ PR #251 با commit ادغام `52ae2e4af60690f090c6db07a6156339c766ffd0` وار
 - آزمون جدید مرزهای ۴۰/۴۵ دقیقه برای اجرای فعال و ۱۴/۱۵ دقیقه برای صف را بررسی می‌کند. در نخستین اعتبارسنجی PR، همهٔ ۵۱ تست Worker و Wrangler dry-run موفق شدند؛ تست هم‌پوشانی Fan-out نیز موفق بود. Documentation Gate اولیه فقط به‌دلیل نبود ثبت مستندات fail شد؛ اجرای مجدد پس از افزودن همین مدخل‌ها لازم است.
 - شواهد: PR #273 در مخزن ai_news_bot؛ head SHA 22e3e2c1de84ee3f609b9139e1abfc37043f6801؛ Worker validation run 47362093385 و Unified Video Fan-out run 47362093411.
 - rollback: با revert همین تغییرات Worker/test به threshold قبلی بازگردید؛ Cronها، secrets، state و ledger انتشار Filo را reset نکنید.
+
+## ۲۰۲۶-۱۲-۰۶ — ادغام اسکن کاتالوگ با Cron دو‌دقیقه‌ای Dispatcher
+
+**هدف:** آزادسازی Cronهای غیرضروری OfferChin بدون کاهش دفعات بررسی صف انتشار، ارسال ویدئو، ممیزی یا اسکن کامل کاتالوگ.
+
+**تغییر/اقدام:** ابتدا Cron زائد `7,17,27,37,47,57 * * * *` حذف شد؛ سپس اجرای اسکن جامع کاتالوگ از زمان‌بندی مستقل `1,21,41 * * * *` به همان Dispatcher موجود `*/2 * * * *` منتقل شد. تابع `isCatalogSweepDispatchMinute` اکنون دقیقه‌های UTC برابر ۰۰، ۲۰ و ۴۰ را انتخاب می‌کند؛ هر سه دقیقه با Cron دو‌دقیقه‌ای هم‌پوشانی دارند. ممیزی سلامت همچنان در دقیقه‌های UTC باقیماندهٔ `%5 === 2` اجرا می‌شود و مسیر Filo همچنان با Cron جداگانهٔ `3,13,23,33,43,53 * * * *` پیش از منطق OfferChin dispatch می‌شود و بازمی‌گردد. زمان‌بندی‌های نهایی Dispatcher در Cloudflare فقط `*/2 * * * *` و Cron اختصاصی Filo هستند.
+
+**فایل‌ها/سامانه‌ها:** `cloudflare/affilio-minute-dispatcher.js`، `cloudflare/affilio-minute-dispatcher.test.mjs`، `cloudflare/wrangler.toml`، `.github/workflows/deploy-affilio-minute-dispatcher.yml`، Worker `affilio-minute-dispatcher`.
+
+**آزمون و نتیجه:** بررسی نحو JavaScript و `wrangler deploy --dry-run` موفق؛ استقرار Cloudflare در run شمارهٔ `47578953805` موفق بود. آزمون کامل `node --test cloudflare/affilio-minute-dispatcher.test.mjs` به گام پیش‌ازاستقرار افزوده شد تا تغییر cadence در استقرارهای بعدی الزاماً آزموده شود؛ نتیجهٔ اجرای جدید پس از push ثبت می‌شود.
+
+**شواهد/شناسه:** commit منطق زمان‌بندی `8fee7615f58806c99d25853a903b6c99b23df8ba`؛ commit تست `c9b495f99686ca179427c8fc846b267c01f275ac`؛ commit Wrangler `7f06657a4eb6e4a0ea58eb843c846609f9982776`؛ [استقرار موفق Dispatcher](https://github.com/Mehran0960/ai_news_bot/actions/runs/47578953805).
+
+**ریسک/بازگشت:** اگر آزمون نشان دهد اسکن کاتالوگ در دقیقه‌های ۰۰/۲۰/۴۰ به‌درستی dispatch نمی‌شود، Cron مستقل `1,21,41 * * * *` و شرط `minute % 20 === 0` باید با هم بازگردانده شوند؛ Cron زائد `7,17,27,37,47,57` بازنگردد. وضعیت صف، snapshot کاتالوگ و cursorها نباید reset شوند.
+
+**وضعیت:** کد و زمان‌بندی Cloudflare مستقر شده‌اند؛ آزمون رگرسیون زمان‌بندی در گام پیش‌ازاستقرار اضافه و در انتظار اجرای CI جدید است.
