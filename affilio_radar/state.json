@@ -1,6 +1,6 @@
 {
-  "aparat_last_upload_attempt_at": "2026-12-05T16:17:16.548765+00:00",
-  "aparat_last_upload_success_at": "2026-12-05T16:17:20.806542+00:00",
+  "aparat_last_upload_attempt_at": "2026-12-05T17:05:11.940265+00:00",
+  "aparat_last_upload_success_at": "2026-12-05T17:05:17.718109+00:00",
   "catalog_sweep_handoff": {
     "deferred_ids": {},
     "last_handoff_at": "2026-12-05T15:03:20.216188+00:00",
@@ -323746,7 +323746,13 @@
       "youtube_upload_status": "skipped_stale_after_freshness_window"
     },
     "dkp-19501821": {
-      "aparat_upload_status": "pending",
+      "aparat_upload_started_at": "2026-12-05T17:05:11.940265+00:00",
+      "aparat_upload_status": "uploaded",
+      "aparat_uploaded_at": "2026-12-05T17:05:17.718109+00:00",
+      "aparat_video_hash": "jzi7n2b",
+      "aparat_video_record_id": "74554986",
+      "aparat_video_url": "https://www.aparat.com/v/jzi7n2b",
+      "aparat_visibility": "public",
       "bale_message_id": 3022,
       "bale_posted_at": "2026-12-05T17:03:18.535491+00:00",
       "brand": "توتال",
@@ -323870,8 +323876,16 @@
       "telegram_posted_at": "2026-12-05T17:03:17.020797+00:00",
       "title": "جارو شارژی عصایی توتال مدل TVLI2006 با باتری لیتیوم یونی 20 ولت، ظرفیت 0.8 لیتر، موتور 100 درصد مسی، فیلتر HEPA و سیستم چند سیکلونی، قابلیت تبدیل به جاروی دستی و شارژر فست 20 ولت 2",
       "ts": 1796490189.440228,
-      "video_generation_status": "pending",
-      "youtube_upload_status": "pending"
+      "video_file_name": "offerchin-dkp-19501821.mp4",
+      "video_file_names": {
+        "aparat": "offerchin-dkp-19501821.mp4"
+      },
+      "video_generated_at": "2026-12-05T17:05:06.736677+00:00",
+      "video_generation_status": "generated",
+      "video_style_version": 7,
+      "youtube_last_error": "",
+      "youtube_skip_reason": "credentials_not_configured",
+      "youtube_upload_status": "skipped_unavailable"
     },
     "dkp-19519794": {
       "aparat_upload_started_at": "2026-11-20T11:33:02.060897+00:00",
@@ -330779,6 +330793,7 @@
       "emergency_continuity_baseline_completed_at": "",
       "emergency_continuity_quality_score": null,
       "emergency_continuity_snapshot_sha256": "",
+      "expired_deleted_at": "2026-12-05T17:03:04.672285+00:00",
       "expires_at": "2026-12-05T16:38:15.857456+00:00",
       "expiry_deadline_verified_directly": true,
       "expiry_deadline_verified_from_site_card": false,
@@ -330788,7 +330803,7 @@
       "expiry_last_removal_check_result": "confirmed",
       "expiry_reason": "price_mismatch",
       "expiry_source": "live_product_stock_or_price",
-      "expiry_status": "unknown",
+      "expiry_status": "already_absent",
       "filo_last_error": "filo_publish_not_accepted",
       "filo_review_required": true,
       "filo_upload_started_at": "2026-12-05T04:01:41.812176+00:00",
