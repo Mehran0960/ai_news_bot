@@ -821,7 +821,7 @@ export const CATALOG_SWEEP_INTERVAL_MINUTES = 20;
 export function isCatalogSweepDispatchMinute(minuteValue) {
   const minute = Number(minuteValue);
   return Number.isInteger(minute) && minute >= 0 && minute < 60 &&
-    minute % CATALOG_SWEEP_INTERVAL_MINUTES === 1;
+    minute % CATALOG_SWEEP_INTERVAL_MINUTES === 0;
 }
 
 export function isIntegrityAuditDispatchMinute(minuteValue) {
