@@ -1,6 +1,6 @@
 {
-  "aparat_last_upload_attempt_at": "2026-12-05T15:35:13.462593+00:00",
-  "aparat_last_upload_success_at": "2026-12-05T15:35:17.357890+00:00",
+  "aparat_last_upload_attempt_at": "2026-12-05T16:17:16.548765+00:00",
+  "aparat_last_upload_success_at": "2026-12-05T16:17:20.806542+00:00",
   "catalog_sweep_handoff": {
     "deferred_ids": {},
     "last_handoff_at": "2026-12-05T15:03:20.216188+00:00",
@@ -326967,7 +326967,13 @@
       "youtube_upload_status": "skipped_stale_after_freshness_window"
     },
     "dkp-19978737": {
-      "aparat_upload_status": "pending",
+      "aparat_upload_started_at": "2026-12-05T16:17:16.548765+00:00",
+      "aparat_upload_status": "uploaded",
+      "aparat_uploaded_at": "2026-12-05T16:17:20.806542+00:00",
+      "aparat_video_hash": "rwhi213",
+      "aparat_video_record_id": "74554078",
+      "aparat_video_url": "https://www.aparat.com/v/rwhi213",
+      "aparat_visibility": "public",
       "bale_message_id": 3019,
       "bale_posted_at": "2026-12-05T16:15:17.009366+00:00",
       "brand": "سانگبو کلایمی",
@@ -327091,8 +327097,16 @@
       "telegram_posted_at": "2026-12-05T16:15:16.041300+00:00",
       "title": "دستمال تمیز کننده صفحه نمایش گوشی و تبلت سانگبو کلایمی مدل Fast Plus 1010",
       "ts": 1796487307.836027,
-      "video_generation_status": "pending",
-      "youtube_upload_status": "pending"
+      "video_file_name": "offerchin-dkp-19978737.mp4",
+      "video_file_names": {
+        "aparat": "offerchin-dkp-19978737.mp4"
+      },
+      "video_generated_at": "2026-12-05T16:17:08.820315+00:00",
+      "video_generation_status": "generated",
+      "video_style_version": 7,
+      "youtube_last_error": "",
+      "youtube_skip_reason": "credentials_not_configured",
+      "youtube_upload_status": "skipped_unavailable"
     },
     "dkp-19994724": {
       "aparat_upload_started_at": "2026-12-01T11:38:47.959735+00:00",
