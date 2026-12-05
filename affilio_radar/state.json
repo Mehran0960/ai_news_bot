@@ -1,6 +1,6 @@
 {
-  "aparat_last_upload_attempt_at": "2026-12-05T13:08:26.937046+00:00",
-  "aparat_last_upload_success_at": "2026-12-05T13:08:30.977863+00:00",
+  "aparat_last_upload_attempt_at": "2026-12-05T14:15:21.609878+00:00",
+  "aparat_last_upload_success_at": "2026-12-05T14:15:26.464370+00:00",
   "catalog_sweep_handoff": {
     "deferred_ids": {},
     "last_handoff_at": "2026-12-05T14:09:13.322077+00:00",
@@ -309516,7 +309516,13 @@
       "youtube_visual_repair_completed_at": ""
     },
     "dkp-17619067": {
-      "aparat_upload_status": "pending",
+      "aparat_upload_started_at": "2026-12-05T14:15:21.609878+00:00",
+      "aparat_upload_status": "uploaded",
+      "aparat_uploaded_at": "2026-12-05T14:15:26.464370+00:00",
+      "aparat_video_hash": "yosuptv",
+      "aparat_video_record_id": "74551627",
+      "aparat_video_url": "https://www.aparat.com/v/yosuptv",
+      "aparat_visibility": "public",
       "bale_message_id": 3015,
       "bale_posted_at": "2026-12-05T14:13:54.351619+00:00",
       "brand": "",
@@ -309640,8 +309646,16 @@
       "telegram_posted_at": "2026-12-05T14:13:53.475921+00:00",
       "title": "دوربین امنیتی آنالوگ بی‌سیم مدل V380 با رزولوشن Full-HD 1080، حسگر CMOS، زاویه دید 110 درجه، قابلیت چرخش Pan و Tilt، بزرگنمایی اپتیکال و دیجیتال، دید در شب، ضبط صدا، شیار و محفظه ک",
       "ts": 1796480025.232112,
-      "video_generation_status": "pending",
-      "youtube_upload_status": "pending"
+      "video_file_name": "offerchin-dkp-17619067.mp4",
+      "video_file_names": {
+        "aparat": "offerchin-dkp-17619067.mp4"
+      },
+      "video_generated_at": "2026-12-05T14:15:13.994104+00:00",
+      "video_generation_status": "generated",
+      "video_style_version": 7,
+      "youtube_last_error": "",
+      "youtube_skip_reason": "credentials_not_configured",
+      "youtube_upload_status": "skipped_unavailable"
     },
     "dkp-17642142": {
       "aparat_upload_started_at": "2026-11-18T12:46:45.324198+00:00",
@@ -388245,6 +388259,7 @@
       "emergency_continuity_baseline_completed_at": "",
       "emergency_continuity_quality_score": null,
       "emergency_continuity_snapshot_sha256": "",
+      "expired_deleted_at": "2026-12-05T14:13:23.590411+00:00",
       "expires_at": "2026-12-05T13:48:21.175772+00:00",
       "expiry_deadline_verified_directly": true,
       "expiry_deadline_verified_from_site_card": false,
@@ -388254,7 +388269,7 @@
       "expiry_last_removal_check_result": "confirmed",
       "expiry_reason": "price_mismatch",
       "expiry_source": "live_product_stock_or_price",
-      "expiry_status": "unknown",
+      "expiry_status": "already_absent",
       "filo_last_error": "",
       "filo_review_required": false,
       "filo_submitted_at": "2026-12-03T21:36:12.606853+00:00",
