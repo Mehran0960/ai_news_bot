@@ -13900,189 +13900,6 @@
   "content_delivery_history": [
     {
       "attempt_count": 1,
-      "content_id": "dkp-5580721",
-      "content_type": "product",
-      "last_attempt_at": "2026-11-29T06:41:19.206654+00:00",
-      "last_detail": "telegram=sent,bale=sent,rubika=sent,eitaa=not_connected",
-      "next_attempt_at": "2026-11-29T06:36:28.770186+00:00",
-      "payload": {
-        "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-5580721%2F",
-        "availability": "in_stock",
-        "availability_source": "digikala_api",
-        "caption_experiment_id": "offerchin-caption-v1",
-        "caption_variant": "B",
-        "catalog_best_selling_category_id": "6417",
-        "catalog_best_selling_category_name": "سایر لوازم جانبی آلات موسیقی",
-        "catalog_best_selling_rank": 2,
-        "catalog_best_selling_ranks_by_category": {
-          "6417": {
-            "category_name": "سایر لوازم جانبی آلات موسیقی",
-            "observed_at": "2026-11-28T23:38:18.991541+00:00",
-            "rank": 2,
-            "rank_history": [
-              {
-                "category_name": "سایر لوازم جانبی آلات موسیقی",
-                "observed_at": "2026-11-28T23:38:18.991541+00:00",
-                "rank": 2
-              }
-            ]
-          }
-        },
-        "catalog_cycle_completed_at": "2026-11-29T00:50:10.750608+00:00",
-        "catalog_cycle_snapshot_rank": 928,
-        "catalog_rank_observed_at": "2026-11-28T23:38:18.991541+00:00",
-        "catalog_sort_mode": "best_selling",
-        "category": "other",
-        "checked_at": "2026-11-29T01:21:44.397531+00:00",
-        "click_count_30d": 0,
-        "content_id": "dkp-5580721",
-        "creative_experiment_id": "offerchin-creative-v1",
-        "creative_variant": "A",
-        "current_demand_verified": false,
-        "current_price": 1500000,
-        "deal_expires_at": "",
-        "demand_observed_at": "",
-        "demand_signal_source": "",
-        "demand_window_hours": 0.0,
-        "discount_attractiveness_evidence": "live_retailer_markdown_only",
-        "discount_attractiveness_minimum_for_publication": 40.0,
-        "discount_attractiveness_score": 50.25,
-        "discount_percent": 25,
-        "discount_vs_30d_median_pct": 0,
-        "expiry_deadline_verified_directly": false,
-        "expiry_deadline_verified_from_site_card": false,
-        "expiry_estimated": false,
-        "expiry_source": "unavailable",
-        "has_affiliate_link": true,
-        "historical_deal_eligible": false,
-        "historical_discount_savings_toman": 0,
-        "history_checked_at": "2026-11-29T01:22:12.117584+00:00",
-        "history_days": 1,
-        "history_end_day": "2026-11-29",
-        "history_high_toman": 1500000,
-        "history_low_toman": 1500000,
-        "history_median_toman": 1500000,
-        "history_source": "radar_daily_snapshots",
-        "history_stable_low_toman": null,
-        "history_start_day": "2026-11-29",
-        "history_status": "pending_history",
-        "image_url": "https://dkstatics-public.digikala.com/digikala-products/680ace104deac81da0bdf8cb7ba0032d655fb779_1624543213.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90",
-        "market_price_advantage_pct": null,
-        "market_publish_blocked": false,
-        "market_status": "not_checked",
-        "market_value_status": "unknown",
-        "merchant": "دیجی‌کالا",
-        "offerchin_four_factor": {
-          "balanced_score": 71.96,
-          "dimensions": [
-            "live_demand",
-            "generality",
-            "discount_attractiveness"
-          ],
-          "discount_attractiveness": 50.25,
-          "discount_evidence": "live_retailer_markdown_only",
-          "generality": 86.0,
-          "generality_group": "mobile_productivity",
-          "live_demand": 98.41,
-          "policy_version": "offerchin_three_factor_harmonic_v5",
-          "price_independent": true,
-          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
-          "scored_at": "2026-11-29T01:22:25.533374+00:00",
-          "weakest_factor_score": 50.25
-        },
-        "original_price": 2000000,
-        "pct_above_stable_low": null,
-        "product_id": "dkp-5580721",
-        "product_url": "https://www.digikala.com/product/dkp-5580721/",
-        "promo_score": 21,
-        "publication_policy": "offerchin_three_factor_harmonic_v5",
-        "qualifies_as_deal": true,
-        "rating": 4.07,
-        "recent_review_growth_7d": 0,
-        "recent_review_growth_window": 0,
-        "review_count": 46,
-        "savings_toman": 500000,
-        "selection_bestseller_category_count": 1,
-        "selection_bestseller_rank": 2,
-        "selection_bestseller_rank_improvement": 0,
-        "selection_demand_evidence": "digikala_native_bestseller_rank",
-        "selection_demand_quality": "direct_relative_sales_rank_not_units_sold",
-        "selection_demand_scope": "digikala_store_only",
-        "selection_discount_band": "1%+",
-        "selection_discount_floor": 1,
-        "selection_fallback_mode": "normal",
-        "selection_four_factor": {
-          "balanced_score": 71.96,
-          "dimensions": [
-            "live_demand",
-            "generality",
-            "discount_attractiveness"
-          ],
-          "discount_attractiveness": 50.25,
-          "discount_evidence": "live_retailer_markdown_only",
-          "generality": 86.0,
-          "generality_group": "mobile_productivity",
-          "live_demand": 98.41,
-          "policy_version": "offerchin_three_factor_harmonic_v5",
-          "price_independent": true,
-          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
-          "scored_at": "2026-11-29T01:22:25.533374+00:00",
-          "weakest_factor_score": 50.25
-        },
-        "selection_review_growth_evidence": "none",
-        "selection_value_evidence": "retailer_listed_markdown_only",
-        "sequence_number": 1971,
-        "title": "گوشی کوک گیتار کینگ مدل MK-30",
-        "variant_label": "سفید - نقره ای"
-      },
-      "platforms": {
-        "aparat": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "bale": {
-          "attempt_started_at": "2026-11-29T06:41:19.206654+00:00",
-          "attempts": 1,
-          "status": "sent",
-          "updated_at": "2026-11-29T06:41:26.780471+00:00"
-        },
-        "eitaa": {
-          "attempts": 0,
-          "last_error": "credentials_not_configured",
-          "status": "not_connected",
-          "updated_at": "2026-11-29T06:41:19.206654+00:00"
-        },
-        "filo": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "rubika": {
-          "attempt_started_at": "2026-11-29T06:41:19.206654+00:00",
-          "attempts": 1,
-          "status": "sent",
-          "updated_at": "2026-11-29T06:41:29.966607+00:00"
-        },
-        "telegram": {
-          "attempt_started_at": "2026-11-29T06:41:19.206654+00:00",
-          "attempts": 1,
-          "status": "sent",
-          "updated_at": "2026-11-29T06:41:26.005207+00:00"
-        },
-        "youtube": {
-          "attempts": 0,
-          "status": "pending"
-        }
-      },
-      "product_id": "dkp-5580721",
-      "product_plan_cycle_id": "2026-11-29T04:30:12.793308+00:00",
-      "scheduled_at": "2026-11-29T06:36:28.770186+00:00",
-      "selected_at": "2026-11-29T01:22:31.614761+00:00",
-      "sequence_number": 1971,
-      "status": "published",
-      "updated_at": "2026-11-29T06:41:30.371501+00:00"
-    },
-    {
-      "attempt_count": 1,
       "content_id": "dkp-22052191",
       "content_type": "product",
       "last_attempt_at": "2026-11-29T07:31:26.004000+00:00",
@@ -50867,191 +50684,12 @@
       "sequence_number": 2170,
       "status": "published",
       "updated_at": "2026-12-05T13:07:14.123540+00:00"
-    }
-  ],
-  "content_delivery_last_enqueue_summary": {
-    "added": 1,
-    "at": "2026-12-05T09:06:41.431243+00:00",
-    "queue_evicted": 0,
-    "queue_size": 9,
-    "skipped": 0
-  },
-  "content_delivery_queue": {
-    "dkp-17619067": {
-      "attempt_count": 0,
-      "content_id": "dkp-17619067",
-      "content_type": "product",
-      "next_attempt_at": "2026-12-05T14:31:14.122262+00:00",
-      "payload": {
-        "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-17619067%2F",
-        "availability": "in_stock",
-        "availability_source": "digikala_api",
-        "caption_experiment_id": "offerchin-caption-v1",
-        "caption_variant": "B",
-        "catalog_best_selling_category_id": "204",
-        "catalog_best_selling_category_name": "دوربین های امنیتی و نظارتی",
-        "catalog_best_selling_rank": 3,
-        "catalog_best_selling_ranks_by_category": {
-          "204": {
-            "category_name": "دوربین های امنیتی و نظارتی",
-            "observed_at": "2026-12-04T19:41:46.978387+00:00",
-            "rank": 3,
-            "rank_history": [
-              {
-                "category_name": "دوربین های امنیتی و نظارتی",
-                "observed_at": "2026-12-04T19:41:46.978387+00:00",
-                "rank": 3
-              }
-            ]
-          }
-        },
-        "catalog_cycle_completed_at": "2026-12-05T03:01:38.144446+00:00",
-        "catalog_cycle_snapshot_rank": 112,
-        "catalog_rank_observed_at": "2026-12-04T19:41:46.978387+00:00",
-        "catalog_sort_mode": "best_selling",
-        "category": "other",
-        "checked_at": "2026-12-05T03:09:44.809870+00:00",
-        "click_count_30d": 0,
-        "content_id": "dkp-17619067",
-        "creative_experiment_id": "offerchin-creative-v1",
-        "creative_variant": "A",
-        "current_demand_verified": false,
-        "current_price": 1996470,
-        "deal_expires_at": "",
-        "demand_observed_at": "",
-        "demand_signal_source": "",
-        "demand_window_hours": 18.2,
-        "discount_attractiveness_evidence": "live_retailer_markdown_only",
-        "discount_attractiveness_minimum_for_publication": 40.0,
-        "discount_attractiveness_score": 58.97,
-        "discount_percent": 36,
-        "discount_vs_30d_median_pct": 29,
-        "expiry_deadline_verified_directly": false,
-        "expiry_deadline_verified_from_site_card": false,
-        "expiry_estimated": false,
-        "expiry_source": "unavailable",
-        "has_affiliate_link": true,
-        "historical_deal_eligible": false,
-        "historical_discount_savings_toman": 811660,
-        "history_checked_at": "2026-12-05T03:10:53.634934+00:00",
-        "history_days": 4,
-        "history_end_day": "2026-12-05",
-        "history_high_toman": 2808130,
-        "history_low_toman": 1996470,
-        "history_median_toman": 2808130,
-        "history_source": "radar_daily_snapshots",
-        "history_stable_low_toman": 2808130,
-        "history_start_day": "2026-12-02",
-        "history_status": "pending_history",
-        "image_url": "https://dkstatics-public.digikala.com/digikala-products/7ccd83f7e1da828d6f8e1dfad4cf7bfb7a0d2ef6_1733325689.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90",
-        "market_price_advantage_pct": null,
-        "market_publish_blocked": false,
-        "market_status": "not_checked",
-        "market_value_status": "unknown",
-        "merchant": "دیجی‌کالا",
-        "offerchin_four_factor": {
-          "balanced_score": 59.5,
-          "dimensions": [
-            "live_demand",
-            "generality",
-            "discount_attractiveness"
-          ],
-          "discount_attractiveness": 58.97,
-          "discount_evidence": "live_retailer_markdown_only",
-          "generality": 44.0,
-          "generality_group": "pet_care",
-          "live_demand": 93.13,
-          "policy_version": "offerchin_three_factor_harmonic_v5",
-          "price_independent": true,
-          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
-          "scored_at": "2026-12-05T03:11:07.780953+00:00",
-          "weakest_factor_score": 44.0
-        },
-        "original_price": 3115330,
-        "pct_above_stable_low": -29,
-        "product_id": "dkp-17619067",
-        "product_url": "https://www.digikala.com/product/dkp-17619067/",
-        "promo_score": 31,
-        "publication_policy": "offerchin_three_factor_harmonic_v5",
-        "qualifies_as_deal": true,
-        "rating": 2.51,
-        "recent_review_growth_7d": 0,
-        "recent_review_growth_window": 0,
-        "review_count": 29,
-        "savings_toman": 1118860,
-        "selection_bestseller_category_count": 1,
-        "selection_bestseller_rank": 3,
-        "selection_bestseller_rank_improvement": 0,
-        "selection_demand_evidence": "digikala_native_bestseller_rank",
-        "selection_demand_quality": "direct_relative_sales_rank_not_units_sold",
-        "selection_demand_scope": "digikala_store_only",
-        "selection_discount_band": "1%+",
-        "selection_discount_floor": 1,
-        "selection_fallback_mode": "normal",
-        "selection_four_factor": {
-          "balanced_score": 59.5,
-          "dimensions": [
-            "live_demand",
-            "generality",
-            "discount_attractiveness"
-          ],
-          "discount_attractiveness": 58.97,
-          "discount_evidence": "live_retailer_markdown_only",
-          "generality": 44.0,
-          "generality_group": "pet_care",
-          "live_demand": 93.13,
-          "policy_version": "offerchin_three_factor_harmonic_v5",
-          "price_independent": true,
-          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
-          "scored_at": "2026-12-05T03:11:07.780953+00:00",
-          "weakest_factor_score": 44.0
-        },
-        "selection_review_growth_evidence": "none",
-        "selection_value_evidence": "retailer_listed_markdown_only",
-        "sequence_number": 2172,
-        "title": "دوربین امنیتی آنالوگ بی‌سیم مدل V380 با رزولوشن Full-HD 1080، حسگر CMOS، زاویه دید 110 درجه، قابلیت چرخش Pan و Tilt، بزرگنمایی اپتیکال و دیجیتال، دید در شب، ضبط صدا، شیار و محفظه ک"
-      },
-      "platforms": {
-        "aparat": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "bale": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "eitaa": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "filo": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "rubika": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "telegram": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "youtube": {
-          "attempts": 0,
-          "status": "pending"
-        }
-      },
-      "product_id": "dkp-17619067",
-      "product_plan_cycle_id": "2026-12-05T09:01:39.500705+00:00",
-      "scheduled_at": "2026-12-05T14:31:14.122262+00:00",
-      "selected_at": "2026-12-05T03:11:14.019930+00:00",
-      "sequence_number": 2172,
-      "status": "queued"
     },
-    "dkp-20866334": {
+    {
       "attempt_count": 0,
       "content_id": "dkp-20866334",
       "content_type": "product",
+      "last_detail": "recent_product_family_or_brand_cooldown",
       "next_attempt_at": "2026-12-05T13:52:14.122262+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-20866334%2F",
@@ -51246,6 +50884,187 @@
       "scheduled_at": "2026-12-05T13:52:14.122262+00:00",
       "selected_at": "2026-12-05T03:11:14.019930+00:00",
       "sequence_number": 2171,
+      "status": "stale_selection",
+      "updated_at": "2026-12-05T13:53:09.365234+00:00"
+    }
+  ],
+  "content_delivery_last_enqueue_summary": {
+    "added": 1,
+    "at": "2026-12-05T09:06:41.431243+00:00",
+    "queue_evicted": 0,
+    "queue_size": 9,
+    "skipped": 0
+  },
+  "content_delivery_queue": {
+    "dkp-17619067": {
+      "attempt_count": 0,
+      "content_id": "dkp-17619067",
+      "content_type": "product",
+      "next_attempt_at": "2026-12-05T14:31:14.122262+00:00",
+      "payload": {
+        "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-17619067%2F",
+        "availability": "in_stock",
+        "availability_source": "digikala_api",
+        "caption_experiment_id": "offerchin-caption-v1",
+        "caption_variant": "B",
+        "catalog_best_selling_category_id": "204",
+        "catalog_best_selling_category_name": "دوربین های امنیتی و نظارتی",
+        "catalog_best_selling_rank": 3,
+        "catalog_best_selling_ranks_by_category": {
+          "204": {
+            "category_name": "دوربین های امنیتی و نظارتی",
+            "observed_at": "2026-12-04T19:41:46.978387+00:00",
+            "rank": 3,
+            "rank_history": [
+              {
+                "category_name": "دوربین های امنیتی و نظارتی",
+                "observed_at": "2026-12-04T19:41:46.978387+00:00",
+                "rank": 3
+              }
+            ]
+          }
+        },
+        "catalog_cycle_completed_at": "2026-12-05T03:01:38.144446+00:00",
+        "catalog_cycle_snapshot_rank": 112,
+        "catalog_rank_observed_at": "2026-12-04T19:41:46.978387+00:00",
+        "catalog_sort_mode": "best_selling",
+        "category": "other",
+        "checked_at": "2026-12-05T03:09:44.809870+00:00",
+        "click_count_30d": 0,
+        "content_id": "dkp-17619067",
+        "creative_experiment_id": "offerchin-creative-v1",
+        "creative_variant": "A",
+        "current_demand_verified": false,
+        "current_price": 1996470,
+        "deal_expires_at": "",
+        "demand_observed_at": "",
+        "demand_signal_source": "",
+        "demand_window_hours": 18.2,
+        "discount_attractiveness_evidence": "live_retailer_markdown_only",
+        "discount_attractiveness_minimum_for_publication": 40.0,
+        "discount_attractiveness_score": 58.97,
+        "discount_percent": 36,
+        "discount_vs_30d_median_pct": 29,
+        "expiry_deadline_verified_directly": false,
+        "expiry_deadline_verified_from_site_card": false,
+        "expiry_estimated": false,
+        "expiry_source": "unavailable",
+        "has_affiliate_link": true,
+        "historical_deal_eligible": false,
+        "historical_discount_savings_toman": 811660,
+        "history_checked_at": "2026-12-05T03:10:53.634934+00:00",
+        "history_days": 4,
+        "history_end_day": "2026-12-05",
+        "history_high_toman": 2808130,
+        "history_low_toman": 1996470,
+        "history_median_toman": 2808130,
+        "history_source": "radar_daily_snapshots",
+        "history_stable_low_toman": 2808130,
+        "history_start_day": "2026-12-02",
+        "history_status": "pending_history",
+        "image_url": "https://dkstatics-public.digikala.com/digikala-products/7ccd83f7e1da828d6f8e1dfad4cf7bfb7a0d2ef6_1733325689.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90",
+        "market_price_advantage_pct": null,
+        "market_publish_blocked": false,
+        "market_status": "not_checked",
+        "market_value_status": "unknown",
+        "merchant": "دیجی‌کالا",
+        "offerchin_four_factor": {
+          "balanced_score": 59.5,
+          "dimensions": [
+            "live_demand",
+            "generality",
+            "discount_attractiveness"
+          ],
+          "discount_attractiveness": 58.97,
+          "discount_evidence": "live_retailer_markdown_only",
+          "generality": 44.0,
+          "generality_group": "pet_care",
+          "live_demand": 93.13,
+          "policy_version": "offerchin_three_factor_harmonic_v5",
+          "price_independent": true,
+          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
+          "scored_at": "2026-12-05T03:11:07.780953+00:00",
+          "weakest_factor_score": 44.0
+        },
+        "original_price": 3115330,
+        "pct_above_stable_low": -29,
+        "product_id": "dkp-17619067",
+        "product_url": "https://www.digikala.com/product/dkp-17619067/",
+        "promo_score": 31,
+        "publication_policy": "offerchin_three_factor_harmonic_v5",
+        "qualifies_as_deal": true,
+        "rating": 2.51,
+        "recent_review_growth_7d": 0,
+        "recent_review_growth_window": 0,
+        "review_count": 29,
+        "savings_toman": 1118860,
+        "selection_bestseller_category_count": 1,
+        "selection_bestseller_rank": 3,
+        "selection_bestseller_rank_improvement": 0,
+        "selection_demand_evidence": "digikala_native_bestseller_rank",
+        "selection_demand_quality": "direct_relative_sales_rank_not_units_sold",
+        "selection_demand_scope": "digikala_store_only",
+        "selection_discount_band": "1%+",
+        "selection_discount_floor": 1,
+        "selection_fallback_mode": "normal",
+        "selection_four_factor": {
+          "balanced_score": 59.5,
+          "dimensions": [
+            "live_demand",
+            "generality",
+            "discount_attractiveness"
+          ],
+          "discount_attractiveness": 58.97,
+          "discount_evidence": "live_retailer_markdown_only",
+          "generality": 44.0,
+          "generality_group": "pet_care",
+          "live_demand": 93.13,
+          "policy_version": "offerchin_three_factor_harmonic_v5",
+          "price_independent": true,
+          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
+          "scored_at": "2026-12-05T03:11:07.780953+00:00",
+          "weakest_factor_score": 44.0
+        },
+        "selection_review_growth_evidence": "none",
+        "selection_value_evidence": "retailer_listed_markdown_only",
+        "sequence_number": 2172,
+        "title": "دوربین امنیتی آنالوگ بی‌سیم مدل V380 با رزولوشن Full-HD 1080، حسگر CMOS، زاویه دید 110 درجه، قابلیت چرخش Pan و Tilt، بزرگنمایی اپتیکال و دیجیتال، دید در شب، ضبط صدا، شیار و محفظه ک"
+      },
+      "platforms": {
+        "aparat": {
+          "attempts": 0,
+          "status": "pending"
+        },
+        "bale": {
+          "attempts": 0,
+          "status": "pending"
+        },
+        "eitaa": {
+          "attempts": 0,
+          "status": "pending"
+        },
+        "filo": {
+          "attempts": 0,
+          "status": "pending"
+        },
+        "rubika": {
+          "attempts": 0,
+          "status": "pending"
+        },
+        "telegram": {
+          "attempts": 0,
+          "status": "pending"
+        },
+        "youtube": {
+          "attempts": 0,
+          "status": "pending"
+        }
+      },
+      "product_id": "dkp-17619067",
+      "product_plan_cycle_id": "2026-12-05T09:01:39.500705+00:00",
+      "scheduled_at": "2026-12-05T14:31:14.122262+00:00",
+      "selected_at": "2026-12-05T03:11:14.019930+00:00",
+      "sequence_number": 2172,
       "status": "queued"
     },
     "dkp-22868160": {
@@ -133936,7 +133755,7 @@
       "body": "برای وسایل خانه، ابتدا فضای نصب و مسیر عبور کالا را اندازه بگیر. عرض در، راه‌پله، آسانسور و محل قرارگیری را هم حساب کن. به ابعاد بسته‌بندی و خود محصول توجه کن؛ عکس‌ها همیشه مقیاس واقعی را نشان نمی‌دهند.",
       "content_fingerprint": "6879b6a9ecb7698c71449134da41ead6988530aa58471a198e4b2c075b49143d",
       "content_id": "editorial:measure-room-size",
-      "delivery_duration_seconds": 2.0,
+      "delivery_duration_seconds": 2.5,
       "delivery_event_id": "editorial:measure-room-size:sequence:1554",
       "destinations": {
         "aparat": {
@@ -133999,8 +133818,8 @@
       "attempt_count": 0,
       "content_id": "editorial:measure-room-size",
       "content_type": "editorial",
-      "delivery_duration_seconds": 2.0,
-      "delivery_started_at": "2026-12-05T13:07:15.454693+00:00",
+      "delivery_duration_seconds": 2.5,
+      "delivery_started_at": "2026-12-05T13:53:12.107539+00:00",
       "next_attempt_at": "2026-11-18T03:07:19.173867+00:00",
       "payload": {
         "body": "برای وسایل خانه، ابتدا فضای نصب و مسیر عبور کالا را اندازه بگیر. عرض در، راه‌پله، آسانسور و محل قرارگیری را هم حساب کن. به ابعاد بسته‌بندی و خود محصول توجه کن؛ عکس‌ها همیشه مقیاس واقعی را نشان نمی‌دهند.",
@@ -385959,11 +385778,15 @@
       "emergency_continuity_baseline_completed_at": "",
       "emergency_continuity_quality_score": null,
       "emergency_continuity_snapshot_sha256": "",
-      "expires_at": "",
-      "expiry_deadline_verified_directly": false,
+      "expires_at": "2026-12-05T13:48:21.175772+00:00",
+      "expiry_deadline_verified_directly": true,
       "expiry_deadline_verified_from_site_card": false,
       "expiry_estimated": false,
-      "expiry_source": "unavailable",
+      "expiry_last_direct_verification_at": "2026-12-05T13:48:21.175772+00:00",
+      "expiry_last_removal_check_at": "2026-12-05T13:48:21.175772+00:00",
+      "expiry_last_removal_check_result": "confirmed",
+      "expiry_reason": "price_mismatch",
+      "expiry_source": "live_product_stock_or_price",
       "expiry_status": "unknown",
       "filo_last_error": "",
       "filo_review_required": false,
@@ -385978,6 +385801,8 @@
       "history_days": 1,
       "history_status": "pending_history",
       "image_url": "https://dkstatics-public.digikala.com/digikala-products/4ce97cda3ea7086e51392ed596ad29cd22f0ab78_1787051002.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90",
+      "last_seen_current_price": 3400000,
+      "last_seen_in_stock": true,
       "market_price_advantage_pct": null,
       "market_price_checked_at": "",
       "market_reference_kind": "",
@@ -385988,6 +385813,17 @@
       "posted_current_price": 2563310,
       "posted_discount_percent": 25,
       "posted_original_price": 3400000,
+      "price_audit_invalidated_at": "2026-12-05T13:48:21.175772+00:00",
+      "price_audit_last_checked_at": "2026-12-05T13:48:21.175772+00:00",
+      "price_audit_live_price": 3400000,
+      "price_audit_mismatch_fields": [
+        "current_price"
+      ],
+      "price_audit_next_check_at": "2026-12-05T13:53:21.175772+00:00",
+      "price_audit_posted_original_price": 3400000,
+      "price_audit_posted_price": 2563310,
+      "price_audit_reason": "price_mismatch",
+      "price_audit_status": "invalidated",
       "product_url": "https://www.digikala.com/product/dkp-22522145/",
       "promo_score": 23,
       "publication_category": "kids_sports",
@@ -397683,7 +397519,8 @@
       "aparat_video_record_id": "74273563",
       "aparat_video_url": "https://www.aparat.com/v/hadi712",
       "aparat_visibility": "public",
-      "bale_expiry_status": "unknown",
+      "bale_expired_deleted_at": "2026-12-05T13:28:19.902363+00:00",
+      "bale_expiry_status": "already_absent",
       "bale_message_id": 2269,
       "bale_posted_at": "2026-11-18T05:03:58.479940+00:00",
       "bale_retention_deleted_at": "2026-11-25T15:17:51.916589+00:00",
@@ -397747,12 +397584,16 @@
       "emergency_continuity_baseline_completed_at": "",
       "emergency_continuity_quality_score": null,
       "emergency_continuity_snapshot_sha256": "",
-      "expires_at": "",
-      "expiry_deadline_verified_directly": false,
+      "expires_at": "2026-12-05T13:23:06.622165+00:00",
+      "expiry_deadline_verified_directly": true,
       "expiry_deadline_verified_from_site_card": false,
       "expiry_estimated": false,
-      "expiry_source": "unavailable",
-      "expiry_status": "unknown",
+      "expiry_last_direct_verification_at": "2026-12-05T13:23:06.622165+00:00",
+      "expiry_last_removal_check_at": "2026-12-05T13:23:06.622165+00:00",
+      "expiry_last_removal_check_result": "confirmed",
+      "expiry_reason": "price_mismatch",
+      "expiry_source": "live_product_stock_or_price",
+      "expiry_status": "delete_unavailable",
       "filo_last_error": "",
       "filo_review_required": false,
       "filo_submitted_at": "2026-11-18T05:06:09.337031+00:00",
@@ -397766,6 +397607,9 @@
       "history_days": 2,
       "history_status": "pending_history",
       "image_url": "https://dkstatics-public.digikala.com/digikala-products/19092d8d22d760b0ae43b43963d6f4f41d17bf1c_1789553036.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90",
+      "last_seen_current_price": 399760,
+      "last_seen_in_stock": true,
+      "last_seen_original_price": 526000,
       "market_price_advantage_pct": null,
       "market_price_checked_at": "",
       "market_reference_kind": "",
@@ -397776,6 +397620,20 @@
       "posted_current_price": 394680,
       "posted_discount_percent": 22,
       "posted_original_price": 506000,
+      "price_audit_invalidated_at": "2026-12-05T13:23:06.622165+00:00",
+      "price_audit_last_checked_at": "2026-12-05T13:23:06.622165+00:00",
+      "price_audit_live_original_price": 526000,
+      "price_audit_live_price": 399760,
+      "price_audit_mismatch_fields": [
+        "current_price",
+        "original_price",
+        "discount_percent"
+      ],
+      "price_audit_next_check_at": "2026-12-05T13:28:06.622165+00:00",
+      "price_audit_posted_original_price": 506000,
+      "price_audit_posted_price": 394680,
+      "price_audit_reason": "price_mismatch",
+      "price_audit_status": "invalidated",
       "product_url": "https://www.digikala.com/product/dkp-22750608/",
       "promo_score": 16,
       "publication_category": "digital_accessories",
@@ -397815,6 +397673,7 @@
       },
       "selection_review_growth_evidence": "none",
       "sequence_number": 1521,
+      "telegram_expiry_last_delete_error": "RuntimeError: Bad Request: message can't be deleted",
       "telegram_message_id": 1695,
       "telegram_posted_at": "2026-11-18T05:03:57.429739+00:00",
       "title": "گیره نگهدارنده کابل مدلWKZ58",
