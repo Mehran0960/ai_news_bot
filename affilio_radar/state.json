@@ -1,6 +1,6 @@
 {
-  "aparat_last_upload_attempt_at": "2026-12-05T06:58:32.970137+00:00",
-  "aparat_last_upload_success_at": "2026-12-05T06:58:37.027920+00:00",
+  "aparat_last_upload_attempt_at": "2026-12-05T07:41:13.637428+00:00",
+  "aparat_last_upload_success_at": "2026-12-05T07:41:17.562649+00:00",
   "catalog_sweep_handoff": {
     "deferred_ids": {},
     "last_handoff_at": "2026-12-05T03:03:22.985303+00:00",
@@ -545362,7 +545362,13 @@
       "youtube_upload_status": "skipped_stale_after_freshness_window"
     },
     "dkp-9854094": {
-      "aparat_upload_status": "pending",
+      "aparat_upload_started_at": "2026-12-05T07:41:13.637428+00:00",
+      "aparat_upload_status": "uploaded",
+      "aparat_uploaded_at": "2026-12-05T07:41:17.562649+00:00",
+      "aparat_video_hash": "aogx09a",
+      "aparat_video_record_id": "74542949",
+      "aparat_video_url": "https://www.aparat.com/v/aogx09a",
+      "aparat_visibility": "public",
       "bale_message_id": 3004,
       "bale_posted_at": "2026-12-05T07:39:13.798360+00:00",
       "brand": "لفو",
@@ -545486,8 +545492,16 @@
       "telegram_posted_at": "2026-12-05T07:39:12.984776+00:00",
       "title": "روغن بعد از موزدایی لفو مدل HERBAL حجم 220 میلی لیتر",
       "ts": 1796456345.161573,
-      "video_generation_status": "pending",
-      "youtube_upload_status": "pending"
+      "video_file_name": "offerchin-dkp-9854094.mp4",
+      "video_file_names": {
+        "aparat": "offerchin-dkp-9854094.mp4"
+      },
+      "video_generated_at": "2026-12-05T07:41:06.011764+00:00",
+      "video_generation_status": "generated",
+      "video_style_version": 7,
+      "youtube_last_error": "",
+      "youtube_skip_reason": "credentials_not_configured",
+      "youtube_upload_status": "skipped_unavailable"
     },
     "dkp-9863251": {
       "aparat_skip_reason": "selection_outside_freshness_window",
