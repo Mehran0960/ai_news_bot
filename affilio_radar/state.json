@@ -1,6 +1,6 @@
 {
-  "aparat_last_upload_attempt_at": "2026-12-05T17:05:11.940265+00:00",
-  "aparat_last_upload_success_at": "2026-12-05T17:05:17.718109+00:00",
+  "aparat_last_upload_attempt_at": "2026-12-05T17:45:14.196304+00:00",
+  "aparat_last_upload_success_at": "2026-12-05T17:45:17.132076+00:00",
   "catalog_sweep_handoff": {
     "deferred_ids": {},
     "last_handoff_at": "2026-12-05T15:03:20.216188+00:00",
@@ -325722,7 +325722,13 @@
       "youtube_upload_status": "skipped_stale_after_freshness_window"
     },
     "dkp-19904528": {
-      "aparat_upload_status": "pending",
+      "aparat_upload_started_at": "2026-12-05T17:45:14.196304+00:00",
+      "aparat_upload_status": "uploaded",
+      "aparat_uploaded_at": "2026-12-05T17:45:17.132076+00:00",
+      "aparat_video_hash": "epl1jr4",
+      "aparat_video_record_id": "74555698",
+      "aparat_video_url": "https://www.aparat.com/v/epl1jr4",
+      "aparat_visibility": "public",
       "bale_message_id": 3023,
       "bale_posted_at": "2026-12-05T17:43:24.653962+00:00",
       "brand": "پیلگون",
@@ -325846,8 +325852,16 @@
       "telegram_posted_at": "2026-12-05T17:43:23.332537+00:00",
       "title": "سلفون محافظ غذا پیلگون مدل K32 رول 50 متری",
       "ts": 1796492595.310282,
-      "video_generation_status": "pending",
-      "youtube_upload_status": "pending"
+      "video_file_name": "offerchin-dkp-19904528.mp4",
+      "video_file_names": {
+        "aparat": "offerchin-dkp-19904528.mp4"
+      },
+      "video_generated_at": "2026-12-05T17:45:08.173124+00:00",
+      "video_generation_status": "generated",
+      "video_style_version": 7,
+      "youtube_last_error": "",
+      "youtube_skip_reason": "credentials_not_configured",
+      "youtube_upload_status": "skipped_unavailable"
     },
     "dkp-19904911": {
       "aparat_skip_reason": "selection_outside_freshness_window",
