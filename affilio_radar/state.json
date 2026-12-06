@@ -1,6 +1,6 @@
 {
-  "aparat_last_upload_attempt_at": "2026-12-06T22:43:12.839217+00:00",
-  "aparat_last_upload_success_at": "2026-12-06T22:43:15.878677+00:00",
+  "aparat_last_upload_attempt_at": "2026-12-06T23:31:14.264619+00:00",
+  "aparat_last_upload_success_at": "2026-12-06T23:31:19.626653+00:00",
   "catalog_sweep_handoff": {
     "deferred_ids": {},
     "last_handoff_at": "2026-12-06T21:43:31.294542+00:00",
@@ -306621,7 +306621,13 @@
       "youtube_upload_status": "skipped_stale_after_freshness_window"
     },
     "dkp-21456114": {
-      "aparat_upload_status": "pending",
+      "aparat_upload_started_at": "2026-12-06T23:31:14.264619+00:00",
+      "aparat_upload_status": "uploaded",
+      "aparat_uploaded_at": "2026-12-06T23:31:19.626653+00:00",
+      "aparat_video_hash": "fcrhr67",
+      "aparat_video_record_id": "74584179",
+      "aparat_video_url": "https://www.aparat.com/v/fcrhr67",
+      "aparat_visibility": "public",
       "bale_message_id": 3072,
       "bale_posted_at": "2026-12-06T23:29:15.941824+00:00",
       "brand": "افراتین",
@@ -306745,8 +306751,16 @@
       "telegram_posted_at": "2026-12-06T23:29:15.131523+00:00",
       "title": "بلوز آستین سه ربع یقه گرد زنانه افراتین مدل آنا پلنگی راه دار",
       "ts": 1796599746.863929,
-      "video_generation_status": "pending",
-      "youtube_upload_status": "pending"
+      "video_file_name": "offerchin-dkp-21456114.mp4",
+      "video_file_names": {
+        "aparat": "offerchin-dkp-21456114.mp4"
+      },
+      "video_generated_at": "2026-12-06T23:31:06.641113+00:00",
+      "video_generation_status": "generated",
+      "video_style_version": 7,
+      "youtube_last_error": "",
+      "youtube_skip_reason": "credentials_not_configured",
+      "youtube_upload_status": "skipped_unavailable"
     },
     "dkp-21458835": {
       "aparat_upload_started_at": "2026-11-17T19:31:07.006397+00:00",
