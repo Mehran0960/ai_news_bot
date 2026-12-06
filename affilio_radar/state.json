@@ -1,6 +1,6 @@
 {
-  "aparat_last_upload_attempt_at": "2026-12-06T14:35:15.127015+00:00",
-  "aparat_last_upload_success_at": "2026-12-06T14:35:19.217715+00:00",
+  "aparat_last_upload_attempt_at": "2026-12-06T15:27:09.290423+00:00",
+  "aparat_last_upload_success_at": "2026-12-06T15:27:15.356548+00:00",
   "catalog_sweep_handoff": {
     "deferred_ids": {},
     "last_handoff_at": "2026-12-06T15:23:14.567926+00:00",
@@ -352117,7 +352117,13 @@
       "youtube_upload_status": "skipped_stale_after_freshness_window"
     },
     "dkp-22630293": {
-      "aparat_upload_status": "pending",
+      "aparat_upload_started_at": "2026-12-06T15:27:09.290423+00:00",
+      "aparat_upload_status": "uploaded",
+      "aparat_uploaded_at": "2026-12-06T15:27:15.356548+00:00",
+      "aparat_video_hash": "lfl0a79",
+      "aparat_video_record_id": "74576411",
+      "aparat_video_url": "https://www.aparat.com/v/lfl0a79",
+      "aparat_visibility": "public",
       "bale_message_id": 3052,
       "bale_posted_at": "2026-12-06T15:26:12.201485+00:00",
       "brand": "جک اند جونز",
@@ -352241,8 +352247,16 @@
       "telegram_posted_at": "2026-12-06T15:26:11.579032+00:00",
       "title": "شلوار جاگر مردانه مدل طبیعت گردی پلی‌آمید جک اند جونز",
       "ts": 1796570762.895066,
-      "video_generation_status": "pending",
-      "youtube_upload_status": "pending"
+      "video_file_name": "offerchin-dkp-22630293.mp4",
+      "video_file_names": {
+        "aparat": "offerchin-dkp-22630293.mp4"
+      },
+      "video_generated_at": "2026-12-06T15:27:00.766793+00:00",
+      "video_generation_status": "generated",
+      "video_style_version": 7,
+      "youtube_last_error": "",
+      "youtube_skip_reason": "credentials_not_configured",
+      "youtube_upload_status": "skipped_unavailable"
     },
     "dkp-22630798": {
       "aparat_upload_started_at": "2026-11-24T17:03:55.381194+00:00",
