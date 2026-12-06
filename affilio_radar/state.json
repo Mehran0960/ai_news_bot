@@ -1,6 +1,6 @@
 {
-  "aparat_last_upload_attempt_at": "2026-12-06T11:55:09.693083+00:00",
-  "aparat_last_upload_success_at": "2026-12-06T11:55:13.467353+00:00",
+  "aparat_last_upload_attempt_at": "2026-12-06T12:33:07.742124+00:00",
+  "aparat_last_upload_success_at": "2026-12-06T12:33:11.279957+00:00",
   "catalog_sweep_handoff": {
     "deferred_ids": {},
     "last_handoff_at": "2026-12-06T09:03:14.749807+00:00",
@@ -307468,7 +307468,13 @@
       "youtube_upload_status": "skipped_stale_after_freshness_window"
     },
     "dkp-21339698": {
-      "aparat_upload_status": "pending",
+      "aparat_upload_started_at": "2026-12-06T12:33:07.742124+00:00",
+      "aparat_upload_status": "uploaded",
+      "aparat_uploaded_at": "2026-12-06T12:33:11.279957+00:00",
+      "aparat_video_hash": "goohbtw",
+      "aparat_video_record_id": "74573237",
+      "aparat_video_url": "https://www.aparat.com/v/goohbtw",
+      "aparat_visibility": "public",
       "bale_message_id": 3048,
       "bale_posted_at": "2026-12-06T12:31:10.853254+00:00",
       "brand": "هیلمرز",
@@ -307592,8 +307598,16 @@
       "telegram_posted_at": "2026-12-06T12:31:10.503453+00:00",
       "title": "آبمیوه‌گیری چند کاره هیلمرز مدل H-JC1640",
       "ts": 1796560264.207261,
-      "video_generation_status": "pending",
-      "youtube_upload_status": "pending"
+      "video_file_name": "offerchin-dkp-21339698.mp4",
+      "video_file_names": {
+        "aparat": "offerchin-dkp-21339698.mp4"
+      },
+      "video_generated_at": "2026-12-06T12:33:02.769336+00:00",
+      "video_generation_status": "generated",
+      "video_style_version": 7,
+      "youtube_last_error": "",
+      "youtube_skip_reason": "credentials_not_configured",
+      "youtube_upload_status": "skipped_unavailable"
     },
     "dkp-21373772": {
       "aparat_upload_started_at": "2026-12-06T09:47:10.169847+00:00",
