@@ -1,6 +1,6 @@
 {
-  "aparat_last_upload_attempt_at": "2026-12-06T15:27:09.290423+00:00",
-  "aparat_last_upload_success_at": "2026-12-06T15:27:15.356548+00:00",
+  "aparat_last_upload_attempt_at": "2026-12-06T16:11:09.112490+00:00",
+  "aparat_last_upload_success_at": "2026-12-06T16:11:15.658222+00:00",
   "catalog_sweep_handoff": {
     "deferred_ids": {},
     "last_handoff_at": "2026-12-06T15:23:14.567926+00:00",
@@ -232110,7 +232110,13 @@
       "youtube_upload_status": "skipped_stale_after_freshness_window"
     },
     "dkp-12302215": {
-      "aparat_upload_status": "pending",
+      "aparat_upload_started_at": "2026-12-06T16:11:09.112490+00:00",
+      "aparat_upload_status": "uploaded",
+      "aparat_uploaded_at": "2026-12-06T16:11:15.658222+00:00",
+      "aparat_video_hash": "lan017u",
+      "aparat_video_record_id": "74577235",
+      "aparat_video_url": "https://www.aparat.com/v/lan017u",
+      "aparat_visibility": "public",
       "bale_message_id": 3054,
       "bale_posted_at": "2026-12-06T16:09:12.709614+00:00",
       "brand": "لفو",
@@ -232234,8 +232240,16 @@
       "telegram_posted_at": "2026-12-06T16:09:12.164825+00:00",
       "title": "محلول افتر شیو لفو کد 15 حجم 165 میلی لیتر",
       "ts": 1796573343.597148,
-      "video_generation_status": "pending",
-      "youtube_upload_status": "pending"
+      "video_file_name": "offerchin-dkp-12302215.mp4",
+      "video_file_names": {
+        "aparat": "offerchin-dkp-12302215.mp4"
+      },
+      "video_generated_at": "2026-12-06T16:11:02.526222+00:00",
+      "video_generation_status": "generated",
+      "video_style_version": 7,
+      "youtube_last_error": "",
+      "youtube_skip_reason": "credentials_not_configured",
+      "youtube_upload_status": "skipped_unavailable"
     },
     "dkp-12303009": {
       "aparat_upload_started_at": "2026-11-21T22:09:39.914080+00:00",
