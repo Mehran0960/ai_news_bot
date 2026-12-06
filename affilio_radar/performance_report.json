@@ -1,7 +1,7 @@
 {
   "approved_commission": null,
   "caption_experiment_assignment_active": true,
-  "caption_experiment_assignment_coverage_percent": 42.19,
+  "caption_experiment_assignment_coverage_percent": 42.5,
   "caption_experiment_attribution_active": false,
   "caption_experiment_attribution_supported_by_worker": true,
   "caption_experiment_measurement_status": "blocked_live_cta_bypasses_click_tracker",
@@ -12,7 +12,7 @@
       "clicks_per_published_post": null,
       "ctr": null,
       "orders": null,
-      "published_posts": 328,
+      "published_posts": 333,
       "sales_amount": null,
       "tracked_clicks_30d": null
     },
@@ -21,7 +21,7 @@
       "clicks_per_published_post": null,
       "ctr": null,
       "orders": null,
-      "published_posts": 372,
+      "published_posts": 375,
       "sales_amount": null,
       "tracked_clicks_30d": null
     }
@@ -34,7 +34,7 @@
       "clicks_per_published_post": null,
       "ctr": null,
       "orders": null,
-      "published_posts": 403,
+      "published_posts": 408,
       "sales_amount": null,
       "tracked_clicks_30d": null
     },
@@ -43,20 +43,20 @@
       "clicks_per_published_post": null,
       "ctr": null,
       "orders": null,
-      "published_posts": 394,
+      "published_posts": 397,
       "sales_amount": null,
       "tracked_clicks_30d": null
     }
   },
   "ctr": null,
   "experiment_assignment_active": true,
-  "experiment_assignment_coverage_percent": 48.04,
+  "experiment_assignment_coverage_percent": 48.32,
   "experiment_attribution_active": false,
   "experiment_attribution_available": true,
   "experiment_attribution_supported_by_worker": true,
   "experiment_measurement_status": "blocked_live_cta_bypasses_click_tracker",
   "experiment_publication_status": "partially_assigned",
-  "generated_at": "2026-12-06T09:06:01.493059+00:00",
+  "generated_at": "2026-12-06T14:53:03.223892+00:00",
   "impressions": null,
   "interpretation": "Tracked clicks and clicks per published post are descriptive signals, not CTR or causal lift. Live purchase buttons intentionally use direct Affilio URLs and bypass the Cloudflare click tracker; Worker capability and historical tagged events do not establish attribution for current live CTAs. Official Affilio SubID support or an order/report export is required for verified source attribution. Impressions, orders, sales and commission are not inferred from clicks.",
   "live_purchase_attribution_blocker": "requires_official_affilio_subid_or_report_export",
@@ -64,18 +64,18 @@
   "live_purchase_link_mode": "direct_affilio_link",
   "live_purchase_source_attribution_available": false,
   "orders": null,
-  "published_caption_experiment_posts": 700,
-  "published_experiment_posts": 797,
+  "published_caption_experiment_posts": 708,
+  "published_experiment_posts": 805,
   "published_posts_by_caption_variant": {
-    "offerchin-caption-v1:A": 328,
-    "offerchin-caption-v1:B": 372
+    "offerchin-caption-v1:A": 333,
+    "offerchin-caption-v1:B": 375
   },
   "published_posts_by_platform": {
     "aparat": 41,
-    "bale": 1650,
-    "rubika": 814,
-    "telegram": 1657,
-    "youtube": 233
+    "bale": 1657,
+    "rubika": 822,
+    "telegram": 1664,
+    "youtube": 234
   },
   "published_posts_by_product": {
     "dkp-10002173": {
@@ -1971,20 +1971,22 @@
       "selection_demand_quality": null
     },
     "dkp-12498765": {
-      "bestseller_category_count": 0,
-      "bestseller_rank": null,
-      "caption_experiment_id": "",
-      "caption_variant": "",
-      "creative_experiment_id": "",
-      "creative_variant": "",
+      "bestseller_category_count": 1,
+      "bestseller_rank": 1,
+      "caption_experiment_id": "offerchin-caption-v1",
+      "caption_variant": "B",
+      "creative_experiment_id": "offerchin-creative-v1",
+      "creative_variant": "A",
       "delivery_status": {
         "bale": "sent",
+        "eitaa": "not_connected",
+        "rubika": "sent",
         "telegram": "sent"
       },
       "demand_evidence_scope": "legacy_unknown",
-      "discount_percent": 58,
-      "selection_demand_evidence": null,
-      "selection_demand_quality": null
+      "discount_percent": 42,
+      "selection_demand_evidence": "digikala_native_bestseller_rank",
+      "selection_demand_quality": "direct_relative_sales_rank_not_units_sold"
     },
     "dkp-12505294": {
       "bestseller_category_count": 0,
@@ -6715,6 +6717,24 @@
       },
       "demand_evidence_scope": "legacy_unknown",
       "discount_percent": 48,
+      "selection_demand_evidence": "digikala_native_bestseller_rank",
+      "selection_demand_quality": "direct_relative_sales_rank_not_units_sold"
+    },
+    "dkp-17934943": {
+      "bestseller_category_count": 1,
+      "bestseller_rank": 6,
+      "caption_experiment_id": "offerchin-caption-v1",
+      "caption_variant": "A",
+      "creative_experiment_id": "offerchin-creative-v1",
+      "creative_variant": "B",
+      "delivery_status": {
+        "bale": "sent",
+        "eitaa": "not_connected",
+        "rubika": "sent",
+        "telegram": "sent"
+      },
+      "demand_evidence_scope": "legacy_unknown",
+      "discount_percent": 27,
       "selection_demand_evidence": "digikala_native_bestseller_rank",
       "selection_demand_quality": "direct_relative_sales_rank_not_units_sold"
     },
@@ -11933,6 +11953,24 @@
       "selection_demand_evidence": null,
       "selection_demand_quality": null
     },
+    "dkp-21205883": {
+      "bestseller_category_count": 1,
+      "bestseller_rank": 9,
+      "caption_experiment_id": "offerchin-caption-v1",
+      "caption_variant": "A",
+      "creative_experiment_id": "offerchin-creative-v1",
+      "creative_variant": "B",
+      "delivery_status": {
+        "bale": "sent",
+        "eitaa": "not_connected",
+        "rubika": "sent",
+        "telegram": "sent"
+      },
+      "demand_evidence_scope": "legacy_unknown",
+      "discount_percent": 32,
+      "selection_demand_evidence": "digikala_native_bestseller_rank",
+      "selection_demand_quality": "direct_relative_sales_rank_not_units_sold"
+    },
     "dkp-2122020": {
       "bestseller_category_count": 1,
       "bestseller_rank": 29,
@@ -12386,6 +12424,42 @@
       "discount_percent": 48,
       "selection_demand_evidence": null,
       "selection_demand_quality": null
+    },
+    "dkp-21339698": {
+      "bestseller_category_count": 1,
+      "bestseller_rank": 8,
+      "caption_experiment_id": "offerchin-caption-v1",
+      "caption_variant": "B",
+      "creative_experiment_id": "offerchin-creative-v1",
+      "creative_variant": "A",
+      "delivery_status": {
+        "bale": "sent",
+        "eitaa": "not_connected",
+        "rubika": "sent",
+        "telegram": "sent"
+      },
+      "demand_evidence_scope": "legacy_unknown",
+      "discount_percent": 30,
+      "selection_demand_evidence": "digikala_native_bestseller_rank",
+      "selection_demand_quality": "direct_relative_sales_rank_not_units_sold"
+    },
+    "dkp-21373772": {
+      "bestseller_category_count": 1,
+      "bestseller_rank": 7,
+      "caption_experiment_id": "offerchin-caption-v1",
+      "caption_variant": "A",
+      "creative_experiment_id": "offerchin-creative-v1",
+      "creative_variant": "A",
+      "delivery_status": {
+        "bale": "sent",
+        "eitaa": "not_connected",
+        "rubika": "sent",
+        "telegram": "sent"
+      },
+      "demand_evidence_scope": "legacy_unknown",
+      "discount_percent": 40,
+      "selection_demand_evidence": "digikala_native_bestseller_rank",
+      "selection_demand_quality": "direct_relative_sales_rank_not_units_sold"
     },
     "dkp-21405176": {
       "bestseller_category_count": 0,
@@ -15246,6 +15320,24 @@
       "discount_percent": 75,
       "selection_demand_evidence": null,
       "selection_demand_quality": null
+    },
+    "dkp-22084283": {
+      "bestseller_category_count": 1,
+      "bestseller_rank": 13,
+      "caption_experiment_id": "offerchin-caption-v1",
+      "caption_variant": "A",
+      "creative_experiment_id": "offerchin-creative-v1",
+      "creative_variant": "A",
+      "delivery_status": {
+        "bale": "sent",
+        "eitaa": "not_connected",
+        "rubika": "sent",
+        "telegram": "sent"
+      },
+      "demand_evidence_scope": "legacy_unknown",
+      "discount_percent": 65,
+      "selection_demand_evidence": "digikala_native_bestseller_rank",
+      "selection_demand_quality": "direct_relative_sales_rank_not_units_sold"
     },
     "dkp-22084696": {
       "bestseller_category_count": 0,
@@ -25279,6 +25371,24 @@
       "selection_demand_evidence": null,
       "selection_demand_quality": null
     },
+    "dkp-4640717": {
+      "bestseller_category_count": 1,
+      "bestseller_rank": 13,
+      "caption_experiment_id": "offerchin-caption-v1",
+      "caption_variant": "B",
+      "creative_experiment_id": "offerchin-creative-v1",
+      "creative_variant": "B",
+      "delivery_status": {
+        "bale": "sent",
+        "eitaa": "not_connected",
+        "rubika": "sent",
+        "telegram": "sent"
+      },
+      "demand_evidence_scope": "legacy_unknown",
+      "discount_percent": 57,
+      "selection_demand_evidence": "digikala_native_bestseller_rank",
+      "selection_demand_quality": "direct_relative_sales_rank_not_units_sold"
+    },
     "dkp-4645635": {
       "bestseller_category_count": 0,
       "bestseller_rank": null,
@@ -28726,6 +28836,24 @@
       "selection_demand_evidence": "digikala_native_bestseller_rank",
       "selection_demand_quality": "direct_relative_sales_rank_not_units_sold"
     },
+    "dkp-925473": {
+      "bestseller_category_count": 1,
+      "bestseller_rank": 4,
+      "caption_experiment_id": "offerchin-caption-v1",
+      "caption_variant": "A",
+      "creative_experiment_id": "offerchin-creative-v1",
+      "creative_variant": "A",
+      "delivery_status": {
+        "bale": "sent",
+        "eitaa": "not_connected",
+        "rubika": "sent",
+        "telegram": "sent"
+      },
+      "demand_evidence_scope": "legacy_unknown",
+      "discount_percent": 41,
+      "selection_demand_evidence": "digikala_native_bestseller_rank",
+      "selection_demand_quality": "direct_relative_sales_rank_not_units_sold"
+    },
     "dkp-931275": {
       "bestseller_category_count": 0,
       "bestseller_rank": null,
@@ -29363,10 +29491,10 @@
     }
   },
   "published_posts_by_variant": {
-    "offerchin-creative-v1:A": 403,
-    "offerchin-creative-v1:B": 394
+    "offerchin-creative-v1:A": 408,
+    "offerchin-creative-v1:B": 397
   },
-  "published_product_count": 1659,
+  "published_product_count": 1666,
   "sales_amount": null,
   "sales_data_status": "unavailable_until_official_Affilio_report_or_export_is_connected",
   "source_attribution_available": false,
@@ -29414,8 +29542,8 @@
   "tracked_clicks_with_experiment_attribution": 0,
   "tracked_clicks_without_caption_experiment_attribution": 21,
   "tracked_clicks_without_experiment_attribution": 21,
-  "unassigned_caption_experiment_posts": 959,
-  "unassigned_published_posts": 862,
+  "unassigned_caption_experiment_posts": 958,
+  "unassigned_published_posts": 861,
   "window_days": 30,
   "worker_source_attribution_available": true
 }
