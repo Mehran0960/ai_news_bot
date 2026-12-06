@@ -1,6 +1,6 @@
 {
-  "aparat_last_upload_attempt_at": "2026-12-06T21:11:18.217792+00:00",
-  "aparat_last_upload_success_at": "2026-12-06T21:11:23.853682+00:00",
+  "aparat_last_upload_attempt_at": "2026-12-06T21:55:10.974917+00:00",
+  "aparat_last_upload_success_at": "2026-12-06T21:55:14.037338+00:00",
   "catalog_sweep_handoff": {
     "deferred_ids": {},
     "last_handoff_at": "2026-12-06T21:43:31.294542+00:00",
@@ -250039,7 +250039,13 @@
       "youtube_upload_status": "skipped_stale_after_freshness_window"
     },
     "dkp-15765330": {
-      "aparat_upload_status": "pending",
+      "aparat_upload_started_at": "2026-12-06T21:55:10.974917+00:00",
+      "aparat_upload_status": "uploaded",
+      "aparat_uploaded_at": "2026-12-06T21:55:14.037338+00:00",
+      "aparat_video_hash": "nuz7q17",
+      "aparat_video_record_id": "74583373",
+      "aparat_video_url": "https://www.aparat.com/v/nuz7q17",
+      "aparat_visibility": "public",
       "bale_message_id": 3069,
       "bale_posted_at": "2026-12-06T21:53:09.608457+00:00",
       "brand": "",
@@ -250163,8 +250169,16 @@
       "telegram_posted_at": "2026-12-06T21:53:09.189184+00:00",
       "title": "کفش فوتسال مردانه طرح پوما مدل نیم جورابی",
       "ts": 1796593981.163801,
-      "video_generation_status": "pending",
-      "youtube_upload_status": "pending"
+      "video_file_name": "offerchin-dkp-15765330.mp4",
+      "video_file_names": {
+        "aparat": "offerchin-dkp-15765330.mp4"
+      },
+      "video_generated_at": "2026-12-06T21:55:06.071515+00:00",
+      "video_generation_status": "generated",
+      "video_style_version": 7,
+      "youtube_last_error": "",
+      "youtube_skip_reason": "credentials_not_configured",
+      "youtube_upload_status": "skipped_unavailable"
     },
     "dkp-1579753": {
       "aparat_skip_reason": "selection_outside_freshness_window",
@@ -326047,7 +326061,8 @@
       "aparat_video_record_id": "74575505",
       "aparat_video_url": "https://www.aparat.com/v/xxw45y9",
       "aparat_visibility": "public",
-      "bale_expiry_status": "unknown",
+      "bale_expired_deleted_at": "2026-12-06T21:52:59.694270+00:00",
+      "bale_expiry_status": "already_absent",
       "bale_message_id": 3051,
       "bale_posted_at": "2026-12-06T14:33:12.715100+00:00",
       "brand": "نشر خرچنگ",
@@ -326107,6 +326122,7 @@
       "emergency_continuity_baseline_completed_at": "",
       "emergency_continuity_quality_score": null,
       "emergency_continuity_snapshot_sha256": "",
+      "expired_deleted_at": "2026-12-06T21:52:59.694270+00:00",
       "expires_at": "2026-12-06T21:03:08.246951+00:00",
       "expiry_deadline_verified_directly": true,
       "expiry_deadline_verified_from_site_card": false,
@@ -326116,7 +326132,7 @@
       "expiry_last_removal_check_result": "confirmed",
       "expiry_reason": "price_mismatch",
       "expiry_source": "live_product_stock_or_price",
-      "expiry_status": "unknown",
+      "expiry_status": "already_absent",
       "filo_last_error": "",
       "filo_review_required": false,
       "filo_submitted_at": "2026-12-06T14:37:19.381989+00:00",
@@ -402976,6 +402992,7 @@
       "emergency_continuity_baseline_completed_at": "",
       "emergency_continuity_quality_score": null,
       "emergency_continuity_snapshot_sha256": "",
+      "expired_deleted_at": "2026-12-06T21:52:59.694270+00:00",
       "expires_at": "2026-12-06T20:02:57.865150+00:00",
       "expiry_deadline_verified_directly": true,
       "expiry_deadline_verified_from_site_card": false,
@@ -402985,7 +403002,7 @@
       "expiry_last_removal_check_result": "confirmed",
       "expiry_reason": "price_mismatch",
       "expiry_source": "live_product_stock_or_price",
-      "expiry_status": "unknown",
+      "expiry_status": "already_absent",
       "filo_last_error": "",
       "filo_review_required": false,
       "filo_submitted_at": "2026-12-05T19:12:40.213508+00:00",
