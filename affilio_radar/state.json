@@ -1,6 +1,6 @@
 {
-  "aparat_last_upload_attempt_at": "2026-12-06T19:01:12.952459+00:00",
-  "aparat_last_upload_success_at": "2026-12-06T19:01:16.662088+00:00",
+  "aparat_last_upload_attempt_at": "2026-12-06T19:47:08.350773+00:00",
+  "aparat_last_upload_success_at": "2026-12-06T19:47:12.677910+00:00",
   "catalog_sweep_handoff": {
     "deferred_ids": {},
     "last_handoff_at": "2026-12-06T15:23:14.567926+00:00",
@@ -283954,7 +283954,13 @@
       "youtube_upload_status": "skipped_stale_after_freshness_window"
     },
     "dkp-20124552": {
-      "aparat_upload_status": "pending",
+      "aparat_upload_started_at": "2026-12-06T19:47:08.350773+00:00",
+      "aparat_upload_status": "uploaded",
+      "aparat_uploaded_at": "2026-12-06T19:47:12.677910+00:00",
+      "aparat_video_hash": "jivjwt5",
+      "aparat_video_record_id": "74581309",
+      "aparat_video_url": "https://www.aparat.com/v/jivjwt5",
+      "aparat_visibility": "public",
       "bale_message_id": 3064,
       "bale_posted_at": "2026-12-06T19:45:18.678297+00:00",
       "brand": "لنوو",
@@ -284078,8 +284084,16 @@
       "telegram_posted_at": "2026-12-06T19:45:15.349466+00:00",
       "title": "لپ‌تاپ لنوو مدل IdeaPad Slim 3 15IRH10، پردازنده Core i7-13620H، رم 16GB DDR5 با فرکانس 4800 مگاهرتز، حافظه 512GB SSD NVMe، نمایشگر 15.3 اینچی IPS با وضوح WUXGA و نرخ نوسازی 60 هرت",
       "ts": 1796586307.497597,
-      "video_generation_status": "pending",
-      "youtube_upload_status": "pending"
+      "video_file_name": "offerchin-dkp-20124552.mp4",
+      "video_file_names": {
+        "aparat": "offerchin-dkp-20124552.mp4"
+      },
+      "video_generated_at": "2026-12-06T19:47:01.746152+00:00",
+      "video_generation_status": "generated",
+      "video_style_version": 7,
+      "youtube_last_error": "",
+      "youtube_skip_reason": "credentials_not_configured",
+      "youtube_upload_status": "skipped_unavailable"
     },
     "dkp-20125474": {
       "aparat_upload_started_at": "2026-11-28T23:22:17.952131+00:00",
