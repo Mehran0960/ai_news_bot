@@ -1,6 +1,6 @@
 {
-  "aparat_last_upload_attempt_at": "2026-12-07T20:29:17.868315+00:00",
-  "aparat_last_upload_success_at": "2026-12-07T20:29:31.523624+00:00",
+  "aparat_last_upload_attempt_at": "2026-12-07T21:09:21.131551+00:00",
+  "aparat_last_upload_success_at": "2026-12-07T21:09:25.463699+00:00",
   "catalog_sweep_handoff": {
     "deferred_ids": {},
     "last_handoff_at": "2026-12-07T19:55:07.000247+00:00",
@@ -311823,7 +311823,13 @@
       "youtube_upload_status": "skipped_stale_after_freshness_window"
     },
     "dkp-20854702": {
-      "aparat_upload_status": "pending",
+      "aparat_upload_started_at": "2026-12-07T21:09:21.131551+00:00",
+      "aparat_upload_status": "uploaded",
+      "aparat_uploaded_at": "2026-12-07T21:09:25.463699+00:00",
+      "aparat_video_hash": "jhu1o01",
+      "aparat_video_record_id": "74604638",
+      "aparat_video_url": "https://www.aparat.com/v/jhu1o01",
+      "aparat_visibility": "public",
       "bale_message_id": 3113,
       "bale_posted_at": "2026-12-07T21:07:14.144680+00:00",
       "brand": "پاکشوما",
@@ -311947,8 +311953,16 @@
       "telegram_posted_at": "2026-12-07T21:07:13.515186+00:00",
       "title": "جاروبرقی 2500 وات پاکشوما مدل D1 G",
       "ts": 1796677626.341141,
-      "video_generation_status": "pending",
-      "youtube_upload_status": "pending"
+      "video_file_name": "offerchin-dkp-20854702.mp4",
+      "video_file_names": {
+        "aparat": "offerchin-dkp-20854702.mp4"
+      },
+      "video_generated_at": "2026-12-07T21:09:13.038769+00:00",
+      "video_generation_status": "generated",
+      "video_style_version": 7,
+      "youtube_last_error": "",
+      "youtube_skip_reason": "credentials_not_configured",
+      "youtube_upload_status": "skipped_unavailable"
     },
     "dkp-20865598": {
       "aparat_skip_reason": "selection_outside_freshness_window",
