@@ -1,6 +1,6 @@
 {
-  "aparat_last_upload_attempt_at": "2026-12-07T18:05:13.439016+00:00",
-  "aparat_last_upload_success_at": "2026-12-07T18:05:17.723318+00:00",
+  "aparat_last_upload_attempt_at": "2026-12-07T18:53:19.250843+00:00",
+  "aparat_last_upload_success_at": "2026-12-07T18:53:23.469052+00:00",
   "catalog_sweep_handoff": {
     "deferred_ids": {},
     "last_handoff_at": "2026-12-07T16:23:06.920770+00:00",
@@ -381513,7 +381513,13 @@
       "youtube_upload_status": "skipped_stale_after_freshness_window"
     },
     "dkp-22855043": {
-      "aparat_upload_status": "pending",
+      "aparat_upload_started_at": "2026-12-07T18:53:19.250843+00:00",
+      "aparat_upload_status": "uploaded",
+      "aparat_uploaded_at": "2026-12-07T18:53:23.469052+00:00",
+      "aparat_video_hash": "ffpzolr",
+      "aparat_video_record_id": "74602232",
+      "aparat_video_url": "https://www.aparat.com/v/ffpzolr",
+      "aparat_visibility": "public",
       "bale_message_id": 3108,
       "bale_posted_at": "2026-12-07T18:51:15.327279+00:00",
       "brand": "",
@@ -381637,8 +381643,16 @@
       "telegram_posted_at": "2026-12-07T18:51:11.555798+00:00",
       "title": "پیراهن زنانه زنانه آستین سه‌ربع مدل زنگوله‌ای",
       "ts": 1796669464.413735,
-      "video_generation_status": "pending",
-      "youtube_upload_status": "pending"
+      "video_file_name": "offerchin-dkp-22855043.mp4",
+      "video_file_names": {
+        "aparat": "offerchin-dkp-22855043.mp4"
+      },
+      "video_generated_at": "2026-12-07T18:53:10.846864+00:00",
+      "video_generation_status": "generated",
+      "video_style_version": 7,
+      "youtube_last_error": "",
+      "youtube_skip_reason": "credentials_not_configured",
+      "youtube_upload_status": "skipped_unavailable"
     },
     "dkp-22855096": {
       "aparat_upload_started_at": "2026-11-23T16:59:46.902118+00:00",
