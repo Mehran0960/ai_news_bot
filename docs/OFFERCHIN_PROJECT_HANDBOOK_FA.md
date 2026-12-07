@@ -3366,3 +3366,21 @@ PR #251 با commit ادغام `52ae2e4af60690f090c6db07a6156339c766ffd0` وار
 **ریسک/بازگشت:** در صورت از دست رفتن اسکن کاتالوگ در دقیقه‌های ۰۰/۲۰/۴۰، Cron مستقل `1,21,41 * * * *` را همراه با منطق زمان‌بندی متناظر بازگردانید؛ Cron زائد قدیمی بازنگردد و state/cursor اسکن حذف یا reset نشود.
 
 **وضعیت:** تکمیل‌شده؛ کد، زمان‌بندی و استقرار تأیید شده‌اند.
+
+
+
+## ۲۰۲۶-۱۲-۰۸ — بازیابی صف معطل ناشر بومی Filo بدون لغو اجرای فعال
+
+**هدف:** جلوگیری از قفل‌شدن dispatch بومی Filo پشت یک اجرای قدیمی GitHub Actions که در وضعیت queued مانده اما هیچ Job برای آن ایجاد نشده است؛ بدون ایجاد هم‌پوشانی انتشار یا تغییر ریتم مجاز.
+
+**تغییر/اقدام:** مسیر Cron مستقل Filo اکنون پس از بررسی اجرای فعال `in_progress`، برای اجرای queued قدیمی فقط در صورت تأیید صریح GitHub مبنی بر خالی‌بودن فهرست Jobها، از رکورد یتیم عبور می‌کند و dispatch بعدی را می‌فرستد. اجرای فعال هرگز دور زده یا لغو نمی‌شود؛ اجرای queued دارای Job همچنان از مسیر بازیابی/لغو قبلی عبور می‌کند. این رفتار فقط برای Filo-only Cron و توکن اختصاصی آن فعال است و پیش از خواندن state یا اجرای هر بخش OfferChin بازمی‌گردد.
+
+**فایل‌ها/سامانه‌ها:** `cloudflare/affilio-minute-dispatcher.js`، `cloudflare/affilio-minute-dispatcher.test.mjs`، `docs/OFFERCHIN_PROJECT_HANDBOOK_FA.md`، `docs/CHANGELOG_FA.md` و Worker `affilio-minute-dispatcher`؛ PR #274 در مخزن `Mehran0960/ai_news_bot`.
+
+**آزمون و نتیجه:** بررسی syntax موفق؛ `node --test cloudflare/affilio-minute-dispatcher.test.mjs` با **۵۴ تست موفق از ۵۴** و صفر شکست؛ `npx --yes wrangler@4 deploy --config cloudflare/wrangler.toml --dry-run` موفق. سه آزمون جدید، بازیابی اجرای یتیمِ بدون Job، حفظ قفل اجرای فعال و حفظ رفتار قبلی برای صف دارای Job را پوشش می‌دهند. CI کامل PR و deploy production هنوز در انتظار است.
+
+**شواهد/شناسه:** PR [#274 — Fix stalled native Filo dispatch recovery](https://github.com/Mehran0960/ai_news_bot/pull/274)؛ Worker validation run [47914687784](https://github.com/Mehran0960/ai_news_bot/actions/runs/47914687784)؛ test job ID: `146961243436`. این مدخل نتیجهٔ واقعی validation روی شاخهٔ PR را ثبت می‌کند؛ هنوز مدرکی برای استقرار production ادعا نمی‌شود.
+
+**ریسک/بازگشت:** بازیابی فقط پس از گذشت آستانهٔ ۱۵ دقیقه‌ای صف و تأیید `jobs.length === 0` انجام می‌شود؛ بررسی `in_progress` همچنان مقدم است و concurrency group، idempotency ledger و گیت نهایی ناشر پابرجا هستند. در صورت مشاهدهٔ رفتار ناخواسته، با revert کردن PR/commit همین تغییر Worker را برگردانید؛ Cronها، secrets، صف، state و ledger انتشار را reset نکنید.
+
+**وضعیت:** کد و آزمون‌ها روی شاخهٔ PR ثبت شده‌اند؛ اعتبارسنجی تکمیلی و deploy production در انتظار.
