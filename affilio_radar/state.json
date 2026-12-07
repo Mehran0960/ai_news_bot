@@ -1,6 +1,6 @@
 {
-  "aparat_last_upload_attempt_at": "2026-12-07T02:25:16.054447+00:00",
-  "aparat_last_upload_success_at": "2026-12-07T02:25:19.567347+00:00",
+  "aparat_last_upload_attempt_at": "2026-12-07T03:09:14.941212+00:00",
+  "aparat_last_upload_success_at": "2026-12-07T03:09:18.507741+00:00",
   "catalog_sweep_handoff": {
     "deferred_ids": {},
     "last_handoff_at": "2026-12-07T01:21:18.090822+00:00",
@@ -234119,7 +234119,13 @@
       "youtube_upload_status": "skipped_stale_after_freshness_window"
     },
     "dkp-13313353": {
-      "aparat_upload_status": "pending",
+      "aparat_upload_started_at": "2026-12-07T03:09:14.941212+00:00",
+      "aparat_upload_status": "uploaded",
+      "aparat_uploaded_at": "2026-12-07T03:09:18.507741+00:00",
+      "aparat_video_hash": "ynu9a12",
+      "aparat_video_record_id": "74585068",
+      "aparat_video_url": "https://www.aparat.com/v/ynu9a12",
+      "aparat_visibility": "public",
       "bale_message_id": 3080,
       "bale_posted_at": "2026-12-07T03:07:43.903454+00:00",
       "brand": "خانه چرم آنا",
@@ -234243,8 +234249,16 @@
       "telegram_posted_at": "2026-12-07T03:07:42.726731+00:00",
       "title": "کیف پول خانه چرم آنا مدل 31113",
       "ts": 1796612854.921799,
-      "video_generation_status": "pending",
-      "youtube_upload_status": "pending"
+      "video_file_name": "offerchin-dkp-13313353.mp4",
+      "video_file_names": {
+        "aparat": "offerchin-dkp-13313353.mp4"
+      },
+      "video_generated_at": "2026-12-07T03:09:07.901391+00:00",
+      "video_generation_status": "generated",
+      "video_style_version": 7,
+      "youtube_last_error": "",
+      "youtube_skip_reason": "credentials_not_configured",
+      "youtube_upload_status": "skipped_unavailable"
     },
     "dkp-13338289": {
       "aparat_skip_reason": "selection_outside_freshness_window",
