@@ -1,6 +1,6 @@
 {
-  "aparat_last_upload_attempt_at": "2026-12-07T06:05:17.631795+00:00",
-  "aparat_last_upload_success_at": "2026-12-07T06:05:21.623718+00:00",
+  "aparat_last_upload_attempt_at": "2026-12-07T06:43:23.148565+00:00",
+  "aparat_last_upload_success_at": "2026-12-07T06:43:28.715562+00:00",
   "catalog_sweep_handoff": {
     "deferred_ids": {},
     "last_handoff_at": "2026-12-07T03:43:12.403189+00:00",
@@ -377159,7 +377159,13 @@
       "youtube_upload_status": "skipped_stale_after_freshness_window"
     },
     "dkp-22764543": {
-      "aparat_upload_status": "pending",
+      "aparat_upload_started_at": "2026-12-07T06:43:23.148565+00:00",
+      "aparat_upload_status": "uploaded",
+      "aparat_uploaded_at": "2026-12-07T06:43:28.715562+00:00",
+      "aparat_video_hash": "ivp464t",
+      "aparat_video_record_id": "74587743",
+      "aparat_video_url": "https://www.aparat.com/v/ivp464t",
+      "aparat_visibility": "public",
       "bale_message_id": 3088,
       "bale_posted_at": "2026-12-07T06:41:15.195120+00:00",
       "brand": "تاپکو",
@@ -377283,8 +377289,16 @@
       "telegram_posted_at": "2026-12-07T06:41:14.255998+00:00",
       "title": "ظرف غذای کودک تاپکو مدل کرومی دوقلو کد 405 Max",
       "ts": 1796625667.09321,
-      "video_generation_status": "pending",
-      "youtube_upload_status": "pending"
+      "video_file_name": "offerchin-dkp-22764543.mp4",
+      "video_file_names": {
+        "aparat": "offerchin-dkp-22764543.mp4"
+      },
+      "video_generated_at": "2026-12-07T06:43:15.165373+00:00",
+      "video_generation_status": "generated",
+      "video_style_version": 7,
+      "youtube_last_error": "",
+      "youtube_skip_reason": "credentials_not_configured",
+      "youtube_upload_status": "skipped_unavailable"
     },
     "dkp-22766448": {
       "aparat_skip_reason": "selection_outside_freshness_window",
