@@ -1,6 +1,6 @@
 {
-  "aparat_last_upload_attempt_at": "2026-12-07T21:47:29.804209+00:00",
-  "aparat_last_upload_success_at": "2026-12-07T21:47:34.541959+00:00",
+  "aparat_last_upload_attempt_at": "2026-12-07T23:09:10.714380+00:00",
+  "aparat_last_upload_success_at": "2026-12-07T23:09:14.532949+00:00",
   "catalog_sweep_handoff": {
     "deferred_ids": {},
     "last_handoff_at": "2026-12-07T23:03:05.364768+00:00",
@@ -309824,7 +309824,13 @@
       "youtube_visual_repair_completed_at": ""
     },
     "dkp-20729611": {
-      "aparat_upload_status": "pending",
+      "aparat_upload_started_at": "2026-12-07T23:09:10.714380+00:00",
+      "aparat_upload_status": "uploaded",
+      "aparat_uploaded_at": "2026-12-07T23:09:14.532949+00:00",
+      "aparat_video_hash": "sis3m68",
+      "aparat_video_record_id": "74606173",
+      "aparat_video_url": "https://www.aparat.com/v/sis3m68",
+      "aparat_visibility": "public",
       "bale_message_id": 3117,
       "bale_posted_at": "2026-12-07T23:06:30.651078+00:00",
       "brand": "انتشارات هیتا",
@@ -309948,8 +309954,16 @@
       "telegram_posted_at": "2026-12-07T23:06:30.377030+00:00",
       "title": "کتاب قدرت نفوذ و تأثیرگذاری، هنر متقاعد سازی دیگران، جادوی بداهه گویی، چگونه با هر کسی صحبت کنیم؟، چگونه با هرکسی ارتباط بر قرار کنیم؟، هنر همیشه بر حق بودن اثر جمعی از نویسندگان ا",
       "ts": 1796684782.766595,
-      "video_generation_status": "pending",
-      "youtube_upload_status": "pending"
+      "video_file_name": "offerchin-dkp-20729611.mp4",
+      "video_file_names": {
+        "aparat": "offerchin-dkp-20729611.mp4"
+      },
+      "video_generated_at": "2026-12-07T23:09:01.994605+00:00",
+      "video_generation_status": "generated",
+      "video_style_version": 7,
+      "youtube_last_error": "",
+      "youtube_skip_reason": "credentials_not_configured",
+      "youtube_upload_status": "skipped_unavailable"
     },
     "dkp-20744153": {
       "aparat_skip_reason": "selection_outside_freshness_window",
