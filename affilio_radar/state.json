@@ -1,6 +1,6 @@
 {
-  "aparat_last_upload_attempt_at": "2026-12-07T06:43:23.148565+00:00",
-  "aparat_last_upload_success_at": "2026-12-07T06:43:28.715562+00:00",
+  "aparat_last_upload_attempt_at": "2026-12-07T07:31:14.105639+00:00",
+  "aparat_last_upload_success_at": "2026-12-07T07:31:19.170345+00:00",
   "catalog_sweep_handoff": {
     "deferred_ids": {},
     "last_handoff_at": "2026-12-07T03:43:12.403189+00:00",
@@ -401280,7 +401280,13 @@
       "youtube_upload_status": "skipped_stale_after_freshness_window"
     },
     "dkp-2676958": {
-      "aparat_upload_status": "pending",
+      "aparat_upload_started_at": "2026-12-07T07:31:14.105639+00:00",
+      "aparat_upload_status": "uploaded",
+      "aparat_uploaded_at": "2026-12-07T07:31:19.170345+00:00",
+      "aparat_video_hash": "hrfz12f",
+      "aparat_video_record_id": "74588671",
+      "aparat_video_url": "https://www.aparat.com/v/hrfz12f",
+      "aparat_visibility": "public",
       "bale_message_id": 3089,
       "bale_posted_at": "2026-12-07T07:29:03.522818+00:00",
       "brand": "دبلیو ام اف",
@@ -401404,8 +401410,16 @@
       "telegram_posted_at": "2026-12-07T07:29:02.592419+00:00",
       "title": "قیچی آشپزخانه دبلیو ام اف مدل touch",
       "ts": 1796628536.896663,
-      "video_generation_status": "pending",
-      "youtube_upload_status": "pending"
+      "video_file_name": "offerchin-dkp-2676958.mp4",
+      "video_file_names": {
+        "aparat": "offerchin-dkp-2676958.mp4"
+      },
+      "video_generated_at": "2026-12-07T07:31:06.811335+00:00",
+      "video_generation_status": "generated",
+      "video_style_version": 7,
+      "youtube_last_error": "",
+      "youtube_skip_reason": "credentials_not_configured",
+      "youtube_upload_status": "skipped_unavailable"
     },
     "dkp-2689038": {
       "aparat_upload_started_at": "2026-11-27T01:54:24.462876+00:00",
