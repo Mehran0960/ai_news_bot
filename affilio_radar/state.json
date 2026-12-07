@@ -1,6 +1,6 @@
 {
-  "aparat_last_upload_attempt_at": "2026-12-07T01:47:15.403733+00:00",
-  "aparat_last_upload_success_at": "2026-12-07T01:47:18.938551+00:00",
+  "aparat_last_upload_attempt_at": "2026-12-07T02:25:16.054447+00:00",
+  "aparat_last_upload_success_at": "2026-12-07T02:25:19.567347+00:00",
   "catalog_sweep_handoff": {
     "deferred_ids": {},
     "last_handoff_at": "2026-12-07T01:21:18.090822+00:00",
@@ -256769,7 +256769,13 @@
       "youtube_upload_status": "skipped_stale_after_freshness_window"
     },
     "dkp-16599726": {
-      "aparat_upload_status": "pending",
+      "aparat_upload_started_at": "2026-12-07T02:25:16.054447+00:00",
+      "aparat_upload_status": "uploaded",
+      "aparat_uploaded_at": "2026-12-07T02:25:19.567347+00:00",
+      "aparat_video_hash": "oidoz5q",
+      "aparat_video_record_id": "74584899",
+      "aparat_video_url": "https://www.aparat.com/v/oidoz5q",
+      "aparat_visibility": "public",
       "bale_message_id": 3077,
       "bale_posted_at": "2026-12-07T02:23:13.513271+00:00",
       "brand": "",
@@ -256893,8 +256899,16 @@
       "telegram_posted_at": "2026-12-07T02:23:13.065579+00:00",
       "title": "تی شرت آستین کوتاه زنانه مدل گربه های بامزه",
       "ts": 1796610185.598554,
-      "video_generation_status": "pending",
-      "youtube_upload_status": "pending"
+      "video_file_name": "offerchin-dkp-16599726.mp4",
+      "video_file_names": {
+        "aparat": "offerchin-dkp-16599726.mp4"
+      },
+      "video_generated_at": "2026-12-07T02:25:07.857134+00:00",
+      "video_generation_status": "generated",
+      "video_style_version": 7,
+      "youtube_last_error": "",
+      "youtube_skip_reason": "credentials_not_configured",
+      "youtube_upload_status": "skipped_unavailable"
     },
     "dkp-16601346": {
       "aparat_skip_reason": "selection_outside_freshness_window",
