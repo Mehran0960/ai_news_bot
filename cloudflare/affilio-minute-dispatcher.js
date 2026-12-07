@@ -89,9 +89,9 @@ async function recoverStaleWorkflow(
   const runsApi = api.replace(/\/workflows\/[^/]+$/, "/runs");
 
   // GitHub can expose a run as queued even when its jobs collection is empty.
-  // Such orphaned runs may reject cancellation with HTTP 409 ("has not been queued yet").
-  // Only the read-only catalog scanner may bypass this stale record after verifying
-  // that no job ever started. Publishing workflows retain their strict concurrency lock.
+  // Such orphaned records may reject cancellation with HTTP 409 ("has not been queued yet").
+  // Callers may opt in only after checking in_progress first; the bypass is allowed only
+  // when GitHub confirms that the stale queued run has no jobs. Active publishers remain locked.
   if (options.ignoreOrphanedNoJobs === true && active.status !== "in_progress") {
     const jobsData = await githubRequest(runsApi + "/" + run.id + "/jobs?per_page=100", token);
     const jobs = Array.isArray(jobsData.jobs) ? jobsData.jobs : [];
@@ -99,7 +99,7 @@ async function recoverStaleWorkflow(
       console.error(
         "CHANNEL_DISPATCH_ORPHANED_ZERO_JOB_RUN workflow=" + label +
         " run_id=" + run.id + " status=" + active.status +
-        " age_minutes=" + Math.floor(ageMinutes) + "; bypassing stale catalog lock"
+        " age_minutes=" + Math.floor(ageMinutes) + "; bypassing stale workflow lock"
       );
       return { status: "orphaned_no_jobs", run };
     }
@@ -846,7 +846,8 @@ async function runScheduledCheck(env, scheduledTime, scheduledCron) {
         env.FILO_GITHUB_TOKEN,
         FILO_WORKFLOW,
         FILO_RUNNING_STALE_MINUTES,
-        FILO_QUEUED_STALE_MINUTES
+        FILO_QUEUED_STALE_MINUTES,
+        { ignoreOrphanedNoJobs: true }
       );
     } catch (error) {
       console.error("GOUSHIBAAZ_FILO_DISPATCH_FAILED", String(error).slice(0, 900));
