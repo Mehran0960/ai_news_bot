@@ -1,6 +1,6 @@
 {
-  "aparat_last_upload_attempt_at": "2026-12-07T14:35:18.342950+00:00",
-  "aparat_last_upload_success_at": "2026-12-07T14:35:24.074903+00:00",
+  "aparat_last_upload_attempt_at": "2026-12-07T15:59:01.319950+00:00",
+  "aparat_last_upload_success_at": "2026-12-07T15:59:04.682847+00:00",
   "catalog_sweep_handoff": {
     "deferred_ids": {},
     "last_handoff_at": "2026-12-07T14:51:15.990728+00:00",
@@ -289475,7 +289475,13 @@
       "youtube_upload_status": "skipped_stale_after_freshness_window"
     },
     "dkp-18430953": {
-      "aparat_upload_status": "pending",
+      "aparat_upload_started_at": "2026-12-07T15:59:01.319950+00:00",
+      "aparat_upload_status": "uploaded",
+      "aparat_uploaded_at": "2026-12-07T15:59:04.682847+00:00",
+      "aparat_video_hash": "klvbmw9",
+      "aparat_video_record_id": "74598985",
+      "aparat_video_url": "https://www.aparat.com/v/klvbmw9",
+      "aparat_visibility": "public",
       "bale_message_id": 3102,
       "bale_posted_at": "2026-12-07T15:57:10.408666+00:00",
       "brand": "میگل",
@@ -289599,8 +289605,16 @@
       "telegram_posted_at": "2026-12-07T15:57:09.763606+00:00",
       "title": "چای ساز روی هم میگل مدل GTS 230",
       "ts": 1796659021.998602,
-      "video_generation_status": "pending",
-      "youtube_upload_status": "pending"
+      "video_file_name": "offerchin-dkp-18430953.mp4",
+      "video_file_names": {
+        "aparat": "offerchin-dkp-18430953.mp4"
+      },
+      "video_generated_at": "2026-12-07T15:58:56.747807+00:00",
+      "video_generation_status": "generated",
+      "video_style_version": 7,
+      "youtube_last_error": "",
+      "youtube_skip_reason": "credentials_not_configured",
+      "youtube_upload_status": "skipped_unavailable"
     },
     "dkp-18450221": {
       "aparat_upload_started_at": "2026-10-31T06:13:43.081884+00:00",
