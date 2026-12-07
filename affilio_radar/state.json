@@ -3404,190 +3404,6 @@
   "content_delivery_history": [
     {
       "attempt_count": 1,
-      "content_id": "dkp-22569132",
-      "content_type": "product",
-      "last_attempt_at": "2026-11-30T20:12:36.135031+00:00",
-      "last_detail": "telegram=sent,bale=sent,rubika=sent,eitaa=not_connected",
-      "next_attempt_at": "2026-11-30T20:12:04.055399+00:00",
-      "payload": {
-        "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-22569132%2F",
-        "availability": "in_stock",
-        "availability_source": "digikala_api",
-        "brand": "زیروتن",
-        "caption_experiment_id": "offerchin-caption-v1",
-        "caption_variant": "B",
-        "catalog_best_selling_category_id": "9609",
-        "catalog_best_selling_category_name": "بادی نوزاد",
-        "catalog_best_selling_rank": 1,
-        "catalog_best_selling_ranks_by_category": {
-          "9609": {
-            "category_name": "بادی نوزاد",
-            "observed_at": "2026-11-30T03:14:24.149393+00:00",
-            "rank": 1,
-            "rank_history": [
-              {
-                "category_name": "بادی نوزاد",
-                "observed_at": "2026-11-30T03:14:24.149393+00:00",
-                "rank": 1
-              }
-            ]
-          }
-        },
-        "catalog_cycle_completed_at": "2026-11-30T09:13:37.868575+00:00",
-        "catalog_cycle_snapshot_rank": 1412,
-        "catalog_rank_observed_at": "2026-11-30T03:14:24.149393+00:00",
-        "catalog_sort_mode": "best_selling",
-        "category": "kids_sports",
-        "checked_at": "2026-11-30T11:49:19.978726+00:00",
-        "click_count_30d": 0,
-        "content_id": "dkp-22569132",
-        "creative_experiment_id": "offerchin-creative-v1",
-        "creative_variant": "A",
-        "current_demand_verified": false,
-        "current_price": 689500,
-        "deal_expires_at": "",
-        "demand_observed_at": "",
-        "demand_signal_source": "",
-        "demand_window_hours": 0.0,
-        "discount_attractiveness_evidence": "live_retailer_markdown_only",
-        "discount_attractiveness_minimum_for_publication": 40.0,
-        "discount_attractiveness_score": 52.19,
-        "discount_percent": 30,
-        "discount_vs_30d_median_pct": 0,
-        "expiry_deadline_verified_directly": false,
-        "expiry_deadline_verified_from_site_card": false,
-        "expiry_estimated": false,
-        "expiry_source": "unavailable",
-        "has_affiliate_link": true,
-        "historical_deal_eligible": false,
-        "historical_discount_savings_toman": 0,
-        "history_checked_at": "2026-11-30T11:49:39.787787+00:00",
-        "history_days": 1,
-        "history_end_day": "2026-11-30",
-        "history_high_toman": 689500,
-        "history_low_toman": 689500,
-        "history_median_toman": 689500,
-        "history_source": "radar_daily_snapshots",
-        "history_stable_low_toman": null,
-        "history_start_day": "2026-11-30",
-        "history_status": "pending_history",
-        "image_url": "https://dkstatics-public.digikala.com/digikala-products/bd126ff3596f27076f5a74151822f1e4df4967f4_1787725810.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90",
-        "market_price_advantage_pct": null,
-        "market_publish_blocked": false,
-        "market_status": "not_checked",
-        "market_value_status": "unknown",
-        "merchant": "دیجی‌کالا",
-        "offerchin_four_factor": {
-          "balanced_score": 67.72,
-          "dimensions": [
-            "live_demand",
-            "generality",
-            "discount_attractiveness"
-          ],
-          "discount_attractiveness": 52.19,
-          "discount_evidence": "live_retailer_markdown_only",
-          "generality": 70.0,
-          "generality_group": "baby_care",
-          "live_demand": 92.13,
-          "policy_version": "offerchin_three_factor_harmonic_v5",
-          "price_independent": true,
-          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
-          "scored_at": "2026-11-30T11:49:39.789888+00:00",
-          "weakest_factor_score": 52.19
-        },
-        "original_price": 985000,
-        "pct_above_stable_low": null,
-        "product_id": "dkp-22569132",
-        "product_url": "https://www.digikala.com/product/dkp-22569132/",
-        "promo_score": 23,
-        "publication_policy": "offerchin_three_factor_harmonic_v5",
-        "qualifies_as_deal": true,
-        "rating": 4.8,
-        "recent_review_growth_7d": 0,
-        "recent_review_growth_window": 0,
-        "review_count": 9,
-        "savings_toman": 295500,
-        "selection_bestseller_category_count": 1,
-        "selection_bestseller_rank": 1,
-        "selection_bestseller_rank_improvement": 0,
-        "selection_demand_evidence": "digikala_native_bestseller_rank",
-        "selection_demand_quality": "direct_relative_sales_rank_not_units_sold",
-        "selection_demand_scope": "digikala_store_only",
-        "selection_discount_band": "1%+",
-        "selection_discount_floor": 1,
-        "selection_fallback_mode": "normal",
-        "selection_four_factor": {
-          "balanced_score": 67.72,
-          "dimensions": [
-            "live_demand",
-            "generality",
-            "discount_attractiveness"
-          ],
-          "discount_attractiveness": 52.19,
-          "discount_evidence": "live_retailer_markdown_only",
-          "generality": 70.0,
-          "generality_group": "baby_care",
-          "live_demand": 92.13,
-          "policy_version": "offerchin_three_factor_harmonic_v5",
-          "price_independent": true,
-          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
-          "scored_at": "2026-11-30T11:49:39.789888+00:00",
-          "weakest_factor_score": 52.19
-        },
-        "selection_review_growth_evidence": "none",
-        "selection_value_evidence": "retailer_listed_markdown_only",
-        "sequence_number": 2026,
-        "title": "بادی نوزادی دخترانه آستین بلند طرح عروسکی زیروتن مدل 1085703559030",
-        "variant_label": "صورتی روشن 9 ماه"
-      },
-      "platforms": {
-        "aparat": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "bale": {
-          "attempt_started_at": "2026-11-30T20:12:36.135031+00:00",
-          "attempts": 1,
-          "status": "sent",
-          "updated_at": "2026-11-30T20:12:43.613007+00:00"
-        },
-        "eitaa": {
-          "attempts": 0,
-          "last_error": "credentials_not_configured",
-          "status": "not_connected",
-          "updated_at": "2026-11-30T20:12:36.135031+00:00"
-        },
-        "filo": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "rubika": {
-          "attempt_started_at": "2026-11-30T20:12:36.135031+00:00",
-          "attempts": 1,
-          "status": "sent",
-          "updated_at": "2026-11-30T20:12:50.534676+00:00"
-        },
-        "telegram": {
-          "attempt_started_at": "2026-11-30T20:12:36.135031+00:00",
-          "attempts": 1,
-          "status": "sent",
-          "updated_at": "2026-11-30T20:12:43.431708+00:00"
-        },
-        "youtube": {
-          "attempts": 0,
-          "status": "pending"
-        }
-      },
-      "product_id": "dkp-22569132",
-      "product_plan_cycle_id": "2026-11-30T15:33:31.703541+00:00",
-      "scheduled_at": "2026-11-30T20:12:04.055399+00:00",
-      "selected_at": "2026-11-30T11:49:43.531721+00:00",
-      "sequence_number": 2026,
-      "status": "published",
-      "updated_at": "2026-11-30T20:12:51.081389+00:00"
-    },
-    {
-      "attempt_count": 1,
       "content_id": "dkp-22638540",
       "content_type": "product",
       "last_attempt_at": "2026-11-30T20:53:44.271592+00:00",
@@ -40269,6 +40085,206 @@
       "sequence_number": 2225,
       "status": "published",
       "updated_at": "2026-12-07T09:33:22.978256+00:00"
+    },
+    {
+      "attempt_count": 1,
+      "content_id": "dkp-9047498",
+      "content_type": "product",
+      "last_attempt_at": "2026-12-07T10:13:05.672788+00:00",
+      "last_detail": "telegram=sent,bale=sent,rubika=sent,eitaa=not_connected",
+      "next_attempt_at": "2026-12-07T10:12:22.976756+00:00",
+      "payload": {
+        "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-9047498%2F",
+        "availability": "in_stock",
+        "availability_source": "digikala_api",
+        "caption_experiment_id": "offerchin-caption-v1",
+        "caption_variant": "A",
+        "catalog_best_selling_category_id": "10326",
+        "catalog_best_selling_category_name": "قند و نبات ارگانیک",
+        "catalog_best_selling_rank": 12,
+        "catalog_best_selling_ranks_by_category": {
+          "10326": {
+            "category_name": "قند و نبات ارگانیک",
+            "observed_at": "2026-12-06T15:21:54.132389+00:00",
+            "rank": 12,
+            "rank_history": [
+              {
+                "category_name": "قند و نبات ارگانیک",
+                "observed_at": "2026-12-06T15:21:54.132389+00:00",
+                "rank": 12
+              }
+            ]
+          },
+          "10808": {
+            "category_name": "قند رژیمی",
+            "observed_at": "2026-12-06T15:41:27.897318+00:00",
+            "rank": 60,
+            "rank_history": [
+              {
+                "category_name": "قند رژیمی",
+                "observed_at": "2026-12-06T15:41:27.897318+00:00",
+                "rank": 60
+              }
+            ]
+          },
+          "8900": {
+            "category_name": "قند",
+            "observed_at": "2026-12-06T15:41:42.280946+00:00",
+            "rank": 70,
+            "rank_history": []
+          }
+        },
+        "catalog_cycle_completed_at": "2026-12-06T21:40:52.062530+00:00",
+        "catalog_cycle_snapshot_rank": 636,
+        "catalog_rank_observed_at": "2026-12-06T15:21:54.132389+00:00",
+        "catalog_sort_mode": "best_selling",
+        "category": "grocery_food",
+        "checked_at": "2026-12-07T03:27:35.867404+00:00",
+        "click_count_30d": 0,
+        "content_id": "dkp-9047498",
+        "creative_experiment_id": "offerchin-creative-v1",
+        "creative_variant": "B",
+        "current_demand_verified": false,
+        "current_price": 1400000,
+        "deal_expires_at": "",
+        "demand_observed_at": "",
+        "demand_signal_source": "",
+        "demand_window_hours": 0.0,
+        "discount_attractiveness_evidence": "live_retailer_markdown_only",
+        "discount_attractiveness_minimum_for_publication": 40.0,
+        "discount_attractiveness_score": 43.07,
+        "discount_percent": 18,
+        "discount_vs_30d_median_pct": 0,
+        "expiry_deadline_verified_directly": false,
+        "expiry_deadline_verified_from_site_card": false,
+        "expiry_estimated": false,
+        "expiry_source": "unavailable",
+        "has_affiliate_link": true,
+        "historical_deal_eligible": false,
+        "historical_discount_savings_toman": 0,
+        "history_checked_at": "2026-12-07T03:28:04.773596+00:00",
+        "history_days": 1,
+        "history_end_day": "2026-12-07",
+        "history_high_toman": 1400000,
+        "history_low_toman": 1400000,
+        "history_median_toman": 1400000,
+        "history_source": "radar_daily_snapshots",
+        "history_stable_low_toman": null,
+        "history_start_day": "2026-12-07",
+        "history_status": "pending_history",
+        "image_url": "https://dkstatics-public.digikala.com/digikala-products/12bd14a9ce6749447a51f99e7eaf8f0c679fe2e0_1658584890.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90",
+        "market_price_advantage_pct": null,
+        "market_publish_blocked": false,
+        "market_status": "not_checked",
+        "market_value_status": "unknown",
+        "merchant": "دیجی‌کالا",
+        "offerchin_four_factor": {
+          "balanced_score": 64.12,
+          "dimensions": [
+            "live_demand",
+            "generality",
+            "discount_attractiveness"
+          ],
+          "discount_attractiveness": 43.07,
+          "discount_evidence": "live_retailer_markdown_only",
+          "generality": 94.0,
+          "generality_group": "grocery_food",
+          "live_demand": 77.34,
+          "policy_version": "offerchin_three_factor_harmonic_v5",
+          "price_independent": true,
+          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
+          "scored_at": "2026-12-07T03:28:16.028612+00:00",
+          "weakest_factor_score": 43.07
+        },
+        "original_price": 1700000,
+        "pct_above_stable_low": null,
+        "product_id": "dkp-9047498",
+        "product_url": "https://www.digikala.com/product/dkp-9047498/",
+        "promo_score": 15,
+        "publication_policy": "offerchin_three_factor_harmonic_v5",
+        "qualifies_as_deal": true,
+        "rating": 3.77,
+        "recent_review_growth_7d": 0,
+        "recent_review_growth_window": 0,
+        "review_count": 7,
+        "savings_toman": 300000,
+        "selection_bestseller_category_count": 2,
+        "selection_bestseller_rank": 12,
+        "selection_bestseller_rank_improvement": 0,
+        "selection_demand_evidence": "digikala_native_bestseller_rank",
+        "selection_demand_quality": "direct_relative_sales_rank_not_units_sold",
+        "selection_demand_scope": "digikala_store_only",
+        "selection_discount_band": "1%+",
+        "selection_discount_floor": 1,
+        "selection_fallback_mode": "normal",
+        "selection_four_factor": {
+          "balanced_score": 64.12,
+          "dimensions": [
+            "live_demand",
+            "generality",
+            "discount_attractiveness"
+          ],
+          "discount_attractiveness": 43.07,
+          "discount_evidence": "live_retailer_markdown_only",
+          "generality": 94.0,
+          "generality_group": "grocery_food",
+          "live_demand": 77.34,
+          "policy_version": "offerchin_three_factor_harmonic_v5",
+          "price_independent": true,
+          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
+          "scored_at": "2026-12-07T03:28:16.028612+00:00",
+          "weakest_factor_score": 43.07
+        },
+        "selection_review_growth_evidence": "none",
+        "selection_value_evidence": "retailer_listed_markdown_only",
+        "sequence_number": 2226,
+        "title": "نبات سفید - 5 کیلوگرم"
+      },
+      "platforms": {
+        "aparat": {
+          "attempts": 0,
+          "status": "pending"
+        },
+        "bale": {
+          "attempt_started_at": "2026-12-07T10:13:05.672788+00:00",
+          "attempts": 1,
+          "status": "sent",
+          "updated_at": "2026-12-07T10:13:13.276776+00:00"
+        },
+        "eitaa": {
+          "attempts": 0,
+          "last_error": "credentials_not_configured",
+          "status": "not_connected",
+          "updated_at": "2026-12-07T10:13:05.672788+00:00"
+        },
+        "filo": {
+          "attempts": 0,
+          "status": "pending"
+        },
+        "rubika": {
+          "attempt_started_at": "2026-12-07T10:13:05.672788+00:00",
+          "attempts": 1,
+          "status": "sent",
+          "updated_at": "2026-12-07T10:13:19.327021+00:00"
+        },
+        "telegram": {
+          "attempt_started_at": "2026-12-07T10:13:05.672788+00:00",
+          "attempts": 1,
+          "status": "sent",
+          "updated_at": "2026-12-07T10:13:13.017502+00:00"
+        },
+        "youtube": {
+          "attempts": 0,
+          "status": "pending"
+        }
+      },
+      "product_id": "dkp-9047498",
+      "product_plan_cycle_id": "2026-12-07T03:41:02.374331+00:00",
+      "scheduled_at": "2026-12-07T10:12:22.976756+00:00",
+      "selected_at": "2026-12-07T03:28:22.579293+00:00",
+      "sequence_number": 2226,
+      "status": "published",
+      "updated_at": "2026-12-07T10:13:19.821965+00:00"
     }
   ],
   "content_delivery_last_enqueue_summary": {
@@ -40283,7 +40299,7 @@
       "attempt_count": 0,
       "content_id": "dkp-10002098",
       "content_type": "product",
-      "next_attempt_at": "2026-12-07T11:34:22.976756+00:00",
+      "next_attempt_at": "2026-12-07T11:35:19.820658+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-10002098%2F",
         "availability": "in_stock",
@@ -40457,7 +40473,7 @@
       },
       "product_id": "dkp-10002098",
       "product_plan_cycle_id": "2026-12-07T03:41:02.374331+00:00",
-      "scheduled_at": "2026-12-07T11:34:22.976756+00:00",
+      "scheduled_at": "2026-12-07T11:35:19.820658+00:00",
       "selected_at": "2026-12-07T03:28:22.579293+00:00",
       "sequence_number": 2228,
       "status": "queued"
@@ -40466,7 +40482,7 @@
       "attempt_count": 0,
       "content_id": "dkp-13852386",
       "content_type": "product",
-      "next_attempt_at": "2026-12-07T10:49:22.976756+00:00",
+      "next_attempt_at": "2026-12-07T10:50:19.820658+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-13852386%2F",
         "availability": "in_stock",
@@ -40629,7 +40645,7 @@
       },
       "product_id": "dkp-13852386",
       "product_plan_cycle_id": "2026-12-07T03:41:02.374331+00:00",
-      "scheduled_at": "2026-12-07T10:49:22.976756+00:00",
+      "scheduled_at": "2026-12-07T10:50:19.820658+00:00",
       "selected_at": "2026-12-07T03:28:22.579293+00:00",
       "sequence_number": 2227,
       "status": "queued"
@@ -40638,7 +40654,7 @@
       "attempt_count": 0,
       "content_id": "dkp-21748493",
       "content_type": "product",
-      "next_attempt_at": "2026-12-07T13:01:22.976756+00:00",
+      "next_attempt_at": "2026-12-07T13:02:19.820658+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-21748493%2F",
         "availability": "in_stock",
@@ -40799,7 +40815,7 @@
       },
       "product_id": "dkp-21748493",
       "product_plan_cycle_id": "2026-12-07T03:41:02.374331+00:00",
-      "scheduled_at": "2026-12-07T13:01:22.976756+00:00",
+      "scheduled_at": "2026-12-07T13:02:19.820658+00:00",
       "selected_at": "2026-12-07T03:28:22.579293+00:00",
       "sequence_number": 2230,
       "status": "queued"
@@ -40808,7 +40824,7 @@
       "attempt_count": 0,
       "content_id": "dkp-22580095",
       "content_type": "product",
-      "next_attempt_at": "2026-12-07T13:47:22.976756+00:00",
+      "next_attempt_at": "2026-12-07T13:48:19.820658+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-22580095%2F",
         "availability": "in_stock",
@@ -40983,7 +40999,7 @@
       },
       "product_id": "dkp-22580095",
       "product_plan_cycle_id": "2026-12-07T03:41:02.374331+00:00",
-      "scheduled_at": "2026-12-07T13:47:22.976756+00:00",
+      "scheduled_at": "2026-12-07T13:48:19.820658+00:00",
       "selected_at": "2026-12-07T03:28:22.579293+00:00",
       "sequence_number": 2231,
       "status": "queued"
@@ -40992,7 +41008,7 @@
       "attempt_count": 0,
       "content_id": "dkp-4412184",
       "content_type": "product",
-      "next_attempt_at": "2026-12-07T14:25:22.976756+00:00",
+      "next_attempt_at": "2026-12-07T14:26:19.820658+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-4412184%2F",
         "availability": "in_stock",
@@ -41155,7 +41171,7 @@
       },
       "product_id": "dkp-4412184",
       "product_plan_cycle_id": "2026-12-07T03:41:02.374331+00:00",
-      "scheduled_at": "2026-12-07T14:25:22.976756+00:00",
+      "scheduled_at": "2026-12-07T14:26:19.820658+00:00",
       "selected_at": "2026-12-07T03:45:37.933853+00:00",
       "sequence_number": 2232,
       "status": "queued"
@@ -41164,7 +41180,7 @@
       "attempt_count": 0,
       "content_id": "dkp-900033",
       "content_type": "product",
-      "next_attempt_at": "2026-12-07T12:16:22.976756+00:00",
+      "next_attempt_at": "2026-12-07T12:17:19.820658+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-900033%2F",
         "availability": "in_stock",
@@ -41327,198 +41343,9 @@
       },
       "product_id": "dkp-900033",
       "product_plan_cycle_id": "2026-12-07T03:41:02.374331+00:00",
-      "scheduled_at": "2026-12-07T12:16:22.976756+00:00",
+      "scheduled_at": "2026-12-07T12:17:19.820658+00:00",
       "selected_at": "2026-12-07T03:28:22.579293+00:00",
       "sequence_number": 2229,
-      "status": "queued"
-    },
-    "dkp-9047498": {
-      "attempt_count": 0,
-      "content_id": "dkp-9047498",
-      "content_type": "product",
-      "next_attempt_at": "2026-12-07T10:12:22.976756+00:00",
-      "payload": {
-        "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-9047498%2F",
-        "availability": "in_stock",
-        "availability_source": "digikala_api",
-        "caption_experiment_id": "offerchin-caption-v1",
-        "caption_variant": "A",
-        "catalog_best_selling_category_id": "10326",
-        "catalog_best_selling_category_name": "قند و نبات ارگانیک",
-        "catalog_best_selling_rank": 12,
-        "catalog_best_selling_ranks_by_category": {
-          "10326": {
-            "category_name": "قند و نبات ارگانیک",
-            "observed_at": "2026-12-06T15:21:54.132389+00:00",
-            "rank": 12,
-            "rank_history": [
-              {
-                "category_name": "قند و نبات ارگانیک",
-                "observed_at": "2026-12-06T15:21:54.132389+00:00",
-                "rank": 12
-              }
-            ]
-          },
-          "10808": {
-            "category_name": "قند رژیمی",
-            "observed_at": "2026-12-06T15:41:27.897318+00:00",
-            "rank": 60,
-            "rank_history": [
-              {
-                "category_name": "قند رژیمی",
-                "observed_at": "2026-12-06T15:41:27.897318+00:00",
-                "rank": 60
-              }
-            ]
-          },
-          "8900": {
-            "category_name": "قند",
-            "observed_at": "2026-12-06T15:41:42.280946+00:00",
-            "rank": 70,
-            "rank_history": []
-          }
-        },
-        "catalog_cycle_completed_at": "2026-12-06T21:40:52.062530+00:00",
-        "catalog_cycle_snapshot_rank": 636,
-        "catalog_rank_observed_at": "2026-12-06T15:21:54.132389+00:00",
-        "catalog_sort_mode": "best_selling",
-        "category": "grocery_food",
-        "checked_at": "2026-12-07T03:27:35.867404+00:00",
-        "click_count_30d": 0,
-        "content_id": "dkp-9047498",
-        "creative_experiment_id": "offerchin-creative-v1",
-        "creative_variant": "B",
-        "current_demand_verified": false,
-        "current_price": 1400000,
-        "deal_expires_at": "",
-        "demand_observed_at": "",
-        "demand_signal_source": "",
-        "demand_window_hours": 0.0,
-        "discount_attractiveness_evidence": "live_retailer_markdown_only",
-        "discount_attractiveness_minimum_for_publication": 40.0,
-        "discount_attractiveness_score": 43.07,
-        "discount_percent": 18,
-        "discount_vs_30d_median_pct": 0,
-        "expiry_deadline_verified_directly": false,
-        "expiry_deadline_verified_from_site_card": false,
-        "expiry_estimated": false,
-        "expiry_source": "unavailable",
-        "has_affiliate_link": true,
-        "historical_deal_eligible": false,
-        "historical_discount_savings_toman": 0,
-        "history_checked_at": "2026-12-07T03:28:04.773596+00:00",
-        "history_days": 1,
-        "history_end_day": "2026-12-07",
-        "history_high_toman": 1400000,
-        "history_low_toman": 1400000,
-        "history_median_toman": 1400000,
-        "history_source": "radar_daily_snapshots",
-        "history_stable_low_toman": null,
-        "history_start_day": "2026-12-07",
-        "history_status": "pending_history",
-        "image_url": "https://dkstatics-public.digikala.com/digikala-products/12bd14a9ce6749447a51f99e7eaf8f0c679fe2e0_1658584890.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90",
-        "market_price_advantage_pct": null,
-        "market_publish_blocked": false,
-        "market_status": "not_checked",
-        "market_value_status": "unknown",
-        "merchant": "دیجی‌کالا",
-        "offerchin_four_factor": {
-          "balanced_score": 64.12,
-          "dimensions": [
-            "live_demand",
-            "generality",
-            "discount_attractiveness"
-          ],
-          "discount_attractiveness": 43.07,
-          "discount_evidence": "live_retailer_markdown_only",
-          "generality": 94.0,
-          "generality_group": "grocery_food",
-          "live_demand": 77.34,
-          "policy_version": "offerchin_three_factor_harmonic_v5",
-          "price_independent": true,
-          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
-          "scored_at": "2026-12-07T03:28:16.028612+00:00",
-          "weakest_factor_score": 43.07
-        },
-        "original_price": 1700000,
-        "pct_above_stable_low": null,
-        "product_id": "dkp-9047498",
-        "product_url": "https://www.digikala.com/product/dkp-9047498/",
-        "promo_score": 15,
-        "publication_policy": "offerchin_three_factor_harmonic_v5",
-        "qualifies_as_deal": true,
-        "rating": 3.77,
-        "recent_review_growth_7d": 0,
-        "recent_review_growth_window": 0,
-        "review_count": 7,
-        "savings_toman": 300000,
-        "selection_bestseller_category_count": 2,
-        "selection_bestseller_rank": 12,
-        "selection_bestseller_rank_improvement": 0,
-        "selection_demand_evidence": "digikala_native_bestseller_rank",
-        "selection_demand_quality": "direct_relative_sales_rank_not_units_sold",
-        "selection_demand_scope": "digikala_store_only",
-        "selection_discount_band": "1%+",
-        "selection_discount_floor": 1,
-        "selection_fallback_mode": "normal",
-        "selection_four_factor": {
-          "balanced_score": 64.12,
-          "dimensions": [
-            "live_demand",
-            "generality",
-            "discount_attractiveness"
-          ],
-          "discount_attractiveness": 43.07,
-          "discount_evidence": "live_retailer_markdown_only",
-          "generality": 94.0,
-          "generality_group": "grocery_food",
-          "live_demand": 77.34,
-          "policy_version": "offerchin_three_factor_harmonic_v5",
-          "price_independent": true,
-          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
-          "scored_at": "2026-12-07T03:28:16.028612+00:00",
-          "weakest_factor_score": 43.07
-        },
-        "selection_review_growth_evidence": "none",
-        "selection_value_evidence": "retailer_listed_markdown_only",
-        "sequence_number": 2226,
-        "title": "نبات سفید - 5 کیلوگرم"
-      },
-      "platforms": {
-        "aparat": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "bale": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "eitaa": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "filo": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "rubika": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "telegram": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "youtube": {
-          "attempts": 0,
-          "status": "pending"
-        }
-      },
-      "product_id": "dkp-9047498",
-      "product_plan_cycle_id": "2026-12-07T03:41:02.374331+00:00",
-      "scheduled_at": "2026-12-07T10:12:22.976756+00:00",
-      "selected_at": "2026-12-07T03:28:22.579293+00:00",
-      "sequence_number": 2226,
       "status": "queued"
     }
   },
@@ -104409,7 +104236,7 @@
       "body": "برای وسایل خانه، ابتدا فضای نصب و مسیر عبور کالا را اندازه بگیر. عرض در، راه‌پله، آسانسور و محل قرارگیری را هم حساب کن. به ابعاد بسته‌بندی و خود محصول توجه کن؛ عکس‌ها همیشه مقیاس واقعی را نشان نمی‌دهند.",
       "content_fingerprint": "6879b6a9ecb7698c71449134da41ead6988530aa58471a198e4b2c075b49143d",
       "content_id": "editorial:measure-room-size",
-      "delivery_duration_seconds": 2.5,
+      "delivery_duration_seconds": 2.2,
       "delivery_event_id": "editorial:measure-room-size:sequence:1554",
       "destinations": {
         "aparat": {
@@ -104472,8 +104299,8 @@
       "attempt_count": 0,
       "content_id": "editorial:measure-room-size",
       "content_type": "editorial",
-      "delivery_duration_seconds": 2.5,
-      "delivery_started_at": "2026-12-07T09:33:24.520204+00:00",
+      "delivery_duration_seconds": 2.2,
+      "delivery_started_at": "2026-12-07T10:13:21.267208+00:00",
       "next_attempt_at": "2026-11-18T03:07:19.173867+00:00",
       "payload": {
         "body": "برای وسایل خانه، ابتدا فضای نصب و مسیر عبور کالا را اندازه بگیر. عرض در، راه‌پله، آسانسور و محل قرارگیری را هم حساب کن. به ابعاد بسته‌بندی و خود محصول توجه کن؛ عکس‌ها همیشه مقیاس واقعی را نشان نمی‌دهند.",
@@ -105075,13 +104902,13 @@
       }
     }
   },
-  "last_channel_published_at": "2026-12-07T09:33:22.976756+00:00",
+  "last_channel_published_at": "2026-12-07T10:13:19.820658+00:00",
   "last_content_selection_at": "2026-12-07T03:45:37.933853+00:00",
   "last_editorial_attempt_at": "2026-11-18T02:10:38.177140+00:00",
   "last_editorial_confirmed_at": "2026-11-18T02:10:49.933296+00:00",
   "last_editorial_empty_bank_check_at": "2026-11-18T01:24:46.585898+00:00",
-  "last_product_channel_published_at": "2026-12-07T09:33:22.976756+00:00",
-  "last_published_at": "2026-12-07T09:33:22.976756+00:00",
+  "last_product_channel_published_at": "2026-12-07T10:13:19.820658+00:00",
+  "last_published_at": "2026-12-07T10:13:19.820658+00:00",
   "market_price_api_checks": {
     "dkp-10003939": {
       "checked_at": "2026-11-15T16:33:16.406305+00:00",
@@ -171791,43 +171618,42 @@
     }
   },
   "product_publication_cadence": {
-    "calculated_at": "2026-12-07T09:33:22.976765+00:00",
-    "candidate_count": 7,
+    "calculated_at": "2026-12-07T10:13:19.820680+00:00",
+    "candidate_count": 6,
     "catalog_cycle_id": "2026-12-07T03:41:02.374331+00:00",
     "current_cycle_started_at": "2026-12-07T03:41:02.703540+00:00",
     "daily_post_limit": 72,
     "deferred_product_count": 0,
     "estimated_clean_cycle_seconds": 21610,
-    "estimated_next_clean_scan_at": "2026-12-07T09:41:12.703540+00:00",
+    "estimated_next_clean_scan_at": "",
     "first_slot_due_now": false,
-    "interval_minutes": 36.0,
-    "interval_seconds": 2160.0,
+    "interval_minutes": 47.0,
+    "interval_seconds": 2820.0,
     "last_clean_cycle_completed_at": "2026-12-07T03:41:02.374331+00:00",
     "maximum_product_interval_seconds": 2820,
-    "plan_anchor_at": "2026-12-07T09:33:22.976756+00:00",
-    "plan_anchor_kind": "last_channel",
-    "planned_product_slots": 7,
-    "planned_window_end_at": "2026-12-07T09:41:12.703540+00:00",
+    "plan_anchor_at": "2026-12-07T10:13:19.820658+00:00",
+    "plan_anchor_kind": "last_channel_provisional",
+    "planned_product_slots": 6,
+    "planned_window_end_at": "2026-12-07T14:55:19.820658+00:00",
     "policy": "shared_variable_36_to_47_minute_channel_spacing_with_product_max_interval_47_minutes_and_provisional_fallback",
-    "scan_eta_is_provisional": false,
-    "scan_eta_source": "last_observed_full_cycle_duration",
+    "scan_eta_is_provisional": true,
+    "scan_eta_source": "provisional_max_interval_after_overdue_or_missing_scan_eta",
     "scheduled_product_count": 16,
-    "seconds_from_plan_anchor_to_next_scan": 469.726784,
-    "seconds_until_estimated_next_clean_scan": 469.726775
+    "seconds_from_plan_anchor_to_next_scan": 16920,
+    "seconds_until_estimated_next_clean_scan": 0.0
   },
-  "product_publication_interval_seconds": 2160.0,
+  "product_publication_interval_seconds": 2820.0,
   "product_publication_plan": {
-    "anchor_at": "2026-12-07T09:33:22.976756+00:00",
-    "anchor_kind": "last_channel",
+    "anchor_at": "2026-12-07T10:13:19.820658+00:00",
+    "anchor_kind": "last_channel_provisional",
     "catalog_cycle_id": "2026-12-07T03:41:02.374331+00:00",
     "first_slot_due_now": false,
-    "interval_minutes": 36.0,
-    "interval_seconds": 2160.0,
+    "interval_minutes": 47.0,
+    "interval_seconds": 2820.0,
     "maximum_product_interval_seconds": 2820,
-    "next_clean_scan_at": "2026-12-07T09:41:12.703540+00:00",
-    "pending_product_count": 7,
+    "next_clean_scan_at": "",
+    "pending_product_count": 6,
     "product_ids": [
-      "dkp-9047498",
       "dkp-13852386",
       "dkp-10002098",
       "dkp-900033",
@@ -171835,11 +171661,11 @@
       "dkp-22580095",
       "dkp-4412184"
     ],
-    "scheduled_product_count": 7,
-    "updated_at": "2026-12-07T09:33:22.976765+00:00"
+    "scheduled_product_count": 6,
+    "updated_at": "2026-12-07T10:13:19.820680+00:00"
   },
-  "product_publication_plan_anchor_at": "2026-12-07T09:33:22.976756+00:00",
-  "product_publication_plan_anchor_kind": "last_channel",
+  "product_publication_plan_anchor_at": "2026-12-07T10:13:19.820658+00:00",
+  "product_publication_plan_anchor_kind": "last_channel_provisional",
   "product_publication_plan_cycle_id": "2026-12-07T03:41:02.374331+00:00",
   "publication_diversity_fallback_count": 5307,
   "publication_diversity_fallback_events": [
@@ -264444,11 +264270,15 @@
       "emergency_continuity_baseline_completed_at": "",
       "emergency_continuity_quality_score": null,
       "emergency_continuity_snapshot_sha256": "",
-      "expires_at": "",
-      "expiry_deadline_verified_directly": false,
+      "expires_at": "2026-12-07T09:43:00.634933+00:00",
+      "expiry_deadline_verified_directly": true,
       "expiry_deadline_verified_from_site_card": false,
       "expiry_estimated": false,
-      "expiry_source": "unavailable",
+      "expiry_last_direct_verification_at": "2026-12-07T09:43:00.634933+00:00",
+      "expiry_last_removal_check_at": "2026-12-07T09:43:00.634933+00:00",
+      "expiry_last_removal_check_result": "confirmed",
+      "expiry_reason": "price_mismatch",
+      "expiry_source": "live_product_stock_or_price",
       "expiry_status": "unknown",
       "filo_last_error": "",
       "filo_review_required": false,
@@ -264464,6 +264294,8 @@
       "history_days": 1,
       "history_status": "pending_history",
       "image_url": "https://dkstatics-public.digikala.com/digikala-products/820e69ca595e27a8fadfd9c46dfc3fcd46f6e643_1714292680.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90",
+      "last_seen_current_price": 1689000,
+      "last_seen_in_stock": true,
       "market_price_advantage_pct": null,
       "market_price_checked_at": "",
       "market_reference_kind": "",
@@ -264474,6 +264306,17 @@
       "posted_current_price": 1694000,
       "posted_discount_percent": 36,
       "posted_original_price": 2657000,
+      "price_audit_invalidated_at": "2026-12-07T09:43:00.634933+00:00",
+      "price_audit_last_checked_at": "2026-12-07T09:43:00.634933+00:00",
+      "price_audit_live_price": 1689000,
+      "price_audit_mismatch_fields": [
+        "current_price"
+      ],
+      "price_audit_next_check_at": "2026-12-07T09:48:00.634933+00:00",
+      "price_audit_posted_original_price": 2657000,
+      "price_audit_posted_price": 1694000,
+      "price_audit_reason": "price_mismatch",
+      "price_audit_status": "invalidated",
       "product_url": "https://www.digikala.com/product/dkp-15290101/",
       "promo_score": 30,
       "publication_category": "other",
@@ -380997,6 +380840,7 @@
       "aparat_video_record_id": "74591669",
       "aparat_video_url": "https://www.aparat.com/v/nzoxg0j",
       "aparat_visibility": "public",
+      "bale_expiry_status": "unknown",
       "bale_message_id": 3094,
       "bale_posted_at": "2026-12-07T09:33:18.270980+00:00",
       "brand": "",
@@ -381061,6 +380905,7 @@
       "expiry_deadline_verified_from_site_card": false,
       "expiry_estimated": false,
       "expiry_source": "unavailable",
+      "expiry_status": "unknown",
       "filo_last_error": "",
       "filo_review_required": false,
       "filo_submitted_at": "2026-12-07T09:38:26.869219+00:00",
@@ -438271,6 +438116,152 @@
       "youtube_skip_reason": "selection_outside_freshness_window",
       "youtube_skip_recorded_at": "2026-11-18T21:30:04.118953+00:00",
       "youtube_upload_status": "skipped_stale_after_freshness_window"
+    },
+    "dkp-9047498": {
+      "aparat_upload_status": "pending",
+      "bale_message_id": 3095,
+      "bale_posted_at": "2026-12-07T10:13:13.276776+00:00",
+      "brand": "",
+      "caption_deadline_format_version": 14,
+      "caption_experiment_id": "offerchin-caption-v1",
+      "caption_variant": "A",
+      "catalog_best_selling_category_id": "10326",
+      "catalog_best_selling_category_name": "قند و نبات ارگانیک",
+      "catalog_best_selling_rank": 12,
+      "catalog_best_selling_ranks_by_category": {
+        "10326": {
+          "category_name": "قند و نبات ارگانیک",
+          "observed_at": "2026-12-06T15:21:54.132389+00:00",
+          "rank": 12,
+          "rank_history": [
+            {
+              "category_name": "قند و نبات ارگانیک",
+              "observed_at": "2026-12-06T15:21:54.132389+00:00",
+              "rank": 12
+            }
+          ]
+        },
+        "10808": {
+          "category_name": "قند رژیمی",
+          "observed_at": "2026-12-06T15:41:27.897318+00:00",
+          "rank": 60,
+          "rank_history": [
+            {
+              "category_name": "قند رژیمی",
+              "observed_at": "2026-12-06T15:41:27.897318+00:00",
+              "rank": 60
+            }
+          ]
+        },
+        "8900": {
+          "category_name": "قند",
+          "observed_at": "2026-12-06T15:41:42.280946+00:00",
+          "rank": 70,
+          "rank_history": []
+        }
+      },
+      "catalog_category_id": "",
+      "catalog_category_ids": [],
+      "catalog_category_name": "",
+      "catalog_category_path": "",
+      "catalog_cycle_completed_at": "2026-12-06T21:40:52.062530+00:00",
+      "catalog_cycle_snapshot_rank": 636,
+      "catalog_rank_observed_at": "2026-12-06T15:21:54.132389+00:00",
+      "catalog_sort_mode": "best_selling",
+      "click_count_30d": 0,
+      "click_tracking_url": "",
+      "content_id": "dkp-9047498",
+      "content_type": "product",
+      "creative_experiment_id": "offerchin-creative-v1",
+      "creative_variant": "B",
+      "delivery_attempts": {
+        "aparat": 0,
+        "bale": 1,
+        "eitaa": 0,
+        "filo": 0,
+        "rubika": 1,
+        "telegram": 1,
+        "youtube": 0
+      },
+      "delivery_last_attempt_at": "2026-12-07T10:13:19.327073+00:00",
+      "delivery_status": {
+        "bale": "sent",
+        "eitaa": "not_connected",
+        "rubika": "sent",
+        "telegram": "sent"
+      },
+      "delivery_version": 1,
+      "discount_vs_30d_median_pct": 0,
+      "distribution_queue_id": "dkp-9047498:2026-12-07T03:28:22.579293+00:00",
+      "emergency_continuity_baseline_completed_at": "",
+      "emergency_continuity_quality_score": null,
+      "emergency_continuity_snapshot_sha256": "",
+      "expires_at": "",
+      "expiry_deadline_verified_directly": false,
+      "expiry_deadline_verified_from_site_card": false,
+      "expiry_estimated": false,
+      "expiry_source": "unavailable",
+      "filo_upload_status": "pending",
+      "historical_deal_eligible": false,
+      "history_checked_at": "2026-12-07T03:28:04.773596+00:00",
+      "history_days": 1,
+      "history_status": "pending_history",
+      "image_url": "https://dkstatics-public.digikala.com/digikala-products/12bd14a9ce6749447a51f99e7eaf8f0c679fe2e0_1658584890.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90",
+      "market_price_advantage_pct": null,
+      "market_price_checked_at": "",
+      "market_reference_kind": "",
+      "market_status": "not_checked",
+      "platform_message_ids": {
+        "rubika": "1996410265300588651"
+      },
+      "posted_current_price": 1400000,
+      "posted_discount_percent": 18,
+      "posted_original_price": 1700000,
+      "product_url": "https://www.digikala.com/product/dkp-9047498/",
+      "promo_score": 15,
+      "publication_category": "grocery_food",
+      "publication_family": "digikala_category:10326",
+      "publication_use_case": "grocery_food",
+      "review_growth_proxy_count": 0,
+      "review_growth_proxy_observed_at": "",
+      "review_growth_proxy_source": "",
+      "review_growth_proxy_verified": false,
+      "review_growth_proxy_window_hours": 0.0,
+      "rubika_posted_at": "2026-12-07T10:13:19.327021+00:00",
+      "selection_bestseller_category_count": 2,
+      "selection_bestseller_rank": 12,
+      "selection_bestseller_rank_improvement": 0,
+      "selection_continuity_mode": "",
+      "selection_demand_evidence": "digikala_native_bestseller_rank",
+      "selection_demand_quality": "direct_relative_sales_rank_not_units_sold",
+      "selection_discount_band": "1%+",
+      "selection_discount_floor": 1,
+      "selection_four_factor": {
+        "balanced_score": 64.12,
+        "dimensions": [
+          "live_demand",
+          "generality",
+          "discount_attractiveness"
+        ],
+        "discount_attractiveness": 43.07,
+        "discount_evidence": "live_retailer_markdown_only",
+        "generality": 94.0,
+        "generality_group": "grocery_food",
+        "live_demand": 77.34,
+        "policy_version": "offerchin_three_factor_harmonic_v5",
+        "price_independent": true,
+        "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
+        "scored_at": "2026-12-07T03:28:16.028612+00:00",
+        "weakest_factor_score": 43.07
+      },
+      "selection_review_growth_evidence": "none",
+      "sequence_number": 2226,
+      "telegram_message_id": 2258,
+      "telegram_posted_at": "2026-12-07T10:13:13.017502+00:00",
+      "title": "نبات سفید - 5 کیلوگرم",
+      "ts": 1796638385.672788,
+      "video_generation_status": "pending",
+      "youtube_upload_status": "pending"
     },
     "dkp-9048113": {
       "aparat_upload_started_at": "2026-11-23T12:27:42.672140+00:00",
