@@ -1,5 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
+import worker from "./affilio-minute-dispatcher.mjs";
 import {
   isUsableCleanCatalogSnapshot,
   isInitialCatalogWarmup,
@@ -955,4 +956,142 @@ test("Filo dispatcher does not cancel healthy jobs before their own 40-minute ti
   assert.equal(isWorkflowRunStale("in_progress", 45, FILO_RUNNING_STALE_MINUTES, FILO_QUEUED_STALE_MINUTES), true);
   assert.equal(isWorkflowRunStale("queued", 14, FILO_RUNNING_STALE_MINUTES, FILO_QUEUED_STALE_MINUTES), false);
   assert.equal(isWorkflowRunStale("queued", 15, FILO_RUNNING_STALE_MINUTES, FILO_QUEUED_STALE_MINUTES), true);
+});
+
+
+function jsonResponse(payload, status = 200) {
+  return new Response(JSON.stringify(payload), {
+    status,
+    headers: { "content-type": "application/json; charset=utf-8" }
+  });
+}
+
+test("Filo retries a stale queued publisher only when GitHub confirms it has zero jobs", async () => {
+  const now = Date.now();
+  const staleRun = {
+    id: 987654321,
+    status: "queued",
+    run_started_at: null,
+    created_at: new Date(now - 20 * 60 * 1000).toISOString()
+  };
+  const calls = [];
+  const originalFetch = globalThis.fetch;
+  globalThis.fetch = async (input, init = {}) => {
+    const url = new URL(String(input));
+    const method = String(init.method || "GET").toUpperCase();
+    calls.push({ pathname: url.pathname, status: url.searchParams.get("status"), method });
+
+    if (url.pathname.endsWith("/actions/workflows/filo-native-republish.yml/runs")) {
+      return jsonResponse({
+        workflow_runs: url.searchParams.get("status") === "queued" ? [staleRun] : []
+      });
+    }
+    if (url.pathname.endsWith("/actions/runs/987654321/jobs")) {
+      return jsonResponse({ jobs: [] });
+    }
+    if (
+      url.pathname.endsWith("/actions/workflows/filo-native-republish.yml/dispatches") &&
+      method === "POST"
+    ) {
+      return new Response(null, { status: 204 });
+    }
+    throw new Error("Unexpected GitHub request in Filo zero-job recovery test: " + method + " " + url);
+  };
+
+  try {
+    await worker.scheduled(
+      { scheduledTime: now, cron: FILO_DISPATCH_CRON },
+      { FILO_GITHUB_TOKEN: "test-token-not-a-real-secret" }
+    );
+  } finally {
+    globalThis.fetch = originalFetch;
+  }
+
+  assert.equal(calls.some(call => call.pathname.endsWith("/actions/runs/987654321/jobs")), true);
+  assert.equal(calls.some(call => call.pathname.endsWith("/actions/runs/987654321/cancel")), false);
+  assert.equal(calls.some(call =>
+    call.pathname.endsWith("/actions/workflows/filo-native-republish.yml/dispatches") &&
+    call.method === "POST"
+  ), true);
+  assert.equal(calls.every(call =>
+    call.pathname.includes("/repos/Mehran0960/Goushibaaz/")
+  ), true, "the isolated Filo Cron must not enter OfferChin dispatch paths");
+});
+
+test("Filo never bypasses an active in-progress publisher to recover a queued record", async () => {
+  const now = Date.now();
+  const activeRun = {
+    id: 987654322,
+    status: "in_progress",
+    run_started_at: new Date(now - 5 * 60 * 1000).toISOString(),
+    created_at: new Date(now - 5 * 60 * 1000).toISOString()
+  };
+  const calls = [];
+  const originalFetch = globalThis.fetch;
+  globalThis.fetch = async input => {
+    const url = new URL(String(input));
+    calls.push(url);
+    if (url.pathname.endsWith("/actions/workflows/filo-native-republish.yml/runs")) {
+      return jsonResponse({
+        workflow_runs: url.searchParams.get("status") === "in_progress" ? [activeRun] : []
+      });
+    }
+    throw new Error("Unexpected GitHub request while an active Filo publisher exists: " + url);
+  };
+
+  try {
+    await worker.scheduled(
+      { scheduledTime: now, cron: FILO_DISPATCH_CRON },
+      { FILO_GITHUB_TOKEN: "test-token-not-a-real-secret" }
+    );
+  } finally {
+    globalThis.fetch = originalFetch;
+  }
+
+  assert.equal(calls.length, 1, "an active run must stop recovery before queued-run inspection");
+  assert.equal(calls[0].searchParams.get("status"), "in_progress");
+  assert.equal(calls.some(url => url.pathname.endsWith("/dispatches")), false);
+  assert.equal(calls.some(url => url.pathname.endsWith("/cancel")), false);
+});
+
+test("Filo keeps the existing cancellation guard for stale queued runs that already have jobs", async () => {
+  const now = Date.now();
+  const staleRun = {
+    id: 987654323,
+    status: "queued",
+    run_started_at: null,
+    created_at: new Date(now - 20 * 60 * 1000).toISOString()
+  };
+  const calls = [];
+  const originalFetch = globalThis.fetch;
+  globalThis.fetch = async (input, init = {}) => {
+    const url = new URL(String(input));
+    const method = String(init.method || "GET").toUpperCase();
+    calls.push({ pathname: url.pathname, status: url.searchParams.get("status"), method });
+    if (url.pathname.endsWith("/actions/workflows/filo-native-republish.yml/runs")) {
+      return jsonResponse({
+        workflow_runs: url.searchParams.get("status") === "queued" ? [staleRun] : []
+      });
+    }
+    if (url.pathname.endsWith("/actions/runs/987654323/jobs")) {
+      return jsonResponse({ jobs: [{ id: 12345, status: "queued" }] });
+    }
+    if (url.pathname.endsWith("/actions/runs/987654323/cancel") && method === "POST") {
+      return jsonResponse({ message: "cancellation requested" }, 202);
+    }
+    throw new Error("Unexpected GitHub request in Filo stale-job guard test: " + method + " " + url);
+  };
+
+  try {
+    await worker.scheduled(
+      { scheduledTime: now, cron: FILO_DISPATCH_CRON },
+      { FILO_GITHUB_TOKEN: "test-token-not-a-real-secret" }
+    );
+  } finally {
+    globalThis.fetch = originalFetch;
+  }
+
+  assert.equal(calls.some(call => call.pathname.endsWith("/actions/runs/987654323/jobs")), true);
+  assert.equal(calls.some(call => call.pathname.endsWith("/actions/runs/987654323/cancel")), true);
+  assert.equal(calls.some(call => call.pathname.endsWith("/dispatches")), false);
 });
