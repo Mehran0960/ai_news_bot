@@ -3404,190 +3404,6 @@
   "content_delivery_history": [
     {
       "attempt_count": 1,
-      "content_id": "dkp-7032653",
-      "content_type": "product",
-      "last_attempt_at": "2026-11-30T17:20:38.419810+00:00",
-      "last_detail": "telegram=sent,bale=sent,rubika=sent,eitaa=not_connected",
-      "next_attempt_at": "2026-11-30T17:19:49.114323+00:00",
-      "payload": {
-        "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-7032653%2F",
-        "availability": "in_stock",
-        "availability_source": "digikala_api",
-        "brand": "میگل",
-        "caption_experiment_id": "offerchin-caption-v1",
-        "caption_variant": "B",
-        "catalog_best_selling_category_id": "5780",
-        "catalog_best_selling_category_name": "چای ساز",
-        "catalog_best_selling_rank": 1,
-        "catalog_best_selling_ranks_by_category": {
-          "5780": {
-            "category_name": "چای ساز",
-            "observed_at": "2026-11-30T03:13:35.343127+00:00",
-            "rank": 1,
-            "rank_history": [
-              {
-                "category_name": "چای ساز",
-                "observed_at": "2026-11-30T03:13:35.343127+00:00",
-                "rank": 1
-              }
-            ]
-          }
-        },
-        "catalog_cycle_completed_at": "2026-11-30T09:13:37.868575+00:00",
-        "catalog_cycle_snapshot_rank": 1429,
-        "catalog_rank_observed_at": "2026-11-30T03:13:35.343127+00:00",
-        "catalog_sort_mode": "best_selling",
-        "category": "other",
-        "checked_at": "2026-11-30T11:49:19.249885+00:00",
-        "click_count_30d": 0,
-        "content_id": "dkp-7032653",
-        "creative_experiment_id": "offerchin-creative-v1",
-        "creative_variant": "B",
-        "current_demand_verified": false,
-        "current_price": 8400000,
-        "deal_expires_at": "",
-        "demand_observed_at": "",
-        "demand_signal_source": "",
-        "demand_window_hours": 0.0,
-        "discount_attractiveness_evidence": "live_retailer_markdown_only",
-        "discount_attractiveness_minimum_for_publication": 40.0,
-        "discount_attractiveness_score": 44.24,
-        "discount_percent": 15,
-        "discount_vs_30d_median_pct": -11,
-        "expiry_deadline_verified_directly": false,
-        "expiry_deadline_verified_from_site_card": false,
-        "expiry_estimated": false,
-        "expiry_source": "unavailable",
-        "has_affiliate_link": true,
-        "historical_deal_eligible": false,
-        "historical_discount_savings_toman": 0,
-        "history_checked_at": "2026-11-30T11:49:39.787753+00:00",
-        "history_days": 3,
-        "history_end_day": "2026-11-30",
-        "history_high_toman": 8400000,
-        "history_low_toman": 7190000,
-        "history_median_toman": 7600000,
-        "history_source": "radar_daily_snapshots",
-        "history_stable_low_toman": 7600000,
-        "history_start_day": "2026-11-23",
-        "history_status": "pending_history",
-        "image_url": "https://dkstatics-public.digikala.com/digikala-products/c5adcea4c4d1a6fd8b369878a709a96270585069_1786910180.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90",
-        "market_price_advantage_pct": null,
-        "market_publish_blocked": false,
-        "market_status": "not_checked",
-        "market_value_status": "unknown",
-        "merchant": "دیجی‌کالا",
-        "offerchin_four_factor": {
-          "balanced_score": 68.03,
-          "dimensions": [
-            "live_demand",
-            "generality",
-            "discount_attractiveness"
-          ],
-          "discount_attractiveness": 44.24,
-          "discount_evidence": "live_retailer_markdown_only",
-          "generality": 94.0,
-          "generality_group": "grocery_food",
-          "live_demand": 92.12,
-          "policy_version": "offerchin_three_factor_harmonic_v5",
-          "price_independent": true,
-          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
-          "scored_at": "2026-11-30T11:49:39.789888+00:00",
-          "weakest_factor_score": 44.24
-        },
-        "original_price": 9900000,
-        "pct_above_stable_low": 11,
-        "product_id": "dkp-7032653",
-        "product_url": "https://www.digikala.com/product/dkp-7032653/",
-        "promo_score": 17,
-        "publication_policy": "offerchin_three_factor_harmonic_v5",
-        "qualifies_as_deal": true,
-        "rating": 4.1,
-        "recent_review_growth_7d": 0,
-        "recent_review_growth_window": 0,
-        "review_count": 288,
-        "savings_toman": 1500000,
-        "selection_bestseller_category_count": 1,
-        "selection_bestseller_rank": 1,
-        "selection_bestseller_rank_improvement": 0,
-        "selection_demand_evidence": "digikala_native_bestseller_rank",
-        "selection_demand_quality": "direct_relative_sales_rank_not_units_sold",
-        "selection_demand_scope": "digikala_store_only",
-        "selection_discount_band": "1%+",
-        "selection_discount_floor": 1,
-        "selection_fallback_mode": "normal",
-        "selection_four_factor": {
-          "balanced_score": 68.03,
-          "dimensions": [
-            "live_demand",
-            "generality",
-            "discount_attractiveness"
-          ],
-          "discount_attractiveness": 44.24,
-          "discount_evidence": "live_retailer_markdown_only",
-          "generality": 94.0,
-          "generality_group": "grocery_food",
-          "live_demand": 92.12,
-          "policy_version": "offerchin_three_factor_harmonic_v5",
-          "price_independent": true,
-          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
-          "scored_at": "2026-11-30T11:49:39.789888+00:00",
-          "weakest_factor_score": 44.24
-        },
-        "selection_review_growth_evidence": "none",
-        "selection_value_evidence": "retailer_listed_markdown_only",
-        "sequence_number": 2022,
-        "title": "چای ساز میگل مدل GTS070",
-        "variant_label": "سفید"
-      },
-      "platforms": {
-        "aparat": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "bale": {
-          "attempt_started_at": "2026-11-30T17:20:38.419810+00:00",
-          "attempts": 1,
-          "status": "sent",
-          "updated_at": "2026-11-30T17:20:44.841832+00:00"
-        },
-        "eitaa": {
-          "attempts": 0,
-          "last_error": "credentials_not_configured",
-          "status": "not_connected",
-          "updated_at": "2026-11-30T17:20:38.419810+00:00"
-        },
-        "filo": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "rubika": {
-          "attempt_started_at": "2026-11-30T17:20:38.419810+00:00",
-          "attempts": 1,
-          "status": "sent",
-          "updated_at": "2026-11-30T17:20:55.276063+00:00"
-        },
-        "telegram": {
-          "attempt_started_at": "2026-11-30T17:20:38.419810+00:00",
-          "attempts": 1,
-          "status": "sent",
-          "updated_at": "2026-11-30T17:20:44.653665+00:00"
-        },
-        "youtube": {
-          "attempts": 0,
-          "status": "pending"
-        }
-      },
-      "product_id": "dkp-7032653",
-      "product_plan_cycle_id": "2026-11-30T15:33:31.703541+00:00",
-      "scheduled_at": "2026-11-30T17:19:49.114323+00:00",
-      "selected_at": "2026-11-30T11:49:43.531721+00:00",
-      "sequence_number": 2022,
-      "status": "published",
-      "updated_at": "2026-11-30T17:20:55.610208+00:00"
-    },
-    {
-      "attempt_count": 1,
       "content_id": "dkp-22677078",
       "content_type": "product",
       "last_attempt_at": "2026-11-30T18:08:44.875187+00:00",
@@ -40270,6 +40086,190 @@
       "sequence_number": 2221,
       "status": "published",
       "updated_at": "2026-12-07T06:41:18.805840+00:00"
+    },
+    {
+      "attempt_count": 1,
+      "content_id": "dkp-2676958",
+      "content_type": "product",
+      "last_attempt_at": "2026-12-07T07:28:56.896663+00:00",
+      "last_detail": "telegram=sent,bale=sent,rubika=sent,eitaa=not_connected",
+      "next_attempt_at": "2026-12-07T07:27:18.804608+00:00",
+      "payload": {
+        "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-2676958%2F",
+        "availability": "in_stock",
+        "availability_source": "digikala_api",
+        "brand": "دبلیو ام اف",
+        "caption_experiment_id": "offerchin-caption-v1",
+        "caption_variant": "A",
+        "catalog_best_selling_category_id": "6362",
+        "catalog_best_selling_category_name": "قیچی آشپزخانه",
+        "catalog_best_selling_rank": 36,
+        "catalog_best_selling_ranks_by_category": {
+          "6362": {
+            "category_name": "قیچی آشپزخانه",
+            "observed_at": "2026-12-06T15:41:11.212237+00:00",
+            "rank": 36,
+            "rank_history": [
+              {
+                "category_name": "قیچی آشپزخانه",
+                "observed_at": "2026-12-06T15:41:11.212237+00:00",
+                "rank": 36
+              }
+            ]
+          }
+        },
+        "catalog_cycle_completed_at": "2026-12-06T21:40:52.062530+00:00",
+        "catalog_cycle_snapshot_rank": 604,
+        "catalog_rank_observed_at": "2026-12-06T15:41:11.212237+00:00",
+        "catalog_sort_mode": "best_selling",
+        "category": "home",
+        "checked_at": "2026-12-07T03:27:39.433632+00:00",
+        "click_count_30d": 0,
+        "content_id": "dkp-2676958",
+        "creative_experiment_id": "offerchin-creative-v1",
+        "creative_variant": "A",
+        "current_demand_verified": false,
+        "current_price": 4310000,
+        "deal_expires_at": "",
+        "demand_observed_at": "",
+        "demand_signal_source": "",
+        "demand_window_hours": 0.0,
+        "discount_attractiveness_evidence": "live_retailer_markdown_only",
+        "discount_attractiveness_minimum_for_publication": 40.0,
+        "discount_attractiveness_score": 61.85,
+        "discount_percent": 38,
+        "discount_vs_30d_median_pct": 0,
+        "expiry_deadline_verified_directly": false,
+        "expiry_deadline_verified_from_site_card": false,
+        "expiry_estimated": false,
+        "expiry_source": "unavailable",
+        "has_affiliate_link": true,
+        "historical_deal_eligible": false,
+        "historical_discount_savings_toman": 0,
+        "history_checked_at": "2026-12-07T03:28:04.773550+00:00",
+        "history_days": 1,
+        "history_end_day": "2026-12-07",
+        "history_high_toman": 4310000,
+        "history_low_toman": 4310000,
+        "history_median_toman": 4310000,
+        "history_source": "radar_daily_snapshots",
+        "history_stable_low_toman": null,
+        "history_start_day": "2026-12-07",
+        "history_status": "pending_history",
+        "image_url": "https://dkstatics-public.digikala.com/digikala-products/a2b6bac88898b4749cafb219e29a3a33910e2543_1786787646.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90",
+        "market_price_advantage_pct": null,
+        "market_publish_blocked": false,
+        "market_status": "not_checked",
+        "market_value_status": "unknown",
+        "merchant": "دیجی‌کالا",
+        "offerchin_four_factor": {
+          "balanced_score": 69.68,
+          "dimensions": [
+            "live_demand",
+            "generality",
+            "discount_attractiveness"
+          ],
+          "discount_attractiveness": 61.85,
+          "discount_evidence": "live_retailer_markdown_only",
+          "generality": 92.0,
+          "generality_group": "kitchen_food",
+          "live_demand": 62.44,
+          "policy_version": "offerchin_three_factor_harmonic_v5",
+          "price_independent": true,
+          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
+          "scored_at": "2026-12-07T03:28:16.028612+00:00",
+          "weakest_factor_score": 61.85
+        },
+        "original_price": 6900000,
+        "pct_above_stable_low": null,
+        "product_id": "dkp-2676958",
+        "product_url": "https://www.digikala.com/product/dkp-2676958/",
+        "promo_score": 34,
+        "publication_policy": "offerchin_three_factor_harmonic_v5",
+        "qualifies_as_deal": true,
+        "rating": 4.22,
+        "recent_review_growth_7d": 0,
+        "recent_review_growth_window": 0,
+        "review_count": 32,
+        "savings_toman": 2590000,
+        "selection_bestseller_category_count": 1,
+        "selection_bestseller_rank": 36,
+        "selection_bestseller_rank_improvement": 0,
+        "selection_demand_evidence": "digikala_native_bestseller_rank",
+        "selection_demand_quality": "direct_relative_sales_rank_not_units_sold",
+        "selection_demand_scope": "digikala_store_only",
+        "selection_discount_band": "1%+",
+        "selection_discount_floor": 1,
+        "selection_fallback_mode": "normal",
+        "selection_four_factor": {
+          "balanced_score": 69.68,
+          "dimensions": [
+            "live_demand",
+            "generality",
+            "discount_attractiveness"
+          ],
+          "discount_attractiveness": 61.85,
+          "discount_evidence": "live_retailer_markdown_only",
+          "generality": 92.0,
+          "generality_group": "kitchen_food",
+          "live_demand": 62.44,
+          "policy_version": "offerchin_three_factor_harmonic_v5",
+          "price_independent": true,
+          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
+          "scored_at": "2026-12-07T03:28:16.028612+00:00",
+          "weakest_factor_score": 61.85
+        },
+        "selection_review_growth_evidence": "none",
+        "selection_value_evidence": "retailer_listed_markdown_only",
+        "sequence_number": 2222,
+        "title": "قیچی آشپزخانه دبلیو ام اف مدل touch",
+        "variant_label": "قرمز"
+      },
+      "platforms": {
+        "aparat": {
+          "attempts": 0,
+          "status": "pending"
+        },
+        "bale": {
+          "attempt_started_at": "2026-12-07T07:28:56.896663+00:00",
+          "attempts": 1,
+          "status": "sent",
+          "updated_at": "2026-12-07T07:29:03.522818+00:00"
+        },
+        "eitaa": {
+          "attempts": 0,
+          "last_error": "credentials_not_configured",
+          "status": "not_connected",
+          "updated_at": "2026-12-07T07:28:56.896663+00:00"
+        },
+        "filo": {
+          "attempts": 0,
+          "status": "pending"
+        },
+        "rubika": {
+          "attempt_started_at": "2026-12-07T07:28:56.896663+00:00",
+          "attempts": 1,
+          "status": "sent",
+          "updated_at": "2026-12-07T07:29:07.353005+00:00"
+        },
+        "telegram": {
+          "attempt_started_at": "2026-12-07T07:28:56.896663+00:00",
+          "attempts": 1,
+          "status": "sent",
+          "updated_at": "2026-12-07T07:29:02.592419+00:00"
+        },
+        "youtube": {
+          "attempts": 0,
+          "status": "pending"
+        }
+      },
+      "product_id": "dkp-2676958",
+      "product_plan_cycle_id": "2026-12-07T03:41:02.374331+00:00",
+      "scheduled_at": "2026-12-07T07:27:18.804608+00:00",
+      "selected_at": "2026-12-07T03:28:22.579293+00:00",
+      "sequence_number": 2222,
+      "status": "published",
+      "updated_at": "2026-12-07T07:29:07.688950+00:00"
     }
   ],
   "content_delivery_last_enqueue_summary": {
@@ -40284,7 +40284,7 @@
       "attempt_count": 0,
       "content_id": "dkp-10002098",
       "content_type": "product",
-      "next_attempt_at": "2026-12-07T11:28:18.804608+00:00",
+      "next_attempt_at": "2026-12-07T11:30:07.687868+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-10002098%2F",
         "availability": "in_stock",
@@ -40458,7 +40458,7 @@
       },
       "product_id": "dkp-10002098",
       "product_plan_cycle_id": "2026-12-07T03:41:02.374331+00:00",
-      "scheduled_at": "2026-12-07T11:28:18.804608+00:00",
+      "scheduled_at": "2026-12-07T11:30:07.687868+00:00",
       "selected_at": "2026-12-07T03:28:22.579293+00:00",
       "sequence_number": 2228,
       "status": "queued"
@@ -40467,7 +40467,7 @@
       "attempt_count": 0,
       "content_id": "dkp-13852386",
       "content_type": "product",
-      "next_attempt_at": "2026-12-07T10:43:18.804608+00:00",
+      "next_attempt_at": "2026-12-07T10:45:07.687868+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-13852386%2F",
         "availability": "in_stock",
@@ -40630,7 +40630,7 @@
       },
       "product_id": "dkp-13852386",
       "product_plan_cycle_id": "2026-12-07T03:41:02.374331+00:00",
-      "scheduled_at": "2026-12-07T10:43:18.804608+00:00",
+      "scheduled_at": "2026-12-07T10:45:07.687868+00:00",
       "selected_at": "2026-12-07T03:28:22.579293+00:00",
       "sequence_number": 2227,
       "status": "queued"
@@ -40639,7 +40639,7 @@
       "attempt_count": 0,
       "content_id": "dkp-18042941",
       "content_type": "product",
-      "next_attempt_at": "2026-12-07T08:48:18.804608+00:00",
+      "next_attempt_at": "2026-12-07T08:50:07.687868+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-18042941%2F",
         "availability": "in_stock",
@@ -40803,7 +40803,7 @@
       },
       "product_id": "dkp-18042941",
       "product_plan_cycle_id": "2026-12-07T03:41:02.374331+00:00",
-      "scheduled_at": "2026-12-07T08:48:18.804608+00:00",
+      "scheduled_at": "2026-12-07T08:50:07.687868+00:00",
       "selected_at": "2026-12-07T03:28:22.579293+00:00",
       "sequence_number": 2224,
       "status": "queued"
@@ -40812,7 +40812,7 @@
       "attempt_count": 0,
       "content_id": "dkp-21748493",
       "content_type": "product",
-      "next_attempt_at": "2026-12-07T12:55:18.804608+00:00",
+      "next_attempt_at": "2026-12-07T12:57:07.687868+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-21748493%2F",
         "availability": "in_stock",
@@ -40973,7 +40973,7 @@
       },
       "product_id": "dkp-21748493",
       "product_plan_cycle_id": "2026-12-07T03:41:02.374331+00:00",
-      "scheduled_at": "2026-12-07T12:55:18.804608+00:00",
+      "scheduled_at": "2026-12-07T12:57:07.687868+00:00",
       "selected_at": "2026-12-07T03:28:22.579293+00:00",
       "sequence_number": 2230,
       "status": "queued"
@@ -40982,7 +40982,7 @@
       "attempt_count": 0,
       "content_id": "dkp-22580095",
       "content_type": "product",
-      "next_attempt_at": "2026-12-07T13:41:18.804608+00:00",
+      "next_attempt_at": "2026-12-07T13:43:07.687868+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-22580095%2F",
         "availability": "in_stock",
@@ -41157,7 +41157,7 @@
       },
       "product_id": "dkp-22580095",
       "product_plan_cycle_id": "2026-12-07T03:41:02.374331+00:00",
-      "scheduled_at": "2026-12-07T13:41:18.804608+00:00",
+      "scheduled_at": "2026-12-07T13:43:07.687868+00:00",
       "selected_at": "2026-12-07T03:28:22.579293+00:00",
       "sequence_number": 2231,
       "status": "queued"
@@ -41166,7 +41166,7 @@
       "attempt_count": 0,
       "content_id": "dkp-22855129",
       "content_type": "product",
-      "next_attempt_at": "2026-12-07T09:27:18.804608+00:00",
+      "next_attempt_at": "2026-12-07T09:29:07.687868+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-22855129%2F",
         "availability": "in_stock",
@@ -41327,7 +41327,7 @@
       },
       "product_id": "dkp-22855129",
       "product_plan_cycle_id": "2026-12-07T03:41:02.374331+00:00",
-      "scheduled_at": "2026-12-07T09:27:18.804608+00:00",
+      "scheduled_at": "2026-12-07T09:29:07.687868+00:00",
       "selected_at": "2026-12-07T03:28:22.579293+00:00",
       "sequence_number": 2225,
       "status": "queued"
@@ -41336,7 +41336,7 @@
       "attempt_count": 0,
       "content_id": "dkp-22935812",
       "content_type": "product",
-      "next_attempt_at": "2026-12-07T08:03:18.804608+00:00",
+      "next_attempt_at": "2026-12-07T08:05:07.687868+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-22935812%2F",
         "availability": "in_stock",
@@ -41497,189 +41497,16 @@
       },
       "product_id": "dkp-22935812",
       "product_plan_cycle_id": "2026-12-07T03:41:02.374331+00:00",
-      "scheduled_at": "2026-12-07T08:03:18.804608+00:00",
+      "scheduled_at": "2026-12-07T08:05:07.687868+00:00",
       "selected_at": "2026-12-07T03:28:22.579293+00:00",
       "sequence_number": 2223,
-      "status": "queued"
-    },
-    "dkp-2676958": {
-      "attempt_count": 0,
-      "content_id": "dkp-2676958",
-      "content_type": "product",
-      "next_attempt_at": "2026-12-07T07:27:18.804608+00:00",
-      "payload": {
-        "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-2676958%2F",
-        "availability": "in_stock",
-        "availability_source": "digikala_api",
-        "brand": "دبلیو ام اف",
-        "caption_experiment_id": "offerchin-caption-v1",
-        "caption_variant": "A",
-        "catalog_best_selling_category_id": "6362",
-        "catalog_best_selling_category_name": "قیچی آشپزخانه",
-        "catalog_best_selling_rank": 36,
-        "catalog_best_selling_ranks_by_category": {
-          "6362": {
-            "category_name": "قیچی آشپزخانه",
-            "observed_at": "2026-12-06T15:41:11.212237+00:00",
-            "rank": 36,
-            "rank_history": [
-              {
-                "category_name": "قیچی آشپزخانه",
-                "observed_at": "2026-12-06T15:41:11.212237+00:00",
-                "rank": 36
-              }
-            ]
-          }
-        },
-        "catalog_cycle_completed_at": "2026-12-06T21:40:52.062530+00:00",
-        "catalog_cycle_snapshot_rank": 604,
-        "catalog_rank_observed_at": "2026-12-06T15:41:11.212237+00:00",
-        "catalog_sort_mode": "best_selling",
-        "category": "home",
-        "checked_at": "2026-12-07T03:27:39.433632+00:00",
-        "click_count_30d": 0,
-        "content_id": "dkp-2676958",
-        "creative_experiment_id": "offerchin-creative-v1",
-        "creative_variant": "A",
-        "current_demand_verified": false,
-        "current_price": 4310000,
-        "deal_expires_at": "",
-        "demand_observed_at": "",
-        "demand_signal_source": "",
-        "demand_window_hours": 0.0,
-        "discount_attractiveness_evidence": "live_retailer_markdown_only",
-        "discount_attractiveness_minimum_for_publication": 40.0,
-        "discount_attractiveness_score": 61.85,
-        "discount_percent": 38,
-        "discount_vs_30d_median_pct": 0,
-        "expiry_deadline_verified_directly": false,
-        "expiry_deadline_verified_from_site_card": false,
-        "expiry_estimated": false,
-        "expiry_source": "unavailable",
-        "has_affiliate_link": true,
-        "historical_deal_eligible": false,
-        "historical_discount_savings_toman": 0,
-        "history_checked_at": "2026-12-07T03:28:04.773550+00:00",
-        "history_days": 1,
-        "history_end_day": "2026-12-07",
-        "history_high_toman": 4310000,
-        "history_low_toman": 4310000,
-        "history_median_toman": 4310000,
-        "history_source": "radar_daily_snapshots",
-        "history_stable_low_toman": null,
-        "history_start_day": "2026-12-07",
-        "history_status": "pending_history",
-        "image_url": "https://dkstatics-public.digikala.com/digikala-products/a2b6bac88898b4749cafb219e29a3a33910e2543_1786787646.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90",
-        "market_price_advantage_pct": null,
-        "market_publish_blocked": false,
-        "market_status": "not_checked",
-        "market_value_status": "unknown",
-        "merchant": "دیجی‌کالا",
-        "offerchin_four_factor": {
-          "balanced_score": 69.68,
-          "dimensions": [
-            "live_demand",
-            "generality",
-            "discount_attractiveness"
-          ],
-          "discount_attractiveness": 61.85,
-          "discount_evidence": "live_retailer_markdown_only",
-          "generality": 92.0,
-          "generality_group": "kitchen_food",
-          "live_demand": 62.44,
-          "policy_version": "offerchin_three_factor_harmonic_v5",
-          "price_independent": true,
-          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
-          "scored_at": "2026-12-07T03:28:16.028612+00:00",
-          "weakest_factor_score": 61.85
-        },
-        "original_price": 6900000,
-        "pct_above_stable_low": null,
-        "product_id": "dkp-2676958",
-        "product_url": "https://www.digikala.com/product/dkp-2676958/",
-        "promo_score": 34,
-        "publication_policy": "offerchin_three_factor_harmonic_v5",
-        "qualifies_as_deal": true,
-        "rating": 4.22,
-        "recent_review_growth_7d": 0,
-        "recent_review_growth_window": 0,
-        "review_count": 32,
-        "savings_toman": 2590000,
-        "selection_bestseller_category_count": 1,
-        "selection_bestseller_rank": 36,
-        "selection_bestseller_rank_improvement": 0,
-        "selection_demand_evidence": "digikala_native_bestseller_rank",
-        "selection_demand_quality": "direct_relative_sales_rank_not_units_sold",
-        "selection_demand_scope": "digikala_store_only",
-        "selection_discount_band": "1%+",
-        "selection_discount_floor": 1,
-        "selection_fallback_mode": "normal",
-        "selection_four_factor": {
-          "balanced_score": 69.68,
-          "dimensions": [
-            "live_demand",
-            "generality",
-            "discount_attractiveness"
-          ],
-          "discount_attractiveness": 61.85,
-          "discount_evidence": "live_retailer_markdown_only",
-          "generality": 92.0,
-          "generality_group": "kitchen_food",
-          "live_demand": 62.44,
-          "policy_version": "offerchin_three_factor_harmonic_v5",
-          "price_independent": true,
-          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
-          "scored_at": "2026-12-07T03:28:16.028612+00:00",
-          "weakest_factor_score": 61.85
-        },
-        "selection_review_growth_evidence": "none",
-        "selection_value_evidence": "retailer_listed_markdown_only",
-        "sequence_number": 2222,
-        "title": "قیچی آشپزخانه دبلیو ام اف مدل touch",
-        "variant_label": "قرمز"
-      },
-      "platforms": {
-        "aparat": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "bale": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "eitaa": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "filo": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "rubika": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "telegram": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "youtube": {
-          "attempts": 0,
-          "status": "pending"
-        }
-      },
-      "product_id": "dkp-2676958",
-      "product_plan_cycle_id": "2026-12-07T03:41:02.374331+00:00",
-      "scheduled_at": "2026-12-07T07:27:18.804608+00:00",
-      "selected_at": "2026-12-07T03:28:22.579293+00:00",
-      "sequence_number": 2222,
       "status": "queued"
     },
     "dkp-4412184": {
       "attempt_count": 0,
       "content_id": "dkp-4412184",
       "content_type": "product",
-      "next_attempt_at": "2026-12-07T14:19:18.804608+00:00",
+      "next_attempt_at": "2026-12-07T14:21:07.687868+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-4412184%2F",
         "availability": "in_stock",
@@ -41842,7 +41669,7 @@
       },
       "product_id": "dkp-4412184",
       "product_plan_cycle_id": "2026-12-07T03:41:02.374331+00:00",
-      "scheduled_at": "2026-12-07T14:19:18.804608+00:00",
+      "scheduled_at": "2026-12-07T14:21:07.687868+00:00",
       "selected_at": "2026-12-07T03:45:37.933853+00:00",
       "sequence_number": 2232,
       "status": "queued"
@@ -41851,7 +41678,7 @@
       "attempt_count": 0,
       "content_id": "dkp-900033",
       "content_type": "product",
-      "next_attempt_at": "2026-12-07T12:10:18.804608+00:00",
+      "next_attempt_at": "2026-12-07T12:12:07.687868+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-900033%2F",
         "availability": "in_stock",
@@ -42014,7 +41841,7 @@
       },
       "product_id": "dkp-900033",
       "product_plan_cycle_id": "2026-12-07T03:41:02.374331+00:00",
-      "scheduled_at": "2026-12-07T12:10:18.804608+00:00",
+      "scheduled_at": "2026-12-07T12:12:07.687868+00:00",
       "selected_at": "2026-12-07T03:28:22.579293+00:00",
       "sequence_number": 2229,
       "status": "queued"
@@ -42023,7 +41850,7 @@
       "attempt_count": 0,
       "content_id": "dkp-9047498",
       "content_type": "product",
-      "next_attempt_at": "2026-12-07T10:06:18.804608+00:00",
+      "next_attempt_at": "2026-12-07T10:08:07.687868+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-9047498%2F",
         "availability": "in_stock",
@@ -42203,7 +42030,7 @@
       },
       "product_id": "dkp-9047498",
       "product_plan_cycle_id": "2026-12-07T03:41:02.374331+00:00",
-      "scheduled_at": "2026-12-07T10:06:18.804608+00:00",
+      "scheduled_at": "2026-12-07T10:08:07.687868+00:00",
       "selected_at": "2026-12-07T03:28:22.579293+00:00",
       "sequence_number": 2226,
       "status": "queued"
@@ -105096,7 +104923,7 @@
       "body": "برای وسایل خانه، ابتدا فضای نصب و مسیر عبور کالا را اندازه بگیر. عرض در، راه‌پله، آسانسور و محل قرارگیری را هم حساب کن. به ابعاد بسته‌بندی و خود محصول توجه کن؛ عکس‌ها همیشه مقیاس واقعی را نشان نمی‌دهند.",
       "content_fingerprint": "6879b6a9ecb7698c71449134da41ead6988530aa58471a198e4b2c075b49143d",
       "content_id": "editorial:measure-room-size",
-      "delivery_duration_seconds": 2.2,
+      "delivery_duration_seconds": 1.6,
       "delivery_event_id": "editorial:measure-room-size:sequence:1554",
       "destinations": {
         "aparat": {
@@ -105159,8 +104986,8 @@
       "attempt_count": 0,
       "content_id": "editorial:measure-room-size",
       "content_type": "editorial",
-      "delivery_duration_seconds": 2.2,
-      "delivery_started_at": "2026-12-07T06:41:20.195080+00:00",
+      "delivery_duration_seconds": 1.6,
+      "delivery_started_at": "2026-12-07T07:29:08.739152+00:00",
       "next_attempt_at": "2026-11-18T03:07:19.173867+00:00",
       "payload": {
         "body": "برای وسایل خانه، ابتدا فضای نصب و مسیر عبور کالا را اندازه بگیر. عرض در، راه‌پله، آسانسور و محل قرارگیری را هم حساب کن. به ابعاد بسته‌بندی و خود محصول توجه کن؛ عکس‌ها همیشه مقیاس واقعی را نشان نمی‌دهند.",
@@ -105762,13 +105589,13 @@
       }
     }
   },
-  "last_channel_published_at": "2026-12-07T06:41:18.804608+00:00",
+  "last_channel_published_at": "2026-12-07T07:29:07.687868+00:00",
   "last_content_selection_at": "2026-12-07T03:45:37.933853+00:00",
   "last_editorial_attempt_at": "2026-11-18T02:10:38.177140+00:00",
   "last_editorial_confirmed_at": "2026-11-18T02:10:49.933296+00:00",
   "last_editorial_empty_bank_check_at": "2026-11-18T01:24:46.585898+00:00",
-  "last_product_channel_published_at": "2026-12-07T06:41:18.804608+00:00",
-  "last_published_at": "2026-12-07T06:41:18.804608+00:00",
+  "last_product_channel_published_at": "2026-12-07T07:29:07.687868+00:00",
+  "last_published_at": "2026-12-07T07:29:07.687868+00:00",
   "market_price_api_checks": {
     "dkp-10003939": {
       "checked_at": "2026-11-15T16:33:16.406305+00:00",
@@ -172478,8 +172305,8 @@
     }
   },
   "product_publication_cadence": {
-    "calculated_at": "2026-12-07T06:41:18.804622+00:00",
-    "candidate_count": 11,
+    "calculated_at": "2026-12-07T07:29:07.687873+00:00",
+    "candidate_count": 10,
     "catalog_cycle_id": "2026-12-07T03:41:02.374331+00:00",
     "current_cycle_started_at": "2026-12-07T03:41:02.703540+00:00",
     "daily_post_limit": 72,
@@ -172491,20 +172318,20 @@
     "interval_seconds": 2160.0,
     "last_clean_cycle_completed_at": "2026-12-07T03:41:02.374331+00:00",
     "maximum_product_interval_seconds": 2820,
-    "plan_anchor_at": "2026-12-07T06:41:18.804608+00:00",
+    "plan_anchor_at": "2026-12-07T07:29:07.687868+00:00",
     "plan_anchor_kind": "last_channel",
-    "planned_product_slots": 11,
+    "planned_product_slots": 10,
     "planned_window_end_at": "2026-12-07T09:41:12.703540+00:00",
     "policy": "shared_variable_36_to_47_minute_channel_spacing_with_product_max_interval_47_minutes_and_provisional_fallback",
     "scan_eta_is_provisional": false,
     "scan_eta_source": "last_observed_full_cycle_duration",
     "scheduled_product_count": 16,
-    "seconds_from_plan_anchor_to_next_scan": 10793.898932,
-    "seconds_until_estimated_next_clean_scan": 10793.898918
+    "seconds_from_plan_anchor_to_next_scan": 7925.015672,
+    "seconds_until_estimated_next_clean_scan": 7925.015667
   },
   "product_publication_interval_seconds": 2160.0,
   "product_publication_plan": {
-    "anchor_at": "2026-12-07T06:41:18.804608+00:00",
+    "anchor_at": "2026-12-07T07:29:07.687868+00:00",
     "anchor_kind": "last_channel",
     "catalog_cycle_id": "2026-12-07T03:41:02.374331+00:00",
     "first_slot_due_now": false,
@@ -172512,9 +172339,8 @@
     "interval_seconds": 2160.0,
     "maximum_product_interval_seconds": 2820,
     "next_clean_scan_at": "2026-12-07T09:41:12.703540+00:00",
-    "pending_product_count": 11,
+    "pending_product_count": 10,
     "product_ids": [
-      "dkp-2676958",
       "dkp-22935812",
       "dkp-18042941",
       "dkp-22855129",
@@ -172526,10 +172352,10 @@
       "dkp-22580095",
       "dkp-4412184"
     ],
-    "scheduled_product_count": 11,
-    "updated_at": "2026-12-07T06:41:18.804622+00:00"
+    "scheduled_product_count": 10,
+    "updated_at": "2026-12-07T07:29:07.687873+00:00"
   },
-  "product_publication_plan_anchor_at": "2026-12-07T06:41:18.804608+00:00",
+  "product_publication_plan_anchor_at": "2026-12-07T07:29:07.687868+00:00",
   "product_publication_plan_anchor_kind": "last_channel",
   "product_publication_plan_cycle_id": "2026-12-07T03:41:02.374331+00:00",
   "publication_diversity_fallback_count": 5307,
@@ -401452,6 +401278,134 @@
       "youtube_skip_reason": "selection_outside_freshness_window",
       "youtube_skip_recorded_at": "2026-11-18T21:30:04.118953+00:00",
       "youtube_upload_status": "skipped_stale_after_freshness_window"
+    },
+    "dkp-2676958": {
+      "aparat_upload_status": "pending",
+      "bale_message_id": 3089,
+      "bale_posted_at": "2026-12-07T07:29:03.522818+00:00",
+      "brand": "دبلیو ام اف",
+      "caption_deadline_format_version": 14,
+      "caption_experiment_id": "offerchin-caption-v1",
+      "caption_variant": "A",
+      "catalog_best_selling_category_id": "6362",
+      "catalog_best_selling_category_name": "قیچی آشپزخانه",
+      "catalog_best_selling_rank": 36,
+      "catalog_best_selling_ranks_by_category": {
+        "6362": {
+          "category_name": "قیچی آشپزخانه",
+          "observed_at": "2026-12-06T15:41:11.212237+00:00",
+          "rank": 36,
+          "rank_history": [
+            {
+              "category_name": "قیچی آشپزخانه",
+              "observed_at": "2026-12-06T15:41:11.212237+00:00",
+              "rank": 36
+            }
+          ]
+        }
+      },
+      "catalog_category_id": "",
+      "catalog_category_ids": [],
+      "catalog_category_name": "",
+      "catalog_category_path": "",
+      "catalog_cycle_completed_at": "2026-12-06T21:40:52.062530+00:00",
+      "catalog_cycle_snapshot_rank": 604,
+      "catalog_rank_observed_at": "2026-12-06T15:41:11.212237+00:00",
+      "catalog_sort_mode": "best_selling",
+      "click_count_30d": 0,
+      "click_tracking_url": "",
+      "content_id": "dkp-2676958",
+      "content_type": "product",
+      "creative_experiment_id": "offerchin-creative-v1",
+      "creative_variant": "A",
+      "delivery_attempts": {
+        "aparat": 0,
+        "bale": 1,
+        "eitaa": 0,
+        "filo": 0,
+        "rubika": 1,
+        "telegram": 1,
+        "youtube": 0
+      },
+      "delivery_last_attempt_at": "2026-12-07T07:29:07.353030+00:00",
+      "delivery_status": {
+        "bale": "sent",
+        "eitaa": "not_connected",
+        "rubika": "sent",
+        "telegram": "sent"
+      },
+      "delivery_version": 1,
+      "discount_vs_30d_median_pct": 0,
+      "distribution_queue_id": "dkp-2676958:2026-12-07T03:28:22.579293+00:00",
+      "emergency_continuity_baseline_completed_at": "",
+      "emergency_continuity_quality_score": null,
+      "emergency_continuity_snapshot_sha256": "",
+      "expires_at": "",
+      "expiry_deadline_verified_directly": false,
+      "expiry_deadline_verified_from_site_card": false,
+      "expiry_estimated": false,
+      "expiry_source": "unavailable",
+      "filo_upload_status": "pending",
+      "historical_deal_eligible": false,
+      "history_checked_at": "2026-12-07T03:28:04.773550+00:00",
+      "history_days": 1,
+      "history_status": "pending_history",
+      "image_url": "https://dkstatics-public.digikala.com/digikala-products/a2b6bac88898b4749cafb219e29a3a33910e2543_1786787646.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90",
+      "market_price_advantage_pct": null,
+      "market_price_checked_at": "",
+      "market_reference_kind": "",
+      "market_status": "not_checked",
+      "platform_message_ids": {
+        "rubika": "1996246191726588651"
+      },
+      "posted_current_price": 4310000,
+      "posted_discount_percent": 38,
+      "posted_original_price": 6900000,
+      "product_url": "https://www.digikala.com/product/dkp-2676958/",
+      "promo_score": 34,
+      "publication_category": "home",
+      "publication_family": "digikala_category:6362",
+      "publication_use_case": "kitchen_food",
+      "review_growth_proxy_count": 0,
+      "review_growth_proxy_observed_at": "",
+      "review_growth_proxy_source": "",
+      "review_growth_proxy_verified": false,
+      "review_growth_proxy_window_hours": 0.0,
+      "rubika_posted_at": "2026-12-07T07:29:07.353005+00:00",
+      "selection_bestseller_category_count": 1,
+      "selection_bestseller_rank": 36,
+      "selection_bestseller_rank_improvement": 0,
+      "selection_continuity_mode": "",
+      "selection_demand_evidence": "digikala_native_bestseller_rank",
+      "selection_demand_quality": "direct_relative_sales_rank_not_units_sold",
+      "selection_discount_band": "1%+",
+      "selection_discount_floor": 1,
+      "selection_four_factor": {
+        "balanced_score": 69.68,
+        "dimensions": [
+          "live_demand",
+          "generality",
+          "discount_attractiveness"
+        ],
+        "discount_attractiveness": 61.85,
+        "discount_evidence": "live_retailer_markdown_only",
+        "generality": 92.0,
+        "generality_group": "kitchen_food",
+        "live_demand": 62.44,
+        "policy_version": "offerchin_three_factor_harmonic_v5",
+        "price_independent": true,
+        "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
+        "scored_at": "2026-12-07T03:28:16.028612+00:00",
+        "weakest_factor_score": 61.85
+      },
+      "selection_review_growth_evidence": "none",
+      "sequence_number": 2222,
+      "telegram_message_id": 2254,
+      "telegram_posted_at": "2026-12-07T07:29:02.592419+00:00",
+      "title": "قیچی آشپزخانه دبلیو ام اف مدل touch",
+      "ts": 1796628536.896663,
+      "video_generation_status": "pending",
+      "youtube_upload_status": "pending"
     },
     "dkp-2689038": {
       "aparat_upload_started_at": "2026-11-27T01:54:24.462876+00:00",
