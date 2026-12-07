@@ -1,6 +1,6 @@
 {
-  "aparat_last_upload_attempt_at": "2026-12-07T17:25:18.036281+00:00",
-  "aparat_last_upload_success_at": "2026-12-07T17:25:23.185624+00:00",
+  "aparat_last_upload_attempt_at": "2026-12-07T18:05:13.439016+00:00",
+  "aparat_last_upload_success_at": "2026-12-07T18:05:17.723318+00:00",
   "catalog_sweep_handoff": {
     "deferred_ids": {},
     "last_handoff_at": "2026-12-07T16:23:06.920770+00:00",
@@ -283696,7 +283696,13 @@
       "youtube_upload_status": "skipped_stale_after_freshness_window"
     },
     "dkp-17880820": {
-      "aparat_upload_status": "pending",
+      "aparat_upload_started_at": "2026-12-07T18:05:13.439016+00:00",
+      "aparat_upload_status": "uploaded",
+      "aparat_uploaded_at": "2026-12-07T18:05:17.723318+00:00",
+      "aparat_video_hash": "unv1sf1",
+      "aparat_video_record_id": "74601342",
+      "aparat_video_url": "https://www.aparat.com/v/unv1sf1",
+      "aparat_visibility": "public",
       "bale_message_id": 3106,
       "bale_posted_at": "2026-12-07T18:03:37.828985+00:00",
       "brand": "",
@@ -283820,8 +283826,16 @@
       "telegram_posted_at": "2026-12-07T18:03:35.207078+00:00",
       "title": "سویشرت دخترانه مدل هدفون",
       "ts": 1796666607.615512,
-      "video_generation_status": "pending",
-      "youtube_upload_status": "pending"
+      "video_file_name": "offerchin-dkp-17880820.mp4",
+      "video_file_names": {
+        "aparat": "offerchin-dkp-17880820.mp4"
+      },
+      "video_generated_at": "2026-12-07T18:05:08.218179+00:00",
+      "video_generation_status": "generated",
+      "video_style_version": 7,
+      "youtube_last_error": "",
+      "youtube_skip_reason": "credentials_not_configured",
+      "youtube_upload_status": "skipped_unavailable"
     },
     "dkp-1790817": {
       "aparat_upload_started_at": "2026-11-22T23:17:49.215719+00:00",
