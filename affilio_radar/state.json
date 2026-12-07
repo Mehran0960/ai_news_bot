@@ -3484,189 +3484,6 @@
   "content_delivery_history": [
     {
       "attempt_count": 1,
-      "content_id": "dkp-23056758",
-      "content_type": "product",
-      "last_attempt_at": "2026-12-01T05:30:33.555091+00:00",
-      "last_detail": "telegram=sent,bale=sent,rubika=sent,eitaa=not_connected",
-      "next_attempt_at": "2026-12-01T05:28:50.268797+00:00",
-      "payload": {
-        "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-23056758%2F",
-        "availability": "in_stock",
-        "availability_source": "digikala_api",
-        "brand": "برادر",
-        "caption_experiment_id": "offerchin-caption-v1",
-        "caption_variant": "B",
-        "catalog_best_selling_category_id": "34",
-        "catalog_best_selling_category_name": "پرینتر",
-        "catalog_best_selling_rank": 2,
-        "catalog_best_selling_ranks_by_category": {
-          "34": {
-            "category_name": "پرینتر",
-            "observed_at": "2026-11-30T15:33:42.016460+00:00",
-            "rank": 2,
-            "rank_history": [
-              {
-                "category_name": "پرینتر",
-                "observed_at": "2026-11-30T15:33:42.016460+00:00",
-                "rank": 2
-              }
-            ]
-          }
-        },
-        "catalog_cycle_completed_at": "2026-11-30T21:13:45.888013+00:00",
-        "catalog_cycle_snapshot_rank": 1665,
-        "catalog_rank_observed_at": "2026-11-30T15:33:42.016460+00:00",
-        "catalog_sort_mode": "best_selling",
-        "category": "computer_network",
-        "checked_at": "2026-12-01T00:25:50.442941+00:00",
-        "click_count_30d": 0,
-        "content_id": "dkp-23056758",
-        "creative_experiment_id": "offerchin-creative-v1",
-        "creative_variant": "A",
-        "current_demand_verified": false,
-        "current_price": 48900000,
-        "deal_expires_at": "",
-        "demand_observed_at": "",
-        "demand_signal_source": "",
-        "demand_window_hours": 0.0,
-        "discount_attractiveness_evidence": "live_retailer_markdown_only",
-        "discount_attractiveness_minimum_for_publication": 40.0,
-        "discount_attractiveness_score": 42.62,
-        "discount_percent": 11,
-        "discount_vs_30d_median_pct": 0,
-        "expiry_deadline_verified_directly": false,
-        "expiry_deadline_verified_from_site_card": false,
-        "expiry_estimated": false,
-        "expiry_source": "unavailable",
-        "has_affiliate_link": true,
-        "historical_deal_eligible": false,
-        "historical_discount_savings_toman": 0,
-        "history_checked_at": "2026-12-01T00:26:11.238939+00:00",
-        "history_days": 1,
-        "history_end_day": "2026-12-01",
-        "history_high_toman": 48900000,
-        "history_low_toman": 48900000,
-        "history_median_toman": 48900000,
-        "history_source": "radar_daily_snapshots",
-        "history_stable_low_toman": null,
-        "history_start_day": "2026-12-01",
-        "history_status": "pending_history",
-        "image_url": "https://dkstatics-public.digikala.com/digikala-products/109e2a7be1fd5d4ee209e3f3f099a5775f42cdde_1792934646.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90",
-        "market_price_advantage_pct": null,
-        "market_publish_blocked": false,
-        "market_status": "not_checked",
-        "market_value_status": "unknown",
-        "merchant": "دیجی‌کالا",
-        "offerchin_four_factor": {
-          "balanced_score": 62.68,
-          "dimensions": [
-            "live_demand",
-            "generality",
-            "discount_attractiveness"
-          ],
-          "discount_attractiveness": 42.62,
-          "discount_evidence": "live_retailer_markdown_only",
-          "generality": 74.0,
-          "generality_group": "office_study",
-          "live_demand": 91.86,
-          "policy_version": "offerchin_three_factor_harmonic_v5",
-          "price_independent": true,
-          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
-          "scored_at": "2026-12-01T00:26:21.743060+00:00",
-          "weakest_factor_score": 42.62
-        },
-        "original_price": 55000000,
-        "pct_above_stable_low": null,
-        "product_id": "dkp-23056758",
-        "product_url": "https://www.digikala.com/product/dkp-23056758/",
-        "promo_score": 19,
-        "publication_policy": "offerchin_three_factor_harmonic_v5",
-        "qualifies_as_deal": true,
-        "recent_review_growth_7d": 0,
-        "recent_review_growth_window": 0,
-        "review_count": 1,
-        "savings_toman": 6100000,
-        "selection_bestseller_category_count": 1,
-        "selection_bestseller_rank": 2,
-        "selection_bestseller_rank_improvement": 0,
-        "selection_demand_evidence": "digikala_native_bestseller_rank",
-        "selection_demand_quality": "direct_relative_sales_rank_not_units_sold",
-        "selection_demand_scope": "digikala_store_only",
-        "selection_discount_band": "1%+",
-        "selection_discount_floor": 1,
-        "selection_fallback_mode": "normal",
-        "selection_four_factor": {
-          "balanced_score": 62.68,
-          "dimensions": [
-            "live_demand",
-            "generality",
-            "discount_attractiveness"
-          ],
-          "discount_attractiveness": 42.62,
-          "discount_evidence": "live_retailer_markdown_only",
-          "generality": 74.0,
-          "generality_group": "office_study",
-          "live_demand": 91.86,
-          "policy_version": "offerchin_three_factor_harmonic_v5",
-          "price_independent": true,
-          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
-          "scored_at": "2026-12-01T00:26:21.743060+00:00",
-          "weakest_factor_score": 42.62
-        },
-        "selection_review_growth_evidence": "none",
-        "selection_value_evidence": "retailer_listed_markdown_only",
-        "sequence_number": 2040,
-        "title": "پرینتر جوهرافشان چند کاره رنگی برادر مدل DCP-T530DW با اتصال باسیم و بی‌سیم سایز چاپ A4 با قابلیت چاپ مستقیم از موبایل و چاپ دورو خودکار",
-        "variant_label": "مشکی"
-      },
-      "platforms": {
-        "aparat": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "bale": {
-          "attempt_started_at": "2026-12-01T05:30:33.555091+00:00",
-          "attempts": 1,
-          "status": "sent",
-          "updated_at": "2026-12-01T05:30:40.024955+00:00"
-        },
-        "eitaa": {
-          "attempts": 0,
-          "last_error": "credentials_not_configured",
-          "status": "not_connected",
-          "updated_at": "2026-12-01T05:30:33.555091+00:00"
-        },
-        "filo": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "rubika": {
-          "attempt_started_at": "2026-12-01T05:30:33.555091+00:00",
-          "attempts": 1,
-          "status": "sent",
-          "updated_at": "2026-12-01T05:30:43.984886+00:00"
-        },
-        "telegram": {
-          "attempt_started_at": "2026-12-01T05:30:33.555091+00:00",
-          "attempts": 1,
-          "status": "sent",
-          "updated_at": "2026-12-01T05:30:39.303277+00:00"
-        },
-        "youtube": {
-          "attempts": 0,
-          "status": "pending"
-        }
-      },
-      "product_id": "dkp-23056758",
-      "product_plan_cycle_id": "2026-12-01T03:33:32.378342+00:00",
-      "scheduled_at": "2026-12-01T05:28:50.268797+00:00",
-      "selected_at": "2026-12-01T00:26:25.077163+00:00",
-      "sequence_number": 2040,
-      "status": "published",
-      "updated_at": "2026-12-01T05:30:44.368043+00:00"
-    },
-    {
-      "attempt_count": 1,
       "content_id": "dkp-4741460",
       "content_type": "product",
       "last_attempt_at": "2026-12-01T06:12:41.488036+00:00",
@@ -40340,6 +40157,189 @@
       "sequence_number": 2239,
       "status": "published",
       "updated_at": "2026-12-07T19:39:15.554500+00:00"
+    },
+    {
+      "attempt_count": 1,
+      "content_id": "dkp-21917195",
+      "content_type": "product",
+      "last_attempt_at": "2026-12-07T20:27:05.446975+00:00",
+      "last_detail": "telegram=sent,bale=sent,rubika=sent,eitaa=not_connected",
+      "next_attempt_at": "2026-12-07T20:26:15.553306+00:00",
+      "payload": {
+        "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-21917195%2F",
+        "availability": "in_stock",
+        "availability_source": "digikala_api",
+        "brand": "مثه خودته",
+        "caption_experiment_id": "offerchin-caption-v1",
+        "caption_variant": "B",
+        "catalog_best_selling_category_id": "10750",
+        "catalog_best_selling_category_name": "پودر سیر، موسیر و پیاز",
+        "catalog_best_selling_rank": 7,
+        "catalog_best_selling_ranks_by_category": {
+          "10750": {
+            "category_name": "پودر سیر، موسیر و پیاز",
+            "observed_at": "2026-12-07T03:42:10.813137+00:00",
+            "rank": 7,
+            "rank_history": [
+              {
+                "category_name": "پودر سیر، موسیر و پیاز",
+                "observed_at": "2026-12-07T03:42:10.813137+00:00",
+                "rank": 7
+              }
+            ]
+          }
+        },
+        "catalog_cycle_completed_at": "2026-12-07T10:20:51.940629+00:00",
+        "catalog_cycle_snapshot_rank": 396,
+        "catalog_rank_observed_at": "2026-12-07T03:42:10.813137+00:00",
+        "catalog_sort_mode": "best_selling",
+        "category": "other",
+        "checked_at": "2026-12-07T14:53:34.694611+00:00",
+        "click_count_30d": 0,
+        "content_id": "dkp-21917195",
+        "creative_experiment_id": "offerchin-creative-v1",
+        "creative_variant": "A",
+        "current_demand_verified": false,
+        "current_price": 511000,
+        "deal_expires_at": "",
+        "demand_observed_at": "",
+        "demand_signal_source": "",
+        "demand_window_hours": 0.0,
+        "discount_attractiveness_evidence": "live_retailer_markdown_only",
+        "discount_attractiveness_minimum_for_publication": 40.0,
+        "discount_attractiveness_score": 51.41,
+        "discount_percent": 30,
+        "discount_vs_30d_median_pct": 18,
+        "expiry_deadline_verified_directly": false,
+        "expiry_deadline_verified_from_site_card": false,
+        "expiry_estimated": false,
+        "expiry_source": "unavailable",
+        "has_affiliate_link": true,
+        "historical_deal_eligible": false,
+        "historical_discount_savings_toman": 109500,
+        "history_checked_at": "2026-12-07T14:54:03.369128+00:00",
+        "history_days": 2,
+        "history_end_day": "2026-12-07",
+        "history_high_toman": 730000,
+        "history_low_toman": 511000,
+        "history_median_toman": 620500,
+        "history_source": "radar_daily_snapshots",
+        "history_stable_low_toman": 730000,
+        "history_start_day": "2026-12-04",
+        "history_status": "pending_history",
+        "image_url": "https://dkstatics-public.digikala.com/digikala-products/54164448d60aa8d1eca3300307649c5b18ef2d8c_1780309236.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90",
+        "market_price_advantage_pct": null,
+        "market_publish_blocked": false,
+        "market_status": "not_checked",
+        "market_value_status": "unknown",
+        "merchant": "دیجی‌کالا",
+        "offerchin_four_factor": {
+          "balanced_score": 34.82,
+          "dimensions": [
+            "live_demand",
+            "generality",
+            "discount_attractiveness"
+          ],
+          "discount_attractiveness": 51.41,
+          "discount_evidence": "live_retailer_markdown_only",
+          "generality": 18.0,
+          "generality_group": "catalog_taxonomy_other",
+          "live_demand": 89.73,
+          "policy_version": "offerchin_three_factor_harmonic_v5",
+          "price_independent": true,
+          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
+          "scored_at": "2026-12-07T14:54:18.238683+00:00",
+          "weakest_factor_score": 18.0
+        },
+        "original_price": 730000,
+        "pct_above_stable_low": -30,
+        "product_id": "dkp-21917195",
+        "product_url": "https://www.digikala.com/product/dkp-21917195/",
+        "promo_score": 22,
+        "publication_policy": "offerchin_three_factor_harmonic_v5",
+        "qualifies_as_deal": true,
+        "rating": 4.25,
+        "recent_review_growth_7d": 0,
+        "recent_review_growth_window": 0,
+        "review_count": 62,
+        "savings_toman": 219000,
+        "selection_bestseller_category_count": 1,
+        "selection_bestseller_rank": 7,
+        "selection_bestseller_rank_improvement": 0,
+        "selection_demand_evidence": "digikala_native_bestseller_rank",
+        "selection_demand_quality": "direct_relative_sales_rank_not_units_sold",
+        "selection_demand_scope": "digikala_store_only",
+        "selection_discount_band": "1%+",
+        "selection_discount_floor": 1,
+        "selection_fallback_mode": "normal",
+        "selection_four_factor": {
+          "balanced_score": 34.82,
+          "dimensions": [
+            "live_demand",
+            "generality",
+            "discount_attractiveness"
+          ],
+          "discount_attractiveness": 51.41,
+          "discount_evidence": "live_retailer_markdown_only",
+          "generality": 18.0,
+          "generality_group": "catalog_taxonomy_other",
+          "live_demand": 89.73,
+          "policy_version": "offerchin_three_factor_harmonic_v5",
+          "price_independent": true,
+          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
+          "scored_at": "2026-12-07T14:54:18.238683+00:00",
+          "weakest_factor_score": 18.0
+        },
+        "selection_review_growth_evidence": "none",
+        "selection_value_evidence": "retailer_listed_markdown_only",
+        "sequence_number": 2240,
+        "title": "پودر پیاز مثه خودته - 1000 گرم"
+      },
+      "platforms": {
+        "aparat": {
+          "attempts": 0,
+          "status": "pending"
+        },
+        "bale": {
+          "attempt_started_at": "2026-12-07T20:27:05.446975+00:00",
+          "attempts": 1,
+          "status": "sent",
+          "updated_at": "2026-12-07T20:27:14.445456+00:00"
+        },
+        "eitaa": {
+          "attempts": 0,
+          "last_error": "credentials_not_configured",
+          "status": "not_connected",
+          "updated_at": "2026-12-07T20:27:05.446975+00:00"
+        },
+        "filo": {
+          "attempts": 0,
+          "status": "pending"
+        },
+        "rubika": {
+          "attempt_started_at": "2026-12-07T20:27:05.446975+00:00",
+          "attempts": 1,
+          "status": "sent",
+          "updated_at": "2026-12-07T20:27:21.675367+00:00"
+        },
+        "telegram": {
+          "attempt_started_at": "2026-12-07T20:27:05.446975+00:00",
+          "attempts": 1,
+          "status": "sent",
+          "updated_at": "2026-12-07T20:27:13.818607+00:00"
+        },
+        "youtube": {
+          "attempts": 0,
+          "status": "pending"
+        }
+      },
+      "product_id": "dkp-21917195",
+      "product_plan_cycle_id": "2026-12-07T16:21:07.555617+00:00",
+      "scheduled_at": "2026-12-07T20:26:15.553306+00:00",
+      "selected_at": "2026-12-07T14:54:22.866137+00:00",
+      "sequence_number": 2240,
+      "status": "published",
+      "updated_at": "2026-12-07T20:27:22.150979+00:00"
     }
   ],
   "content_delivery_last_enqueue_summary": {
@@ -40354,7 +40354,7 @@
       "attempt_count": 0,
       "content_id": "dkp-20729611",
       "content_type": "product",
-      "next_attempt_at": "2026-12-07T23:06:15.553306+00:00",
+      "next_attempt_at": "2026-12-07T23:07:22.149507+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-20729611%2F",
         "availability": "in_stock",
@@ -40517,7 +40517,7 @@
       },
       "product_id": "dkp-20729611",
       "product_plan_cycle_id": "2026-12-07T16:21:07.555617+00:00",
-      "scheduled_at": "2026-12-07T23:06:15.553306+00:00",
+      "scheduled_at": "2026-12-07T23:07:22.149507+00:00",
       "selected_at": "2026-12-07T19:59:26.056587+00:00",
       "sequence_number": 2244,
       "status": "queued"
@@ -40526,7 +40526,7 @@
       "attempt_count": 0,
       "content_id": "dkp-20854702",
       "content_type": "product",
-      "next_attempt_at": "2026-12-07T21:04:15.553306+00:00",
+      "next_attempt_at": "2026-12-07T21:05:22.149507+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-20854702%2F",
         "availability": "in_stock",
@@ -40690,7 +40690,7 @@
       },
       "product_id": "dkp-20854702",
       "product_plan_cycle_id": "2026-12-07T16:21:07.555617+00:00",
-      "scheduled_at": "2026-12-07T21:04:15.553306+00:00",
+      "scheduled_at": "2026-12-07T21:05:22.149507+00:00",
       "selected_at": "2026-12-07T16:26:04.887529+00:00",
       "sequence_number": 2241,
       "status": "queued"
@@ -40699,7 +40699,7 @@
       "attempt_count": 0,
       "content_id": "dkp-21470058",
       "content_type": "product",
-      "next_attempt_at": "2026-12-08T00:28:15.553306+00:00",
+      "next_attempt_at": "2026-12-08T00:29:22.149507+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-21470058%2F",
         "availability": "in_stock",
@@ -40862,188 +40862,16 @@
       },
       "product_id": "dkp-21470058",
       "product_plan_cycle_id": "2026-12-07T16:21:07.555617+00:00",
-      "scheduled_at": "2026-12-08T00:28:15.553306+00:00",
+      "scheduled_at": "2026-12-08T00:29:22.149507+00:00",
       "selected_at": "2026-12-07T19:59:26.056587+00:00",
       "sequence_number": 2246,
-      "status": "queued"
-    },
-    "dkp-21917195": {
-      "attempt_count": 0,
-      "content_id": "dkp-21917195",
-      "content_type": "product",
-      "next_attempt_at": "2026-12-07T20:26:15.553306+00:00",
-      "payload": {
-        "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-21917195%2F",
-        "availability": "in_stock",
-        "availability_source": "digikala_api",
-        "brand": "مثه خودته",
-        "caption_experiment_id": "offerchin-caption-v1",
-        "caption_variant": "B",
-        "catalog_best_selling_category_id": "10750",
-        "catalog_best_selling_category_name": "پودر سیر، موسیر و پیاز",
-        "catalog_best_selling_rank": 7,
-        "catalog_best_selling_ranks_by_category": {
-          "10750": {
-            "category_name": "پودر سیر، موسیر و پیاز",
-            "observed_at": "2026-12-07T03:42:10.813137+00:00",
-            "rank": 7,
-            "rank_history": [
-              {
-                "category_name": "پودر سیر، موسیر و پیاز",
-                "observed_at": "2026-12-07T03:42:10.813137+00:00",
-                "rank": 7
-              }
-            ]
-          }
-        },
-        "catalog_cycle_completed_at": "2026-12-07T10:20:51.940629+00:00",
-        "catalog_cycle_snapshot_rank": 396,
-        "catalog_rank_observed_at": "2026-12-07T03:42:10.813137+00:00",
-        "catalog_sort_mode": "best_selling",
-        "category": "other",
-        "checked_at": "2026-12-07T14:53:34.694611+00:00",
-        "click_count_30d": 0,
-        "content_id": "dkp-21917195",
-        "creative_experiment_id": "offerchin-creative-v1",
-        "creative_variant": "A",
-        "current_demand_verified": false,
-        "current_price": 511000,
-        "deal_expires_at": "",
-        "demand_observed_at": "",
-        "demand_signal_source": "",
-        "demand_window_hours": 0.0,
-        "discount_attractiveness_evidence": "live_retailer_markdown_only",
-        "discount_attractiveness_minimum_for_publication": 40.0,
-        "discount_attractiveness_score": 51.41,
-        "discount_percent": 30,
-        "discount_vs_30d_median_pct": 18,
-        "expiry_deadline_verified_directly": false,
-        "expiry_deadline_verified_from_site_card": false,
-        "expiry_estimated": false,
-        "expiry_source": "unavailable",
-        "has_affiliate_link": true,
-        "historical_deal_eligible": false,
-        "historical_discount_savings_toman": 109500,
-        "history_checked_at": "2026-12-07T14:54:03.369128+00:00",
-        "history_days": 2,
-        "history_end_day": "2026-12-07",
-        "history_high_toman": 730000,
-        "history_low_toman": 511000,
-        "history_median_toman": 620500,
-        "history_source": "radar_daily_snapshots",
-        "history_stable_low_toman": 730000,
-        "history_start_day": "2026-12-04",
-        "history_status": "pending_history",
-        "image_url": "https://dkstatics-public.digikala.com/digikala-products/54164448d60aa8d1eca3300307649c5b18ef2d8c_1780309236.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90",
-        "market_price_advantage_pct": null,
-        "market_publish_blocked": false,
-        "market_status": "not_checked",
-        "market_value_status": "unknown",
-        "merchant": "دیجی‌کالا",
-        "offerchin_four_factor": {
-          "balanced_score": 34.82,
-          "dimensions": [
-            "live_demand",
-            "generality",
-            "discount_attractiveness"
-          ],
-          "discount_attractiveness": 51.41,
-          "discount_evidence": "live_retailer_markdown_only",
-          "generality": 18.0,
-          "generality_group": "catalog_taxonomy_other",
-          "live_demand": 89.73,
-          "policy_version": "offerchin_three_factor_harmonic_v5",
-          "price_independent": true,
-          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
-          "scored_at": "2026-12-07T14:54:18.238683+00:00",
-          "weakest_factor_score": 18.0
-        },
-        "original_price": 730000,
-        "pct_above_stable_low": -30,
-        "product_id": "dkp-21917195",
-        "product_url": "https://www.digikala.com/product/dkp-21917195/",
-        "promo_score": 22,
-        "publication_policy": "offerchin_three_factor_harmonic_v5",
-        "qualifies_as_deal": true,
-        "rating": 4.25,
-        "recent_review_growth_7d": 0,
-        "recent_review_growth_window": 0,
-        "review_count": 62,
-        "savings_toman": 219000,
-        "selection_bestseller_category_count": 1,
-        "selection_bestseller_rank": 7,
-        "selection_bestseller_rank_improvement": 0,
-        "selection_demand_evidence": "digikala_native_bestseller_rank",
-        "selection_demand_quality": "direct_relative_sales_rank_not_units_sold",
-        "selection_demand_scope": "digikala_store_only",
-        "selection_discount_band": "1%+",
-        "selection_discount_floor": 1,
-        "selection_fallback_mode": "normal",
-        "selection_four_factor": {
-          "balanced_score": 34.82,
-          "dimensions": [
-            "live_demand",
-            "generality",
-            "discount_attractiveness"
-          ],
-          "discount_attractiveness": 51.41,
-          "discount_evidence": "live_retailer_markdown_only",
-          "generality": 18.0,
-          "generality_group": "catalog_taxonomy_other",
-          "live_demand": 89.73,
-          "policy_version": "offerchin_three_factor_harmonic_v5",
-          "price_independent": true,
-          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
-          "scored_at": "2026-12-07T14:54:18.238683+00:00",
-          "weakest_factor_score": 18.0
-        },
-        "selection_review_growth_evidence": "none",
-        "selection_value_evidence": "retailer_listed_markdown_only",
-        "sequence_number": 2240,
-        "title": "پودر پیاز مثه خودته - 1000 گرم"
-      },
-      "platforms": {
-        "aparat": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "bale": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "eitaa": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "filo": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "rubika": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "telegram": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "youtube": {
-          "attempts": 0,
-          "status": "pending"
-        }
-      },
-      "product_id": "dkp-21917195",
-      "product_plan_cycle_id": "2026-12-07T16:21:07.555617+00:00",
-      "scheduled_at": "2026-12-07T20:26:15.553306+00:00",
-      "selected_at": "2026-12-07T14:54:22.866137+00:00",
-      "sequence_number": 2240,
       "status": "queued"
     },
     "dkp-23125092": {
       "attempt_count": 0,
       "content_id": "dkp-23125092",
       "content_type": "product",
-      "next_attempt_at": "2026-12-07T21:40:15.553306+00:00",
+      "next_attempt_at": "2026-12-07T21:41:22.149507+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-23125092%2F",
         "availability": "in_stock",
@@ -41208,7 +41036,7 @@
       },
       "product_id": "dkp-23125092",
       "product_plan_cycle_id": "2026-12-07T16:21:07.555617+00:00",
-      "scheduled_at": "2026-12-07T21:40:15.553306+00:00",
+      "scheduled_at": "2026-12-07T21:41:22.149507+00:00",
       "selected_at": "2026-12-07T19:59:26.056587+00:00",
       "sequence_number": 2242,
       "status": "queued"
@@ -41217,7 +41045,7 @@
       "attempt_count": 0,
       "content_id": "dkp-23188795",
       "content_type": "product",
-      "next_attempt_at": "2026-12-07T23:49:15.553306+00:00",
+      "next_attempt_at": "2026-12-07T23:50:22.149507+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-23188795%2F",
         "availability": "in_stock",
@@ -41378,7 +41206,7 @@
       },
       "product_id": "dkp-23188795",
       "product_plan_cycle_id": "2026-12-07T16:21:07.555617+00:00",
-      "scheduled_at": "2026-12-07T23:49:15.553306+00:00",
+      "scheduled_at": "2026-12-07T23:50:22.149507+00:00",
       "selected_at": "2026-12-07T19:59:26.056587+00:00",
       "sequence_number": 2245,
       "status": "queued"
@@ -41387,7 +41215,7 @@
       "attempt_count": 0,
       "content_id": "dkp-6535164",
       "content_type": "product",
-      "next_attempt_at": "2026-12-07T22:19:15.553306+00:00",
+      "next_attempt_at": "2026-12-07T22:20:22.149507+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-6535164%2F",
         "availability": "in_stock",
@@ -41553,7 +41381,7 @@
       },
       "product_id": "dkp-6535164",
       "product_plan_cycle_id": "2026-12-07T16:21:07.555617+00:00",
-      "scheduled_at": "2026-12-07T22:19:15.553306+00:00",
+      "scheduled_at": "2026-12-07T22:20:22.149507+00:00",
       "selected_at": "2026-12-07T19:59:26.056587+00:00",
       "sequence_number": 2243,
       "status": "queued"
@@ -103612,7 +103440,7 @@
       "body": "برای وسایل خانه، ابتدا فضای نصب و مسیر عبور کالا را اندازه بگیر. عرض در، راه‌پله، آسانسور و محل قرارگیری را هم حساب کن. به ابعاد بسته‌بندی و خود محصول توجه کن؛ عکس‌ها همیشه مقیاس واقعی را نشان نمی‌دهند.",
       "content_fingerprint": "6879b6a9ecb7698c71449134da41ead6988530aa58471a198e4b2c075b49143d",
       "content_id": "editorial:measure-room-size",
-      "delivery_duration_seconds": 2.2,
+      "delivery_duration_seconds": 2.4,
       "delivery_event_id": "editorial:measure-room-size:sequence:1554",
       "destinations": {
         "aparat": {
@@ -103675,8 +103503,8 @@
       "attempt_count": 0,
       "content_id": "editorial:measure-room-size",
       "content_type": "editorial",
-      "delivery_duration_seconds": 2.2,
-      "delivery_started_at": "2026-12-07T19:59:28.001010+00:00",
+      "delivery_duration_seconds": 2.4,
+      "delivery_started_at": "2026-12-07T20:27:23.610635+00:00",
       "next_attempt_at": "2026-11-18T03:07:19.173867+00:00",
       "payload": {
         "body": "برای وسایل خانه، ابتدا فضای نصب و مسیر عبور کالا را اندازه بگیر. عرض در، راه‌پله، آسانسور و محل قرارگیری را هم حساب کن. به ابعاد بسته‌بندی و خود محصول توجه کن؛ عکس‌ها همیشه مقیاس واقعی را نشان نمی‌دهند.",
@@ -104278,13 +104106,13 @@
       }
     }
   },
-  "last_channel_published_at": "2026-12-07T19:39:15.553306+00:00",
+  "last_channel_published_at": "2026-12-07T20:27:22.149507+00:00",
   "last_content_selection_at": "2026-12-07T19:59:26.056587+00:00",
   "last_editorial_attempt_at": "2026-11-18T02:10:38.177140+00:00",
   "last_editorial_confirmed_at": "2026-11-18T02:10:49.933296+00:00",
   "last_editorial_empty_bank_check_at": "2026-11-18T01:24:46.585898+00:00",
-  "last_product_channel_published_at": "2026-12-07T19:39:15.553306+00:00",
-  "last_published_at": "2026-12-07T19:39:15.553306+00:00",
+  "last_product_channel_published_at": "2026-12-07T20:27:22.149507+00:00",
+  "last_published_at": "2026-12-07T20:27:22.149507+00:00",
   "market_price_api_checks": {
     "dkp-10003939": {
       "checked_at": "2026-11-15T16:33:16.406305+00:00",
@@ -171278,8 +171106,8 @@
     }
   },
   "product_publication_cadence": {
-    "calculated_at": "2026-12-07T19:59:26.056587+00:00",
-    "candidate_count": 7,
+    "calculated_at": "2026-12-07T20:27:22.149515+00:00",
+    "candidate_count": 6,
     "catalog_cycle_id": "2026-12-07T16:21:07.555617+00:00",
     "current_cycle_started_at": "2026-12-07T16:21:07.933368+00:00",
     "daily_post_limit": 72,
@@ -171291,30 +171119,29 @@
     "interval_seconds": 2160.0,
     "last_clean_cycle_completed_at": "2026-12-07T16:21:07.555617+00:00",
     "maximum_product_interval_seconds": 2820,
-    "plan_anchor_at": "2026-12-07T19:39:15.553306+00:00",
-    "plan_anchor_kind": "last_product",
-    "planned_product_slots": 7,
+    "plan_anchor_at": "2026-12-07T20:27:22.149507+00:00",
+    "plan_anchor_kind": "last_channel",
+    "planned_product_slots": 6,
     "planned_window_end_at": "2026-12-07T22:21:22.933368+00:00",
-    "policy": "shared_variable_36_to_47_minute_channel_spacing_with_product_max_interval_47_minutes",
+    "policy": "shared_variable_36_to_47_minute_channel_spacing_with_product_max_interval_47_minutes_and_provisional_fallback",
     "scan_eta_is_provisional": false,
     "scan_eta_source": "last_observed_full_cycle_duration",
     "scheduled_product_count": 7,
-    "seconds_from_plan_anchor_to_next_scan": 9727.380062,
-    "seconds_until_estimated_next_clean_scan": 8516.876781
+    "seconds_from_plan_anchor_to_next_scan": 6840.783861,
+    "seconds_until_estimated_next_clean_scan": 6840.783853
   },
   "product_publication_interval_seconds": 2160.0,
   "product_publication_plan": {
-    "anchor_at": "2026-12-07T19:39:15.553306+00:00",
-    "anchor_kind": "last_product",
+    "anchor_at": "2026-12-07T20:27:22.149507+00:00",
+    "anchor_kind": "last_channel",
     "catalog_cycle_id": "2026-12-07T16:21:07.555617+00:00",
     "first_slot_due_now": false,
     "interval_minutes": 36.0,
     "interval_seconds": 2160.0,
     "maximum_product_interval_seconds": 2820,
     "next_clean_scan_at": "2026-12-07T22:21:22.933368+00:00",
-    "pending_product_count": 7,
+    "pending_product_count": 6,
     "product_ids": [
-      "dkp-21917195",
       "dkp-20854702",
       "dkp-23125092",
       "dkp-6535164",
@@ -171322,11 +171149,11 @@
       "dkp-23188795",
       "dkp-21470058"
     ],
-    "scheduled_product_count": 7,
-    "updated_at": "2026-12-07T19:59:26.056587+00:00"
+    "scheduled_product_count": 6,
+    "updated_at": "2026-12-07T20:27:22.149515+00:00"
   },
-  "product_publication_plan_anchor_at": "2026-12-07T19:39:15.553306+00:00",
-  "product_publication_plan_anchor_kind": "last_product",
+  "product_publication_plan_anchor_at": "2026-12-07T20:27:22.149507+00:00",
+  "product_publication_plan_anchor_kind": "last_channel",
   "product_publication_plan_cycle_id": "2026-12-07T16:21:07.555617+00:00",
   "publication_diversity_fallback_count": 5307,
   "publication_diversity_fallback_events": [
@@ -340707,6 +340534,134 @@
       "youtube_skip_reason": "selection_outside_freshness_window",
       "youtube_skip_recorded_at": "2026-11-18T21:30:04.118953+00:00",
       "youtube_upload_status": "skipped_stale_after_freshness_window"
+    },
+    "dkp-21917195": {
+      "aparat_upload_status": "pending",
+      "bale_message_id": 3111,
+      "bale_posted_at": "2026-12-07T20:27:14.445456+00:00",
+      "brand": "مثه خودته",
+      "caption_deadline_format_version": 14,
+      "caption_experiment_id": "offerchin-caption-v1",
+      "caption_variant": "B",
+      "catalog_best_selling_category_id": "10750",
+      "catalog_best_selling_category_name": "پودر سیر، موسیر و پیاز",
+      "catalog_best_selling_rank": 7,
+      "catalog_best_selling_ranks_by_category": {
+        "10750": {
+          "category_name": "پودر سیر، موسیر و پیاز",
+          "observed_at": "2026-12-07T03:42:10.813137+00:00",
+          "rank": 7,
+          "rank_history": [
+            {
+              "category_name": "پودر سیر، موسیر و پیاز",
+              "observed_at": "2026-12-07T03:42:10.813137+00:00",
+              "rank": 7
+            }
+          ]
+        }
+      },
+      "catalog_category_id": "",
+      "catalog_category_ids": [],
+      "catalog_category_name": "",
+      "catalog_category_path": "",
+      "catalog_cycle_completed_at": "2026-12-07T10:20:51.940629+00:00",
+      "catalog_cycle_snapshot_rank": 396,
+      "catalog_rank_observed_at": "2026-12-07T03:42:10.813137+00:00",
+      "catalog_sort_mode": "best_selling",
+      "click_count_30d": 0,
+      "click_tracking_url": "",
+      "content_id": "dkp-21917195",
+      "content_type": "product",
+      "creative_experiment_id": "offerchin-creative-v1",
+      "creative_variant": "A",
+      "delivery_attempts": {
+        "aparat": 0,
+        "bale": 1,
+        "eitaa": 0,
+        "filo": 0,
+        "rubika": 1,
+        "telegram": 1,
+        "youtube": 0
+      },
+      "delivery_last_attempt_at": "2026-12-07T20:27:21.675389+00:00",
+      "delivery_status": {
+        "bale": "sent",
+        "eitaa": "not_connected",
+        "rubika": "sent",
+        "telegram": "sent"
+      },
+      "delivery_version": 1,
+      "discount_vs_30d_median_pct": 18,
+      "distribution_queue_id": "dkp-21917195:2026-12-07T14:54:22.866137+00:00",
+      "emergency_continuity_baseline_completed_at": "",
+      "emergency_continuity_quality_score": null,
+      "emergency_continuity_snapshot_sha256": "",
+      "expires_at": "",
+      "expiry_deadline_verified_directly": false,
+      "expiry_deadline_verified_from_site_card": false,
+      "expiry_estimated": false,
+      "expiry_source": "unavailable",
+      "filo_upload_status": "pending",
+      "historical_deal_eligible": false,
+      "history_checked_at": "2026-12-07T14:54:03.369128+00:00",
+      "history_days": 2,
+      "history_status": "pending_history",
+      "image_url": "https://dkstatics-public.digikala.com/digikala-products/54164448d60aa8d1eca3300307649c5b18ef2d8c_1780309236.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90",
+      "market_price_advantage_pct": null,
+      "market_price_checked_at": "",
+      "market_reference_kind": "",
+      "market_status": "not_checked",
+      "platform_message_ids": {
+        "rubika": "1997153621992588651"
+      },
+      "posted_current_price": 511000,
+      "posted_discount_percent": 30,
+      "posted_original_price": 730000,
+      "product_url": "https://www.digikala.com/product/dkp-21917195/",
+      "promo_score": 22,
+      "publication_category": "other",
+      "publication_family": "digikala_category:10750",
+      "publication_use_case": "catalog_taxonomy_other",
+      "review_growth_proxy_count": 0,
+      "review_growth_proxy_observed_at": "",
+      "review_growth_proxy_source": "",
+      "review_growth_proxy_verified": false,
+      "review_growth_proxy_window_hours": 0.0,
+      "rubika_posted_at": "2026-12-07T20:27:21.675367+00:00",
+      "selection_bestseller_category_count": 1,
+      "selection_bestseller_rank": 7,
+      "selection_bestseller_rank_improvement": 0,
+      "selection_continuity_mode": "",
+      "selection_demand_evidence": "digikala_native_bestseller_rank",
+      "selection_demand_quality": "direct_relative_sales_rank_not_units_sold",
+      "selection_discount_band": "1%+",
+      "selection_discount_floor": 1,
+      "selection_four_factor": {
+        "balanced_score": 34.82,
+        "dimensions": [
+          "live_demand",
+          "generality",
+          "discount_attractiveness"
+        ],
+        "discount_attractiveness": 51.41,
+        "discount_evidence": "live_retailer_markdown_only",
+        "generality": 18.0,
+        "generality_group": "catalog_taxonomy_other",
+        "live_demand": 89.73,
+        "policy_version": "offerchin_three_factor_harmonic_v5",
+        "price_independent": true,
+        "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
+        "scored_at": "2026-12-07T14:54:18.238683+00:00",
+        "weakest_factor_score": 18.0
+      },
+      "selection_review_growth_evidence": "none",
+      "sequence_number": 2240,
+      "telegram_message_id": 2270,
+      "telegram_posted_at": "2026-12-07T20:27:13.818607+00:00",
+      "title": "پودر پیاز مثه خودته - 1000 گرم",
+      "ts": 1796675225.446975,
+      "video_generation_status": "pending",
+      "youtube_upload_status": "pending"
     },
     "dkp-21919310": {
       "aparat_upload_started_at": "2026-11-17T19:15:48.159254+00:00",
