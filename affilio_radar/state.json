@@ -1,6 +1,6 @@
 {
-  "aparat_last_upload_attempt_at": "2026-12-07T08:09:07.549566+00:00",
-  "aparat_last_upload_success_at": "2026-12-07T08:09:12.938655+00:00",
+  "aparat_last_upload_attempt_at": "2026-12-07T08:55:13.119709+00:00",
+  "aparat_last_upload_success_at": "2026-12-07T08:55:17.921765+00:00",
   "catalog_sweep_handoff": {
     "deferred_ids": {},
     "last_handoff_at": "2026-12-07T03:43:12.403189+00:00",
@@ -285972,7 +285972,13 @@
       "youtube_upload_status": "pending"
     },
     "dkp-18042941": {
-      "aparat_upload_status": "pending",
+      "aparat_upload_started_at": "2026-12-07T08:55:13.119709+00:00",
+      "aparat_upload_status": "uploaded",
+      "aparat_uploaded_at": "2026-12-07T08:55:17.921765+00:00",
+      "aparat_video_hash": "jyimffp",
+      "aparat_video_record_id": "74590695",
+      "aparat_video_url": "https://www.aparat.com/v/jyimffp",
+      "aparat_visibility": "public",
       "bale_message_id": 3093,
       "bale_posted_at": "2026-12-07T08:53:08.131048+00:00",
       "brand": "آذر افروز پویا",
@@ -286096,8 +286102,16 @@
       "telegram_posted_at": "2026-12-07T08:53:07.538848+00:00",
       "title": "اجاق گاز 5 شعله آذر افروز پویا مدل AZTech",
       "ts": 1796633581.163716,
-      "video_generation_status": "pending",
-      "youtube_upload_status": "pending"
+      "video_file_name": "offerchin-dkp-18042941.mp4",
+      "video_file_names": {
+        "aparat": "offerchin-dkp-18042941.mp4"
+      },
+      "video_generated_at": "2026-12-07T08:55:05.061822+00:00",
+      "video_generation_status": "generated",
+      "video_style_version": 7,
+      "youtube_last_error": "",
+      "youtube_skip_reason": "credentials_not_configured",
+      "youtube_upload_status": "skipped_unavailable"
     },
     "dkp-1812047": {
       "aparat_upload_started_at": "2026-11-23T05:45:47.289774+00:00",
@@ -440842,7 +440856,8 @@
       "aparat_video_record_id": "74347411",
       "aparat_video_url": "https://www.aparat.com/v/aicoqmq",
       "aparat_visibility": "public",
-      "bale_expiry_status": "unknown",
+      "bale_expired_deleted_at": "2026-12-07T08:53:14.471764+00:00",
+      "bale_expiry_status": "already_absent",
       "bale_message_id": 2471,
       "bale_posted_at": "2026-11-22T20:31:14.970285+00:00",
       "bale_retention_deleted_at": "2026-11-29T23:33:30.616107+00:00",
@@ -440915,7 +440930,7 @@
       "expiry_last_removal_check_result": "confirmed",
       "expiry_reason": "price_mismatch",
       "expiry_source": "live_product_stock_or_price",
-      "expiry_status": "unknown",
+      "expiry_status": "delete_unavailable",
       "filo_last_error": "",
       "filo_review_required": false,
       "filo_submitted_at": "2026-11-22T20:33:54.377747+00:00",
@@ -440994,6 +441009,7 @@
       },
       "selection_review_growth_evidence": "none",
       "sequence_number": 1727,
+      "telegram_expiry_last_delete_error": "RuntimeError: Bad Request: message can't be deleted",
       "telegram_message_id": 1831,
       "telegram_posted_at": "2026-11-22T20:31:14.489358+00:00",
       "title": "کابینت آشپزخانه اعیان مدل FH C12 مجموعه 8 عددی",
@@ -441093,7 +441109,7 @@
       "expiry_last_removal_check_result": "confirmed",
       "expiry_reason": "price_mismatch",
       "expiry_source": "live_product_stock_or_price",
-      "expiry_status": "unknown",
+      "expiry_status": "delete_unavailable",
       "filo_last_error": "",
       "filo_review_required": false,
       "filo_submitted_at": "2026-11-24T20:35:18.478998+00:00",
@@ -441172,6 +441188,7 @@
       },
       "selection_review_growth_evidence": "none",
       "sequence_number": 1809,
+      "telegram_expiry_last_delete_error": "RuntimeError: Bad Request: message can't be deleted",
       "telegram_message_id": 1890,
       "telegram_posted_at": "2026-11-24T20:32:52.197499+00:00",
       "title": "کابینت آشپزخانه اعیان مدل FH CM12 مجموعه 8 عددی",
