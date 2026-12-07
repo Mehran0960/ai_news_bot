@@ -1,6 +1,6 @@
 {
-  "aparat_last_upload_attempt_at": "2026-12-07T23:09:10.714380+00:00",
-  "aparat_last_upload_success_at": "2026-12-07T23:09:14.532949+00:00",
+  "aparat_last_upload_attempt_at": "2026-12-07T23:53:15.152339+00:00",
+  "aparat_last_upload_success_at": "2026-12-07T23:53:19.125018+00:00",
   "catalog_sweep_handoff": {
     "deferred_ids": {},
     "last_handoff_at": "2026-12-07T23:23:03.856304+00:00",
@@ -400120,7 +400120,13 @@
       "youtube_upload_status": "skipped_stale_after_freshness_window"
     },
     "dkp-23188795": {
-      "aparat_upload_status": "pending",
+      "aparat_upload_started_at": "2026-12-07T23:53:15.152339+00:00",
+      "aparat_upload_status": "uploaded",
+      "aparat_uploaded_at": "2026-12-07T23:53:19.125018+00:00",
+      "aparat_video_hash": "vuvpo90",
+      "aparat_video_record_id": "74606489",
+      "aparat_video_url": "https://www.aparat.com/v/vuvpo90",
+      "aparat_visibility": "public",
       "bale_message_id": 3119,
       "bale_posted_at": "2026-12-07T23:51:16.517581+00:00",
       "brand": "فراش",
@@ -400244,8 +400250,16 @@
       "telegram_posted_at": "2026-12-07T23:51:16.126058+00:00",
       "title": "اسپری تمیز کننده فراش مدل kuchen hygiene مناسب برای سطوح آشپزخانه حجم 300 میلی لیتر",
       "ts": 1796687470.538095,
-      "video_generation_status": "pending",
-      "youtube_upload_status": "pending"
+      "video_file_name": "offerchin-dkp-23188795.mp4",
+      "video_file_names": {
+        "aparat": "offerchin-dkp-23188795.mp4"
+      },
+      "video_generated_at": "2026-12-07T23:53:09.949261+00:00",
+      "video_generation_status": "generated",
+      "video_style_version": 7,
+      "youtube_last_error": "",
+      "youtube_skip_reason": "credentials_not_configured",
+      "youtube_upload_status": "skipped_unavailable"
     },
     "dkp-23204993": {
       "aparat_upload_started_at": "2026-11-25T20:52:29.495798+00:00",
