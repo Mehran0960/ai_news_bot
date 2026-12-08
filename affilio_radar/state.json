@@ -3636,200 +3636,6 @@
   "content_delivery_history": [
     {
       "attempt_count": 1,
-      "content_id": "dkp-20428540",
-      "content_type": "product",
-      "last_attempt_at": "2026-12-01T14:18:53.580235+00:00",
-      "last_detail": "telegram=sent,bale=sent,rubika=sent,eitaa=not_connected",
-      "next_attempt_at": "2026-12-01T14:17:50.697681+00:00",
-      "payload": {
-        "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-20428540%2F",
-        "availability": "in_stock",
-        "availability_source": "digikala_api",
-        "caption_experiment_id": "offerchin-caption-v1",
-        "caption_variant": "B",
-        "catalog_best_selling_category_id": "10343",
-        "catalog_best_selling_category_name": "پنیر محلی",
-        "catalog_best_selling_rank": 1,
-        "catalog_best_selling_ranks_by_category": {
-          "10343": {
-            "category_name": "پنیر محلی",
-            "observed_at": "2026-12-01T03:34:30.608015+00:00",
-            "rank": 1,
-            "rank_history": [
-              {
-                "category_name": "پنیر محلی",
-                "observed_at": "2026-12-01T03:34:30.608015+00:00",
-                "rank": 1
-              }
-            ]
-          },
-          "9233": {
-            "category_name": "پنیر صبحانه",
-            "observed_at": "2026-12-01T03:53:36.706663+00:00",
-            "rank": 60,
-            "rank_history": [
-              {
-                "category_name": "پنیر صبحانه",
-                "observed_at": "2026-12-01T03:53:36.706663+00:00",
-                "rank": 60
-              }
-            ]
-          }
-        },
-        "catalog_cycle_completed_at": "2026-12-01T09:33:47.396726+00:00",
-        "catalog_cycle_snapshot_rank": 1126,
-        "catalog_rank_observed_at": "2026-12-01T03:34:30.608015+00:00",
-        "catalog_sort_mode": "best_selling",
-        "category": "other",
-        "checked_at": "2026-12-01T12:47:41.475311+00:00",
-        "click_count_30d": 0,
-        "content_id": "dkp-20428540",
-        "creative_experiment_id": "offerchin-creative-v1",
-        "creative_variant": "B",
-        "current_demand_verified": false,
-        "current_price": 654500,
-        "deal_expires_at": "",
-        "demand_observed_at": "",
-        "demand_signal_source": "",
-        "demand_window_hours": 0.0,
-        "discount_attractiveness_evidence": "live_retailer_markdown_only",
-        "discount_attractiveness_minimum_for_publication": 40.0,
-        "discount_attractiveness_score": 46.26,
-        "discount_percent": 23,
-        "discount_vs_30d_median_pct": 1,
-        "expiry_deadline_verified_directly": false,
-        "expiry_deadline_verified_from_site_card": false,
-        "expiry_estimated": false,
-        "expiry_source": "unavailable",
-        "has_affiliate_link": true,
-        "historical_deal_eligible": false,
-        "historical_discount_savings_toman": 7350,
-        "history_checked_at": "2026-12-01T12:48:10.760144+00:00",
-        "history_days": 2,
-        "history_end_day": "2026-12-01",
-        "history_high_toman": 669200,
-        "history_low_toman": 654500,
-        "history_median_toman": 661850,
-        "history_source": "radar_daily_snapshots",
-        "history_stable_low_toman": 669200,
-        "history_start_day": "2026-11-16",
-        "history_status": "pending_history",
-        "image_url": "https://dkstatics-public.digikala.com/digikala-products/05b49e2112df917147382564ce072b8dca5aeb22_1757831085.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90",
-        "market_price_advantage_pct": null,
-        "market_publish_blocked": false,
-        "market_status": "not_checked",
-        "market_value_status": "unknown",
-        "merchant": "دیجی‌کالا",
-        "offerchin_four_factor": {
-          "balanced_score": 34.14,
-          "dimensions": [
-            "live_demand",
-            "generality",
-            "discount_attractiveness"
-          ],
-          "discount_attractiveness": 46.26,
-          "discount_evidence": "live_retailer_markdown_only",
-          "generality": 18.0,
-          "generality_group": "catalog_taxonomy_other",
-          "live_demand": 93.37,
-          "policy_version": "offerchin_three_factor_harmonic_v5",
-          "price_independent": true,
-          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
-          "scored_at": "2026-12-01T12:48:10.763550+00:00",
-          "weakest_factor_score": 18.0
-        },
-        "original_price": 850000,
-        "pct_above_stable_low": -2,
-        "product_id": "dkp-20428540",
-        "product_url": "https://www.digikala.com/product/dkp-20428540/",
-        "promo_score": 17,
-        "publication_policy": "offerchin_three_factor_harmonic_v5",
-        "qualifies_as_deal": true,
-        "rating": 4.14,
-        "recent_review_growth_7d": 0,
-        "recent_review_growth_window": 0,
-        "review_count": 133,
-        "savings_toman": 195500,
-        "selection_bestseller_category_count": 2,
-        "selection_bestseller_rank": 1,
-        "selection_bestseller_rank_improvement": 0,
-        "selection_demand_evidence": "digikala_native_bestseller_rank",
-        "selection_demand_quality": "direct_relative_sales_rank_not_units_sold",
-        "selection_demand_scope": "digikala_store_only",
-        "selection_discount_band": "1%+",
-        "selection_discount_floor": 1,
-        "selection_fallback_mode": "normal",
-        "selection_four_factor": {
-          "balanced_score": 34.14,
-          "dimensions": [
-            "live_demand",
-            "generality",
-            "discount_attractiveness"
-          ],
-          "discount_attractiveness": 46.26,
-          "discount_evidence": "live_retailer_markdown_only",
-          "generality": 18.0,
-          "generality_group": "catalog_taxonomy_other",
-          "live_demand": 93.37,
-          "policy_version": "offerchin_three_factor_harmonic_v5",
-          "price_independent": true,
-          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
-          "scored_at": "2026-12-01T12:48:10.763550+00:00",
-          "weakest_factor_score": 18.0
-        },
-        "selection_review_growth_evidence": "none",
-        "selection_value_evidence": "retailer_listed_markdown_only",
-        "sequence_number": 2053,
-        "title": "پودر آب پنیر کایلا - 900 گرم"
-      },
-      "platforms": {
-        "aparat": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "bale": {
-          "attempt_started_at": "2026-12-01T14:18:53.580235+00:00",
-          "attempts": 1,
-          "status": "sent",
-          "updated_at": "2026-12-01T14:19:08.664294+00:00"
-        },
-        "eitaa": {
-          "attempts": 0,
-          "last_error": "credentials_not_configured",
-          "status": "not_connected",
-          "updated_at": "2026-12-01T14:18:53.580235+00:00"
-        },
-        "filo": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "rubika": {
-          "attempt_started_at": "2026-12-01T14:18:53.580235+00:00",
-          "attempts": 1,
-          "status": "sent",
-          "updated_at": "2026-12-01T14:19:07.795583+00:00"
-        },
-        "telegram": {
-          "attempt_started_at": "2026-12-01T14:18:53.580235+00:00",
-          "attempts": 1,
-          "status": "sent",
-          "updated_at": "2026-12-01T14:19:01.617937+00:00"
-        },
-        "youtube": {
-          "attempts": 0,
-          "status": "pending"
-        }
-      },
-      "product_id": "dkp-20428540",
-      "product_plan_cycle_id": "2026-12-01T09:33:47.396726+00:00",
-      "scheduled_at": "2026-12-01T14:17:50.697681+00:00",
-      "selected_at": "2026-12-01T12:48:16.216849+00:00",
-      "sequence_number": 2053,
-      "status": "published",
-      "updated_at": "2026-12-01T14:19:09.229387+00:00"
-    },
-    {
-      "attempt_count": 1,
       "content_id": "dkp-21571366",
       "content_type": "product",
       "last_attempt_at": "2026-12-01T15:03:47.649552+00:00",
@@ -40471,6 +40277,189 @@
       "sequence_number": 2252,
       "status": "published",
       "updated_at": "2026-12-08T04:51:17.919798+00:00"
+    },
+    {
+      "attempt_count": 1,
+      "content_id": "dkp-7105399",
+      "content_type": "product",
+      "last_attempt_at": "2026-12-08T05:39:06.978372+00:00",
+      "last_detail": "telegram=sent,bale=sent,rubika=sent,eitaa=not_connected",
+      "next_attempt_at": "2026-12-08T05:37:17.918209+00:00",
+      "payload": {
+        "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-7105399%2F",
+        "availability": "in_stock",
+        "availability_source": "digikala_api",
+        "caption_experiment_id": "offerchin-caption-v1",
+        "caption_variant": "A",
+        "catalog_best_selling_category_id": "9447",
+        "catalog_best_selling_category_name": "شلوار جین مردانه",
+        "catalog_best_selling_rank": 17,
+        "catalog_best_selling_ranks_by_category": {
+          "9447": {
+            "category_name": "شلوار جین مردانه",
+            "observed_at": "2026-12-07T16:41:18.420616+00:00",
+            "rank": 17,
+            "rank_history": [
+              {
+                "category_name": "شلوار جین مردانه",
+                "observed_at": "2026-12-07T16:41:18.420616+00:00",
+                "rank": 17
+              }
+            ]
+          }
+        },
+        "catalog_cycle_completed_at": "2026-12-07T23:00:54.030248+00:00",
+        "catalog_cycle_snapshot_rank": 643,
+        "catalog_rank_observed_at": "2026-12-07T16:41:18.420616+00:00",
+        "catalog_sort_mode": "best_selling",
+        "category": "fashion",
+        "checked_at": "2026-12-08T00:09:48.905895+00:00",
+        "click_count_30d": 0,
+        "content_id": "dkp-7105399",
+        "creative_experiment_id": "offerchin-creative-v1",
+        "creative_variant": "B",
+        "current_demand_verified": false,
+        "current_price": 1860000,
+        "deal_expires_at": "",
+        "demand_observed_at": "",
+        "demand_signal_source": "",
+        "demand_window_hours": 20.7,
+        "discount_attractiveness_evidence": "live_retailer_markdown_only",
+        "discount_attractiveness_minimum_for_publication": 40.0,
+        "discount_attractiveness_score": 71.41,
+        "discount_percent": 69,
+        "discount_vs_30d_median_pct": 0,
+        "expiry_deadline_verified_directly": false,
+        "expiry_deadline_verified_from_site_card": false,
+        "expiry_estimated": false,
+        "expiry_source": "unavailable",
+        "has_affiliate_link": true,
+        "historical_deal_eligible": false,
+        "historical_discount_savings_toman": 0,
+        "history_checked_at": "2026-12-08T00:10:12.199480+00:00",
+        "history_days": 4,
+        "history_end_day": "2026-12-08",
+        "history_high_toman": 1860000,
+        "history_low_toman": 1860000,
+        "history_median_toman": 1860000,
+        "history_source": "radar_daily_snapshots",
+        "history_stable_low_toman": 1860000,
+        "history_start_day": "2026-12-04",
+        "history_status": "pending_history",
+        "image_url": "https://dkstatics-public.digikala.com/digikala-products/47ce28e500b0897ad6b3112d54a90f704f1ad3a3_1742218754.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90",
+        "market_price_advantage_pct": null,
+        "market_publish_blocked": false,
+        "market_status": "not_checked",
+        "market_value_status": "unknown",
+        "merchant": "دیجی‌کالا",
+        "offerchin_four_factor": {
+          "balanced_score": 70.99,
+          "dimensions": [
+            "live_demand",
+            "generality",
+            "discount_attractiveness"
+          ],
+          "discount_attractiveness": 71.41,
+          "discount_evidence": "live_retailer_markdown_only",
+          "generality": 64.0,
+          "generality_group": "fashion_lifestyle",
+          "live_demand": 79.16,
+          "policy_version": "offerchin_three_factor_harmonic_v5",
+          "price_independent": true,
+          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
+          "scored_at": "2026-12-08T00:10:30.028489+00:00",
+          "weakest_factor_score": 64.0
+        },
+        "original_price": 6000000,
+        "pct_above_stable_low": 0,
+        "product_id": "dkp-7105399",
+        "product_url": "https://www.digikala.com/product/dkp-7105399/",
+        "promo_score": 55,
+        "publication_policy": "offerchin_three_factor_harmonic_v5",
+        "qualifies_as_deal": true,
+        "rating": 3.64,
+        "recent_review_growth_7d": 0,
+        "recent_review_growth_window": 0,
+        "review_count": 44,
+        "savings_toman": 4140000,
+        "selection_bestseller_category_count": 1,
+        "selection_bestseller_rank": 17,
+        "selection_bestseller_rank_improvement": 0,
+        "selection_demand_evidence": "digikala_native_bestseller_rank",
+        "selection_demand_quality": "direct_relative_sales_rank_not_units_sold",
+        "selection_demand_scope": "digikala_store_only",
+        "selection_discount_band": "1%+",
+        "selection_discount_floor": 1,
+        "selection_fallback_mode": "normal",
+        "selection_four_factor": {
+          "balanced_score": 70.99,
+          "dimensions": [
+            "live_demand",
+            "generality",
+            "discount_attractiveness"
+          ],
+          "discount_attractiveness": 71.41,
+          "discount_evidence": "live_retailer_markdown_only",
+          "generality": 64.0,
+          "generality_group": "fashion_lifestyle",
+          "live_demand": 79.16,
+          "policy_version": "offerchin_three_factor_harmonic_v5",
+          "price_independent": true,
+          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
+          "scored_at": "2026-12-08T00:10:30.028489+00:00",
+          "weakest_factor_score": 64.0
+        },
+        "selection_review_growth_evidence": "none",
+        "selection_value_evidence": "retailer_listed_markdown_only",
+        "sequence_number": 2253,
+        "title": "شلوار جین مردانه مدل ME-400",
+        "variant_label": "مشکی 40"
+      },
+      "platforms": {
+        "aparat": {
+          "attempts": 0,
+          "status": "pending"
+        },
+        "bale": {
+          "attempt_started_at": "2026-12-08T05:39:06.978372+00:00",
+          "attempts": 1,
+          "status": "sent",
+          "updated_at": "2026-12-08T05:39:14.197091+00:00"
+        },
+        "eitaa": {
+          "attempts": 0,
+          "last_error": "credentials_not_configured",
+          "status": "not_connected",
+          "updated_at": "2026-12-08T05:39:06.978372+00:00"
+        },
+        "filo": {
+          "attempts": 0,
+          "status": "pending"
+        },
+        "rubika": {
+          "attempt_started_at": "2026-12-08T05:39:06.978372+00:00",
+          "attempts": 1,
+          "status": "sent",
+          "updated_at": "2026-12-08T05:39:18.942936+00:00"
+        },
+        "telegram": {
+          "attempt_started_at": "2026-12-08T05:39:06.978372+00:00",
+          "attempts": 1,
+          "status": "sent",
+          "updated_at": "2026-12-08T05:39:14.098164+00:00"
+        },
+        "youtube": {
+          "attempts": 0,
+          "status": "pending"
+        }
+      },
+      "product_id": "dkp-7105399",
+      "product_plan_cycle_id": "2026-12-08T05:00:58.115143+00:00",
+      "scheduled_at": "2026-12-08T05:37:17.918209+00:00",
+      "selected_at": "2026-12-08T00:10:36.256087+00:00",
+      "sequence_number": 2253,
+      "status": "published",
+      "updated_at": "2026-12-08T05:39:19.293459+00:00"
     }
   ],
   "content_delivery_last_enqueue_summary": {
@@ -40485,7 +40474,7 @@
       "attempt_count": 0,
       "content_id": "dkp-18028646",
       "content_type": "product",
-      "next_attempt_at": "2026-12-08T07:03:17.918209+00:00",
+      "next_attempt_at": "2026-12-08T07:05:19.292512+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-18028646%2F",
         "availability": "in_stock",
@@ -40648,7 +40637,7 @@
       },
       "product_id": "dkp-18028646",
       "product_plan_cycle_id": "2026-12-08T05:00:58.115143+00:00",
-      "scheduled_at": "2026-12-08T07:03:17.918209+00:00",
+      "scheduled_at": "2026-12-08T07:05:19.292512+00:00",
       "selected_at": "2026-12-08T00:10:36.256087+00:00",
       "sequence_number": 2255,
       "status": "queued"
@@ -40657,7 +40646,7 @@
       "attempt_count": 0,
       "content_id": "dkp-21206060",
       "content_type": "product",
-      "next_attempt_at": "2026-12-08T07:44:17.918209+00:00",
+      "next_attempt_at": "2026-12-08T07:46:19.292512+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-21206060%2F",
         "availability": "in_stock",
@@ -40819,7 +40808,7 @@
       },
       "product_id": "dkp-21206060",
       "product_plan_cycle_id": "2026-12-08T05:00:58.115143+00:00",
-      "scheduled_at": "2026-12-08T07:44:17.918209+00:00",
+      "scheduled_at": "2026-12-08T07:46:19.292512+00:00",
       "selected_at": "2026-12-08T00:10:36.256087+00:00",
       "sequence_number": 2256,
       "status": "queued"
@@ -40828,7 +40817,7 @@
       "attempt_count": 0,
       "content_id": "dkp-23394299",
       "content_type": "product",
-      "next_attempt_at": "2026-12-08T06:16:17.918209+00:00",
+      "next_attempt_at": "2026-12-08T06:18:19.292512+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-23394299%2F",
         "availability": "in_stock",
@@ -40989,7 +40978,7 @@
       },
       "product_id": "dkp-23394299",
       "product_plan_cycle_id": "2026-12-08T05:00:58.115143+00:00",
-      "scheduled_at": "2026-12-08T06:16:17.918209+00:00",
+      "scheduled_at": "2026-12-08T06:18:19.292512+00:00",
       "selected_at": "2026-12-08T00:10:36.256087+00:00",
       "sequence_number": 2254,
       "status": "queued"
@@ -40998,7 +40987,7 @@
       "attempt_count": 0,
       "content_id": "dkp-6310219",
       "content_type": "product",
-      "next_attempt_at": "2026-12-08T08:26:17.918209+00:00",
+      "next_attempt_at": "2026-12-08T08:28:19.292512+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-6310219%2F",
         "availability": "in_stock",
@@ -41161,181 +41150,9 @@
       },
       "product_id": "dkp-6310219",
       "product_plan_cycle_id": "2026-12-08T05:00:58.115143+00:00",
-      "scheduled_at": "2026-12-08T08:26:17.918209+00:00",
+      "scheduled_at": "2026-12-08T08:28:19.292512+00:00",
       "selected_at": "2026-12-08T05:07:03.618145+00:00",
       "sequence_number": 2257,
-      "status": "queued"
-    },
-    "dkp-7105399": {
-      "attempt_count": 0,
-      "content_id": "dkp-7105399",
-      "content_type": "product",
-      "next_attempt_at": "2026-12-08T05:37:17.918209+00:00",
-      "payload": {
-        "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-7105399%2F",
-        "availability": "in_stock",
-        "availability_source": "digikala_api",
-        "caption_experiment_id": "offerchin-caption-v1",
-        "caption_variant": "A",
-        "catalog_best_selling_category_id": "9447",
-        "catalog_best_selling_category_name": "شلوار جین مردانه",
-        "catalog_best_selling_rank": 17,
-        "catalog_best_selling_ranks_by_category": {
-          "9447": {
-            "category_name": "شلوار جین مردانه",
-            "observed_at": "2026-12-07T16:41:18.420616+00:00",
-            "rank": 17,
-            "rank_history": [
-              {
-                "category_name": "شلوار جین مردانه",
-                "observed_at": "2026-12-07T16:41:18.420616+00:00",
-                "rank": 17
-              }
-            ]
-          }
-        },
-        "catalog_cycle_completed_at": "2026-12-07T23:00:54.030248+00:00",
-        "catalog_cycle_snapshot_rank": 643,
-        "catalog_rank_observed_at": "2026-12-07T16:41:18.420616+00:00",
-        "catalog_sort_mode": "best_selling",
-        "category": "fashion",
-        "checked_at": "2026-12-08T00:09:48.905895+00:00",
-        "click_count_30d": 0,
-        "content_id": "dkp-7105399",
-        "creative_experiment_id": "offerchin-creative-v1",
-        "creative_variant": "B",
-        "current_demand_verified": false,
-        "current_price": 1860000,
-        "deal_expires_at": "",
-        "demand_observed_at": "",
-        "demand_signal_source": "",
-        "demand_window_hours": 20.7,
-        "discount_attractiveness_evidence": "live_retailer_markdown_only",
-        "discount_attractiveness_minimum_for_publication": 40.0,
-        "discount_attractiveness_score": 71.41,
-        "discount_percent": 69,
-        "discount_vs_30d_median_pct": 0,
-        "expiry_deadline_verified_directly": false,
-        "expiry_deadline_verified_from_site_card": false,
-        "expiry_estimated": false,
-        "expiry_source": "unavailable",
-        "has_affiliate_link": true,
-        "historical_deal_eligible": false,
-        "historical_discount_savings_toman": 0,
-        "history_checked_at": "2026-12-08T00:10:12.199480+00:00",
-        "history_days": 4,
-        "history_end_day": "2026-12-08",
-        "history_high_toman": 1860000,
-        "history_low_toman": 1860000,
-        "history_median_toman": 1860000,
-        "history_source": "radar_daily_snapshots",
-        "history_stable_low_toman": 1860000,
-        "history_start_day": "2026-12-04",
-        "history_status": "pending_history",
-        "image_url": "https://dkstatics-public.digikala.com/digikala-products/47ce28e500b0897ad6b3112d54a90f704f1ad3a3_1742218754.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90",
-        "market_price_advantage_pct": null,
-        "market_publish_blocked": false,
-        "market_status": "not_checked",
-        "market_value_status": "unknown",
-        "merchant": "دیجی‌کالا",
-        "offerchin_four_factor": {
-          "balanced_score": 70.99,
-          "dimensions": [
-            "live_demand",
-            "generality",
-            "discount_attractiveness"
-          ],
-          "discount_attractiveness": 71.41,
-          "discount_evidence": "live_retailer_markdown_only",
-          "generality": 64.0,
-          "generality_group": "fashion_lifestyle",
-          "live_demand": 79.16,
-          "policy_version": "offerchin_three_factor_harmonic_v5",
-          "price_independent": true,
-          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
-          "scored_at": "2026-12-08T00:10:30.028489+00:00",
-          "weakest_factor_score": 64.0
-        },
-        "original_price": 6000000,
-        "pct_above_stable_low": 0,
-        "product_id": "dkp-7105399",
-        "product_url": "https://www.digikala.com/product/dkp-7105399/",
-        "promo_score": 55,
-        "publication_policy": "offerchin_three_factor_harmonic_v5",
-        "qualifies_as_deal": true,
-        "rating": 3.64,
-        "recent_review_growth_7d": 0,
-        "recent_review_growth_window": 0,
-        "review_count": 44,
-        "savings_toman": 4140000,
-        "selection_bestseller_category_count": 1,
-        "selection_bestseller_rank": 17,
-        "selection_bestseller_rank_improvement": 0,
-        "selection_demand_evidence": "digikala_native_bestseller_rank",
-        "selection_demand_quality": "direct_relative_sales_rank_not_units_sold",
-        "selection_demand_scope": "digikala_store_only",
-        "selection_discount_band": "1%+",
-        "selection_discount_floor": 1,
-        "selection_fallback_mode": "normal",
-        "selection_four_factor": {
-          "balanced_score": 70.99,
-          "dimensions": [
-            "live_demand",
-            "generality",
-            "discount_attractiveness"
-          ],
-          "discount_attractiveness": 71.41,
-          "discount_evidence": "live_retailer_markdown_only",
-          "generality": 64.0,
-          "generality_group": "fashion_lifestyle",
-          "live_demand": 79.16,
-          "policy_version": "offerchin_three_factor_harmonic_v5",
-          "price_independent": true,
-          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
-          "scored_at": "2026-12-08T00:10:30.028489+00:00",
-          "weakest_factor_score": 64.0
-        },
-        "selection_review_growth_evidence": "none",
-        "selection_value_evidence": "retailer_listed_markdown_only",
-        "sequence_number": 2253,
-        "title": "شلوار جین مردانه مدل ME-400",
-        "variant_label": "مشکی 40"
-      },
-      "platforms": {
-        "aparat": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "bale": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "eitaa": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "filo": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "rubika": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "telegram": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "youtube": {
-          "attempts": 0,
-          "status": "pending"
-        }
-      },
-      "product_id": "dkp-7105399",
-      "product_plan_cycle_id": "2026-12-08T05:00:58.115143+00:00",
-      "scheduled_at": "2026-12-08T05:37:17.918209+00:00",
-      "selected_at": "2026-12-08T00:10:36.256087+00:00",
-      "sequence_number": 2253,
       "status": "queued"
     }
   },
@@ -99445,7 +99262,7 @@
       "body": "برای وسایل خانه، ابتدا فضای نصب و مسیر عبور کالا را اندازه بگیر. عرض در، راه‌پله، آسانسور و محل قرارگیری را هم حساب کن. به ابعاد بسته‌بندی و خود محصول توجه کن؛ عکس‌ها همیشه مقیاس واقعی را نشان نمی‌دهند.",
       "content_fingerprint": "6879b6a9ecb7698c71449134da41ead6988530aa58471a198e4b2c075b49143d",
       "content_id": "editorial:measure-room-size",
-      "delivery_duration_seconds": 1.9,
+      "delivery_duration_seconds": 1.7,
       "delivery_event_id": "editorial:measure-room-size:sequence:1554",
       "destinations": {
         "aparat": {
@@ -99508,8 +99325,8 @@
       "attempt_count": 0,
       "content_id": "editorial:measure-room-size",
       "content_type": "editorial",
-      "delivery_duration_seconds": 1.9,
-      "delivery_started_at": "2026-12-08T05:07:05.364438+00:00",
+      "delivery_duration_seconds": 1.7,
+      "delivery_started_at": "2026-12-08T05:39:20.478691+00:00",
       "next_attempt_at": "2026-11-18T03:07:19.173867+00:00",
       "payload": {
         "body": "برای وسایل خانه، ابتدا فضای نصب و مسیر عبور کالا را اندازه بگیر. عرض در، راه‌پله، آسانسور و محل قرارگیری را هم حساب کن. به ابعاد بسته‌بندی و خود محصول توجه کن؛ عکس‌ها همیشه مقیاس واقعی را نشان نمی‌دهند.",
@@ -100121,13 +99938,13 @@
       }
     }
   },
-  "last_channel_published_at": "2026-12-08T04:51:17.918209+00:00",
+  "last_channel_published_at": "2026-12-08T05:39:19.292512+00:00",
   "last_content_selection_at": "2026-12-08T05:07:03.618145+00:00",
   "last_editorial_attempt_at": "2026-11-18T02:10:38.177140+00:00",
   "last_editorial_confirmed_at": "2026-11-18T02:10:49.933296+00:00",
   "last_editorial_empty_bank_check_at": "2026-11-18T01:24:46.585898+00:00",
-  "last_product_channel_published_at": "2026-12-08T04:51:17.918209+00:00",
-  "last_published_at": "2026-12-08T04:51:17.918209+00:00",
+  "last_product_channel_published_at": "2026-12-08T05:39:19.292512+00:00",
+  "last_published_at": "2026-12-08T05:39:19.292512+00:00",
   "market_price_api_checks": {
     "dkp-10003939": {
       "checked_at": "2026-11-15T16:33:16.406305+00:00",
@@ -167671,8 +167488,8 @@
     }
   },
   "product_publication_cadence": {
-    "calculated_at": "2026-12-08T05:07:03.618145+00:00",
-    "candidate_count": 5,
+    "calculated_at": "2026-12-08T05:39:19.292519+00:00",
+    "candidate_count": 4,
     "catalog_cycle_id": "2026-12-08T05:00:58.115143+00:00",
     "current_cycle_started_at": "2026-12-08T05:00:58.621380+00:00",
     "daily_post_limit": 72,
@@ -167684,40 +167501,39 @@
     "interval_seconds": 2820.0,
     "last_clean_cycle_completed_at": "2026-12-08T05:00:58.115143+00:00",
     "maximum_product_interval_seconds": 2820,
-    "plan_anchor_at": "2026-12-08T04:51:17.918209+00:00",
-    "plan_anchor_kind": "last_product",
-    "planned_product_slots": 5,
+    "plan_anchor_at": "2026-12-08T05:39:19.292512+00:00",
+    "plan_anchor_kind": "last_channel",
+    "planned_product_slots": 4,
     "planned_window_end_at": "2026-12-08T11:01:01.621380+00:00",
-    "policy": "shared_variable_36_to_47_minute_channel_spacing_with_product_max_interval_47_minutes",
+    "policy": "shared_variable_36_to_47_minute_channel_spacing_with_product_max_interval_47_minutes_and_provisional_fallback",
     "scan_eta_is_provisional": false,
     "scan_eta_source": "last_observed_full_cycle_duration",
     "scheduled_product_count": 5,
-    "seconds_from_plan_anchor_to_next_scan": 22183.703171,
-    "seconds_until_estimated_next_clean_scan": 21238.003235
+    "seconds_from_plan_anchor_to_next_scan": 19302.328868,
+    "seconds_until_estimated_next_clean_scan": 19302.328861
   },
   "product_publication_interval_seconds": 2820.0,
   "product_publication_plan": {
-    "anchor_at": "2026-12-08T04:51:17.918209+00:00",
-    "anchor_kind": "last_product",
+    "anchor_at": "2026-12-08T05:39:19.292512+00:00",
+    "anchor_kind": "last_channel",
     "catalog_cycle_id": "2026-12-08T05:00:58.115143+00:00",
     "first_slot_due_now": false,
     "interval_minutes": 47.0,
     "interval_seconds": 2820.0,
     "maximum_product_interval_seconds": 2820,
     "next_clean_scan_at": "2026-12-08T11:01:01.621380+00:00",
-    "pending_product_count": 5,
+    "pending_product_count": 4,
     "product_ids": [
-      "dkp-7105399",
       "dkp-23394299",
       "dkp-18028646",
       "dkp-21206060",
       "dkp-6310219"
     ],
-    "scheduled_product_count": 5,
-    "updated_at": "2026-12-08T05:07:03.618145+00:00"
+    "scheduled_product_count": 4,
+    "updated_at": "2026-12-08T05:39:19.292519+00:00"
   },
-  "product_publication_plan_anchor_at": "2026-12-08T04:51:17.918209+00:00",
-  "product_publication_plan_anchor_kind": "last_product",
+  "product_publication_plan_anchor_at": "2026-12-08T05:39:19.292512+00:00",
+  "product_publication_plan_anchor_kind": "last_channel",
   "product_publication_plan_cycle_id": "2026-12-08T05:00:58.115143+00:00",
   "publication_diversity_fallback_count": 5307,
   "publication_diversity_fallback_events": [
@@ -425689,6 +425505,134 @@
       "youtube_skip_reason": "selection_outside_freshness_window",
       "youtube_skip_recorded_at": "2026-11-18T21:30:04.118953+00:00",
       "youtube_upload_status": "skipped_stale_after_freshness_window"
+    },
+    "dkp-7105399": {
+      "aparat_upload_status": "pending",
+      "bale_message_id": 3128,
+      "bale_posted_at": "2026-12-08T05:39:14.197091+00:00",
+      "brand": "",
+      "caption_deadline_format_version": 14,
+      "caption_experiment_id": "offerchin-caption-v1",
+      "caption_variant": "A",
+      "catalog_best_selling_category_id": "9447",
+      "catalog_best_selling_category_name": "شلوار جین مردانه",
+      "catalog_best_selling_rank": 17,
+      "catalog_best_selling_ranks_by_category": {
+        "9447": {
+          "category_name": "شلوار جین مردانه",
+          "observed_at": "2026-12-07T16:41:18.420616+00:00",
+          "rank": 17,
+          "rank_history": [
+            {
+              "category_name": "شلوار جین مردانه",
+              "observed_at": "2026-12-07T16:41:18.420616+00:00",
+              "rank": 17
+            }
+          ]
+        }
+      },
+      "catalog_category_id": "",
+      "catalog_category_ids": [],
+      "catalog_category_name": "",
+      "catalog_category_path": "",
+      "catalog_cycle_completed_at": "2026-12-07T23:00:54.030248+00:00",
+      "catalog_cycle_snapshot_rank": 643,
+      "catalog_rank_observed_at": "2026-12-07T16:41:18.420616+00:00",
+      "catalog_sort_mode": "best_selling",
+      "click_count_30d": 0,
+      "click_tracking_url": "",
+      "content_id": "dkp-7105399",
+      "content_type": "product",
+      "creative_experiment_id": "offerchin-creative-v1",
+      "creative_variant": "B",
+      "delivery_attempts": {
+        "aparat": 0,
+        "bale": 1,
+        "eitaa": 0,
+        "filo": 0,
+        "rubika": 1,
+        "telegram": 1,
+        "youtube": 0
+      },
+      "delivery_last_attempt_at": "2026-12-08T05:39:18.942964+00:00",
+      "delivery_status": {
+        "bale": "sent",
+        "eitaa": "not_connected",
+        "rubika": "sent",
+        "telegram": "sent"
+      },
+      "delivery_version": 1,
+      "discount_vs_30d_median_pct": 0,
+      "distribution_queue_id": "dkp-7105399:2026-12-08T00:10:36.256087+00:00",
+      "emergency_continuity_baseline_completed_at": "",
+      "emergency_continuity_quality_score": null,
+      "emergency_continuity_snapshot_sha256": "",
+      "expires_at": "",
+      "expiry_deadline_verified_directly": false,
+      "expiry_deadline_verified_from_site_card": false,
+      "expiry_estimated": false,
+      "expiry_source": "unavailable",
+      "filo_upload_status": "pending",
+      "historical_deal_eligible": false,
+      "history_checked_at": "2026-12-08T00:10:12.199480+00:00",
+      "history_days": 4,
+      "history_status": "pending_history",
+      "image_url": "https://dkstatics-public.digikala.com/digikala-products/47ce28e500b0897ad6b3112d54a90f704f1ad3a3_1742218754.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90",
+      "market_price_advantage_pct": null,
+      "market_price_checked_at": "",
+      "market_reference_kind": "",
+      "market_status": "not_checked",
+      "platform_message_ids": {
+        "rubika": "1997443758822588651"
+      },
+      "posted_current_price": 1860000,
+      "posted_discount_percent": 69,
+      "posted_original_price": 6000000,
+      "product_url": "https://www.digikala.com/product/dkp-7105399/",
+      "promo_score": 55,
+      "publication_category": "fashion",
+      "publication_family": "digikala_category:9447",
+      "publication_use_case": "fashion_lifestyle",
+      "review_growth_proxy_count": 0,
+      "review_growth_proxy_observed_at": "",
+      "review_growth_proxy_source": "",
+      "review_growth_proxy_verified": false,
+      "review_growth_proxy_window_hours": 20.7,
+      "rubika_posted_at": "2026-12-08T05:39:18.942936+00:00",
+      "selection_bestseller_category_count": 1,
+      "selection_bestseller_rank": 17,
+      "selection_bestseller_rank_improvement": 0,
+      "selection_continuity_mode": "",
+      "selection_demand_evidence": "digikala_native_bestseller_rank",
+      "selection_demand_quality": "direct_relative_sales_rank_not_units_sold",
+      "selection_discount_band": "1%+",
+      "selection_discount_floor": 1,
+      "selection_four_factor": {
+        "balanced_score": 70.99,
+        "dimensions": [
+          "live_demand",
+          "generality",
+          "discount_attractiveness"
+        ],
+        "discount_attractiveness": 71.41,
+        "discount_evidence": "live_retailer_markdown_only",
+        "generality": 64.0,
+        "generality_group": "fashion_lifestyle",
+        "live_demand": 79.16,
+        "policy_version": "offerchin_three_factor_harmonic_v5",
+        "price_independent": true,
+        "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
+        "scored_at": "2026-12-08T00:10:30.028489+00:00",
+        "weakest_factor_score": 64.0
+      },
+      "selection_review_growth_evidence": "none",
+      "sequence_number": 2253,
+      "telegram_message_id": 2281,
+      "telegram_posted_at": "2026-12-08T05:39:14.098164+00:00",
+      "title": "شلوار جین مردانه مدل ME-400",
+      "ts": 1796708346.978372,
+      "video_generation_status": "pending",
+      "youtube_upload_status": "pending"
     },
     "dkp-7112039": {
       "aparat_upload_started_at": "2026-11-20T01:14:58.180055+00:00",
