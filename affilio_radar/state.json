@@ -1,6 +1,6 @@
 {
-  "aparat_last_upload_attempt_at": "2026-12-08T15:25:24.766822+00:00",
-  "aparat_last_upload_success_at": "2026-12-08T15:25:29.124575+00:00",
+  "aparat_last_upload_attempt_at": "2026-12-08T16:13:24.208075+00:00",
+  "aparat_last_upload_success_at": "2026-12-08T16:13:29.579114+00:00",
   "catalog_sweep_handoff": {
     "deferred_ids": {},
     "last_handoff_at": "2026-12-08T11:03:29.819550+00:00",
@@ -356163,7 +356163,13 @@
       "youtube_upload_status": "skipped_stale_after_freshness_window"
     },
     "dkp-21803674": {
-      "aparat_upload_status": "pending",
+      "aparat_upload_started_at": "2026-12-08T16:13:24.208075+00:00",
+      "aparat_upload_status": "uploaded",
+      "aparat_uploaded_at": "2026-12-08T16:13:29.579114+00:00",
+      "aparat_video_hash": "fpt8024",
+      "aparat_video_record_id": "74621573",
+      "aparat_video_url": "https://www.aparat.com/v/fpt8024",
+      "aparat_visibility": "public",
       "bale_message_id": 3154,
       "bale_posted_at": "2026-12-08T16:11:29.240550+00:00",
       "brand": "تن زیب",
@@ -356287,8 +356293,16 @@
       "telegram_posted_at": "2026-12-08T16:11:28.839541+00:00",
       "title": "نردبان کودک تن زیب مدل طنابی کد E108",
       "ts": 1796746281.633553,
-      "video_generation_status": "pending",
-      "youtube_upload_status": "pending"
+      "video_file_name": "offerchin-dkp-21803674.mp4",
+      "video_file_names": {
+        "aparat": "offerchin-dkp-21803674.mp4"
+      },
+      "video_generated_at": "2026-12-08T16:13:19.375942+00:00",
+      "video_generation_status": "generated",
+      "video_style_version": 7,
+      "youtube_last_error": "",
+      "youtube_skip_reason": "credentials_not_configured",
+      "youtube_upload_status": "skipped_unavailable"
     },
     "dkp-21804910": {
       "aparat_upload_started_at": "2026-11-25T04:38:56.015692+00:00",
