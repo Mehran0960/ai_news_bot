@@ -1,6 +1,6 @@
 {
-  "aparat_last_upload_attempt_at": "2026-12-08T06:21:26.152217+00:00",
-  "aparat_last_upload_success_at": "2026-12-08T06:21:30.770071+00:00",
+  "aparat_last_upload_attempt_at": "2026-12-08T07:09:33.837372+00:00",
+  "aparat_last_upload_success_at": "2026-12-08T07:09:39.241654+00:00",
   "catalog_sweep_handoff": {
     "deferred_ids": {},
     "last_handoff_at": "2026-12-08T05:03:13.069843+00:00",
@@ -282794,7 +282794,13 @@
       "youtube_upload_status": "skipped_stale_after_freshness_window"
     },
     "dkp-18028646": {
-      "aparat_upload_status": "pending",
+      "aparat_upload_started_at": "2026-12-08T07:09:33.837372+00:00",
+      "aparat_upload_status": "uploaded",
+      "aparat_uploaded_at": "2026-12-08T07:09:39.241654+00:00",
+      "aparat_video_hash": "tazp19t",
+      "aparat_video_record_id": "74610536",
+      "aparat_video_url": "https://www.aparat.com/v/tazp19t",
+      "aparat_visibility": "public",
       "bale_message_id": 3131,
       "bale_posted_at": "2026-12-08T07:07:13.323815+00:00",
       "brand": "خانه خواب اورنگ",
@@ -282918,8 +282924,16 @@
       "telegram_posted_at": "2026-12-08T07:07:12.245823+00:00",
       "title": "پتوی مسافرتی خانه خواب اورنگ مدل Sibonar سایز 180×220 سانتی متر",
       "ts": 1796713625.067622,
-      "video_generation_status": "pending",
-      "youtube_upload_status": "pending"
+      "video_file_name": "offerchin-dkp-18028646.mp4",
+      "video_file_names": {
+        "aparat": "offerchin-dkp-18028646.mp4"
+      },
+      "video_generated_at": "2026-12-08T07:09:27.772571+00:00",
+      "video_generation_status": "generated",
+      "video_style_version": 7,
+      "youtube_last_error": "",
+      "youtube_skip_reason": "credentials_not_configured",
+      "youtube_upload_status": "skipped_unavailable"
     },
     "dkp-1804262": {
       "aparat_upload_started_at": "2026-12-07T05:19:11.597969+00:00",
