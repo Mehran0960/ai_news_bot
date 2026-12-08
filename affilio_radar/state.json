@@ -1,6 +1,6 @@
 {
-  "aparat_last_upload_attempt_at": "2026-12-08T09:13:19.212600+00:00",
-  "aparat_last_upload_success_at": "2026-12-08T09:13:23.800517+00:00",
+  "aparat_last_upload_attempt_at": "2026-12-08T09:57:07.692080+00:00",
+  "aparat_last_upload_success_at": "2026-12-08T09:57:11.044559+00:00",
   "catalog_sweep_handoff": {
     "deferred_ids": {},
     "last_handoff_at": "2026-12-08T08:05:12.451273+00:00",
@@ -243305,7 +243305,13 @@
       "youtube_upload_status": "skipped_stale_after_freshness_window"
     },
     "dkp-11736353": {
-      "aparat_upload_status": "pending",
+      "aparat_upload_started_at": "2026-12-08T09:57:07.692080+00:00",
+      "aparat_upload_status": "uploaded",
+      "aparat_uploaded_at": "2026-12-08T09:57:11.044559+00:00",
+      "aparat_video_hash": "wqj9623",
+      "aparat_video_record_id": "74614567",
+      "aparat_video_url": "https://www.aparat.com/v/wqj9623",
+      "aparat_visibility": "public",
       "bale_message_id": 3138,
       "bale_posted_at": "2026-12-08T09:55:14.818773+00:00",
       "brand": "",
@@ -243429,8 +243435,16 @@
       "telegram_posted_at": "2026-12-08T09:55:14.472727+00:00",
       "title": "کاور مدل خوک عروسکی طرح FITTING مناسب برای کیس اپل ایرپاد پرو",
       "ts": 1796723706.054329,
-      "video_generation_status": "pending",
-      "youtube_upload_status": "pending"
+      "video_file_name": "offerchin-dkp-11736353.mp4",
+      "video_file_names": {
+        "aparat": "offerchin-dkp-11736353.mp4"
+      },
+      "video_generated_at": "2026-12-08T09:57:02.830908+00:00",
+      "video_generation_status": "generated",
+      "video_style_version": 7,
+      "youtube_last_error": "",
+      "youtube_skip_reason": "credentials_not_configured",
+      "youtube_upload_status": "skipped_unavailable"
     },
     "dkp-11754154": {
       "aparat_upload_started_at": "2026-11-30T10:53:54.091028+00:00",
