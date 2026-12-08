@@ -1,6 +1,6 @@
 {
-  "aparat_last_upload_attempt_at": "2026-12-08T12:37:29.929980+00:00",
-  "aparat_last_upload_success_at": "2026-12-08T12:37:35.999266+00:00",
+  "aparat_last_upload_attempt_at": "2026-12-08T13:21:39.171757+00:00",
+  "aparat_last_upload_success_at": "2026-12-08T13:21:46.045524+00:00",
   "catalog_sweep_handoff": {
     "deferred_ids": {},
     "last_handoff_at": "2026-12-08T11:03:29.819550+00:00",
@@ -305383,7 +305383,13 @@
       "youtube_upload_status": "pending"
     },
     "dkp-18106323": {
-      "aparat_upload_status": "pending",
+      "aparat_upload_started_at": "2026-12-08T13:21:39.171757+00:00",
+      "aparat_upload_status": "uploaded",
+      "aparat_uploaded_at": "2026-12-08T13:21:46.045524+00:00",
+      "aparat_video_hash": "xapmvpo",
+      "aparat_video_record_id": "74618580",
+      "aparat_video_url": "https://www.aparat.com/v/xapmvpo",
+      "aparat_visibility": "public",
       "bale_message_id": 3147,
       "bale_posted_at": "2026-12-08T13:19:29.527857+00:00",
       "brand": "",
@@ -305507,8 +305513,16 @@
       "telegram_posted_at": "2026-12-08T13:19:29.092010+00:00",
       "title": "اسکوتر کودک مدل تعادلی موزیکال ولرا 06 چراغدار ظرفیت وزنی 45 کیلوگرم",
       "ts": 1796735961.76494,
-      "video_generation_status": "pending",
-      "youtube_upload_status": "pending"
+      "video_file_name": "offerchin-dkp-18106323.mp4",
+      "video_file_names": {
+        "aparat": "offerchin-dkp-18106323.mp4"
+      },
+      "video_generated_at": "2026-12-08T13:21:31.240042+00:00",
+      "video_generation_status": "generated",
+      "video_style_version": 7,
+      "youtube_last_error": "",
+      "youtube_skip_reason": "credentials_not_configured",
+      "youtube_upload_status": "skipped_unavailable"
     },
     "dkp-1812047": {
       "aparat_upload_started_at": "2026-11-23T05:45:47.289774+00:00",
