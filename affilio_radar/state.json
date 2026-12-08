@@ -1,6 +1,6 @@
 {
-  "aparat_last_upload_attempt_at": "2026-12-08T04:53:20.112884+00:00",
-  "aparat_last_upload_success_at": "2026-12-08T04:53:26.370789+00:00",
+  "aparat_last_upload_attempt_at": "2026-12-08T05:41:21.069785+00:00",
+  "aparat_last_upload_success_at": "2026-12-08T05:41:26.505381+00:00",
   "catalog_sweep_handoff": {
     "deferred_ids": {},
     "last_handoff_at": "2026-12-08T05:03:13.069843+00:00",
@@ -425507,7 +425507,13 @@
       "youtube_upload_status": "skipped_stale_after_freshness_window"
     },
     "dkp-7105399": {
-      "aparat_upload_status": "pending",
+      "aparat_upload_started_at": "2026-12-08T05:41:21.069785+00:00",
+      "aparat_upload_status": "uploaded",
+      "aparat_uploaded_at": "2026-12-08T05:41:26.505381+00:00",
+      "aparat_video_hash": "tfsquko",
+      "aparat_video_record_id": "74608728",
+      "aparat_video_url": "https://www.aparat.com/v/tfsquko",
+      "aparat_visibility": "public",
       "bale_message_id": 3128,
       "bale_posted_at": "2026-12-08T05:39:14.197091+00:00",
       "brand": "",
@@ -425631,8 +425637,16 @@
       "telegram_posted_at": "2026-12-08T05:39:14.098164+00:00",
       "title": "شلوار جین مردانه مدل ME-400",
       "ts": 1796708346.978372,
-      "video_generation_status": "pending",
-      "youtube_upload_status": "pending"
+      "video_file_name": "offerchin-dkp-7105399.mp4",
+      "video_file_names": {
+        "aparat": "offerchin-dkp-7105399.mp4"
+      },
+      "video_generated_at": "2026-12-08T05:41:16.119810+00:00",
+      "video_generation_status": "generated",
+      "video_style_version": 7,
+      "youtube_last_error": "",
+      "youtube_skip_reason": "credentials_not_configured",
+      "youtube_upload_status": "skipped_unavailable"
     },
     "dkp-7112039": {
       "aparat_upload_started_at": "2026-11-20T01:14:58.180055+00:00",
