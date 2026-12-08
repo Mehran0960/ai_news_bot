@@ -1,6 +1,6 @@
 {
-  "aparat_last_upload_attempt_at": "2026-12-08T16:57:31.366631+00:00",
-  "aparat_last_upload_success_at": "2026-12-08T16:57:35.135062+00:00",
+  "aparat_last_upload_attempt_at": "2026-12-08T17:43:36.017375+00:00",
+  "aparat_last_upload_success_at": "2026-12-08T17:43:41.670905+00:00",
   "catalog_sweep_handoff": {
     "deferred_ids": {},
     "last_handoff_at": "2026-12-08T17:03:35.065049+00:00",
@@ -353577,7 +353577,13 @@
       "youtube_upload_status": "skipped_stale_after_freshness_window"
     },
     "dkp-21722125": {
-      "aparat_upload_status": "pending",
+      "aparat_upload_started_at": "2026-12-08T17:43:36.017375+00:00",
+      "aparat_upload_status": "uploaded",
+      "aparat_uploaded_at": "2026-12-08T17:43:41.670905+00:00",
+      "aparat_video_hash": "scg1380",
+      "aparat_video_record_id": "74623182",
+      "aparat_video_url": "https://www.aparat.com/v/scg1380",
+      "aparat_visibility": "public",
       "bale_message_id": 3157,
       "bale_posted_at": "2026-12-08T17:41:41.103238+00:00",
       "brand": "",
@@ -353701,8 +353707,16 @@
       "telegram_posted_at": "2026-12-08T17:41:40.323189+00:00",
       "title": "ست تی‌شرت آستین کوتاه و شلوارک راحتی پسرانه مدل S07",
       "ts": 1796751691.488946,
-      "video_generation_status": "pending",
-      "youtube_upload_status": "pending"
+      "video_file_name": "offerchin-dkp-21722125.mp4",
+      "video_file_names": {
+        "aparat": "offerchin-dkp-21722125.mp4"
+      },
+      "video_generated_at": "2026-12-08T17:43:29.762091+00:00",
+      "video_generation_status": "generated",
+      "video_style_version": 7,
+      "youtube_last_error": "",
+      "youtube_skip_reason": "credentials_not_configured",
+      "youtube_upload_status": "skipped_unavailable"
     },
     "dkp-21723566": {
       "aparat_upload_started_at": "2026-11-21T01:14:55.036396+00:00",
