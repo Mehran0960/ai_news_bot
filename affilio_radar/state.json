@@ -1,6 +1,6 @@
 {
-  "aparat_last_upload_attempt_at": "2026-12-08T14:43:37.393382+00:00",
-  "aparat_last_upload_success_at": "2026-12-08T14:43:41.673943+00:00",
+  "aparat_last_upload_attempt_at": "2026-12-08T15:25:24.766822+00:00",
+  "aparat_last_upload_success_at": "2026-12-08T15:25:29.124575+00:00",
   "catalog_sweep_handoff": {
     "deferred_ids": {},
     "last_handoff_at": "2026-12-08T11:03:29.819550+00:00",
@@ -257999,7 +257999,13 @@
       "youtube_upload_status": "skipped_stale_after_freshness_window"
     },
     "dkp-11269381": {
-      "aparat_upload_status": "pending",
+      "aparat_upload_started_at": "2026-12-08T15:25:24.766822+00:00",
+      "aparat_upload_status": "uploaded",
+      "aparat_uploaded_at": "2026-12-08T15:25:29.124575+00:00",
+      "aparat_video_hash": "khyoz2l",
+      "aparat_video_record_id": "74620775",
+      "aparat_video_url": "https://www.aparat.com/v/khyoz2l",
+      "aparat_visibility": "public",
       "bale_message_id": 3153,
       "bale_posted_at": "2026-12-08T15:23:49.565986+00:00",
       "brand": "لونا",
@@ -258123,8 +258129,16 @@
       "telegram_posted_at": "2026-12-08T15:23:48.784768+00:00",
       "title": "ماشین آشپزخانه لونا مدل 509",
       "ts": 1796743419.718952,
-      "video_generation_status": "pending",
-      "youtube_upload_status": "pending"
+      "video_file_name": "offerchin-dkp-11269381.mp4",
+      "video_file_names": {
+        "aparat": "offerchin-dkp-11269381.mp4"
+      },
+      "video_generated_at": "2026-12-08T15:25:18.868334+00:00",
+      "video_generation_status": "generated",
+      "video_style_version": 7,
+      "youtube_last_error": "",
+      "youtube_skip_reason": "credentials_not_configured",
+      "youtube_upload_status": "skipped_unavailable"
     },
     "dkp-11274271": {
       "aparat_upload_started_at": "2026-11-27T12:44:27.806874+00:00",
