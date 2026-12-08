@@ -1,6 +1,6 @@
 {
-  "aparat_last_upload_attempt_at": "2026-12-08T19:57:34.260509+00:00",
-  "aparat_last_upload_success_at": "2026-12-08T19:57:37.301874+00:00",
+  "aparat_last_upload_attempt_at": "2026-12-08T20:39:31.604157+00:00",
+  "aparat_last_upload_success_at": "2026-12-08T20:39:35.566372+00:00",
   "catalog_sweep_handoff": {
     "deferred_ids": {},
     "last_handoff_at": "2026-12-08T17:03:35.065049+00:00",
@@ -406881,7 +406881,13 @@
       "youtube_upload_status": "skipped_stale_after_freshness_window"
     },
     "dkp-22928823": {
-      "aparat_upload_status": "pending",
+      "aparat_upload_started_at": "2026-12-08T20:39:31.604157+00:00",
+      "aparat_upload_status": "uploaded",
+      "aparat_uploaded_at": "2026-12-08T20:39:35.566372+00:00",
+      "aparat_video_hash": "mthv34q",
+      "aparat_video_record_id": "74626573",
+      "aparat_video_url": "https://www.aparat.com/v/mthv34q",
+      "aparat_visibility": "public",
       "bale_message_id": 3163,
       "bale_posted_at": "2026-12-08T20:37:37.018913+00:00",
       "brand": "فلورمار",
@@ -407005,8 +407011,16 @@
       "telegram_posted_at": "2026-12-08T20:37:36.637046+00:00",
       "title": "مداد لب مات فلورمار مدل Waterproof شماره 244 رنگ شکلاتی",
       "ts": 1796762249.626148,
-      "video_generation_status": "pending",
-      "youtube_upload_status": "pending"
+      "video_file_name": "offerchin-dkp-22928823.mp4",
+      "video_file_names": {
+        "aparat": "offerchin-dkp-22928823.mp4"
+      },
+      "video_generated_at": "2026-12-08T20:39:24.206658+00:00",
+      "video_generation_status": "generated",
+      "video_style_version": 7,
+      "youtube_last_error": "",
+      "youtube_skip_reason": "credentials_not_configured",
+      "youtube_upload_status": "skipped_unavailable"
     },
     "dkp-22930181": {
       "aparat_skip_reason": "selection_outside_freshness_window",
