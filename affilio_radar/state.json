@@ -3620,194 +3620,6 @@
   "content_delivery_history": [
     {
       "attempt_count": 1,
-      "content_id": "dkp-22637248",
-      "content_type": "product",
-      "last_attempt_at": "2026-12-01T10:10:34.163259+00:00",
-      "last_detail": "telegram=sent,bale=sent,rubika=sent,eitaa=not_connected",
-      "next_attempt_at": "2026-12-01T10:09:48.512084+00:00",
-      "payload": {
-        "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-22637248%2F",
-        "availability": "in_stock",
-        "availability_source": "digikala_api",
-        "brand": "آردوج",
-        "caption_experiment_id": "offerchin-caption-v1",
-        "caption_variant": "B",
-        "catalog_best_selling_category_id": "1345",
-        "catalog_best_selling_category_name": "لوازم جانبی دوربین های ورزشی",
-        "catalog_best_selling_rank": 1,
-        "catalog_best_selling_ranks_by_category": {
-          "1345": {
-            "category_name": "لوازم جانبی دوربین های ورزشی",
-            "observed_at": "2026-11-30T21:13:58.111052+00:00",
-            "rank": 1,
-            "rank_history": [
-              {
-                "category_name": "لوازم جانبی دوربین های ورزشی",
-                "observed_at": "2026-11-30T21:13:58.111052+00:00",
-                "rank": 1
-              }
-            ]
-          }
-        },
-        "catalog_cycle_completed_at": "2026-12-01T03:33:32.378342+00:00",
-        "catalog_cycle_snapshot_rank": 1901,
-        "catalog_rank_observed_at": "2026-11-30T21:13:58.111052+00:00",
-        "catalog_sort_mode": "best_selling",
-        "category": "grocery_food",
-        "checked_at": "2026-12-01T08:40:57.710056+00:00",
-        "click_count_30d": 0,
-        "content_id": "dkp-22637248",
-        "creative_experiment_id": "offerchin-creative-v1",
-        "creative_variant": "B",
-        "current_demand_verified": false,
-        "current_price": 999000,
-        "deal_expires_at": "",
-        "demand_observed_at": "",
-        "demand_signal_source": "",
-        "demand_window_hours": 0.0,
-        "discount_attractiveness_evidence": "fresh_independent_history_or_market",
-        "discount_attractiveness_minimum_for_publication": 40.0,
-        "discount_attractiveness_score": 57.57,
-        "discount_percent": 17,
-        "discount_vs_30d_median_pct": 12,
-        "expiry_deadline_verified_directly": false,
-        "expiry_deadline_verified_from_site_card": false,
-        "expiry_estimated": false,
-        "expiry_source": "unavailable",
-        "has_affiliate_link": true,
-        "historical_deal_eligible": true,
-        "historical_discount_savings_toman": 141000,
-        "history_checked_at": "2026-12-01T08:41:22.821725+00:00",
-        "history_days": 30,
-        "history_end_day": "1405/09/09",
-        "history_high_toman": 1140000,
-        "history_last_price_toman": 999000,
-        "history_low_toman": 999000,
-        "history_match_delta_pct": 0,
-        "history_median_toman": 1140000,
-        "history_source": "digikala_price_chart",
-        "history_stable_low_toman": 999000,
-        "history_start_day": "1405/08/10",
-        "history_status": "verified",
-        "history_variant": "مشکی",
-        "history_variant_match": "label",
-        "image_url": "https://dkstatics-public.digikala.com/digikala-products/1235f525f6f692239bf33b3350de0e5e217e8a93_1788172242.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90",
-        "market_price_advantage_pct": null,
-        "market_publish_blocked": false,
-        "market_status": "not_checked",
-        "market_value_status": "unknown",
-        "merchant": "دیجی‌کالا",
-        "offerchin_four_factor": {
-          "balanced_score": 76.57,
-          "dimensions": [
-            "live_demand",
-            "generality",
-            "discount_attractiveness"
-          ],
-          "discount_attractiveness": 57.57,
-          "discount_evidence": "fresh_independent_history_or_market",
-          "generality": 94.0,
-          "generality_group": "grocery_food",
-          "live_demand": 89.5,
-          "policy_version": "offerchin_three_factor_harmonic_v5",
-          "price_independent": true,
-          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
-          "scored_at": "2026-12-01T08:41:23.501110+00:00",
-          "weakest_factor_score": 57.57
-        },
-        "original_price": 1200000,
-        "pct_above_stable_low": 0,
-        "product_id": "dkp-22637248",
-        "product_url": "https://www.digikala.com/product/dkp-22637248/",
-        "promo_score": 14,
-        "publication_policy": "offerchin_three_factor_harmonic_v5",
-        "qualifies_as_deal": true,
-        "rating": 4.27,
-        "recent_review_growth_7d": 0,
-        "recent_review_growth_window": 0,
-        "review_count": 9,
-        "savings_toman": 201000,
-        "selection_bestseller_category_count": 1,
-        "selection_bestseller_rank": 1,
-        "selection_bestseller_rank_improvement": 0,
-        "selection_demand_evidence": "digikala_native_bestseller_rank",
-        "selection_demand_quality": "direct_relative_sales_rank_not_units_sold",
-        "selection_demand_scope": "digikala_store_only",
-        "selection_discount_band": "1%+",
-        "selection_discount_floor": 1,
-        "selection_fallback_mode": "normal",
-        "selection_four_factor": {
-          "balanced_score": 76.57,
-          "dimensions": [
-            "live_demand",
-            "generality",
-            "discount_attractiveness"
-          ],
-          "discount_attractiveness": 57.57,
-          "discount_evidence": "fresh_independent_history_or_market",
-          "generality": 94.0,
-          "generality_group": "grocery_food",
-          "live_demand": 89.5,
-          "policy_version": "offerchin_three_factor_harmonic_v5",
-          "price_independent": true,
-          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
-          "scored_at": "2026-12-01T08:41:23.501110+00:00",
-          "weakest_factor_score": 57.57
-        },
-        "selection_review_growth_evidence": "none",
-        "selection_value_evidence": "independently_verified",
-        "sequence_number": 2047,
-        "title": "نگه دارنده موبایل آردوج مدل Perfect",
-        "variant_label": "مشکی"
-      },
-      "platforms": {
-        "aparat": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "bale": {
-          "attempt_started_at": "2026-12-01T10:10:34.163259+00:00",
-          "attempts": 1,
-          "status": "sent",
-          "updated_at": "2026-12-01T10:10:42.710898+00:00"
-        },
-        "eitaa": {
-          "attempts": 0,
-          "last_error": "credentials_not_configured",
-          "status": "not_connected",
-          "updated_at": "2026-12-01T10:10:34.163259+00:00"
-        },
-        "filo": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "rubika": {
-          "attempt_started_at": "2026-12-01T10:10:34.163259+00:00",
-          "attempts": 1,
-          "status": "sent",
-          "updated_at": "2026-12-01T10:10:46.588699+00:00"
-        },
-        "telegram": {
-          "attempt_started_at": "2026-12-01T10:10:34.163259+00:00",
-          "attempts": 1,
-          "status": "sent",
-          "updated_at": "2026-12-01T10:10:41.855282+00:00"
-        },
-        "youtube": {
-          "attempts": 0,
-          "status": "pending"
-        }
-      },
-      "product_id": "dkp-22637248",
-      "product_plan_cycle_id": "2026-12-01T09:33:47.396726+00:00",
-      "scheduled_at": "2026-12-01T10:09:48.512084+00:00",
-      "selected_at": "2026-12-01T08:41:28.599448+00:00",
-      "sequence_number": 2047,
-      "status": "published",
-      "updated_at": "2026-12-01T10:10:47.127972+00:00"
-    },
-    {
-      "attempt_count": 1,
       "content_id": "dkp-16546403",
       "content_type": "product",
       "last_attempt_at": "2026-12-01T10:53:42.124093+00:00",
@@ -40435,6 +40247,189 @@
       "sequence_number": 2246,
       "status": "stale_selection",
       "updated_at": "2026-12-08T00:31:06.521929+00:00"
+    },
+    {
+      "attempt_count": 1,
+      "content_id": "dkp-21469977",
+      "content_type": "product",
+      "last_attempt_at": "2026-12-08T01:17:03.365724+00:00",
+      "last_detail": "telegram=sent,bale=sent,rubika=sent,eitaa=not_connected",
+      "next_attempt_at": "2026-12-08T01:15:19.618040+00:00",
+      "payload": {
+        "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-21469977%2F",
+        "availability": "in_stock",
+        "availability_source": "digikala_api",
+        "brand": "بیول",
+        "caption_experiment_id": "offerchin-caption-v1",
+        "caption_variant": "B",
+        "catalog_best_selling_category_id": "10932",
+        "catalog_best_selling_category_name": "دئودورانت",
+        "catalog_best_selling_rank": 13,
+        "catalog_best_selling_ranks_by_category": {
+          "10932": {
+            "category_name": "دئودورانت",
+            "observed_at": "2026-12-07T16:41:18.595207+00:00",
+            "rank": 13,
+            "rank_history": [
+              {
+                "category_name": "دئودورانت",
+                "observed_at": "2026-12-07T16:41:18.595207+00:00",
+                "rank": 13
+              }
+            ]
+          }
+        },
+        "catalog_cycle_completed_at": "2026-12-07T23:00:54.030248+00:00",
+        "catalog_cycle_snapshot_rank": 495,
+        "catalog_rank_observed_at": "2026-12-07T16:41:18.595207+00:00",
+        "catalog_sort_mode": "best_selling",
+        "category": "personal_care",
+        "checked_at": "2026-12-07T23:25:39.437547+00:00",
+        "click_count_30d": 0,
+        "content_id": "dkp-21469977",
+        "creative_experiment_id": "offerchin-creative-v1",
+        "creative_variant": "B",
+        "current_demand_verified": false,
+        "current_price": 291900,
+        "deal_expires_at": "",
+        "demand_observed_at": "",
+        "demand_signal_source": "",
+        "demand_window_hours": 0.0,
+        "discount_attractiveness_evidence": "live_retailer_markdown_only",
+        "discount_attractiveness_minimum_for_publication": 40.0,
+        "discount_attractiveness_score": 57.24,
+        "discount_percent": 42,
+        "discount_vs_30d_median_pct": 0,
+        "expiry_deadline_verified_directly": false,
+        "expiry_deadline_verified_from_site_card": false,
+        "expiry_estimated": false,
+        "expiry_source": "unavailable",
+        "has_affiliate_link": true,
+        "historical_deal_eligible": false,
+        "historical_discount_savings_toman": 0,
+        "history_checked_at": "2026-12-07T23:26:16.742945+00:00",
+        "history_days": 1,
+        "history_end_day": "2026-12-07",
+        "history_high_toman": 291900,
+        "history_low_toman": 291900,
+        "history_median_toman": 291900,
+        "history_source": "radar_daily_snapshots",
+        "history_stable_low_toman": null,
+        "history_start_day": "2026-12-07",
+        "history_status": "pending_history",
+        "image_url": "https://dkstatics-public.digikala.com/digikala-products/ba4ec2ec5647a965bb26790d5a6c3dc7085c813a_1786368819.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90",
+        "market_price_advantage_pct": null,
+        "market_publish_blocked": false,
+        "market_status": "not_checked",
+        "market_value_status": "unknown",
+        "merchant": "دیجی‌کالا",
+        "offerchin_four_factor": {
+          "balanced_score": 72.51,
+          "dimensions": [
+            "live_demand",
+            "generality",
+            "discount_attractiveness"
+          ],
+          "discount_attractiveness": 57.24,
+          "discount_evidence": "live_retailer_markdown_only",
+          "generality": 88.0,
+          "generality_group": "personal_care",
+          "live_demand": 79.74,
+          "policy_version": "offerchin_three_factor_harmonic_v5",
+          "price_independent": true,
+          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
+          "scored_at": "2026-12-07T23:26:33.245990+00:00",
+          "weakest_factor_score": 57.24
+        },
+        "original_price": 499000,
+        "pct_above_stable_low": null,
+        "product_id": "dkp-21469977",
+        "product_url": "https://www.digikala.com/product/dkp-21469977/",
+        "promo_score": 30,
+        "publication_policy": "offerchin_three_factor_harmonic_v5",
+        "qualifies_as_deal": true,
+        "rating": 4.18,
+        "recent_review_growth_7d": 0,
+        "recent_review_growth_window": 0,
+        "review_count": 22,
+        "savings_toman": 207100,
+        "selection_bestseller_category_count": 1,
+        "selection_bestseller_rank": 13,
+        "selection_bestseller_rank_improvement": 0,
+        "selection_demand_evidence": "digikala_native_bestseller_rank",
+        "selection_demand_quality": "direct_relative_sales_rank_not_units_sold",
+        "selection_demand_scope": "digikala_store_only",
+        "selection_discount_band": "1%+",
+        "selection_discount_floor": 1,
+        "selection_fallback_mode": "normal",
+        "selection_four_factor": {
+          "balanced_score": 72.51,
+          "dimensions": [
+            "live_demand",
+            "generality",
+            "discount_attractiveness"
+          ],
+          "discount_attractiveness": 57.24,
+          "discount_evidence": "live_retailer_markdown_only",
+          "generality": 88.0,
+          "generality_group": "personal_care",
+          "live_demand": 79.74,
+          "policy_version": "offerchin_three_factor_harmonic_v5",
+          "price_independent": true,
+          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
+          "scored_at": "2026-12-07T23:26:33.245990+00:00",
+          "weakest_factor_score": 57.24
+        },
+        "selection_review_growth_evidence": "none",
+        "selection_value_evidence": "retailer_listed_markdown_only",
+        "sequence_number": 2247,
+        "title": "رول دئودورانت مردانه بیول مدل ACTIVE COMFORT حجم 50 میلی‌لیتر"
+      },
+      "platforms": {
+        "aparat": {
+          "attempts": 0,
+          "status": "pending"
+        },
+        "bale": {
+          "attempt_started_at": "2026-12-08T01:17:03.365724+00:00",
+          "attempts": 1,
+          "status": "sent",
+          "updated_at": "2026-12-08T01:17:10.209223+00:00"
+        },
+        "eitaa": {
+          "attempts": 0,
+          "last_error": "credentials_not_configured",
+          "status": "not_connected",
+          "updated_at": "2026-12-08T01:17:03.365724+00:00"
+        },
+        "filo": {
+          "attempts": 0,
+          "status": "pending"
+        },
+        "rubika": {
+          "attempt_started_at": "2026-12-08T01:17:03.365724+00:00",
+          "attempts": 1,
+          "status": "sent",
+          "updated_at": "2026-12-08T01:17:14.911162+00:00"
+        },
+        "telegram": {
+          "attempt_started_at": "2026-12-08T01:17:03.365724+00:00",
+          "attempts": 1,
+          "status": "sent",
+          "updated_at": "2026-12-08T01:17:09.602648+00:00"
+        },
+        "youtube": {
+          "attempts": 0,
+          "status": "pending"
+        }
+      },
+      "product_id": "dkp-21469977",
+      "product_plan_cycle_id": "2026-12-07T23:00:54.030248+00:00",
+      "scheduled_at": "2026-12-08T01:15:19.618040+00:00",
+      "selected_at": "2026-12-07T23:26:37.584264+00:00",
+      "sequence_number": 2247,
+      "status": "published",
+      "updated_at": "2026-12-08T01:17:15.237448+00:00"
     }
   ],
   "content_delivery_last_enqueue_summary": {
@@ -40449,7 +40444,7 @@
       "attempt_count": 0,
       "content_id": "dkp-12495700",
       "content_type": "product",
-      "next_attempt_at": "2026-12-08T04:40:19.618040+00:00",
+      "next_attempt_at": "2026-12-08T04:42:15.236408+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-12495700%2F",
         "availability": "in_stock",
@@ -40612,7 +40607,7 @@
       },
       "product_id": "dkp-12495700",
       "product_plan_cycle_id": "2026-12-07T23:00:54.030248+00:00",
-      "scheduled_at": "2026-12-08T04:40:19.618040+00:00",
+      "scheduled_at": "2026-12-08T04:42:15.236408+00:00",
       "selected_at": "2026-12-08T00:10:36.256087+00:00",
       "sequence_number": 2252,
       "status": "queued"
@@ -40621,7 +40616,7 @@
       "attempt_count": 0,
       "content_id": "dkp-14115906",
       "content_type": "product",
-      "next_attempt_at": "2026-12-08T03:58:19.618040+00:00",
+      "next_attempt_at": "2026-12-08T04:00:15.236408+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-14115906%2F",
         "availability": "in_stock",
@@ -40784,7 +40779,7 @@
       },
       "product_id": "dkp-14115906",
       "product_plan_cycle_id": "2026-12-07T23:00:54.030248+00:00",
-      "scheduled_at": "2026-12-08T03:58:19.618040+00:00",
+      "scheduled_at": "2026-12-08T04:00:15.236408+00:00",
       "selected_at": "2026-12-08T00:10:36.256087+00:00",
       "sequence_number": 2251,
       "status": "queued"
@@ -40793,7 +40788,7 @@
       "attempt_count": 0,
       "content_id": "dkp-18028646",
       "content_type": "product",
-      "next_attempt_at": "2026-12-08T06:52:19.618040+00:00",
+      "next_attempt_at": "2026-12-08T06:54:15.236408+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-18028646%2F",
         "availability": "in_stock",
@@ -40956,7 +40951,7 @@
       },
       "product_id": "dkp-18028646",
       "product_plan_cycle_id": "2026-12-07T23:00:54.030248+00:00",
-      "scheduled_at": "2026-12-08T06:52:19.618040+00:00",
+      "scheduled_at": "2026-12-08T06:54:15.236408+00:00",
       "selected_at": "2026-12-08T00:10:36.256087+00:00",
       "sequence_number": 2255,
       "status": "queued"
@@ -40965,7 +40960,7 @@
       "attempt_count": 0,
       "content_id": "dkp-21206060",
       "content_type": "product",
-      "next_attempt_at": "2026-12-08T07:33:19.618040+00:00",
+      "next_attempt_at": "2026-12-08T07:35:15.236408+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-21206060%2F",
         "availability": "in_stock",
@@ -41127,188 +41122,16 @@
       },
       "product_id": "dkp-21206060",
       "product_plan_cycle_id": "2026-12-07T23:00:54.030248+00:00",
-      "scheduled_at": "2026-12-08T07:33:19.618040+00:00",
+      "scheduled_at": "2026-12-08T07:35:15.236408+00:00",
       "selected_at": "2026-12-08T00:10:36.256087+00:00",
       "sequence_number": 2256,
-      "status": "queued"
-    },
-    "dkp-21469977": {
-      "attempt_count": 0,
-      "content_id": "dkp-21469977",
-      "content_type": "product",
-      "next_attempt_at": "2026-12-08T01:15:19.618040+00:00",
-      "payload": {
-        "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-21469977%2F",
-        "availability": "in_stock",
-        "availability_source": "digikala_api",
-        "brand": "بیول",
-        "caption_experiment_id": "offerchin-caption-v1",
-        "caption_variant": "B",
-        "catalog_best_selling_category_id": "10932",
-        "catalog_best_selling_category_name": "دئودورانت",
-        "catalog_best_selling_rank": 13,
-        "catalog_best_selling_ranks_by_category": {
-          "10932": {
-            "category_name": "دئودورانت",
-            "observed_at": "2026-12-07T16:41:18.595207+00:00",
-            "rank": 13,
-            "rank_history": [
-              {
-                "category_name": "دئودورانت",
-                "observed_at": "2026-12-07T16:41:18.595207+00:00",
-                "rank": 13
-              }
-            ]
-          }
-        },
-        "catalog_cycle_completed_at": "2026-12-07T23:00:54.030248+00:00",
-        "catalog_cycle_snapshot_rank": 495,
-        "catalog_rank_observed_at": "2026-12-07T16:41:18.595207+00:00",
-        "catalog_sort_mode": "best_selling",
-        "category": "personal_care",
-        "checked_at": "2026-12-07T23:25:39.437547+00:00",
-        "click_count_30d": 0,
-        "content_id": "dkp-21469977",
-        "creative_experiment_id": "offerchin-creative-v1",
-        "creative_variant": "B",
-        "current_demand_verified": false,
-        "current_price": 291900,
-        "deal_expires_at": "",
-        "demand_observed_at": "",
-        "demand_signal_source": "",
-        "demand_window_hours": 0.0,
-        "discount_attractiveness_evidence": "live_retailer_markdown_only",
-        "discount_attractiveness_minimum_for_publication": 40.0,
-        "discount_attractiveness_score": 57.24,
-        "discount_percent": 42,
-        "discount_vs_30d_median_pct": 0,
-        "expiry_deadline_verified_directly": false,
-        "expiry_deadline_verified_from_site_card": false,
-        "expiry_estimated": false,
-        "expiry_source": "unavailable",
-        "has_affiliate_link": true,
-        "historical_deal_eligible": false,
-        "historical_discount_savings_toman": 0,
-        "history_checked_at": "2026-12-07T23:26:16.742945+00:00",
-        "history_days": 1,
-        "history_end_day": "2026-12-07",
-        "history_high_toman": 291900,
-        "history_low_toman": 291900,
-        "history_median_toman": 291900,
-        "history_source": "radar_daily_snapshots",
-        "history_stable_low_toman": null,
-        "history_start_day": "2026-12-07",
-        "history_status": "pending_history",
-        "image_url": "https://dkstatics-public.digikala.com/digikala-products/ba4ec2ec5647a965bb26790d5a6c3dc7085c813a_1786368819.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90",
-        "market_price_advantage_pct": null,
-        "market_publish_blocked": false,
-        "market_status": "not_checked",
-        "market_value_status": "unknown",
-        "merchant": "دیجی‌کالا",
-        "offerchin_four_factor": {
-          "balanced_score": 72.51,
-          "dimensions": [
-            "live_demand",
-            "generality",
-            "discount_attractiveness"
-          ],
-          "discount_attractiveness": 57.24,
-          "discount_evidence": "live_retailer_markdown_only",
-          "generality": 88.0,
-          "generality_group": "personal_care",
-          "live_demand": 79.74,
-          "policy_version": "offerchin_three_factor_harmonic_v5",
-          "price_independent": true,
-          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
-          "scored_at": "2026-12-07T23:26:33.245990+00:00",
-          "weakest_factor_score": 57.24
-        },
-        "original_price": 499000,
-        "pct_above_stable_low": null,
-        "product_id": "dkp-21469977",
-        "product_url": "https://www.digikala.com/product/dkp-21469977/",
-        "promo_score": 30,
-        "publication_policy": "offerchin_three_factor_harmonic_v5",
-        "qualifies_as_deal": true,
-        "rating": 4.18,
-        "recent_review_growth_7d": 0,
-        "recent_review_growth_window": 0,
-        "review_count": 22,
-        "savings_toman": 207100,
-        "selection_bestseller_category_count": 1,
-        "selection_bestseller_rank": 13,
-        "selection_bestseller_rank_improvement": 0,
-        "selection_demand_evidence": "digikala_native_bestseller_rank",
-        "selection_demand_quality": "direct_relative_sales_rank_not_units_sold",
-        "selection_demand_scope": "digikala_store_only",
-        "selection_discount_band": "1%+",
-        "selection_discount_floor": 1,
-        "selection_fallback_mode": "normal",
-        "selection_four_factor": {
-          "balanced_score": 72.51,
-          "dimensions": [
-            "live_demand",
-            "generality",
-            "discount_attractiveness"
-          ],
-          "discount_attractiveness": 57.24,
-          "discount_evidence": "live_retailer_markdown_only",
-          "generality": 88.0,
-          "generality_group": "personal_care",
-          "live_demand": 79.74,
-          "policy_version": "offerchin_three_factor_harmonic_v5",
-          "price_independent": true,
-          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
-          "scored_at": "2026-12-07T23:26:33.245990+00:00",
-          "weakest_factor_score": 57.24
-        },
-        "selection_review_growth_evidence": "none",
-        "selection_value_evidence": "retailer_listed_markdown_only",
-        "sequence_number": 2247,
-        "title": "رول دئودورانت مردانه بیول مدل ACTIVE COMFORT حجم 50 میلی‌لیتر"
-      },
-      "platforms": {
-        "aparat": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "bale": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "eitaa": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "filo": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "rubika": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "telegram": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "youtube": {
-          "attempts": 0,
-          "status": "pending"
-        }
-      },
-      "product_id": "dkp-21469977",
-      "product_plan_cycle_id": "2026-12-07T23:00:54.030248+00:00",
-      "scheduled_at": "2026-12-08T01:15:19.618040+00:00",
-      "selected_at": "2026-12-07T23:26:37.584264+00:00",
-      "sequence_number": 2247,
       "status": "queued"
     },
     "dkp-21585697": {
       "attempt_count": 0,
       "content_id": "dkp-21585697",
       "content_type": "product",
-      "next_attempt_at": "2026-12-08T03:20:19.618040+00:00",
+      "next_attempt_at": "2026-12-08T03:22:15.236408+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-21585697%2F",
         "availability": "in_stock",
@@ -41471,7 +41294,7 @@
       },
       "product_id": "dkp-21585697",
       "product_plan_cycle_id": "2026-12-07T23:00:54.030248+00:00",
-      "scheduled_at": "2026-12-08T03:20:19.618040+00:00",
+      "scheduled_at": "2026-12-08T03:22:15.236408+00:00",
       "selected_at": "2026-12-08T00:10:36.256087+00:00",
       "sequence_number": 2250,
       "status": "queued"
@@ -41480,7 +41303,7 @@
       "attempt_count": 0,
       "content_id": "dkp-21968883",
       "content_type": "product",
-      "next_attempt_at": "2026-12-08T02:01:19.618040+00:00",
+      "next_attempt_at": "2026-12-08T02:03:15.236408+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-21968883%2F",
         "availability": "in_stock",
@@ -41666,7 +41489,7 @@
       },
       "product_id": "dkp-21968883",
       "product_plan_cycle_id": "2026-12-07T23:00:54.030248+00:00",
-      "scheduled_at": "2026-12-08T02:01:19.618040+00:00",
+      "scheduled_at": "2026-12-08T02:03:15.236408+00:00",
       "selected_at": "2026-12-08T00:10:36.256087+00:00",
       "sequence_number": 2248,
       "status": "queued"
@@ -41675,7 +41498,7 @@
       "attempt_count": 0,
       "content_id": "dkp-23394299",
       "content_type": "product",
-      "next_attempt_at": "2026-12-08T06:05:19.618040+00:00",
+      "next_attempt_at": "2026-12-08T06:07:15.236408+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-23394299%2F",
         "availability": "in_stock",
@@ -41836,7 +41659,7 @@
       },
       "product_id": "dkp-23394299",
       "product_plan_cycle_id": "2026-12-07T23:00:54.030248+00:00",
-      "scheduled_at": "2026-12-08T06:05:19.618040+00:00",
+      "scheduled_at": "2026-12-08T06:07:15.236408+00:00",
       "selected_at": "2026-12-08T00:10:36.256087+00:00",
       "sequence_number": 2254,
       "status": "queued"
@@ -41845,7 +41668,7 @@
       "attempt_count": 0,
       "content_id": "dkp-7105399",
       "content_type": "product",
-      "next_attempt_at": "2026-12-08T05:26:19.618040+00:00",
+      "next_attempt_at": "2026-12-08T05:28:15.236408+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-7105399%2F",
         "availability": "in_stock",
@@ -42008,7 +41831,7 @@
       },
       "product_id": "dkp-7105399",
       "product_plan_cycle_id": "2026-12-07T23:00:54.030248+00:00",
-      "scheduled_at": "2026-12-08T05:26:19.618040+00:00",
+      "scheduled_at": "2026-12-08T05:28:15.236408+00:00",
       "selected_at": "2026-12-08T00:10:36.256087+00:00",
       "sequence_number": 2253,
       "status": "queued"
@@ -42017,7 +41840,7 @@
       "attempt_count": 0,
       "content_id": "dkp-81961",
       "content_type": "product",
-      "next_attempt_at": "2026-12-08T02:40:19.618040+00:00",
+      "next_attempt_at": "2026-12-08T02:42:15.236408+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-81961%2F",
         "availability": "in_stock",
@@ -42182,7 +42005,7 @@
       },
       "product_id": "dkp-81961",
       "product_plan_cycle_id": "2026-12-07T23:00:54.030248+00:00",
-      "scheduled_at": "2026-12-08T02:40:19.618040+00:00",
+      "scheduled_at": "2026-12-08T02:42:15.236408+00:00",
       "selected_at": "2026-12-08T00:10:36.256087+00:00",
       "sequence_number": 2249,
       "status": "queued"
@@ -107704,7 +107527,7 @@
       "body": "برای وسایل خانه، ابتدا فضای نصب و مسیر عبور کالا را اندازه بگیر. عرض در، راه‌پله، آسانسور و محل قرارگیری را هم حساب کن. به ابعاد بسته‌بندی و خود محصول توجه کن؛ عکس‌ها همیشه مقیاس واقعی را نشان نمی‌دهند.",
       "content_fingerprint": "6879b6a9ecb7698c71449134da41ead6988530aa58471a198e4b2c075b49143d",
       "content_id": "editorial:measure-room-size",
-      "delivery_duration_seconds": 2.3,
+      "delivery_duration_seconds": 1.7,
       "delivery_event_id": "editorial:measure-room-size:sequence:1554",
       "destinations": {
         "aparat": {
@@ -107767,8 +107590,8 @@
       "attempt_count": 0,
       "content_id": "editorial:measure-room-size",
       "content_type": "editorial",
-      "delivery_duration_seconds": 2.3,
-      "delivery_started_at": "2026-12-08T00:31:10.177540+00:00",
+      "delivery_duration_seconds": 1.7,
+      "delivery_started_at": "2026-12-08T01:17:16.271096+00:00",
       "next_attempt_at": "2026-11-18T03:07:19.173867+00:00",
       "payload": {
         "body": "برای وسایل خانه، ابتدا فضای نصب و مسیر عبور کالا را اندازه بگیر. عرض در، راه‌پله، آسانسور و محل قرارگیری را هم حساب کن. به ابعاد بسته‌بندی و خود محصول توجه کن؛ عکس‌ها همیشه مقیاس واقعی را نشان نمی‌دهند.",
@@ -108380,13 +108203,13 @@
       }
     }
   },
-  "last_channel_published_at": "2026-12-07T23:51:19.618040+00:00",
+  "last_channel_published_at": "2026-12-08T01:17:15.236408+00:00",
   "last_content_selection_at": "2026-12-08T00:10:36.256087+00:00",
   "last_editorial_attempt_at": "2026-11-18T02:10:38.177140+00:00",
   "last_editorial_confirmed_at": "2026-11-18T02:10:49.933296+00:00",
   "last_editorial_empty_bank_check_at": "2026-11-18T01:24:46.585898+00:00",
-  "last_product_channel_published_at": "2026-12-07T23:51:19.618040+00:00",
-  "last_published_at": "2026-12-07T23:51:19.618040+00:00",
+  "last_product_channel_published_at": "2026-12-08T01:17:15.236408+00:00",
+  "last_published_at": "2026-12-08T01:17:15.236408+00:00",
   "market_price_api_checks": {
     "dkp-10003939": {
       "checked_at": "2026-11-15T16:33:16.406305+00:00",
@@ -175988,8 +175811,8 @@
     }
   },
   "product_publication_cadence": {
-    "calculated_at": "2026-12-08T00:10:36.256087+00:00",
-    "candidate_count": 11,
+    "calculated_at": "2026-12-08T01:17:15.236415+00:00",
+    "candidate_count": 9,
     "catalog_cycle_id": "2026-12-07T23:00:54.030248+00:00",
     "current_cycle_started_at": "2026-12-07T23:00:54.402930+00:00",
     "daily_post_limit": 72,
@@ -176001,31 +175824,29 @@
     "interval_seconds": 2160.0,
     "last_clean_cycle_completed_at": "2026-12-07T23:00:54.030248+00:00",
     "maximum_product_interval_seconds": 2820,
-    "plan_anchor_at": "2026-12-07T23:51:19.618040+00:00",
-    "plan_anchor_kind": "last_product",
-    "planned_product_slots": 11,
+    "plan_anchor_at": "2026-12-08T01:17:15.236408+00:00",
+    "plan_anchor_kind": "last_channel",
+    "planned_product_slots": 9,
     "planned_window_end_at": "2026-12-08T05:40:40.402930+00:00",
-    "policy": "shared_variable_36_to_47_minute_channel_spacing_with_product_max_interval_47_minutes",
+    "policy": "shared_variable_36_to_47_minute_channel_spacing_with_product_max_interval_47_minutes_and_provisional_fallback",
     "scan_eta_is_provisional": false,
     "scan_eta_source": "last_observed_full_cycle_duration",
     "scheduled_product_count": 11,
-    "seconds_from_plan_anchor_to_next_scan": 20960.78489,
-    "seconds_until_estimated_next_clean_scan": 19804.146843
+    "seconds_from_plan_anchor_to_next_scan": 15805.166522,
+    "seconds_until_estimated_next_clean_scan": 15805.166515
   },
   "product_publication_interval_seconds": 2160.0,
   "product_publication_plan": {
-    "anchor_at": "2026-12-07T23:51:19.618040+00:00",
-    "anchor_kind": "last_product",
+    "anchor_at": "2026-12-08T01:17:15.236408+00:00",
+    "anchor_kind": "last_channel",
     "catalog_cycle_id": "2026-12-07T23:00:54.030248+00:00",
     "first_slot_due_now": false,
     "interval_minutes": 36.0,
     "interval_seconds": 2160.0,
     "maximum_product_interval_seconds": 2820,
     "next_clean_scan_at": "2026-12-08T05:40:40.402930+00:00",
-    "pending_product_count": 11,
+    "pending_product_count": 9,
     "product_ids": [
-      "dkp-21470058",
-      "dkp-21469977",
       "dkp-21968883",
       "dkp-81961",
       "dkp-21585697",
@@ -176036,11 +175857,11 @@
       "dkp-18028646",
       "dkp-21206060"
     ],
-    "scheduled_product_count": 11,
-    "updated_at": "2026-12-08T00:10:36.256087+00:00"
+    "scheduled_product_count": 9,
+    "updated_at": "2026-12-08T01:17:15.236415+00:00"
   },
-  "product_publication_plan_anchor_at": "2026-12-07T23:51:19.618040+00:00",
-  "product_publication_plan_anchor_kind": "last_product",
+  "product_publication_plan_anchor_at": "2026-12-08T01:17:15.236408+00:00",
+  "product_publication_plan_anchor_kind": "last_channel",
   "product_publication_plan_cycle_id": "2026-12-07T23:00:54.030248+00:00",
   "publication_diversity_fallback_count": 5307,
   "publication_diversity_fallback_events": [
@@ -332589,6 +332410,134 @@
       "youtube_skip_reason": "selection_outside_freshness_window",
       "youtube_skip_recorded_at": "2026-11-18T21:30:04.118953+00:00",
       "youtube_upload_status": "skipped_stale_after_freshness_window"
+    },
+    "dkp-21469977": {
+      "aparat_upload_status": "pending",
+      "bale_message_id": 3121,
+      "bale_posted_at": "2026-12-08T01:17:10.209223+00:00",
+      "brand": "بیول",
+      "caption_deadline_format_version": 14,
+      "caption_experiment_id": "offerchin-caption-v1",
+      "caption_variant": "B",
+      "catalog_best_selling_category_id": "10932",
+      "catalog_best_selling_category_name": "دئودورانت",
+      "catalog_best_selling_rank": 13,
+      "catalog_best_selling_ranks_by_category": {
+        "10932": {
+          "category_name": "دئودورانت",
+          "observed_at": "2026-12-07T16:41:18.595207+00:00",
+          "rank": 13,
+          "rank_history": [
+            {
+              "category_name": "دئودورانت",
+              "observed_at": "2026-12-07T16:41:18.595207+00:00",
+              "rank": 13
+            }
+          ]
+        }
+      },
+      "catalog_category_id": "",
+      "catalog_category_ids": [],
+      "catalog_category_name": "",
+      "catalog_category_path": "",
+      "catalog_cycle_completed_at": "2026-12-07T23:00:54.030248+00:00",
+      "catalog_cycle_snapshot_rank": 495,
+      "catalog_rank_observed_at": "2026-12-07T16:41:18.595207+00:00",
+      "catalog_sort_mode": "best_selling",
+      "click_count_30d": 0,
+      "click_tracking_url": "",
+      "content_id": "dkp-21469977",
+      "content_type": "product",
+      "creative_experiment_id": "offerchin-creative-v1",
+      "creative_variant": "B",
+      "delivery_attempts": {
+        "aparat": 0,
+        "bale": 1,
+        "eitaa": 0,
+        "filo": 0,
+        "rubika": 1,
+        "telegram": 1,
+        "youtube": 0
+      },
+      "delivery_last_attempt_at": "2026-12-08T01:17:14.911189+00:00",
+      "delivery_status": {
+        "bale": "sent",
+        "eitaa": "not_connected",
+        "rubika": "sent",
+        "telegram": "sent"
+      },
+      "delivery_version": 1,
+      "discount_vs_30d_median_pct": 0,
+      "distribution_queue_id": "dkp-21469977:2026-12-07T23:26:37.584264+00:00",
+      "emergency_continuity_baseline_completed_at": "",
+      "emergency_continuity_quality_score": null,
+      "emergency_continuity_snapshot_sha256": "",
+      "expires_at": "",
+      "expiry_deadline_verified_directly": false,
+      "expiry_deadline_verified_from_site_card": false,
+      "expiry_estimated": false,
+      "expiry_source": "unavailable",
+      "filo_upload_status": "pending",
+      "historical_deal_eligible": false,
+      "history_checked_at": "2026-12-07T23:26:16.742945+00:00",
+      "history_days": 1,
+      "history_status": "pending_history",
+      "image_url": "https://dkstatics-public.digikala.com/digikala-products/ba4ec2ec5647a965bb26790d5a6c3dc7085c813a_1786368819.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90",
+      "market_price_advantage_pct": null,
+      "market_price_checked_at": "",
+      "market_reference_kind": "",
+      "market_status": "not_checked",
+      "platform_message_ids": {
+        "rubika": "1997389730839588651"
+      },
+      "posted_current_price": 291900,
+      "posted_discount_percent": 42,
+      "posted_original_price": 499000,
+      "product_url": "https://www.digikala.com/product/dkp-21469977/",
+      "promo_score": 30,
+      "publication_category": "personal_care",
+      "publication_family": "digikala_category:10932",
+      "publication_use_case": "personal_care",
+      "review_growth_proxy_count": 0,
+      "review_growth_proxy_observed_at": "",
+      "review_growth_proxy_source": "",
+      "review_growth_proxy_verified": false,
+      "review_growth_proxy_window_hours": 0.0,
+      "rubika_posted_at": "2026-12-08T01:17:14.911162+00:00",
+      "selection_bestseller_category_count": 1,
+      "selection_bestseller_rank": 13,
+      "selection_bestseller_rank_improvement": 0,
+      "selection_continuity_mode": "",
+      "selection_demand_evidence": "digikala_native_bestseller_rank",
+      "selection_demand_quality": "direct_relative_sales_rank_not_units_sold",
+      "selection_discount_band": "1%+",
+      "selection_discount_floor": 1,
+      "selection_four_factor": {
+        "balanced_score": 72.51,
+        "dimensions": [
+          "live_demand",
+          "generality",
+          "discount_attractiveness"
+        ],
+        "discount_attractiveness": 57.24,
+        "discount_evidence": "live_retailer_markdown_only",
+        "generality": 88.0,
+        "generality_group": "personal_care",
+        "live_demand": 79.74,
+        "policy_version": "offerchin_three_factor_harmonic_v5",
+        "price_independent": true,
+        "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
+        "scored_at": "2026-12-07T23:26:33.245990+00:00",
+        "weakest_factor_score": 57.24
+      },
+      "selection_review_growth_evidence": "none",
+      "sequence_number": 2247,
+      "telegram_message_id": 2275,
+      "telegram_posted_at": "2026-12-08T01:17:09.602648+00:00",
+      "title": "رول دئودورانت مردانه بیول مدل ACTIVE COMFORT حجم 50 میلی‌لیتر",
+      "ts": 1796692623.365724,
+      "video_generation_status": "pending",
+      "youtube_upload_status": "pending"
     },
     "dkp-21470036": {
       "aparat_skip_reason": "selection_outside_freshness_window",
