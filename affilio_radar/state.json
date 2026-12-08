@@ -107535,11 +107535,11 @@
     "unchanged": 9,
     "updated": 0
   },
-  "filo_last_upload_attempt_at": "2026-12-08T02:14:05.644095+00:00",
+  "filo_last_upload_attempt_at": "2026-12-08T02:18:00.947947+00:00",
   "filo_last_upload_success_at": "2026-12-07T23:54:29.830445+00:00",
-  "filo_login_verification_attempted_at": "2026-12-08T02:13:57.365847+00:00",
+  "filo_login_verification_attempted_at": "2026-12-08T02:17:51.614576+00:00",
   "filo_login_verification_status": "verified",
-  "filo_login_verified_at": "2026-12-08T02:13:57.365847+00:00",
+  "filo_login_verified_at": "2026-12-08T02:17:51.614576+00:00",
   "filo_upload_interval_policy_version": 3,
   "growth_tracking": {
     "daily_member_counts": {
@@ -348175,7 +348175,13 @@
       "expiry_deadline_verified_from_site_card": false,
       "expiry_estimated": false,
       "expiry_source": "unavailable",
-      "filo_upload_status": "pending",
+      "filo_last_error": "filo_publish_not_accepted",
+      "filo_review_required": true,
+      "filo_upload_started_at": "2026-12-08T02:18:00.947947+00:00",
+      "filo_upload_status": "rejected_by_filo",
+      "filo_video_code": "",
+      "filo_video_url": "",
+      "filo_visibility": "unknown",
       "historical_deal_eligible": false,
       "history_checked_at": "2026-12-08T00:10:12.199299+00:00",
       "history_days": 2,
@@ -348236,9 +348242,10 @@
       "ts": 1796695503.307264,
       "video_file_name": "offerchin-dkp-21968883.mp4",
       "video_file_names": {
-        "aparat": "offerchin-dkp-21968883.mp4"
+        "aparat": "offerchin-dkp-21968883.mp4",
+        "filo": "offerchin-dkp-21968883.mp4"
       },
-      "video_generated_at": "2026-12-08T02:07:07.731412+00:00",
+      "video_generated_at": "2026-12-08T02:17:54.516736+00:00",
       "video_generation_status": "generated",
       "video_style_version": 7,
       "youtube_last_error": "",
