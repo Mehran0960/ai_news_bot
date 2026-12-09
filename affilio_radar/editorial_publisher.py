@@ -480,7 +480,7 @@ def queue_editorial_if_due(
     now: datetime | None = None,
     pending_destinations: tuple[str, ...] | None = None,
 ) -> dict | None:
-    """Reserve one reviewed editorial inside the shared channel sequence after six products.
+    """Reserve one reviewed editorial inside the shared channel sequence after seven products.
 
     Editorial never publishes on its own or creates a standalone product slot. It is
     scheduled only against a selected next product, and a reserved product bridge is
@@ -618,8 +618,15 @@ def queue_editorial_if_due(
 
     related_product_id, product_entry, product_at = next_product
     if product_at <= current:
-        print("EDITORIAL_WAIT_FOR_PRODUCT_SLOT reason=product_slot_due")
-        return None
+        # The primary publisher has already had its chance to deliver this due
+        # product. If live validation deferred it, reserve the overdue slot for
+        # the due editorial now, then move the product retry behind that post.
+        print(
+            "EDITORIAL_OVERDUE_PRODUCT_SLOT_RECOVERY "
+            f"product_id={related_product_id} "
+            f"original_slot={product_at.isoformat()} "
+            "action=reserve_editorial_before_product_retry"
+        )
 
     related_product = (
         product_entry.get("payload")
