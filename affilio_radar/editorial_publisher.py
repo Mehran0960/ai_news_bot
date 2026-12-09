@@ -122,13 +122,23 @@ def _load_bank() -> list[dict]:
     return list(by_id.values())
 
 
-def _active_editorial_entries(state: dict) -> list[dict]:
+def _active_editorial_entries(
+    state: dict,
+    *,
+    destinations: tuple[str, ...] | None = None,
+) -> list[dict]:
+    """Return active editorial items, optionally scoped to destinations being serviced."""
     queue = state.get("editorial_delivery_queue")
     if not isinstance(queue, dict):
         return []
     rows = [
         row for row in queue.values()
-        if isinstance(row, dict) and row.get("status") not in {"completed", "cancelled", "failed"}
+        if isinstance(row, dict)
+        and row.get("status") not in {"completed", "cancelled", "failed"}
+        and (
+            destinations is None
+            or _has_pending_editorial_destinations(row, destinations)
+        )
     ]
     return sorted(rows, key=lambda row: int(row.get("sequence_number") or 0))
 
@@ -156,11 +166,17 @@ def _editorial_photo_delivery_started(entry: dict) -> bool:
     return False
 
 
-def _has_pending_editorial_destinations(entry: dict) -> bool:
-    """Whether this editorial still has a destination that can usefully be resumed."""
+def _has_pending_editorial_destinations(
+    entry: dict,
+    destinations: tuple[str, ...] | None = None,
+) -> bool:
+    """Whether this editorial has a retryable destination in the requested delivery scope."""
     platforms = entry.get("platforms") if isinstance(entry, dict) and isinstance(entry.get("platforms"), dict) else {}
     retryable = RETRYABLE | {"pending_credentials", "sending"}
+    selected = set(destinations) if destinations is not None else None
     for destination, target in platforms.items():
+        if selected is not None and destination not in selected:
+            continue
         if not isinstance(target, dict):
             continue
         status = str(target.get("status") or "").strip().lower()
@@ -177,7 +193,7 @@ def _channel_spacing_guard_applies(state: dict) -> bool:
     A previously reserved event must be allowed to finish on each independent
     destination even when another destination has already advanced the channel clock.
     """
-    return not bool(_active_editorial_entries(state))
+    return not bool(_active_editorial_entries(state, destinations=CHANNEL_DESTINATIONS))
 
 
 def _selected_channel_destinations() -> tuple[str, ...]:
@@ -462,6 +478,7 @@ def queue_editorial_if_due(
     bank: list[dict],
     *,
     now: datetime | None = None,
+    pending_destinations: tuple[str, ...] | None = None,
 ) -> dict | None:
     """Reserve one reviewed editorial inside the shared channel sequence after six products.
 
@@ -474,7 +491,10 @@ def queue_editorial_if_due(
         current = current.replace(tzinfo=timezone.utc)
     current = current.astimezone(timezone.utc)
 
-    active = _active_editorial_entries(state)
+    # A video-only retry must not hold the next photo-channel editorial slot.
+    # Video workers keep the default all-destination view; channel workers inspect
+    # only unfinished photo-channel deliveries while leaving video retries intact.
+    active = _active_editorial_entries(state, destinations=pending_destinations)
     product_queue = state.get("content_delivery_queue")
     active_products = product_queue if isinstance(product_queue, dict) else {}
     if active:
@@ -1678,7 +1698,12 @@ def run_editorial_publisher(*, mode: str, publish: bool, now: datetime | None = 
             )
             _refresh_dispatch_projection(state)
             return 0
-    entry = queue_editorial_if_due(state, bank, now=current)
+    entry = queue_editorial_if_due(
+        state,
+        bank,
+        now=current,
+        pending_destinations=CHANNEL_DESTINATIONS if mode == "channels" else None,
+    )
     if publish:
         # Persist the canonical id and allocated sequence before rendering or any
         # outbound request, so a runner restart cannot allocate a duplicate sequence.
