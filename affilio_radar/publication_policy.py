@@ -1,7 +1,7 @@
 """Shared OfferChin publication pacing and editorial-mix policy.
 
 The channel clock is shared by product and editorial photo posts. Editorial content
-remains a trust/utility layer and is admitted at most once per six confirmed product
+remains a trust/utility layer and is admitted at most once per seven confirmed product
 channel posts. These rules are intentionally independent of video-platform quotas.
 """
 from __future__ import annotations
@@ -13,7 +13,7 @@ from typing import Any
 
 MIN_CHANNEL_POST_INTERVAL_SECONDS = 36 * 60
 MAX_CHANNEL_POST_INTERVAL_SECONDS = 47 * 60
-PRODUCTS_PER_EDITORIAL_POST = 6
+PRODUCTS_PER_EDITORIAL_POST = 7
 DEFAULT_DAILY_CHANNEL_POST_LIMIT = 72
 
 CHANNEL_DESTINATIONS = ("telegram", "bale", "rubika", "eitaa")
@@ -121,5 +121,5 @@ def products_published_since_last_editorial(state: dict) -> int:
 
 
 def editorial_frequency_allowed(state: dict) -> bool:
-    """Allow at most one editorial post after each six confirmed product posts."""
+    """Allow at most one editorial post after each seven confirmed product posts."""
     return products_published_since_last_editorial(state) >= PRODUCTS_PER_EDITORIAL_POST

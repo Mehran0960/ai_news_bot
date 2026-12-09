@@ -111,7 +111,7 @@ jobs:
           assert "MIN_CHANNEL_POST_INTERVAL_SECONDS = 36 * 60" in policy
           assert "MAX_CHANNEL_POST_INTERVAL_SECONDS = 47 * 60" in policy
           assert "channel_post_interval_seconds" in policy
-          assert "PRODUCTS_PER_EDITORIAL_POST = 6" in policy
+          assert "PRODUCTS_PER_EDITORIAL_POST = 7" in policy
           assert "DEFAULT_DAILY_CHANNEL_POST_LIMIT = 72" in policy
           assert "MIN_CHANNEL_POST_INTERVAL_SECONDS" in delivery
           assert "channel_publication_wait_seconds" in delivery
@@ -143,7 +143,7 @@ jobs:
           assert "EDITORIAL_VIDEO_SHADOW_ONLY_PUBLIC_PUBLISH_DISABLED" in video
           assert "--shadow-report" in shadow
           assert "--publish" not in shadow
-          print("EDITORIAL_NONCOMMERCIAL_SHARED_VARIABLE_36_TO_47_MINUTE_SPACING_SIX_TO_ONE_MIX_AND_READ_ONLY_SHADOW")
+          print("EDITORIAL_NONCOMMERCIAL_SHARED_VARIABLE_36_TO_47_MINUTE_SPACING_SEVEN_TO_ONE_MIX_AND_READ_ONLY_SHADOW")
           PY
       - name: Run the read-only shadow report and prove state is untouched
         run: |
