@@ -119,7 +119,7 @@ jobs:
           assert "MAX_PRODUCT_PUBLICATION_INTERVAL_SECONDS" in delivery
           assert "shared_variable_36_to_47_minute_channel_spacing_with_product_max_interval_47_minutes" in delivery
           assert "channel_post_interval_seconds" in delivery
-          assert "channel_publication_wait_seconds" in publisher
+          assert "EDITORIAL_NOT_DUE" in publisher  # future slots are queued first; delivery waits until due
           product_publisher = Path("affilio_radar/publisher.py").read_text(encoding="utf-8")
           assert "channel_post_sent_this_run = False" in product_publisher
           assert "PUBLISHER_STOP_AFTER_CHANNEL_POST" in product_publisher

@@ -28,6 +28,7 @@ from editorial_publisher import (
     _video_description,
     _load_bank,
     queue_editorial_if_due,
+    run_editorial_publisher,
 )
 from editorial_video import render_editorial_poster, render_editorial_video
 import affilio_radar as radar
@@ -737,6 +738,51 @@ class EditorialPublisherTests(unittest.TestCase):
         entry = queue_editorial_if_due(state, [editorial_item()], now=NOW)
         self.assertIsNotNone(entry)
         self.assertEqual(entry["status"], "queued")
+
+    def test_channel_publisher_prequeues_editorial_before_shared_spacing_window(self):
+        state = {
+            "last_channel_published_at": (NOW - timedelta(minutes=5)).isoformat(),
+            "content_delivery_queue": {
+                "dkp-next": {
+                    "content_type": "product",
+                    "status": "queued",
+                    "scheduled_at": (NOW + timedelta(hours=2)).isoformat(),
+                    "payload": {"product_id": "dkp-next", "title": "گوشی هوشمند"},
+                    "platforms": {
+                        "telegram": {"status": "pending"},
+                        "bale": {"status": "pending"},
+                    },
+                }
+            },
+        }
+        add_confirmed_product_posts(
+            state, count=7, published_at=NOW - timedelta(hours=1)
+        )
+        with patch("editorial_publisher.radar.load_state", return_value=state), \
+             patch("editorial_publisher._load_bank", return_value=[editorial_item()]), \
+             patch("editorial_publisher._rehydrate_orphaned_editorial_entries", return_value=0), \
+             patch("editorial_publisher._save") as save_state, \
+             patch("editorial_publisher._refresh_dispatch_projection") as refresh_projection, \
+             patch("editorial_publisher._deliver_channels_concurrently") as deliver_channels:
+            result = run_editorial_publisher(mode="channels", publish=True, now=NOW)
+
+        self.assertEqual(result, 0)
+        queued = state["editorial_delivery_queue"]["editorial:test-guide"]
+        editorial_at = datetime.fromisoformat(queued["scheduled_at"])
+        self.assertGreater(editorial_at, NOW)
+        self.assertGreaterEqual(
+            editorial_at,
+            NOW - timedelta(minutes=5)
+            + timedelta(seconds=MIN_CHANNEL_POST_INTERVAL_SECONDS),
+        )
+        self.assertGreaterEqual(
+            datetime.fromisoformat(state["content_delivery_queue"]["dkp-next"]["scheduled_at"]),
+            editorial_at + timedelta(seconds=MIN_CHANNEL_POST_INTERVAL_SECONDS),
+        )
+        self.assertEqual(queued["status"], "queued")
+        deliver_channels.assert_not_called()
+        self.assertTrue(save_state.called)
+        self.assertTrue(refresh_projection.called)
 
     def test_video_only_editorial_retry_does_not_block_new_channel_editorial(self):
         old_item = editorial_item("old-video-retry", "purchase-planning")
