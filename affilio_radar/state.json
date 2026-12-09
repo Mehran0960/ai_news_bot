@@ -1,6 +1,6 @@
 {
-  "aparat_last_upload_attempt_at": "2026-12-09T12:39:44.556434+00:00",
-  "aparat_last_upload_success_at": "2026-12-09T12:39:48.746276+00:00",
+  "aparat_last_upload_attempt_at": "2026-12-09T13:17:33.486934+00:00",
+  "aparat_last_upload_success_at": "2026-12-09T13:17:38.699973+00:00",
   "catalog_sweep_handoff": {
     "deferred_ids": {},
     "last_handoff_at": "2026-12-09T11:45:17.080985+00:00",
@@ -408537,7 +408537,13 @@
       "youtube_upload_status": "skipped_stale_after_freshness_window"
     },
     "dkp-6201752": {
-      "aparat_upload_status": "pending",
+      "aparat_upload_started_at": "2026-12-09T13:17:33.486934+00:00",
+      "aparat_upload_status": "uploaded",
+      "aparat_uploaded_at": "2026-12-09T13:17:38.699973+00:00",
+      "aparat_video_hash": "xgxiwif",
+      "aparat_video_record_id": "74641095",
+      "aparat_video_url": "https://www.aparat.com/v/xgxiwif",
+      "aparat_visibility": "public",
       "bale_message_id": 3175,
       "bale_posted_at": "2026-12-09T13:15:32.006116+00:00",
       "brand": "",
@@ -408661,8 +408667,16 @@
       "telegram_posted_at": "2026-12-09T13:15:30.949786+00:00",
       "title": "چراغ خواب سنسور دار مدل k200",
       "ts": 1796822125.543986,
-      "video_generation_status": "pending",
-      "youtube_upload_status": "pending"
+      "video_file_name": "offerchin-dkp-6201752.mp4",
+      "video_file_names": {
+        "aparat": "offerchin-dkp-6201752.mp4"
+      },
+      "video_generated_at": "2026-12-09T13:17:25.325199+00:00",
+      "video_generation_status": "generated",
+      "video_style_version": 7,
+      "youtube_last_error": "",
+      "youtube_skip_reason": "credentials_not_configured",
+      "youtube_upload_status": "skipped_unavailable"
     },
     "dkp-6211569": {
       "aparat_upload_started_at": "2026-12-01T02:49:04.993886+00:00",
