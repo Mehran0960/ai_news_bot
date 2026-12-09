@@ -156,11 +156,15 @@ def _editorial_photo_delivery_started(entry: dict) -> bool:
     return False
 
 
-def _has_pending_editorial_destinations(entry: dict) -> bool:
-    """Whether this editorial still has a destination that can usefully be resumed."""
+def _has_pending_editorial_destinations(
+    entry: dict, destinations: tuple[str, ...] | None = None
+) -> bool:
+    """Whether the selected editorial delivery lane has a destination to resume."""
     platforms = entry.get("platforms") if isinstance(entry, dict) and isinstance(entry.get("platforms"), dict) else {}
+    selected = destinations if destinations is not None else tuple(platforms)
     retryable = RETRYABLE | {"pending_credentials", "sending"}
-    for destination, target in platforms.items():
+    for destination in selected:
+        target = platforms.get(destination)
         if not isinstance(target, dict):
             continue
         status = str(target.get("status") or "").strip().lower()
@@ -462,17 +466,22 @@ def queue_editorial_if_due(
     bank: list[dict],
     *,
     now: datetime | None = None,
+    mode: str = "channels",
 ) -> dict | None:
     """Reserve one reviewed editorial inside the shared channel sequence after six products.
 
-    Editorial never publishes on its own or creates a standalone product slot. It is
-    scheduled only against a selected next product, and a reserved product bridge is
-    released when the editorial is cancelled or receives no public channel receipt.
+    Channel and video delivery lanes are independent: a video retry cannot hold a
+    completed photo-channel event in the active channel slot. Editorial never publishes
+    on its own or creates a standalone product slot; it is scheduled against a selected
+    next product, and a failed reservation is released without delaying product delivery.
     """
     current = now or _now()
     if current.tzinfo is None:
         current = current.replace(tzinfo=timezone.utc)
     current = current.astimezone(timezone.utc)
+    if mode not in {"channels", "videos"}:
+        raise ValueError("mode_must_be_channels_or_videos")
+    lane_destinations = CHANNEL_DESTINATIONS if mode == "channels" else VIDEO_DESTINATIONS
 
     active = _active_editorial_entries(state)
     product_queue = state.get("content_delivery_queue")
@@ -509,11 +518,18 @@ def queue_editorial_if_due(
                 valid_item
                 and payload_matches_reviewed
                 and _editorial_photo_delivery_started(queued_editorial)
-                and _has_pending_editorial_destinations(queued_editorial)
             ):
-                # The photo slot has already been consumed. Resume only destinations
-                # still pending; do not cancel because the linked product slot passed.
-                valid_active.append(queued_editorial)
+                if _has_pending_editorial_destinations(queued_editorial, lane_destinations):
+                    # Resume only the selected lane. A pending YouTube/Aparat/Filo
+                    # upload must never occupy the next photo-channel editorial slot.
+                    valid_active.append(queued_editorial)
+                else:
+                    # Preserve the event for its other independent lane, but do not
+                    # return it to a worker whose destinations are already terminal.
+                    print(
+                        "EDITORIAL_LANE_ALREADY_TERMINAL "
+                        f"mode={mode} content_id={queued_editorial.get('content_id')}"
+                    )
                 continue
             product_payload = (
                 product_entry.get("payload")
@@ -580,6 +596,11 @@ def queue_editorial_if_due(
                 editorial_queue.pop(str(queued_editorial.get("content_id") or ""), None)
         if valid_active:
             return valid_active[0]
+
+    # Video workers only resume already-reserved editorial events. New editorial
+    # events are planned by the channel lane, which owns the product/editorial mix.
+    if mode == "videos":
+        return None
 
     if not editorial_frequency_allowed(state):
         products_since = products_published_since_last_editorial(state)
@@ -1678,7 +1699,7 @@ def run_editorial_publisher(*, mode: str, publish: bool, now: datetime | None = 
             )
             _refresh_dispatch_projection(state)
             return 0
-    entry = queue_editorial_if_due(state, bank, now=current)
+    entry = queue_editorial_if_due(state, bank, now=current, mode=mode)
     if publish:
         # Persist the canonical id and allocated sequence before rendering or any
         # outbound request, so a runner restart cannot allocate a duplicate sequence.
