@@ -3658,3 +3658,20 @@ affilio_radar/editorial_publisher.py، affilio_radar/test_editorial_publisher.py
 **ریسک/بازگشت:** بازیابی فقط پس از گذشت آستانهٔ ۱۵ دقیقه‌ای صف و تأیید `jobs.length === 0` انجام می‌شود؛ بررسی `in_progress` همچنان مقدم است و concurrency group، idempotency ledger و گیت نهایی ناشر پابرجا هستند. در صورت مشاهدهٔ رفتار ناخواسته، با revert کردن PR/commit همین تغییر Worker را برگردانید؛ Cronها، secrets، صف، state و ledger انتشار را reset نکنید.
 
 **وضعیت:** کد و آزمون‌ها روی شاخهٔ PR ثبت شده‌اند؛ اعتبارسنجی تکمیلی و deploy production در انتظار.
+
+## ۲۰۲۶-۱۲-۰۹ — رفع قفل‌شدن صف روی شواهد تقاضای منقضی
+
+**هدف:** جلوگیری از تکرار بی‌پایان یک انتخاب قدیمی و بازماندن نوبت‌های بعدی انتشار.
+
+**تغییر/اقدام:** خطای `selection_demand_evidence_missing_or_stale` از خطاهای قابل‌تکرار پنج‌دقیقه‌ای به رد قطعی همان snapshot انتخاب تبدیل شد. رکورد نامعتبر از صف فعال خارج می‌شود، در دفتر رد موقت ثبت می‌شود و فقط نامزد جایگزین دارای شواهد تقاضای تازه و گذرکرده از تمام گیت‌های محصول می‌تواند همان نوبت را بگیرد. گیت تقاضا، قیمت، موجودی، لینک افیلیت و محدودیت فاصله انتشار تضعیف نشده‌اند.
+
+**فایل‌ها/سامانه‌ها:** `affilio_radar/publisher.py`، `affilio_radar/test_content_delivery.py`، `docs/OFFERCHIN_PROJECT_HANDBOOK_FA.md` و `docs/CHANGELOG_FA.md`.
+
+**آزمون و نتیجه:** آزمون رگرسیون جدید موفق است؛ مجموعهٔ ۶۰۹ تست در دو اجرای GitHub Actions موفق شد. بررسی‌های validate، adapter-tests، editorial-contract و fallback-regression نیز سبز شدند. اعتبارسنجی append-only مستندات پس از اصلاح همین PR در انتظار تکرار است.
+
+**شواهد/شناسه:** شاخه `fix/offerchin-stale-demand-starvation-2026-12-09`؛ PR [#275](https://github.com/Mehran0960/ai_news_bot/pull/275)؛ اجراهای CI [4288](https://github.com/Mehran0960/ai_news_bot/actions/runs/48272862810) و [4289](https://github.com/Mehran0960/ai_news_bot/actions/runs/48272872933).
+
+**ریسک/بازگشت:** یک انتخاب قدیمی تا زمان انتخاب مجدد با داده تازه منتشر نمی‌شود؛ این رفتار عمداً محافظه‌کارانه است. بازگشت با revert کردن PR ممکن است؛ state و رسیدهای انتشار تغییر داده نشده‌اند.
+
+**وضعیت:** اصلاح کد و آزمون‌ها انجام‌شده؛ گیت مستندات اصلاح شده و منتظر CI نهایی PR است.
+

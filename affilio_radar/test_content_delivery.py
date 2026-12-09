@@ -23,6 +23,7 @@ from publication_policy import (
 from publisher import (
     publish_due_queue, _fresh_selected_item, _eligible_fallback_candidates,
     MAX_ITEMS_PER_RUN, _due_editorial_precedes_product, _target_ready,
+    _is_permanent_selection_failure,
 )
 
 
@@ -494,6 +495,13 @@ class ContentDeliveryQueueTests(unittest.TestCase):
         fresh, reason = _fresh_selected_item(entry, self.now)
         self.assertIsNone(fresh)
         self.assertEqual(reason, "selection_demand_evidence_missing_or_stale")
+
+    def test_stale_demand_failure_is_terminal_but_transient_failures_are_retryable(self):
+        self.assertTrue(
+            _is_permanent_selection_failure("selection_demand_evidence_missing_or_stale")
+        )
+        self.assertTrue(_is_permanent_selection_failure("selected_price_stale_changed"))
+        self.assertFalse(_is_permanent_selection_failure("live_product_fetch_Timeout"))
 
     def test_final_publisher_gate_requires_demand_but_allows_partial_delivery_resume(self):
         from unittest.mock import patch
