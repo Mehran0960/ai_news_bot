@@ -164,9 +164,12 @@ def _has_pending_editorial_destinations(
     platforms = entry.get("platforms") if isinstance(entry, dict) and isinstance(entry.get("platforms"), dict) else {}
     allowed = set(destinations or PLATFORM_NAMES)
     retryable = RETRYABLE | {"pending_credentials", "sending"}
-    for destination, target in platforms.items():
-        if destination not in allowed or not isinstance(target, dict):
-            continue
+    for destination in allowed:
+        target = platforms.get(destination)
+        # Once a photo-channel attempt has started, an omitted destination is
+        # still an unfinished destination and must not be mistaken for terminal.
+        if not isinstance(target, dict):
+            return True
         status = str(target.get("status") or "").strip().lower()
         if status in retryable:
             return True
@@ -521,9 +524,27 @@ def queue_editorial_if_due(
                 active_destinations = (
                     CHANNEL_DESTINATIONS if mode == "channels" else VIDEO_DESTINATIONS
                 )
-                if _has_pending_editorial_destinations(
+                has_pending_for_mode = _has_pending_editorial_destinations(
                     queued_editorial, active_destinations
-                ):
+                )
+                if mode == "channels":
+                    product_slot_at = _utc(product_entry.get("scheduled_at")) if isinstance(product_entry, dict) else None
+                    product_slot_is_due = product_slot_at is not None and product_slot_at <= current
+                    if not has_pending_for_mode:
+                        # The channel receipt is already terminal; only a separate
+                        # video retry remains, so release the channel FIFO.
+                        continue
+                    if product_slot_is_due:
+                        # An unfinished channel editorial missed its reserved slot.
+                        # Cancel it rather than publishing it ahead of an overdue product.
+                        queued_editorial["status"] = "cancelled"
+                        _release_failed_editorial_product_reservation(state, queued_editorial)
+                        queued_editorial["last_detail"] = "editorial_midpoint_passed_related_product_due"
+                        editorial_queue = state.get("editorial_delivery_queue")
+                        if isinstance(editorial_queue, dict):
+                            editorial_queue.pop(str(queued_editorial.get("content_id") or ""), None)
+                        continue
+                if has_pending_for_mode:
                     valid_active.append(queued_editorial)
                 continue
             product_payload = (
@@ -591,6 +612,10 @@ def queue_editorial_if_due(
                 editorial_queue.pop(str(queued_editorial.get("content_id") or ""), None)
         if valid_active:
             return valid_active[0]
+
+    if mode != "channels":
+        print("EDITORIAL_VIDEO_MODE_NO_NEW_SLOT")
+        return None
 
     if not editorial_frequency_allowed(state):
         products_since = products_published_since_last_editorial(state)
