@@ -5418,24 +5418,25 @@ def build_video_upload_dispatch_state(state: dict, now: datetime | None = None) 
         min(next_channel_due).isoformat() if next_channel_due else None
     )
 
-    # The next wake-up follows the actual reserved editorial slot. An active
-    # reservation wins over recalculating a midpoint; this projection never publishes.
+    # The next wake-up follows an actual reserved photo-channel editorial slot.
+    # A video-only retry must stay in the independent video queue and must not
+    # pin the channel scheduler to an old editorial timestamp.
     next_editorial_planning_at = None
-    if isinstance(state, dict):
-        editorial_queue = state.get("editorial_delivery_queue")
-        if isinstance(editorial_queue, dict):
-            active_editorial_slots = [
-                slot
-                for row in editorial_queue.values()
-                if isinstance(row, dict)
-                and str(row.get("status") or "").lower() not in terminal_queue_statuses
-                for slot in [_parse_utc_datetime(
-                    row.get("next_attempt_at") or row.get("scheduled_at")
-                )]
-                if slot is not None
-            ]
-            if active_editorial_slots:
-                next_editorial_planning_at = min(active_editorial_slots).isoformat()
+    if isinstance(editorial_channel_queue, list):
+        active_editorial_slots = []
+        for row in editorial_channel_queue:
+            if not isinstance(row, dict):
+                continue
+            scheduled = _parse_utc_datetime(row.get("scheduled_at"))
+            platforms = row.get("platforms") if isinstance(row.get("platforms"), dict) else {}
+            for target in platforms.values():
+                if not isinstance(target, dict):
+                    continue
+                slot = _parse_utc_datetime(target.get("next_attempt_at")) or scheduled
+                if slot is not None:
+                    active_editorial_slots.append(slot)
+        if active_editorial_slots:
+            next_editorial_planning_at = min(active_editorial_slots).isoformat()
 
     next_product = None
     if isinstance(state, dict) and next_editorial_planning_at is None:
