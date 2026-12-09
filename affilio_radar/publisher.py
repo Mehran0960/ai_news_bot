@@ -34,6 +34,26 @@ MAX_ITEMS_PER_RUN = 1  # Keep one public content item per dispatch; never burst 
 MAX_INLINE_FALLBACK_ATTEMPTS = 50
 TERMINAL_PLATFORM = {"sent", "not_connected", "manual_review"}
 
+PERMANENT_SELECTION_REJECTION_REASONS = frozenset({
+    "invalid_product_identity",
+    "live_product_details_incomplete",
+    "catalog_snapshot_candidate_stale",
+    "live_stock_not_confirmed",
+    "live_discount_no_longer_eligible",
+    "live_market_value_rejected",
+    "live_offer_expired_or_unverified",
+    "insufficient_publication_runway",
+    # Demand evidence is immutable on an already-enqueued payload. Retrying the
+    # same record cannot make its observation fresh; discovery must select it again.
+    "selection_demand_evidence_missing_or_stale",
+})
+
+
+def _is_permanent_selection_failure(reason: Any) -> bool:
+    """Whether a failed last-mile selection must leave the active queue permanently."""
+    normalized = str(reason or "").strip()
+    return normalized.startswith("selected_price_stale") or normalized in PERMANENT_SELECTION_REJECTION_REASONS
+
 
 def _now() -> datetime:
     return datetime.now(timezone.utc)
@@ -1090,15 +1110,10 @@ def publish_due_queue(_fallback_depth: int = 0) -> int:
             state=state,
         )
         if fresh is None:
-            # A selected item that no longer matches its live price is removed
-            # from the delivery queue and will re-enter only after fresh selection.
-            if reason.startswith("selected_price_stale") or reason in {
-                "invalid_product_identity", "live_product_details_incomplete",
-                "catalog_snapshot_candidate_stale",
-                "live_stock_not_confirmed", "live_discount_no_longer_eligible",
-                "live_market_value_rejected", "live_offer_expired_or_unverified",
-                "insufficient_publication_runway",
-            }:
+            # Permanent last-mile failures must leave the active queue. In particular,
+            # stale demand evidence is tied to this immutable selection snapshot: a
+            # five-minute retry cannot refresh it and otherwise starves later slots.
+            if _is_permanent_selection_failure(reason):
                 radar.mark_selection_candidate_rejected(state, payload, reason, now=now)
                 raw_fallback_candidates = list(entry.get("fallback_candidates") or [])
                 fallback_candidates = _eligible_fallback_candidates(raw_fallback_candidates, now, catalog_context)
