@@ -22,12 +22,10 @@ import affilio_radar as radar
 from merge_state_conflicts import three_way_merge
 from content_delivery import (
     allocate_publication_sequence,
-    channel_publication_wait_seconds,
     editorial_delivery_p90_seconds,
     editorial_dispatch_poll_seconds,
     editorial_dispatch_runway_seconds,
     get_last_channel_published_at,
-    next_channel_publication_at,
     refresh_unpublished_selections,
     reflow_product_queue_after_delivery,
 )
@@ -1693,18 +1691,10 @@ def run_editorial_publisher(*, mode: str, publish: bool, now: datetime | None = 
         if recovered:
             _save(state)
             _refresh_dispatch_projection(state)
-    if publish and mode == "channels" and _channel_spacing_guard_applies(state):
-        spacing_wait = channel_publication_wait_seconds(state, now=current)
-        if spacing_wait > 0:
-            next_slot = next_channel_publication_at(state)
-            print(
-                "EDITORIAL_SHARED_CHANNEL_SPACING_GUARD "
-                f"remaining_seconds={spacing_wait} "
-                f"next_slot={next_slot.isoformat() if next_slot else 'unknown'} "
-                f"minimum_gap_seconds={MIN_CHANNEL_POST_INTERVAL_SECONDS}"
-            )
-            _refresh_dispatch_projection(state)
-            return 0
+    # Queue planning is not publication. queue_editorial_if_due() computes a
+    # future slot after the shared channel gap and reserves the next product behind
+    # it. Returning here while the gap is active prevents that reservation forever,
+    # because the publisher itself is only awakened again when the next product is due.
     entry = queue_editorial_if_due(
         state,
         bank,
