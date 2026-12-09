@@ -41849,12 +41849,12 @@
       "status": "queued"
     },
     "dkp-18719503": {
-      "attempt_count": 18,
+      "attempt_count": 19,
       "content_id": "dkp-18719503",
       "content_type": "product",
-      "last_attempt_at": "2026-12-09T03:03:19.093556+00:00",
+      "last_attempt_at": "2026-12-09T03:09:23.720618+00:00",
       "last_detail": "selection_demand_evidence_missing_or_stale",
-      "next_attempt_at": "2026-12-09T03:08:19.093556+00:00",
+      "next_attempt_at": "2026-12-09T03:14:23.720618+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-18719503%2F",
         "availability": "in_stock",
@@ -41986,15 +41986,15 @@
       },
       "platforms": {
         "aparat": {
-          "attempts": 18,
+          "attempts": 19,
           "last_error": "selection_demand_evidence_missing_or_stale",
-          "next_attempt_at": "2026-12-09T04:03:19.093556+00:00",
+          "next_attempt_at": "2026-12-09T04:09:23.720618+00:00",
           "status": "failed"
         },
         "bale": {
-          "attempts": 18,
+          "attempts": 19,
           "last_error": "selection_demand_evidence_missing_or_stale",
-          "next_attempt_at": "2026-12-09T04:03:19.093556+00:00",
+          "next_attempt_at": "2026-12-09T04:09:23.720618+00:00",
           "status": "failed"
         },
         "eitaa": {
@@ -42010,15 +42010,15 @@
           "status": "pending"
         },
         "telegram": {
-          "attempts": 18,
+          "attempts": 19,
           "last_error": "selection_demand_evidence_missing_or_stale",
-          "next_attempt_at": "2026-12-09T04:03:19.093556+00:00",
+          "next_attempt_at": "2026-12-09T04:09:23.720618+00:00",
           "status": "failed"
         },
         "youtube": {
-          "attempts": 18,
+          "attempts": 19,
           "last_error": "selection_demand_evidence_missing_or_stale",
-          "next_attempt_at": "2026-12-09T04:03:19.093556+00:00",
+          "next_attempt_at": "2026-12-09T04:09:23.720618+00:00",
           "status": "failed"
         }
       },
@@ -116356,7 +116356,7 @@
       "body": "برای وسایل خانه، ابتدا فضای نصب و مسیر عبور کالا را اندازه بگیر. عرض در، راه‌پله، آسانسور و محل قرارگیری را هم حساب کن. به ابعاد بسته‌بندی و خود محصول توجه کن؛ عکس‌ها همیشه مقیاس واقعی را نشان نمی‌دهند.",
       "content_fingerprint": "6879b6a9ecb7698c71449134da41ead6988530aa58471a198e4b2c075b49143d",
       "content_id": "editorial:measure-room-size",
-      "delivery_duration_seconds": 2.1,
+      "delivery_duration_seconds": 2.7,
       "delivery_event_id": "editorial:measure-room-size:sequence:1554",
       "destinations": {
         "aparat": {
@@ -116419,8 +116419,8 @@
       "attempt_count": 0,
       "content_id": "editorial:measure-room-size",
       "content_type": "editorial",
-      "delivery_duration_seconds": 2.1,
-      "delivery_started_at": "2026-12-09T03:07:26.714086+00:00",
+      "delivery_duration_seconds": 2.7,
+      "delivery_started_at": "2026-12-09T03:09:26.976253+00:00",
       "next_attempt_at": "2026-11-18T03:07:19.173867+00:00",
       "payload": {
         "body": "برای وسایل خانه، ابتدا فضای نصب و مسیر عبور کالا را اندازه بگیر. عرض در، راه‌پله، آسانسور و محل قرارگیری را هم حساب کن. به ابعاد بسته‌بندی و خود محصول توجه کن؛ عکس‌ها همیشه مقیاس واقعی را نشان نمی‌دهند.",
@@ -314310,9 +314310,13 @@
       "aparat_video_record_id": "74483994",
       "aparat_video_url": "https://www.aparat.com/v/ahmbx7y",
       "aparat_visibility": "public",
-      "bale_expiry_status": "deleted",
+      "bale_expiry_status": "unknown",
       "bale_message_id": 2883,
       "bale_posted_at": "2026-12-01T21:37:59.730427+00:00",
+      "bale_retention_deleted_at": "2026-12-09T03:07:49.306611+00:00",
+      "bale_retention_last_attempt_at": "2026-12-09T03:07:49.306611+00:00",
+      "bale_retention_started_at": "2026-12-09T03:07:49.306611+00:00",
+      "bale_retention_status": "deleted",
       "brand": "رادیس فیت",
       "caption_deadline_format_version": 14,
       "caption_experiment_id": "offerchin-caption-v1",
@@ -314453,11 +314457,7 @@
       "youtube_last_error": "",
       "youtube_skip_reason": "selection_outside_freshness_window",
       "youtube_skip_recorded_at": "2026-12-03T02:39:13.845811+00:00",
-      "youtube_upload_status": "skipped_stale_after_freshness_window",
-      "bale_retention_status": "deleted",
-      "bale_retention_started_at": "2026-12-09T03:07:49.306611+00:00",
-      "bale_retention_deleted_at": "2026-12-09T03:07:49.306611+00:00",
-      "bale_retention_last_attempt_at": "2026-12-09T03:07:49.306611+00:00"
+      "youtube_upload_status": "skipped_stale_after_freshness_window"
     },
     "dkp-19689852": {
       "aparat_skip_reason": "selection_outside_freshness_window",
@@ -355427,9 +355427,13 @@
       "aparat_review_required": true,
       "aparat_upload_started_at": "2026-12-01T19:22:41.799206+00:00",
       "aparat_upload_status": "upload_result_unknown",
-      "bale_expiry_status": "deleted",
+      "bale_expiry_status": "unknown",
       "bale_message_id": 2881,
       "bale_posted_at": "2026-12-01T19:20:41.966657+00:00",
+      "bale_retention_deleted_at": "2026-12-09T03:07:49.306611+00:00",
+      "bale_retention_last_attempt_at": "2026-12-09T03:07:49.306611+00:00",
+      "bale_retention_started_at": "2026-12-09T03:07:49.306611+00:00",
+      "bale_retention_status": "deleted",
       "brand": "",
       "caption_deadline_format_version": 14,
       "caption_experiment_id": "offerchin-caption-v1",
@@ -355570,11 +355574,7 @@
       "youtube_last_error": "",
       "youtube_skip_reason": "selection_outside_freshness_window",
       "youtube_skip_recorded_at": "2026-12-03T02:39:13.845811+00:00",
-      "youtube_upload_status": "skipped_stale_after_freshness_window",
-      "bale_retention_status": "deleted",
-      "bale_retention_started_at": "2026-12-09T03:07:49.306611+00:00",
-      "bale_retention_deleted_at": "2026-12-09T03:07:49.306611+00:00",
-      "bale_retention_last_attempt_at": "2026-12-09T03:07:49.306611+00:00"
+      "youtube_upload_status": "skipped_stale_after_freshness_window"
     },
     "dkp-21841732": {
       "aparat_skip_reason": "selection_outside_freshness_window",
@@ -461350,9 +461350,13 @@
       "aparat_video_record_id": "74481027",
       "aparat_video_url": "https://www.aparat.com/v/rnn511x",
       "aparat_visibility": "public",
-      "bale_expiry_status": "deleted",
+      "bale_expiry_status": "unknown",
       "bale_message_id": 2878,
       "bale_posted_at": "2026-12-01T18:00:53.201172+00:00",
+      "bale_retention_deleted_at": "2026-12-09T03:07:49.306611+00:00",
+      "bale_retention_last_attempt_at": "2026-12-09T03:07:49.306611+00:00",
+      "bale_retention_started_at": "2026-12-09T03:07:49.306611+00:00",
+      "bale_retention_status": "deleted",
       "brand": "",
       "caption_deadline_format_version": 14,
       "caption_experiment_id": "offerchin-caption-v1",
@@ -461493,11 +461497,7 @@
       "youtube_last_error": "",
       "youtube_skip_reason": "selection_outside_freshness_window",
       "youtube_skip_recorded_at": "2026-12-02T18:18:35.082955+00:00",
-      "youtube_upload_status": "skipped_stale_after_freshness_window",
-      "bale_retention_status": "deleted",
-      "bale_retention_started_at": "2026-12-09T03:07:49.306611+00:00",
-      "bale_retention_deleted_at": "2026-12-09T03:07:49.306611+00:00",
-      "bale_retention_last_attempt_at": "2026-12-09T03:07:49.306611+00:00"
+      "youtube_upload_status": "skipped_stale_after_freshness_window"
     },
     "dkp-9152414": {
       "aparat_upload_started_at": "2026-11-22T14:20:38.535757+00:00",
