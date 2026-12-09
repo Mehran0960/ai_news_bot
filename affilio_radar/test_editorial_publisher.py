@@ -51,7 +51,7 @@ def editorial_item(editorial_id="test-guide", topic="purchase-planning"):
     }
 
 
-def add_confirmed_product_posts(state, count=6, *, published_at=None):
+def add_confirmed_product_posts(state, count=7, *, published_at=None):
     published = state.setdefault("published", {})
     stamp = (published_at or (NOW - timedelta(hours=1))).timestamp()
     existing = sum(
@@ -437,7 +437,7 @@ class EditorialPublisherTests(unittest.TestCase):
         self.assertNotIn("editorial:app-permissions", state["editorial_delivery_queue"])
         self.assertEqual(entry["payload"]["topic"], "device-compatibility")
 
-    def test_editorial_requires_six_new_product_posts_after_the_last_editorial(self):
+    def test_editorial_requires_seven_new_product_posts_after_the_last_editorial(self):
         item = editorial_item()
         product_at = NOW + timedelta(hours=2)
         state = {
@@ -457,7 +457,7 @@ class EditorialPublisherTests(unittest.TestCase):
                 "destinations": {"telegram": {"status": "sent"}, "bale": {"status": "sent"}},
             }],
         }
-        add_confirmed_product_posts(state, count=5, published_at=NOW - timedelta(hours=1))
+        add_confirmed_product_posts(state, count=6, published_at=NOW - timedelta(hours=1))
         self.assertIsNone(queue_editorial_if_due(state, [item], now=NOW))
         add_confirmed_product_posts(state, count=1, published_at=NOW - timedelta(minutes=30))
         entry = queue_editorial_if_due(state, [item], now=NOW)
@@ -618,20 +618,107 @@ class EditorialPublisherTests(unittest.TestCase):
         self.assertEqual(editorial["status"], "cancelled")
         self.assertEqual(editorial["last_detail"], "editorial_dispatch_window_closed_before_product")
 
-    def test_editorial_does_not_preempt_a_due_product_slot(self):
+    def test_editorial_recovers_an_overdue_product_slot_after_seven_products(self):
+        last_channel = NOW - timedelta(hours=2)
+        original_product_slot = NOW - timedelta(minutes=1)
         state = {
-            "last_channel_published_at": (NOW - timedelta(hours=2)).isoformat(),
+            "last_channel_published_at": last_channel.isoformat(),
             "content_delivery_queue": {
                 "dkp-1": {
                     "content_type": "product",
                     "status": "queued",
-                    "selected_at": (NOW - timedelta(minutes=5)).isoformat(),
-                    "scheduled_at": (NOW - timedelta(minutes=1)).isoformat(),
+                    "selected_at": (NOW - timedelta(hours=1)).isoformat(),
+                    "scheduled_at": original_product_slot.isoformat(),
+                    "payload": {
+                        "product_id": "dkp-1",
+                        "title": "کفپوش خودرو",
+                        "offerchin_four_factor": {"generality_group": "automotive"},
+                    },
                     "platforms": {"telegram": {"status": "pending"}, "bale": {"status": "pending"}},
                 }
             },
+            "editorial_delivery_history": [{
+                "content_id": "editorial:old",
+                "published_at": (NOW - timedelta(days=2)).isoformat(),
+                "destinations": {"telegram": {"status": "sent"}},
+            }],
         }
-        self.assertIsNone(queue_editorial_if_due(state, [editorial_item()], now=NOW))
+        add_confirmed_product_posts(state, count=7, published_at=NOW - timedelta(hours=1))
+
+        entry = queue_editorial_if_due(state, [editorial_item()], now=NOW)
+
+        self.assertIsNotNone(entry)
+        self.assertEqual(entry["related_product_id"], "dkp-1")
+        editorial_at = datetime.fromisoformat(entry["scheduled_at"])
+        reserved_product_at = datetime.fromisoformat(
+            state["content_delivery_queue"]["dkp-1"]["scheduled_at"]
+        )
+        self.assertGreaterEqual(
+            editorial_at - last_channel,
+            timedelta(seconds=MIN_CHANNEL_POST_INTERVAL_SECONDS),
+        )
+        self.assertGreaterEqual(
+            reserved_product_at - editorial_at,
+            timedelta(seconds=MIN_CHANNEL_POST_INTERVAL_SECONDS),
+        )
+
+    def test_channel_editorial_scheduler_ignores_old_video_only_retry(self):
+        current = editorial_item("test-guide")
+        old = editorial_item("old-video-guide")
+        state = {
+            "last_channel_published_at": (NOW - timedelta(hours=2)).isoformat(),
+            "editorial_delivery_queue": {
+                "editorial:old-video-guide": {
+                    "content_id": "editorial:old-video-guide",
+                    "content_type": "editorial",
+                    "sequence_number": 10,
+                    "status": "partial",
+                    "photo_slot_attempted_at": (NOW - timedelta(days=1)).isoformat(),
+                    "related_product_id": "dkp-old-product",
+                    "payload": old,
+                    "platforms": {
+                        "telegram": {"status": "sent"},
+                        "bale": {"status": "sent"},
+                        "rubika": {"status": "sent"},
+                        "eitaa": {"status": "not_connected"},
+                        "youtube": {"status": "pending"},
+                        "aparat": {"status": "not_connected"},
+                        "filo": {"status": "manual_review"},
+                    },
+                }
+            },
+            "content_delivery_queue": {
+                "dkp-next": {
+                    "content_type": "product",
+                    "status": "queued",
+                    "scheduled_at": (NOW + timedelta(hours=2)).isoformat(),
+                    "payload": {"product_id": "dkp-next", "title": "راهنمای خرید"},
+                    "platforms": {"telegram": {"status": "pending"}, "bale": {"status": "pending"}},
+                }
+            },
+            "editorial_delivery_history": [{
+                "content_id": "editorial:old-video-guide",
+                "editorial_id": "old-video-guide",
+                "topic": "purchase-planning",
+                "published_at": (NOW - timedelta(days=2)).isoformat(),
+                "destinations": {
+                    "telegram": {"status": "sent"},
+                    "bale": {"status": "sent"},
+                },
+            }],
+        }
+        add_confirmed_product_posts(state, count=7, published_at=NOW - timedelta(hours=1))
+
+        entry = queue_editorial_if_due(
+            state, [current, old], now=NOW, mode="channels"
+        )
+
+        self.assertIsNotNone(entry)
+        self.assertEqual(entry["content_id"], "editorial:test-guide")
+        self.assertEqual(
+            state["editorial_delivery_queue"]["editorial:old-video-guide"]["status"],
+            "partial",
+        )
 
     def test_active_editorial_is_cancelled_after_related_product_was_publicly_sent(self):
         editorial = {
