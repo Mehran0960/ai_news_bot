@@ -4472,204 +4472,6 @@
   "content_delivery_history": [
     {
       "attempt_count": 1,
-      "content_id": "dkp-22741821",
-      "content_type": "product",
-      "last_attempt_at": "2026-12-02T07:26:38.924960+00:00",
-      "last_detail": "selected_price_stale_selected=4366200_live=4263200",
-      "next_attempt_at": "2026-12-02T07:25:53.465832+00:00",
-      "payload": {
-        "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-22741821%2F",
-        "availability": "in_stock",
-        "availability_source": "digikala_api",
-        "brand": "نشر سایان",
-        "caption_experiment_id": "offerchin-caption-v1",
-        "caption_variant": "B",
-        "catalog_best_selling_category_id": "10553",
-        "catalog_best_selling_category_name": "کتاب دانش نامه و دایره المعارف",
-        "catalog_best_selling_rank": 1,
-        "catalog_best_selling_ranks_by_category": {
-          "10553": {
-            "category_name": "کتاب دانش نامه و دایره المعارف",
-            "observed_at": "2026-12-01T22:33:49.255794+00:00",
-            "rank": 1,
-            "rank_history": [
-              {
-                "category_name": "کتاب دانش نامه و دایره المعارف",
-                "observed_at": "2026-12-01T22:33:49.255794+00:00",
-                "rank": 1
-              }
-            ]
-          }
-        },
-        "catalog_cycle_completed_at": "2026-12-02T04:13:37.505045+00:00",
-        "catalog_cycle_snapshot_rank": 448,
-        "catalog_rank_observed_at": "2026-12-01T22:33:49.255794+00:00",
-        "catalog_sort_mode": "best_selling",
-        "category": "books_stationery",
-        "checked_at": "2026-12-02T05:25:25.055558+00:00",
-        "click_count_30d": 0,
-        "content_id": "dkp-22741821",
-        "creative_experiment_id": "offerchin-creative-v1",
-        "creative_variant": "A",
-        "current_demand_verified": false,
-        "current_price": 4366200,
-        "deal_expires_at": "",
-        "demand_observed_at": "",
-        "demand_signal_source": "",
-        "demand_window_hours": 9.1,
-        "discount_attractiveness_evidence": "live_retailer_markdown_only",
-        "discount_attractiveness_minimum_for_publication": 40.0,
-        "discount_attractiveness_score": 65.39,
-        "discount_percent": 45,
-        "discount_vs_30d_median_pct": 5,
-        "expiry_deadline_verified_directly": false,
-        "expiry_deadline_verified_from_site_card": false,
-        "expiry_estimated": false,
-        "expiry_source": "unavailable",
-        "has_affiliate_link": true,
-        "historical_deal_eligible": false,
-        "historical_discount_savings_toman": 252100,
-        "history_checked_at": "2026-12-02T05:25:52.166079+00:00",
-        "history_days": 2,
-        "history_end_day": "2026-12-02",
-        "history_high_toman": 4870400,
-        "history_low_toman": 4366200,
-        "history_median_toman": 4618300,
-        "history_source": "radar_daily_snapshots",
-        "history_stable_low_toman": 4870400,
-        "history_start_day": "2026-12-01",
-        "history_status": "pending_history",
-        "image_url": "https://dkstatics-public.digikala.com/digikala-products/98426e70ed7d2282040c3692dfc0bb72f9a06467_1789911803.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90",
-        "market_error": "no_sufficiently_similar_in_stock_product",
-        "market_match_score": 0,
-        "market_price_advantage_pct": null,
-        "market_publish_blocked": false,
-        "market_query": "کتاب دانش نامه مصور شاهنامه اثر یاسر مالی نسخه مشترک دیجی کالا و نشر سایان",
-        "market_search_candidates": [
-          {
-            "match_score": 0,
-            "name": "کتاب راهنمای جامع زبان انگلیسی برای دانشجویان رشته معماری فرهادی-مریم رستمی/دانش مانا",
-            "price_toman": 9000,
-            "url": "https://torob.com/p/49f09a4a-fc43-4348-96f0-32637b6904ef/"
-          },
-          {
-            "match_score": 0,
-            "name": "کتاب خروج از ورشکستگی مالی (ویژه بازاریان) نشر الماس دانش",
-            "price_toman": 11400,
-            "url": "https://torob.com/p/3d347d6a-2a89-4264-ab07-a7c7abc07114/"
-          },
-          {
-            "match_score": 0,
-            "name": "دانش مصور3_آب و هوای سرکش طوفان اقلیم و هواشناسی/سایه گستر",
-            "price_toman": 18900,
-            "url": "https://torob.com/p/fcc454c1-6361-4055-ad13-3ce046c2843d/"
-          }
-        ],
-        "market_status": "no_confident_match",
-        "market_value_status": "unknown",
-        "merchant": "دیجی‌کالا",
-        "offerchin_four_factor": {
-          "balanced_score": 73.76,
-          "dimensions": [
-            "live_demand",
-            "generality",
-            "discount_attractiveness"
-          ],
-          "discount_attractiveness": 65.39,
-          "discount_evidence": "live_retailer_markdown_only",
-          "generality": 68.0,
-          "generality_group": "books_learning",
-          "live_demand": 93.7,
-          "policy_version": "offerchin_three_factor_harmonic_v5",
-          "price_independent": true,
-          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
-          "scored_at": "2026-12-02T05:26:06.461730+00:00",
-          "weakest_factor_score": 65.39
-        },
-        "original_price": 8000000,
-        "pct_above_stable_low": -10,
-        "product_id": "dkp-22741821",
-        "product_url": "https://www.digikala.com/product/dkp-22741821/",
-        "promo_score": 40,
-        "publication_policy": "offerchin_three_factor_harmonic_v5",
-        "qualifies_as_deal": true,
-        "rating": 4.76,
-        "recent_review_growth_7d": 2,
-        "recent_review_growth_window": 2,
-        "review_count": 623,
-        "savings_toman": 3633800,
-        "selection_bestseller_category_count": 1,
-        "selection_bestseller_rank": 1,
-        "selection_bestseller_rank_improvement": 0,
-        "selection_demand_evidence": "digikala_native_bestseller_rank",
-        "selection_demand_quality": "direct_relative_sales_rank_not_units_sold",
-        "selection_demand_scope": "digikala_store_only",
-        "selection_discount_band": "1%+",
-        "selection_discount_floor": 1,
-        "selection_fallback_mode": "normal",
-        "selection_four_factor": {
-          "balanced_score": 73.76,
-          "dimensions": [
-            "live_demand",
-            "generality",
-            "discount_attractiveness"
-          ],
-          "discount_attractiveness": 65.39,
-          "discount_evidence": "live_retailer_markdown_only",
-          "generality": 68.0,
-          "generality_group": "books_learning",
-          "live_demand": 93.7,
-          "policy_version": "offerchin_three_factor_harmonic_v5",
-          "price_independent": true,
-          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
-          "scored_at": "2026-12-02T05:26:06.461730+00:00",
-          "weakest_factor_score": 65.39
-        },
-        "selection_review_growth_evidence": "none",
-        "selection_value_evidence": "retailer_listed_markdown_only",
-        "sequence_number": 2081,
-        "title": "کتاب دانش نامه مصور شاهنامه اثر یاسر مالی نسخه مشترک دیجی کالا و نشر سایان"
-      },
-      "platforms": {
-        "aparat": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "bale": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "eitaa": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "filo": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "rubika": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "telegram": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "youtube": {
-          "attempts": 0,
-          "status": "pending"
-        }
-      },
-      "product_id": "dkp-22741821",
-      "product_plan_cycle_id": "2026-12-02T04:13:37.505045+00:00",
-      "scheduled_at": "2026-12-02T07:25:53.465832+00:00",
-      "selected_at": "2026-12-02T05:26:10.743811+00:00",
-      "sequence_number": 2081,
-      "status": "stale_selection",
-      "updated_at": "2026-12-02T07:26:38.924960+00:00"
-    },
-    {
-      "attempt_count": 1,
       "content_id": "dkp-14470376",
       "content_type": "product",
       "last_attempt_at": "2026-12-02T07:40:50.327864+00:00",
@@ -41311,6 +41113,181 @@
       "sequence_number": 2278,
       "status": "stale_selection",
       "updated_at": "2026-12-09T09:47:29.174153+00:00"
+    },
+    {
+      "attempt_count": 1,
+      "content_id": "dkp-19098190",
+      "content_type": "product",
+      "last_attempt_at": "2026-12-09T09:49:15.849060+00:00",
+      "last_detail": "selection_demand_evidence_missing_or_stale",
+      "next_attempt_at": "2026-12-09T01:34:42.303560+00:00",
+      "payload": {
+        "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-19098190%2F",
+        "availability": "in_stock",
+        "availability_source": "digikala_api",
+        "brand": "جاب",
+        "caption_experiment_id": "offerchin-caption-v1",
+        "caption_variant": "B",
+        "catalog_best_selling_category_id": "6143",
+        "catalog_best_selling_category_name": "اره برقی",
+        "catalog_best_selling_rank": 3,
+        "catalog_best_selling_ranks_by_category": {
+          "6143": {
+            "category_name": "اره برقی",
+            "observed_at": "2026-12-07T23:01:06.665935+00:00",
+            "rank": 3,
+            "rank_history": [
+              {
+                "category_name": "اره برقی",
+                "observed_at": "2026-12-07T23:01:06.665935+00:00",
+                "rank": 3
+              }
+            ]
+          }
+        },
+        "catalog_cycle_completed_at": "2026-12-08T05:00:58.115143+00:00",
+        "catalog_cycle_snapshot_rank": 923,
+        "catalog_rank_observed_at": "2026-12-07T23:01:06.665935+00:00",
+        "catalog_sort_mode": "best_selling",
+        "category": "other",
+        "checked_at": "2026-12-08T10:53:53.105366+00:00",
+        "click_count_30d": 0,
+        "content_id": "dkp-19098190",
+        "creative_experiment_id": "offerchin-creative-v1",
+        "creative_variant": "B",
+        "current_demand_verified": false,
+        "current_price": 8090000,
+        "deal_expires_at": "",
+        "demand_observed_at": "",
+        "demand_signal_source": "",
+        "demand_window_hours": 0.0,
+        "discount_attractiveness_evidence": "live_retailer_markdown_only",
+        "discount_attractiveness_minimum_for_publication": 40.0,
+        "discount_attractiveness_score": 72.42,
+        "discount_percent": 63,
+        "discount_vs_30d_median_pct": 0,
+        "expiry_deadline_verified_directly": false,
+        "expiry_deadline_verified_from_site_card": false,
+        "expiry_estimated": false,
+        "expiry_source": "unavailable",
+        "has_affiliate_link": true,
+        "historical_deal_eligible": false,
+        "historical_discount_savings_toman": 0,
+        "history_checked_at": "2026-12-08T10:54:24.334101+00:00",
+        "history_days": 1,
+        "history_end_day": "2026-12-08",
+        "history_high_toman": 8090000,
+        "history_low_toman": 8090000,
+        "history_median_toman": 8090000,
+        "history_source": "radar_daily_snapshots",
+        "history_stable_low_toman": null,
+        "history_start_day": "2026-12-08",
+        "history_status": "pending_history",
+        "image_url": "https://dkstatics-public.digikala.com/digikala-products/15f9eeb9b90baa3958a18e3d0969ada4f4598a7c_1745916142.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90",
+        "market_price_advantage_pct": null,
+        "market_publish_blocked": false,
+        "market_status": "not_checked",
+        "market_value_status": "unknown",
+        "merchant": "دیجی‌کالا",
+        "offerchin_four_factor": {
+          "balanced_score": 37.23,
+          "dimensions": [
+            "live_demand",
+            "generality",
+            "discount_attractiveness"
+          ],
+          "discount_attractiveness": 72.42,
+          "discount_evidence": "live_retailer_markdown_only",
+          "generality": 18.0,
+          "generality_group": "catalog_taxonomy_other",
+          "live_demand": 89.1,
+          "policy_version": "offerchin_three_factor_harmonic_v5",
+          "price_independent": true,
+          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
+          "scored_at": "2026-12-08T10:54:42.313422+00:00",
+          "weakest_factor_score": 18.0
+        },
+        "original_price": 22000000,
+        "pct_above_stable_low": null,
+        "product_id": "dkp-19098190",
+        "product_url": "https://www.digikala.com/product/dkp-19098190/",
+        "promo_score": 55,
+        "publication_policy": "offerchin_three_factor_harmonic_v5",
+        "qualifies_as_deal": true,
+        "rating": 3.45,
+        "recent_review_growth_7d": 0,
+        "recent_review_growth_window": 0,
+        "review_count": 14,
+        "savings_toman": 13910000,
+        "selection_bestseller_category_count": 1,
+        "selection_bestseller_rank": 3,
+        "selection_bestseller_rank_improvement": 0,
+        "selection_demand_evidence": "digikala_native_bestseller_rank",
+        "selection_demand_quality": "direct_relative_sales_rank_not_units_sold",
+        "selection_demand_scope": "digikala_store_only",
+        "selection_discount_band": "1%+",
+        "selection_discount_floor": 1,
+        "selection_fallback_mode": "normal",
+        "selection_four_factor": {
+          "balanced_score": 37.23,
+          "dimensions": [
+            "live_demand",
+            "generality",
+            "discount_attractiveness"
+          ],
+          "discount_attractiveness": 72.42,
+          "discount_evidence": "live_retailer_markdown_only",
+          "generality": 18.0,
+          "generality_group": "catalog_taxonomy_other",
+          "live_demand": 89.1,
+          "policy_version": "offerchin_three_factor_harmonic_v5",
+          "price_independent": true,
+          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
+          "scored_at": "2026-12-08T10:54:42.313422+00:00",
+          "weakest_factor_score": 18.0
+        },
+        "selection_review_growth_evidence": "none",
+        "selection_value_evidence": "retailer_listed_markdown_only",
+        "sequence_number": 2281,
+        "title": "اره عمودبر جاب مدل JBS-2790"
+      },
+      "platforms": {
+        "aparat": {
+          "attempts": 0,
+          "status": "pending"
+        },
+        "bale": {
+          "attempts": 0,
+          "status": "pending"
+        },
+        "eitaa": {
+          "attempts": 0,
+          "status": "pending"
+        },
+        "filo": {
+          "attempts": 0,
+          "status": "pending"
+        },
+        "rubika": {
+          "attempts": 0,
+          "status": "pending"
+        },
+        "telegram": {
+          "attempts": 0,
+          "status": "pending"
+        },
+        "youtube": {
+          "attempts": 0,
+          "status": "pending"
+        }
+      },
+      "product_id": "dkp-19098190",
+      "product_plan_cycle_id": "2026-12-08T23:21:19.178614+00:00",
+      "scheduled_at": "2026-12-09T01:34:42.303560+00:00",
+      "selected_at": "2026-12-08T10:54:48.075670+00:00",
+      "sequence_number": 2281,
+      "status": "stale_selection",
+      "updated_at": "2026-12-09T09:49:15.849060+00:00"
     }
   ],
   "content_delivery_last_enqueue_summary": {
@@ -41664,178 +41641,6 @@
       "scheduled_at": "2026-12-09T04:15:42.303560+00:00",
       "selected_at": "2026-12-08T23:28:10.364584+00:00",
       "sequence_number": 2285,
-      "status": "queued"
-    },
-    "dkp-19098190": {
-      "attempt_count": 0,
-      "content_id": "dkp-19098190",
-      "content_type": "product",
-      "next_attempt_at": "2026-12-09T01:34:42.303560+00:00",
-      "payload": {
-        "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-19098190%2F",
-        "availability": "in_stock",
-        "availability_source": "digikala_api",
-        "brand": "جاب",
-        "caption_experiment_id": "offerchin-caption-v1",
-        "caption_variant": "B",
-        "catalog_best_selling_category_id": "6143",
-        "catalog_best_selling_category_name": "اره برقی",
-        "catalog_best_selling_rank": 3,
-        "catalog_best_selling_ranks_by_category": {
-          "6143": {
-            "category_name": "اره برقی",
-            "observed_at": "2026-12-07T23:01:06.665935+00:00",
-            "rank": 3,
-            "rank_history": [
-              {
-                "category_name": "اره برقی",
-                "observed_at": "2026-12-07T23:01:06.665935+00:00",
-                "rank": 3
-              }
-            ]
-          }
-        },
-        "catalog_cycle_completed_at": "2026-12-08T05:00:58.115143+00:00",
-        "catalog_cycle_snapshot_rank": 923,
-        "catalog_rank_observed_at": "2026-12-07T23:01:06.665935+00:00",
-        "catalog_sort_mode": "best_selling",
-        "category": "other",
-        "checked_at": "2026-12-08T10:53:53.105366+00:00",
-        "click_count_30d": 0,
-        "content_id": "dkp-19098190",
-        "creative_experiment_id": "offerchin-creative-v1",
-        "creative_variant": "B",
-        "current_demand_verified": false,
-        "current_price": 8090000,
-        "deal_expires_at": "",
-        "demand_observed_at": "",
-        "demand_signal_source": "",
-        "demand_window_hours": 0.0,
-        "discount_attractiveness_evidence": "live_retailer_markdown_only",
-        "discount_attractiveness_minimum_for_publication": 40.0,
-        "discount_attractiveness_score": 72.42,
-        "discount_percent": 63,
-        "discount_vs_30d_median_pct": 0,
-        "expiry_deadline_verified_directly": false,
-        "expiry_deadline_verified_from_site_card": false,
-        "expiry_estimated": false,
-        "expiry_source": "unavailable",
-        "has_affiliate_link": true,
-        "historical_deal_eligible": false,
-        "historical_discount_savings_toman": 0,
-        "history_checked_at": "2026-12-08T10:54:24.334101+00:00",
-        "history_days": 1,
-        "history_end_day": "2026-12-08",
-        "history_high_toman": 8090000,
-        "history_low_toman": 8090000,
-        "history_median_toman": 8090000,
-        "history_source": "radar_daily_snapshots",
-        "history_stable_low_toman": null,
-        "history_start_day": "2026-12-08",
-        "history_status": "pending_history",
-        "image_url": "https://dkstatics-public.digikala.com/digikala-products/15f9eeb9b90baa3958a18e3d0969ada4f4598a7c_1745916142.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90",
-        "market_price_advantage_pct": null,
-        "market_publish_blocked": false,
-        "market_status": "not_checked",
-        "market_value_status": "unknown",
-        "merchant": "دیجی‌کالا",
-        "offerchin_four_factor": {
-          "balanced_score": 37.23,
-          "dimensions": [
-            "live_demand",
-            "generality",
-            "discount_attractiveness"
-          ],
-          "discount_attractiveness": 72.42,
-          "discount_evidence": "live_retailer_markdown_only",
-          "generality": 18.0,
-          "generality_group": "catalog_taxonomy_other",
-          "live_demand": 89.1,
-          "policy_version": "offerchin_three_factor_harmonic_v5",
-          "price_independent": true,
-          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
-          "scored_at": "2026-12-08T10:54:42.313422+00:00",
-          "weakest_factor_score": 18.0
-        },
-        "original_price": 22000000,
-        "pct_above_stable_low": null,
-        "product_id": "dkp-19098190",
-        "product_url": "https://www.digikala.com/product/dkp-19098190/",
-        "promo_score": 55,
-        "publication_policy": "offerchin_three_factor_harmonic_v5",
-        "qualifies_as_deal": true,
-        "rating": 3.45,
-        "recent_review_growth_7d": 0,
-        "recent_review_growth_window": 0,
-        "review_count": 14,
-        "savings_toman": 13910000,
-        "selection_bestseller_category_count": 1,
-        "selection_bestseller_rank": 3,
-        "selection_bestseller_rank_improvement": 0,
-        "selection_demand_evidence": "digikala_native_bestseller_rank",
-        "selection_demand_quality": "direct_relative_sales_rank_not_units_sold",
-        "selection_demand_scope": "digikala_store_only",
-        "selection_discount_band": "1%+",
-        "selection_discount_floor": 1,
-        "selection_fallback_mode": "normal",
-        "selection_four_factor": {
-          "balanced_score": 37.23,
-          "dimensions": [
-            "live_demand",
-            "generality",
-            "discount_attractiveness"
-          ],
-          "discount_attractiveness": 72.42,
-          "discount_evidence": "live_retailer_markdown_only",
-          "generality": 18.0,
-          "generality_group": "catalog_taxonomy_other",
-          "live_demand": 89.1,
-          "policy_version": "offerchin_three_factor_harmonic_v5",
-          "price_independent": true,
-          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
-          "scored_at": "2026-12-08T10:54:42.313422+00:00",
-          "weakest_factor_score": 18.0
-        },
-        "selection_review_growth_evidence": "none",
-        "selection_value_evidence": "retailer_listed_markdown_only",
-        "sequence_number": 2281,
-        "title": "اره عمودبر جاب مدل JBS-2790"
-      },
-      "platforms": {
-        "aparat": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "bale": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "eitaa": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "filo": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "rubika": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "telegram": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "youtube": {
-          "attempts": 0,
-          "status": "pending"
-        }
-      },
-      "product_id": "dkp-19098190",
-      "product_plan_cycle_id": "2026-12-08T23:21:19.178614+00:00",
-      "scheduled_at": "2026-12-09T01:34:42.303560+00:00",
-      "selected_at": "2026-12-08T10:54:48.075670+00:00",
-      "sequence_number": 2281,
       "status": "queued"
     },
     "dkp-20748070": {
@@ -115811,7 +115616,7 @@
       "body": "برای وسایل خانه، ابتدا فضای نصب و مسیر عبور کالا را اندازه بگیر. عرض در، راه‌پله، آسانسور و محل قرارگیری را هم حساب کن. به ابعاد بسته‌بندی و خود محصول توجه کن؛ عکس‌ها همیشه مقیاس واقعی را نشان نمی‌دهند.",
       "content_fingerprint": "6879b6a9ecb7698c71449134da41ead6988530aa58471a198e4b2c075b49143d",
       "content_id": "editorial:measure-room-size",
-      "delivery_duration_seconds": 2.0,
+      "delivery_duration_seconds": 2.7,
       "delivery_event_id": "editorial:measure-room-size:sequence:1554",
       "destinations": {
         "aparat": {
@@ -115874,8 +115679,8 @@
       "attempt_count": 0,
       "content_id": "editorial:measure-room-size",
       "content_type": "editorial",
-      "delivery_duration_seconds": 2.0,
-      "delivery_started_at": "2026-12-09T09:47:31.485798+00:00",
+      "delivery_duration_seconds": 2.7,
+      "delivery_started_at": "2026-12-09T09:49:19.137892+00:00",
       "next_attempt_at": "2026-11-18T03:07:19.173867+00:00",
       "payload": {
         "body": "برای وسایل خانه، ابتدا فضای نصب و مسیر عبور کالا را اندازه بگیر. عرض در، راه‌پله، آسانسور و محل قرارگیری را هم حساب کن. به ابعاد بسته‌بندی و خود محصول توجه کن؛ عکس‌ها همیشه مقیاس واقعی را نشان نمی‌دهند.",
@@ -486169,6 +485974,13 @@
       "reason": "catalog_snapshot_candidate_stale",
       "rejected_at": "2026-11-15T20:18:03.400685+00:00",
       "retry_after": "2026-11-15T20:38:03.400685+00:00"
+    },
+    "dkp-19098190": {
+      "current_price": 8090000,
+      "original_price": 22000000,
+      "reason": "selection_demand_evidence_missing_or_stale",
+      "rejected_at": "2026-12-09T09:49:15.849060+00:00",
+      "retry_after": "2026-12-09T10:09:15.849060+00:00"
     },
     "dkp-19295237": {
       "current_price": 459000,
