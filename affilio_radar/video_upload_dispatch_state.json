@@ -1,6 +1,35 @@
 {
   "aparat_next_upload_at": null,
-  "editorial_channel_queue": [],
+  "editorial_channel_queue": [
+    {
+      "content_id": "editorial:choose-phone-by-needs",
+      "platforms": {
+        "bale": {
+          "attempt_started_at": null,
+          "next_attempt_at": null,
+          "status": "pending"
+        },
+        "eitaa": {
+          "attempt_started_at": null,
+          "next_attempt_at": null,
+          "status": "pending"
+        },
+        "rubika": {
+          "attempt_started_at": null,
+          "next_attempt_at": null,
+          "status": "pending"
+        },
+        "telegram": {
+          "attempt_started_at": null,
+          "next_attempt_at": null,
+          "status": "pending"
+        }
+      },
+      "scheduled_at": "2026-12-09T10:35:48.686784+00:00",
+      "sequence_number": 2298,
+      "status": "queued"
+    }
+  ],
   "editorial_video_queue": [
     {
       "content_id": "editorial:measure-room-size",
@@ -14,6 +43,29 @@
       "scheduled_at": "2026-11-18T03:07:19.173867+00:00",
       "sequence_number": 1554,
       "status": "partial"
+    },
+    {
+      "content_id": "editorial:choose-phone-by-needs",
+      "platforms": {
+        "aparat": {
+          "attempt_started_at": null,
+          "next_attempt_at": null,
+          "status": "pending"
+        },
+        "filo": {
+          "attempt_started_at": null,
+          "next_attempt_at": null,
+          "status": "pending"
+        },
+        "youtube": {
+          "attempt_started_at": null,
+          "next_attempt_at": null,
+          "status": "pending"
+        }
+      },
+      "scheduled_at": "2026-12-09T10:35:48.686784+00:00",
+      "sequence_number": 2298,
+      "status": "queued"
     }
   ],
   "emergency_continuity_active": false,
@@ -24,14 +76,14 @@
   "filo_login_verified_at": "2026-12-09T10:02:24.995146+00:00",
   "filo_next_upload_at": null,
   "filo_upload_interval_policy_version": 3,
-  "generated_at": "2026-12-09T10:02:27.047349+00:00",
+  "generated_at": "2026-12-09T10:11:24.447044+00:00",
   "last_channel_published_at": "2026-12-09T09:56:48.686784+00:00",
   "last_product_channel_published_at": "2026-12-09T09:56:48.686784+00:00",
-  "next_channel_content_due_at": "2026-12-09T10:43:48.686784+00:00",
+  "next_channel_content_due_at": "2026-12-09T10:35:48.686784+00:00",
   "next_editorial_planning_at": "2026-11-18T03:07:19.173867+00:00",
-  "pending_product_queue_count": 2,
+  "pending_product_queue_count": 8,
   "product_publication_cadence_cycle_id": "2026-12-09T05:21:25.172695+00:00",
-  "product_publication_interval_seconds": 2540.986531,
+  "product_publication_interval_seconds": 2160.0,
   "product_publication_plan_cycle_id": "2026-12-09T05:21:25.172695+00:00",
   "published": {
     "dkp-10931695": {
