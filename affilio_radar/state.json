@@ -41336,7 +41336,7 @@
       },
       "product_id": "dkp-15825136",
       "product_plan_cycle_id": "2026-12-09T05:21:25.172695+00:00",
-      "scheduled_at": "2026-12-09T14:51:48.686784+00:00",
+      "scheduled_at": "2026-12-09T14:22:48.686784+00:00",
       "selected_at": "2026-12-09T10:11:22.621048+00:00",
       "sequence_number": 2295,
       "status": "queued"
@@ -41508,7 +41508,7 @@
       },
       "product_id": "dkp-16662428",
       "product_plan_cycle_id": "2026-12-09T05:21:25.172695+00:00",
-      "scheduled_at": "2026-12-09T13:27:48.686784+00:00",
+      "scheduled_at": "2026-12-09T12:58:48.686784+00:00",
       "selected_at": "2026-12-09T10:11:22.621048+00:00",
       "sequence_number": 2293,
       "status": "queued"
@@ -41681,7 +41681,7 @@
       },
       "product_id": "dkp-17511588",
       "product_plan_cycle_id": "2026-12-09T05:21:25.172695+00:00",
-      "scheduled_at": "2026-12-09T11:57:48.686784+00:00",
+      "scheduled_at": "2026-12-09T11:28:48.686784+00:00",
       "selected_at": "2026-12-09T09:56:32.210122+00:00",
       "sequence_number": 2291,
       "status": "queued"
@@ -41853,7 +41853,7 @@
       },
       "product_id": "dkp-20748070",
       "product_plan_cycle_id": "2026-12-09T05:21:25.172695+00:00",
-      "scheduled_at": "2026-12-09T11:12:48.686784+00:00",
+      "scheduled_at": "2026-12-09T10:43:48.686784+00:00",
       "selected_at": "2026-12-09T09:56:32.210122+00:00",
       "sequence_number": 2290,
       "status": "queued"
@@ -42024,7 +42024,7 @@
       },
       "product_id": "dkp-21927682",
       "product_plan_cycle_id": "2026-12-09T05:21:25.172695+00:00",
-      "scheduled_at": "2026-12-09T15:29:48.686784+00:00",
+      "scheduled_at": "2026-12-09T15:00:48.686784+00:00",
       "selected_at": "2026-12-09T10:11:22.621048+00:00",
       "sequence_number": 2296,
       "status": "queued"
@@ -42197,7 +42197,7 @@
       },
       "product_id": "dkp-22568116",
       "product_plan_cycle_id": "2026-12-09T05:21:25.172695+00:00",
-      "scheduled_at": "2026-12-09T12:40:48.686784+00:00",
+      "scheduled_at": "2026-12-09T12:11:48.686784+00:00",
       "selected_at": "2026-12-09T10:11:22.621048+00:00",
       "sequence_number": 2292,
       "status": "queued"
@@ -42369,7 +42369,7 @@
       },
       "product_id": "dkp-6201752",
       "product_plan_cycle_id": "2026-12-09T05:21:25.172695+00:00",
-      "scheduled_at": "2026-12-09T14:04:48.686784+00:00",
+      "scheduled_at": "2026-12-09T13:35:48.686784+00:00",
       "selected_at": "2026-12-09T10:11:22.621048+00:00",
       "sequence_number": 2294,
       "status": "queued"
@@ -42541,7 +42541,7 @@
       },
       "product_id": "dkp-7425067",
       "product_plan_cycle_id": "2026-12-09T05:21:25.172695+00:00",
-      "scheduled_at": "2026-12-09T16:10:48.686784+00:00",
+      "scheduled_at": "2026-12-09T15:41:48.686784+00:00",
       "selected_at": "2026-12-09T10:11:22.621048+00:00",
       "sequence_number": 2297,
       "status": "queued"
@@ -99392,14 +99392,14 @@
       "body": "برای وسایل خانه، ابتدا فضای نصب و مسیر عبور کالا را اندازه بگیر. عرض در، راه‌پله، آسانسور و محل قرارگیری را هم حساب کن. به ابعاد بسته‌بندی و خود محصول توجه کن؛ عکس‌ها همیشه مقیاس واقعی را نشان نمی‌دهند.",
       "content_fingerprint": "6879b6a9ecb7698c71449134da41ead6988530aa58471a198e4b2c075b49143d",
       "content_id": "editorial:measure-room-size",
-      "delivery_duration_seconds": 0.4,
+      "delivery_duration_seconds": 0.7,
       "delivery_event_id": "editorial:measure-room-size:sequence:1554",
       "destinations": {
         "aparat": {
           "attempts": 0,
           "last_error": "aparat_public_upload_not_enabled",
           "status": "not_connected",
-          "updated_at": "2026-12-02T18:54:48.436433+00:00"
+          "updated_at": "2026-12-09T10:37:19.121142+00:00"
         },
         "bale": {
           "attempt_started_at": "2026-11-18T02:10:41.814497+00:00",
@@ -99451,82 +99451,12 @@
     }
   ],
   "editorial_delivery_queue": {
-    "editorial:choose-phone-by-needs": {
-      "attempt_count": 0,
-      "content_id": "editorial:choose-phone-by-needs",
-      "content_type": "editorial",
-      "delivery_runway_seconds": 33,
-      "dispatch_runway_seconds": 93,
-      "next_attempt_at": "2026-12-09T10:35:48.686784+00:00",
-      "payload": {
-        "body": "📱 پیش از مقایسه مدل‌ها، مشخص کن گوشی را بیشتر برای چه کاری می‌خواهی: استفاده روزمره، بازی، عکاسی یا کارهای سنگین‌تر.\n\n💰 سقف بودجه‌ات را روشن کن و مدل‌ها را در بازه‌های قیمتی جداگانه مقایسه کن؛ «بهترین گوشی» بدون توجه به نیاز و بودجه، انتخاب دقیقی نیست.\n\n🔎 مشخصات فنی، نقاط قوت و محدودیت‌های هر مدل را کنار هم بخوان و ببین با اولویت‌های واقعی تو چقدر سازگار است.",
-        "content_id": "editorial:choose-phone-by-needs",
-        "content_type": "editorial",
-        "delivery_status": "selected_not_published",
-        "editorial_cycle_number": 2,
-        "editorial_id": "choose-phone-by-needs",
-        "idempotency_key": "5b1aeb921d0bec88",
-        "related_product_id": "dkp-20748070",
-        "review_due_at": "2026-12-15T18:00:00Z",
-        "reviewed_at": "2026-11-15T18:00:00Z",
-        "sequence_number": 2298,
-        "sources": [
-          {
-            "publisher": "دیجی‌کالا مگ",
-            "source_id": "digikala-mag-smartphone-guide-1405-08",
-            "title": "بهترین گوشی موبایل بازار ایران (آبان ۱۴۰۵)",
-            "title_fa": "بهترین گوشی موبایل بازار ایران (آبان ۱۴۰۵)",
-            "url": "https://www.digikala.com/mag/best-smartphone-buying-guide/"
-          }
-        ],
-        "title": "گوشی را بر اساس نیاز و بودجه انتخاب کن، نه فقط مشخصات",
-        "topic": "device-compatibility"
-      },
-      "platforms": {
-        "aparat": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "bale": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "eitaa": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "filo": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "rubika": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "telegram": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "youtube": {
-          "attempts": 0,
-          "status": "pending"
-        }
-      },
-      "related_product_id": "dkp-20748070",
-      "related_product_original_scheduled_at": "2026-12-09T10:43:48.686784+00:00",
-      "related_product_reserved_scheduled_at": "2026-12-09T11:12:48.686784+00:00",
-      "scheduled_at": "2026-12-09T10:35:48.686784+00:00",
-      "selected_at": "2026-12-09T10:11:23.584284+00:00",
-      "sequence_number": 2298,
-      "status": "queued",
-      "window_closes_at": "2026-12-09T10:36:48.686784+00:00"
-    },
     "editorial:measure-room-size": {
       "attempt_count": 0,
       "content_id": "editorial:measure-room-size",
       "content_type": "editorial",
-      "delivery_duration_seconds": 0.4,
-      "delivery_started_at": "2026-12-09T10:02:26.360180+00:00",
+      "delivery_duration_seconds": 0.7,
+      "delivery_started_at": "2026-12-09T10:37:18.793867+00:00",
       "next_attempt_at": "2026-11-18T03:07:19.173867+00:00",
       "payload": {
         "body": "برای وسایل خانه، ابتدا فضای نصب و مسیر عبور کالا را اندازه بگیر. عرض در، راه‌پله، آسانسور و محل قرارگیری را هم حساب کن. به ابعاد بسته‌بندی و خود محصول توجه کن؛ عکس‌ها همیشه مقیاس واقعی را نشان نمی‌دهند.",
@@ -99561,7 +99491,7 @@
           "attempts": 0,
           "last_error": "aparat_public_upload_not_enabled",
           "status": "not_connected",
-          "updated_at": "2026-12-02T18:54:48.436433+00:00"
+          "updated_at": "2026-12-09T10:37:19.121142+00:00"
         },
         "bale": {
           "attempt_started_at": "2026-11-18T02:10:41.814497+00:00",
