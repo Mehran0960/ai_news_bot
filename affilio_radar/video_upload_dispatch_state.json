@@ -1,6 +1,8 @@
 {
-  "aparat_next_upload_at": null,
-  "editorial_channel_queue": [],
+  "filo_next_upload_at": null,
+  "generated_at": "2026-12-09T19:22:54.051723+00:00",
+  "filo_login_verified_at": "2026-12-09T19:22:50.892698+00:00",
+  "product_publication_cadence_cycle_id": "2026-12-09T17:41:14.655182+00:00",
   "editorial_video_queue": [
     {
       "content_id": "editorial:measure-room-size",
@@ -39,23 +41,21 @@
       "status": "partial"
     }
   ],
+  "pending_product_queue_count": 11,
+  "editorial_channel_queue": [],
+  "schema_version": 2,
+  "aparat_next_upload_at": null,
+  "last_product_channel_published_at": "2026-12-09T18:42:02.468013+00:00",
+  "filo_upload_interval_policy_version": 3,
+  "next_channel_content_due_at": "2026-12-09T19:22:02.468013+00:00",
+  "youtube_upload_pause_reason": null,
+  "emergency_continuity_snapshot_sha256": null,
+  "product_publication_interval_seconds": 2160.0,
   "emergency_continuity_active": false,
+  "last_channel_published_at": "2026-12-09T18:42:02.468013+00:00",
   "emergency_continuity_baseline_completed_at": null,
   "emergency_continuity_expires_at": null,
-  "emergency_continuity_snapshot_sha256": null,
-  "filo_login_verification_status": "verified",
-  "filo_login_verified_at": "2026-12-09T19:19:54.445130+00:00",
-  "filo_next_upload_at": null,
-  "filo_upload_interval_policy_version": 3,
-  "generated_at": "2026-12-09T19:21:33.406345+00:00",
-  "last_channel_published_at": "2026-12-09T18:42:02.468013+00:00",
-  "last_product_channel_published_at": "2026-12-09T18:42:02.468013+00:00",
-  "next_channel_content_due_at": "2026-12-09T19:22:02.468013+00:00",
   "next_editorial_planning_at": "2026-11-18T03:07:19.173867+00:00",
-  "pending_product_queue_count": 11,
-  "product_publication_cadence_cycle_id": "2026-12-09T17:41:14.655182+00:00",
-  "product_publication_interval_seconds": 2160.0,
-  "product_publication_plan_cycle_id": "2026-12-09T17:41:14.655182+00:00",
   "published": {
     "dkp-10931695": {
       "aparat_upload_status": "uploaded",
@@ -523,8 +523,9 @@
       "youtube_upload_status": "pending"
     }
   },
-  "schema_version": 2,
+  "youtube_uploads_paused_until": null,
+  "product_publication_plan_cycle_id": "2026-12-09T17:41:14.655182+00:00",
   "youtube_next_upload_at": "2026-12-10T01:52:34.348964+00:00",
-  "youtube_upload_pause_reason": null,
-  "youtube_uploads_paused_until": null
+  "filo_login_verification_status": "verified",
+  "editorial_delivery_queue": {}
 }
