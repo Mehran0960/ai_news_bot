@@ -156,12 +156,16 @@ def _editorial_photo_delivery_started(entry: dict) -> bool:
     return False
 
 
-def _has_pending_editorial_destinations(entry: dict) -> bool:
-    """Whether this editorial still has a destination that can usefully be resumed."""
+def _has_pending_editorial_destinations(
+    entry: dict,
+    destinations: tuple[str, ...] | None = None,
+) -> bool:
+    """Whether this editorial has a retryable destination in the current workflow."""
     platforms = entry.get("platforms") if isinstance(entry, dict) and isinstance(entry.get("platforms"), dict) else {}
+    allowed = set(destinations or PLATFORM_NAMES)
     retryable = RETRYABLE | {"pending_credentials", "sending"}
     for destination, target in platforms.items():
-        if not isinstance(target, dict):
+        if destination not in allowed or not isinstance(target, dict):
             continue
         status = str(target.get("status") or "").strip().lower()
         if status in retryable:
@@ -462,8 +466,9 @@ def queue_editorial_if_due(
     bank: list[dict],
     *,
     now: datetime | None = None,
+    mode: str = "channels",
 ) -> dict | None:
-    """Reserve one reviewed editorial inside the shared channel sequence after six products.
+    """Reserve one reviewed editorial inside the shared channel sequence after seven products.
 
     Editorial never publishes on its own or creates a standalone product slot. It is
     scheduled only against a selected next product, and a reserved product bridge is
@@ -509,11 +514,17 @@ def queue_editorial_if_due(
                 valid_item
                 and payload_matches_reviewed
                 and _editorial_photo_delivery_started(queued_editorial)
-                and _has_pending_editorial_destinations(queued_editorial)
             ):
-                # The photo slot has already been consumed. Resume only destinations
-                # still pending; do not cancel because the linked product slot passed.
-                valid_active.append(queued_editorial)
+                # Photo-channel and video retries are independent FIFO streams.
+                # A pending YouTube/Aparat/Filo upload must not occupy the next
+                # Telegram/Bale/Rubika editorial slot, and vice versa.
+                active_destinations = (
+                    CHANNEL_DESTINATIONS if mode == "channels" else VIDEO_DESTINATIONS
+                )
+                if _has_pending_editorial_destinations(
+                    queued_editorial, active_destinations
+                ):
+                    valid_active.append(queued_editorial)
                 continue
             product_payload = (
                 product_entry.get("payload")
@@ -598,8 +609,15 @@ def queue_editorial_if_due(
 
     related_product_id, product_entry, product_at = next_product
     if product_at <= current:
-        print("EDITORIAL_WAIT_FOR_PRODUCT_SLOT reason=product_slot_due")
-        return None
+        # The primary publisher has already had its chance to deliver this due
+        # product. If live validation deferred it, reserve the overdue slot for
+        # the due editorial now, then move the product retry behind that post.
+        print(
+            "EDITORIAL_OVERDUE_PRODUCT_SLOT_RECOVERY "
+            f"product_id={related_product_id} "
+            f"original_slot={product_at.isoformat()} "
+            "action=reserve_editorial_before_product_retry"
+        )
 
     related_product = (
         product_entry.get("payload")
@@ -1678,7 +1696,7 @@ def run_editorial_publisher(*, mode: str, publish: bool, now: datetime | None = 
             )
             _refresh_dispatch_projection(state)
             return 0
-    entry = queue_editorial_if_due(state, bank, now=current)
+    entry = queue_editorial_if_due(state, bank, now=current, mode=mode)
     if publish:
         # Persist the canonical id and allocated sequence before rendering or any
         # outbound request, so a runner restart cannot allocate a duplicate sequence.
