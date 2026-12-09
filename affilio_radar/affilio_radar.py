@@ -5418,23 +5418,42 @@ def build_video_upload_dispatch_state(state: dict, now: datetime | None = None) 
         min(next_channel_due).isoformat() if next_channel_due else None
     )
 
-    # The next wake-up follows an actual reserved photo-channel editorial slot.
-    # A video-only retry must stay in the independent video queue and must not
-    # pin the channel scheduler to an old editorial timestamp.
+    # The next wake-up follows a real reserved photo-channel editorial slot.
+    # Video-only retries must not pin the channel scheduler to an old timestamp.
+    # Legacy rows with no channel receipt map remain conservatively schedulable.
     next_editorial_planning_at = None
-    if isinstance(editorial_channel_queue, list):
+    if isinstance(state, dict):
+        editorial_queue = state.get("editorial_delivery_queue")
+        editorial_queue = editorial_queue if isinstance(editorial_queue, dict) else {}
         active_editorial_slots = []
-        for row in editorial_channel_queue:
+        pending_channel_statuses = {"pending", "pending_credentials", "failed", "retry", "sending"}
+        for row in editorial_queue.values():
             if not isinstance(row, dict):
                 continue
-            scheduled = _parse_utc_datetime(row.get("scheduled_at"))
+            if str(row.get("status") or "").strip().lower() in terminal_editorial_statuses:
+                continue
+            scheduled = _parse_utc_datetime(row.get("next_attempt_at") or row.get("scheduled_at"))
             platforms = row.get("platforms") if isinstance(row.get("platforms"), dict) else {}
-            for target in platforms.values():
-                if not isinstance(target, dict):
+            channel_targets = [
+                platforms.get(destination)
+                for destination in ("telegram", "bale", "rubika", "eitaa")
+                if isinstance(platforms.get(destination), dict)
+            ]
+            if not channel_targets:
+                # Pre-receipt legacy items have no per-channel map yet; retain their
+                # original wake-up rather than silently dropping an unknown delivery.
+                if scheduled is not None:
+                    active_editorial_slots.append(scheduled)
+                continue
+            pending_slots = []
+            for target in channel_targets:
+                if str(target.get("status") or "pending").strip().lower() not in pending_channel_statuses:
                     continue
                 slot = _parse_utc_datetime(target.get("next_attempt_at")) or scheduled
                 if slot is not None:
-                    active_editorial_slots.append(slot)
+                    pending_slots.append(slot)
+            if pending_slots:
+                active_editorial_slots.append(min(pending_slots))
         if active_editorial_slots:
             next_editorial_planning_at = min(active_editorial_slots).isoformat()
 
