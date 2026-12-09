@@ -721,6 +721,8 @@ class EditorialPublisherTests(unittest.TestCase):
     def test_pending_editorial_video_does_not_hold_back_next_channel_editorial_post(self):
         previous = editorial_item("previous-guide", "purchase-planning")
         current = editorial_item("next-guide", "device-compatibility")
+        current["title"] = "سازگاری لوازم جانبی پیش از خرید"
+        current["body"] = "شماره مدل و استاندارد اتصال دستگاه را با لوازم جانبی انتخابی تطبیق بده."
         previous_id = "editorial:previous-guide"
         published_at = NOW - timedelta(hours=2)
         state = {
