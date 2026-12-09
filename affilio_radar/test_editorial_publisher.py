@@ -51,7 +51,7 @@ def editorial_item(editorial_id="test-guide", topic="purchase-planning"):
     }
 
 
-def add_confirmed_product_posts(state, count=6, *, published_at=None):
+def add_confirmed_product_posts(state, count=7, *, published_at=None):
     published = state.setdefault("published", {})
     stamp = (published_at or (NOW - timedelta(hours=1))).timestamp()
     existing = sum(
@@ -437,7 +437,7 @@ class EditorialPublisherTests(unittest.TestCase):
         self.assertNotIn("editorial:app-permissions", state["editorial_delivery_queue"])
         self.assertEqual(entry["payload"]["topic"], "device-compatibility")
 
-    def test_editorial_requires_six_new_product_posts_after_the_last_editorial(self):
+    def test_editorial_requires_seven_new_product_posts_after_the_last_editorial(self):
         item = editorial_item()
         product_at = NOW + timedelta(hours=2)
         state = {
@@ -457,7 +457,7 @@ class EditorialPublisherTests(unittest.TestCase):
                 "destinations": {"telegram": {"status": "sent"}, "bale": {"status": "sent"}},
             }],
         }
-        add_confirmed_product_posts(state, count=5, published_at=NOW - timedelta(hours=1))
+        add_confirmed_product_posts(state, count=6, published_at=NOW - timedelta(hours=1))
         self.assertIsNone(queue_editorial_if_due(state, [item], now=NOW))
         add_confirmed_product_posts(state, count=1, published_at=NOW - timedelta(minutes=30))
         entry = queue_editorial_if_due(state, [item], now=NOW)
@@ -618,20 +618,40 @@ class EditorialPublisherTests(unittest.TestCase):
         self.assertEqual(editorial["status"], "cancelled")
         self.assertEqual(editorial["last_detail"], "editorial_dispatch_window_closed_before_product")
 
-    def test_editorial_does_not_preempt_a_due_product_slot(self):
+    def test_editorial_recovers_an_overdue_product_slot_after_seven_products(self):
+        last_channel = NOW - timedelta(hours=2)
+        original_product_slot = NOW - timedelta(minutes=1)
         state = {
-            "last_channel_published_at": (NOW - timedelta(hours=2)).isoformat(),
+            "last_channel_published_at": last_channel.isoformat(),
             "content_delivery_queue": {
                 "dkp-1": {
                     "content_type": "product",
                     "status": "queued",
                     "selected_at": (NOW - timedelta(minutes=5)).isoformat(),
-                    "scheduled_at": (NOW - timedelta(minutes=1)).isoformat(),
+                    "scheduled_at": original_product_slot.isoformat(),
+                    "payload": {"product_id": "dkp-1", "title": "گوشی هوشمند"},
                     "platforms": {"telegram": {"status": "pending"}, "bale": {"status": "pending"}},
                 }
             },
         }
-        self.assertIsNone(queue_editorial_if_due(state, [editorial_item()], now=NOW))
+        add_confirmed_product_posts(state, count=7, published_at=NOW - timedelta(hours=1))
+
+        entry = queue_editorial_if_due(state, [editorial_item()], now=NOW)
+
+        self.assertIsNotNone(entry)
+        self.assertEqual(entry["related_product_id"], "dkp-1")
+        editorial_at = datetime.fromisoformat(entry["scheduled_at"])
+        reserved_product_at = datetime.fromisoformat(
+            state["content_delivery_queue"]["dkp-1"]["scheduled_at"]
+        )
+        self.assertGreaterEqual(
+            editorial_at - last_channel,
+            timedelta(seconds=MIN_CHANNEL_POST_INTERVAL_SECONDS),
+        )
+        self.assertGreaterEqual(
+            reserved_product_at - editorial_at,
+            timedelta(seconds=MIN_CHANNEL_POST_INTERVAL_SECONDS),
+        )
 
     def test_active_editorial_is_cancelled_after_related_product_was_publicly_sent(self):
         editorial = {
@@ -756,7 +776,7 @@ class EditorialPublisherTests(unittest.TestCase):
             "editorial_delivery_queue": {old_id: old_editorial},
             "content_delivery_queue": {"dkp-next": next_product},
         }
-        add_confirmed_product_posts(state, count=6)
+        add_confirmed_product_posts(state, count=7)
 
         self.assertTrue(_channel_spacing_guard_applies(state))
         entry = queue_editorial_if_due(
