@@ -231,7 +231,7 @@ class EditorialPublisherTests(unittest.TestCase):
         self.assertEqual(entry["payload"]["sequence_number"], 1554)
         # The previously posted event remains resumable after its product slot vanished.
         self.assertIs(
-            queue_editorial_if_due(state, [item], now=NOW + timedelta(minutes=40)),
+            queue_editorial_if_due(state, [item], now=NOW + timedelta(minutes=40), mode="videos"),
             entry,
         )
         projection = radar.build_video_upload_dispatch_state(
@@ -664,7 +664,9 @@ class EditorialPublisherTests(unittest.TestCase):
 
     def test_channel_editorial_scheduler_ignores_old_video_only_retry(self):
         current = editorial_item("test-guide")
-        old = editorial_item("old-video-guide")
+        current["title"] = "ضمانت را پیش از خرید بررسی کن"
+        current["body"] = "مدت ضمانت، مراکز خدمات و شرایط ابطال آن را پیش از پرداخت بررسی کن."
+        old = editorial_item("old-video-guide", "delivery")
         state = {
             "last_channel_published_at": (NOW - timedelta(hours=2)).isoformat(),
             "editorial_delivery_queue": {
@@ -699,7 +701,7 @@ class EditorialPublisherTests(unittest.TestCase):
             "editorial_delivery_history": [{
                 "content_id": "editorial:old-video-guide",
                 "editorial_id": "old-video-guide",
-                "topic": "purchase-planning",
+                "topic": "delivery",
                 "published_at": (NOW - timedelta(days=2)).isoformat(),
                 "destinations": {
                     "telegram": {"status": "sent"},
