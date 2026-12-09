@@ -4472,187 +4472,6 @@
   "content_delivery_history": [
     {
       "attempt_count": 1,
-      "content_id": "dkp-22960740",
-      "content_type": "product",
-      "last_attempt_at": "2026-12-02T05:12:43.365076+00:00",
-      "last_detail": "telegram=sent,bale=sent,rubika=sent,eitaa=not_connected",
-      "next_attempt_at": "2026-12-02T05:10:52.743572+00:00",
-      "payload": {
-        "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-22960740%2F",
-        "availability": "in_stock",
-        "availability_source": "digikala_api",
-        "brand": "سیماران",
-        "caption_experiment_id": "offerchin-caption-v1",
-        "caption_variant": "A",
-        "catalog_best_selling_category_id": "9012",
-        "catalog_best_selling_category_name": "در باز کن",
-        "catalog_best_selling_rank": 1,
-        "catalog_best_selling_ranks_by_category": {
-          "9012": {
-            "category_name": "در باز کن",
-            "observed_at": "2026-12-01T15:54:36.244799+00:00",
-            "rank": 1,
-            "rank_history": [
-              {
-                "category_name": "در باز کن",
-                "observed_at": "2026-12-01T15:54:36.244799+00:00",
-                "rank": 1
-              }
-            ]
-          }
-        },
-        "catalog_cycle_completed_at": "2026-12-01T22:13:58.964667+00:00",
-        "catalog_cycle_snapshot_rank": 2025,
-        "catalog_rank_observed_at": "2026-12-01T15:54:36.244799+00:00",
-        "catalog_sort_mode": "best_selling",
-        "category": "computer_network",
-        "checked_at": "2026-12-02T01:28:55.214274+00:00",
-        "click_count_30d": 0,
-        "content_id": "dkp-22960740",
-        "creative_experiment_id": "offerchin-creative-v1",
-        "creative_variant": "B",
-        "current_demand_verified": false,
-        "current_price": 29330000,
-        "deal_expires_at": "",
-        "demand_observed_at": "",
-        "demand_signal_source": "",
-        "demand_window_hours": 0,
-        "discount_attractiveness_evidence": "live_retailer_markdown_only",
-        "discount_attractiveness_minimum_for_publication": 40.0,
-        "discount_attractiveness_score": 40.17,
-        "discount_percent": 10,
-        "discount_vs_30d_median_pct": 0,
-        "expiry_deadline_verified_directly": false,
-        "expiry_deadline_verified_from_site_card": false,
-        "expiry_estimated": false,
-        "expiry_source": "unavailable",
-        "has_affiliate_link": true,
-        "historical_deal_eligible": false,
-        "historical_discount_savings_toman": 0,
-        "history_checked_at": "2026-12-02T01:29:26.365628+00:00",
-        "history_days": 2,
-        "history_end_day": "2026-12-02",
-        "history_high_toman": 29330000,
-        "history_low_toman": 29330000,
-        "history_median_toman": 29330000,
-        "history_source": "radar_daily_snapshots",
-        "history_stable_low_toman": 29330000,
-        "history_start_day": "2026-12-01",
-        "history_status": "pending_history",
-        "image_url": "https://dkstatics-public.digikala.com/digikala-products/389972a0b886986513b3e3c5d293255e8544c467_1791808024.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90",
-        "market_price_advantage_pct": null,
-        "market_publish_blocked": false,
-        "market_status": "not_checked",
-        "market_value_status": "unknown",
-        "merchant": "دیجی‌کالا",
-        "offerchin_four_factor": {
-          "balanced_score": 63.18,
-          "dimensions": [
-            "live_demand",
-            "generality",
-            "discount_attractiveness"
-          ],
-          "discount_attractiveness": 40.17,
-          "discount_evidence": "live_retailer_markdown_only",
-          "generality": 86.0,
-          "generality_group": "mobile_productivity",
-          "live_demand": 91.22,
-          "policy_version": "offerchin_three_factor_harmonic_v5",
-          "price_independent": true,
-          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
-          "scored_at": "2026-12-02T01:29:37.209108+00:00",
-          "weakest_factor_score": 40.17
-        },
-        "original_price": 32520000,
-        "pct_above_stable_low": 0,
-        "product_id": "dkp-22960740",
-        "product_url": "https://www.digikala.com/product/dkp-22960740/",
-        "promo_score": 16,
-        "publication_policy": "offerchin_three_factor_harmonic_v5",
-        "qualifies_as_deal": true,
-        "recent_review_growth_7d": 0,
-        "recent_review_growth_window": 0,
-        "savings_toman": 3190000,
-        "selection_bestseller_category_count": 1,
-        "selection_bestseller_rank": 1,
-        "selection_bestseller_rank_improvement": 0,
-        "selection_demand_evidence": "digikala_native_bestseller_rank",
-        "selection_demand_quality": "direct_relative_sales_rank_not_units_sold",
-        "selection_demand_scope": "digikala_store_only",
-        "selection_discount_band": "1%+",
-        "selection_discount_floor": 1,
-        "selection_fallback_mode": "normal",
-        "selection_four_factor": {
-          "balanced_score": 63.18,
-          "dimensions": [
-            "live_demand",
-            "generality",
-            "discount_attractiveness"
-          ],
-          "discount_attractiveness": 40.17,
-          "discount_evidence": "live_retailer_markdown_only",
-          "generality": 86.0,
-          "generality_group": "mobile_productivity",
-          "live_demand": 91.22,
-          "policy_version": "offerchin_three_factor_harmonic_v5",
-          "price_independent": true,
-          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
-          "scored_at": "2026-12-02T01:29:37.209108+00:00",
-          "weakest_factor_score": 40.17
-        },
-        "selection_review_growth_evidence": "none",
-        "selection_value_evidence": "retailer_listed_markdown_only",
-        "sequence_number": 2078,
-        "title": "مانیتور دربازکن سیماران مدل 100d-HD تحت شبکه 10 اینچی تمام لمسی بدون گوشی با حافظه داخلی و قابلیت اتصال تا 32 دوربین"
-      },
-      "platforms": {
-        "aparat": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "bale": {
-          "attempt_started_at": "2026-12-02T05:12:43.365076+00:00",
-          "attempts": 1,
-          "status": "sent",
-          "updated_at": "2026-12-02T05:12:50.911281+00:00"
-        },
-        "eitaa": {
-          "attempts": 0,
-          "last_error": "credentials_not_configured",
-          "status": "not_connected",
-          "updated_at": "2026-12-02T05:12:43.365076+00:00"
-        },
-        "filo": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "rubika": {
-          "attempt_started_at": "2026-12-02T05:12:43.365076+00:00",
-          "attempts": 1,
-          "status": "sent",
-          "updated_at": "2026-12-02T05:12:56.044135+00:00"
-        },
-        "telegram": {
-          "attempt_started_at": "2026-12-02T05:12:43.365076+00:00",
-          "attempts": 1,
-          "status": "sent",
-          "updated_at": "2026-12-02T05:12:50.397496+00:00"
-        },
-        "youtube": {
-          "attempts": 0,
-          "status": "pending"
-        }
-      },
-      "product_id": "dkp-22960740",
-      "product_plan_cycle_id": "2026-12-02T04:13:37.505045+00:00",
-      "scheduled_at": "2026-12-02T05:10:52.743572+00:00",
-      "selected_at": "2026-12-02T01:29:41.316723+00:00",
-      "sequence_number": 2078,
-      "status": "published",
-      "updated_at": "2026-12-02T05:12:56.568597+00:00"
-    },
-    {
-      "attempt_count": 1,
       "content_id": "dkp-19004533",
       "content_type": "product",
       "last_attempt_at": "2026-12-02T06:00:46.002100+00:00",
@@ -41310,6 +41129,189 @@
       "sequence_number": 2277,
       "status": "published",
       "updated_at": "2026-12-08T22:47:42.304629+00:00"
+    },
+    {
+      "attempt_count": 88,
+      "content_id": "dkp-19295237",
+      "content_type": "product",
+      "last_attempt_at": "2026-12-09T09:43:16.156977+00:00",
+      "last_detail": "selection_demand_evidence_missing_or_stale",
+      "next_attempt_at": "2026-12-09T09:42:15.263809+00:00",
+      "payload": {
+        "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-19295237%2F",
+        "availability": "in_stock",
+        "availability_source": "digikala_api",
+        "caption_experiment_id": "offerchin-caption-v1",
+        "caption_variant": "B",
+        "catalog_best_selling_category_id": "9672",
+        "catalog_best_selling_category_name": "تی شرت دخترانه",
+        "catalog_best_selling_rank": 9,
+        "catalog_best_selling_ranks_by_category": {
+          "9672": {
+            "category_name": "تی شرت دخترانه",
+            "observed_at": "2026-12-07T23:01:23.452644+00:00",
+            "rank": 9,
+            "rank_history": [
+              {
+                "category_name": "تی شرت دخترانه",
+                "observed_at": "2026-12-07T23:01:23.452644+00:00",
+                "rank": 9
+              }
+            ]
+          }
+        },
+        "catalog_cycle_completed_at": "2026-12-08T05:00:58.115143+00:00",
+        "catalog_cycle_snapshot_rank": 918,
+        "catalog_rank_observed_at": "2026-12-07T23:01:23.452644+00:00",
+        "catalog_sort_mode": "best_selling",
+        "category": "fashion",
+        "checked_at": "2026-12-08T10:53:54.065649+00:00",
+        "click_count_30d": 0,
+        "content_id": "dkp-19295237",
+        "creative_experiment_id": "offerchin-creative-v1",
+        "creative_variant": "A",
+        "current_demand_verified": false,
+        "current_price": 459000,
+        "deal_expires_at": "",
+        "demand_observed_at": "",
+        "demand_signal_source": "",
+        "demand_window_hours": 0.0,
+        "discount_attractiveness_evidence": "live_retailer_markdown_only",
+        "discount_attractiveness_minimum_for_publication": 40.0,
+        "discount_attractiveness_score": 45.44,
+        "discount_percent": 23,
+        "discount_vs_30d_median_pct": 0,
+        "expiry_deadline_verified_directly": false,
+        "expiry_deadline_verified_from_site_card": false,
+        "expiry_estimated": false,
+        "expiry_source": "unavailable",
+        "has_affiliate_link": true,
+        "historical_deal_eligible": false,
+        "historical_discount_savings_toman": 0,
+        "history_checked_at": "2026-12-08T10:54:24.333963+00:00",
+        "history_days": 1,
+        "history_end_day": "2026-12-08",
+        "history_high_toman": 459000,
+        "history_low_toman": 459000,
+        "history_median_toman": 459000,
+        "history_source": "radar_daily_snapshots",
+        "history_stable_low_toman": null,
+        "history_start_day": "2026-12-08",
+        "history_status": "pending_history",
+        "image_url": "https://dkstatics-public.digikala.com/digikala-products/0e55590c5d871332fd583cc0a7422108a942bd71_1747826911.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90",
+        "market_price_advantage_pct": null,
+        "market_publish_blocked": false,
+        "market_status": "not_checked",
+        "market_value_status": "unknown",
+        "merchant": "دیجی‌کالا",
+        "offerchin_four_factor": {
+          "balanced_score": 53.61,
+          "dimensions": [
+            "live_demand",
+            "generality",
+            "discount_attractiveness"
+          ],
+          "discount_attractiveness": 45.44,
+          "discount_evidence": "live_retailer_markdown_only",
+          "generality": 44.0,
+          "generality_group": "pet_care",
+          "live_demand": 89.1,
+          "policy_version": "offerchin_three_factor_harmonic_v5",
+          "price_independent": true,
+          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
+          "scored_at": "2026-12-08T10:54:42.313422+00:00",
+          "weakest_factor_score": 44.0
+        },
+        "original_price": 599000,
+        "pct_above_stable_low": null,
+        "product_id": "dkp-19295237",
+        "product_url": "https://www.digikala.com/product/dkp-19295237/",
+        "promo_score": 17,
+        "publication_policy": "offerchin_three_factor_harmonic_v5",
+        "qualifies_as_deal": true,
+        "rating": 3.2,
+        "recent_review_growth_7d": 0,
+        "recent_review_growth_window": 0,
+        "review_count": 4,
+        "savings_toman": 140000,
+        "selection_bestseller_category_count": 1,
+        "selection_bestseller_rank": 9,
+        "selection_bestseller_rank_improvement": 0,
+        "selection_demand_evidence": "digikala_native_bestseller_rank",
+        "selection_demand_quality": "direct_relative_sales_rank_not_units_sold",
+        "selection_demand_scope": "digikala_store_only",
+        "selection_discount_band": "1%+",
+        "selection_discount_floor": 1,
+        "selection_fallback_mode": "normal",
+        "selection_four_factor": {
+          "balanced_score": 53.61,
+          "dimensions": [
+            "live_demand",
+            "generality",
+            "discount_attractiveness"
+          ],
+          "discount_attractiveness": 45.44,
+          "discount_evidence": "live_retailer_markdown_only",
+          "generality": 44.0,
+          "generality_group": "pet_care",
+          "live_demand": 89.1,
+          "policy_version": "offerchin_three_factor_harmonic_v5",
+          "price_independent": true,
+          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
+          "scored_at": "2026-12-08T10:54:42.313422+00:00",
+          "weakest_factor_score": 44.0
+        },
+        "selection_review_growth_evidence": "none",
+        "selection_value_evidence": "retailer_listed_markdown_only",
+        "sequence_number": 2279,
+        "title": "تی شرت آستین کوتاه دخترانه مدل گربه ها A35",
+        "variant_label": "سفید 2 تا 4 سال"
+      },
+      "platforms": {
+        "aparat": {
+          "attempts": 87,
+          "last_error": "selection_demand_evidence_missing_or_stale",
+          "next_attempt_at": "2026-12-09T10:37:15.263809+00:00",
+          "status": "failed"
+        },
+        "bale": {
+          "attempts": 87,
+          "last_error": "selection_demand_evidence_missing_or_stale",
+          "next_attempt_at": "2026-12-09T10:37:15.263809+00:00",
+          "status": "failed"
+        },
+        "eitaa": {
+          "attempts": 0,
+          "status": "pending"
+        },
+        "filo": {
+          "attempts": 0,
+          "status": "pending"
+        },
+        "rubika": {
+          "attempts": 0,
+          "status": "pending"
+        },
+        "telegram": {
+          "attempts": 87,
+          "last_error": "selection_demand_evidence_missing_or_stale",
+          "next_attempt_at": "2026-12-09T10:37:15.263809+00:00",
+          "status": "failed"
+        },
+        "youtube": {
+          "attempts": 87,
+          "last_error": "selection_demand_evidence_missing_or_stale",
+          "next_attempt_at": "2026-12-09T10:37:15.263809+00:00",
+          "status": "failed"
+        }
+      },
+      "product_id": "dkp-19295237",
+      "product_plan_cycle_id": "2026-12-08T23:21:19.178614+00:00",
+      "scheduled_at": "2026-12-09T00:13:42.303560+00:00",
+      "selected_at": "2026-12-08T10:54:48.075670+00:00",
+      "sequence_number": 2279,
+      "status": "stale_selection",
+      "updated_at": "2026-12-09T09:43:16.156977+00:00"
     }
   ],
   "content_delivery_last_enqueue_summary": {
@@ -42199,188 +42201,6 @@
       "scheduled_at": "2026-12-09T01:34:42.303560+00:00",
       "selected_at": "2026-12-08T10:54:48.075670+00:00",
       "sequence_number": 2281,
-      "status": "queued"
-    },
-    "dkp-19295237": {
-      "attempt_count": 87,
-      "content_id": "dkp-19295237",
-      "content_type": "product",
-      "last_attempt_at": "2026-12-09T09:37:15.263809+00:00",
-      "last_detail": "selection_demand_evidence_missing_or_stale",
-      "next_attempt_at": "2026-12-09T09:42:15.263809+00:00",
-      "payload": {
-        "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-19295237%2F",
-        "availability": "in_stock",
-        "availability_source": "digikala_api",
-        "caption_experiment_id": "offerchin-caption-v1",
-        "caption_variant": "B",
-        "catalog_best_selling_category_id": "9672",
-        "catalog_best_selling_category_name": "تی شرت دخترانه",
-        "catalog_best_selling_rank": 9,
-        "catalog_best_selling_ranks_by_category": {
-          "9672": {
-            "category_name": "تی شرت دخترانه",
-            "observed_at": "2026-12-07T23:01:23.452644+00:00",
-            "rank": 9,
-            "rank_history": [
-              {
-                "category_name": "تی شرت دخترانه",
-                "observed_at": "2026-12-07T23:01:23.452644+00:00",
-                "rank": 9
-              }
-            ]
-          }
-        },
-        "catalog_cycle_completed_at": "2026-12-08T05:00:58.115143+00:00",
-        "catalog_cycle_snapshot_rank": 918,
-        "catalog_rank_observed_at": "2026-12-07T23:01:23.452644+00:00",
-        "catalog_sort_mode": "best_selling",
-        "category": "fashion",
-        "checked_at": "2026-12-08T10:53:54.065649+00:00",
-        "click_count_30d": 0,
-        "content_id": "dkp-19295237",
-        "creative_experiment_id": "offerchin-creative-v1",
-        "creative_variant": "A",
-        "current_demand_verified": false,
-        "current_price": 459000,
-        "deal_expires_at": "",
-        "demand_observed_at": "",
-        "demand_signal_source": "",
-        "demand_window_hours": 0.0,
-        "discount_attractiveness_evidence": "live_retailer_markdown_only",
-        "discount_attractiveness_minimum_for_publication": 40.0,
-        "discount_attractiveness_score": 45.44,
-        "discount_percent": 23,
-        "discount_vs_30d_median_pct": 0,
-        "expiry_deadline_verified_directly": false,
-        "expiry_deadline_verified_from_site_card": false,
-        "expiry_estimated": false,
-        "expiry_source": "unavailable",
-        "has_affiliate_link": true,
-        "historical_deal_eligible": false,
-        "historical_discount_savings_toman": 0,
-        "history_checked_at": "2026-12-08T10:54:24.333963+00:00",
-        "history_days": 1,
-        "history_end_day": "2026-12-08",
-        "history_high_toman": 459000,
-        "history_low_toman": 459000,
-        "history_median_toman": 459000,
-        "history_source": "radar_daily_snapshots",
-        "history_stable_low_toman": null,
-        "history_start_day": "2026-12-08",
-        "history_status": "pending_history",
-        "image_url": "https://dkstatics-public.digikala.com/digikala-products/0e55590c5d871332fd583cc0a7422108a942bd71_1747826911.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90",
-        "market_price_advantage_pct": null,
-        "market_publish_blocked": false,
-        "market_status": "not_checked",
-        "market_value_status": "unknown",
-        "merchant": "دیجی‌کالا",
-        "offerchin_four_factor": {
-          "balanced_score": 53.61,
-          "dimensions": [
-            "live_demand",
-            "generality",
-            "discount_attractiveness"
-          ],
-          "discount_attractiveness": 45.44,
-          "discount_evidence": "live_retailer_markdown_only",
-          "generality": 44.0,
-          "generality_group": "pet_care",
-          "live_demand": 89.1,
-          "policy_version": "offerchin_three_factor_harmonic_v5",
-          "price_independent": true,
-          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
-          "scored_at": "2026-12-08T10:54:42.313422+00:00",
-          "weakest_factor_score": 44.0
-        },
-        "original_price": 599000,
-        "pct_above_stable_low": null,
-        "product_id": "dkp-19295237",
-        "product_url": "https://www.digikala.com/product/dkp-19295237/",
-        "promo_score": 17,
-        "publication_policy": "offerchin_three_factor_harmonic_v5",
-        "qualifies_as_deal": true,
-        "rating": 3.2,
-        "recent_review_growth_7d": 0,
-        "recent_review_growth_window": 0,
-        "review_count": 4,
-        "savings_toman": 140000,
-        "selection_bestseller_category_count": 1,
-        "selection_bestseller_rank": 9,
-        "selection_bestseller_rank_improvement": 0,
-        "selection_demand_evidence": "digikala_native_bestseller_rank",
-        "selection_demand_quality": "direct_relative_sales_rank_not_units_sold",
-        "selection_demand_scope": "digikala_store_only",
-        "selection_discount_band": "1%+",
-        "selection_discount_floor": 1,
-        "selection_fallback_mode": "normal",
-        "selection_four_factor": {
-          "balanced_score": 53.61,
-          "dimensions": [
-            "live_demand",
-            "generality",
-            "discount_attractiveness"
-          ],
-          "discount_attractiveness": 45.44,
-          "discount_evidence": "live_retailer_markdown_only",
-          "generality": 44.0,
-          "generality_group": "pet_care",
-          "live_demand": 89.1,
-          "policy_version": "offerchin_three_factor_harmonic_v5",
-          "price_independent": true,
-          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
-          "scored_at": "2026-12-08T10:54:42.313422+00:00",
-          "weakest_factor_score": 44.0
-        },
-        "selection_review_growth_evidence": "none",
-        "selection_value_evidence": "retailer_listed_markdown_only",
-        "sequence_number": 2279,
-        "title": "تی شرت آستین کوتاه دخترانه مدل گربه ها A35",
-        "variant_label": "سفید 2 تا 4 سال"
-      },
-      "platforms": {
-        "aparat": {
-          "attempts": 87,
-          "last_error": "selection_demand_evidence_missing_or_stale",
-          "next_attempt_at": "2026-12-09T10:37:15.263809+00:00",
-          "status": "failed"
-        },
-        "bale": {
-          "attempts": 87,
-          "last_error": "selection_demand_evidence_missing_or_stale",
-          "next_attempt_at": "2026-12-09T10:37:15.263809+00:00",
-          "status": "failed"
-        },
-        "eitaa": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "filo": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "rubika": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "telegram": {
-          "attempts": 87,
-          "last_error": "selection_demand_evidence_missing_or_stale",
-          "next_attempt_at": "2026-12-09T10:37:15.263809+00:00",
-          "status": "failed"
-        },
-        "youtube": {
-          "attempts": 87,
-          "last_error": "selection_demand_evidence_missing_or_stale",
-          "next_attempt_at": "2026-12-09T10:37:15.263809+00:00",
-          "status": "failed"
-        }
-      },
-      "product_id": "dkp-19295237",
-      "product_plan_cycle_id": "2026-12-08T23:21:19.178614+00:00",
-      "scheduled_at": "2026-12-09T00:13:42.303560+00:00",
-      "selected_at": "2026-12-08T10:54:48.075670+00:00",
-      "sequence_number": 2279,
       "status": "queued"
     },
     "dkp-20748070": {
@@ -116420,7 +116240,7 @@
       "content_id": "editorial:measure-room-size",
       "content_type": "editorial",
       "delivery_duration_seconds": 2.1,
-      "delivery_started_at": "2026-12-09T09:41:20.835952+00:00",
+      "delivery_started_at": "2026-12-09T09:43:18.727740+00:00",
       "next_attempt_at": "2026-11-18T03:07:19.173867+00:00",
       "payload": {
         "body": "برای وسایل خانه، ابتدا فضای نصب و مسیر عبور کالا را اندازه بگیر. عرض در، راه‌پله، آسانسور و محل قرارگیری را هم حساب کن. به ابعاد بسته‌بندی و خود محصول توجه کن؛ عکس‌ها همیشه مقیاس واقعی را نشان نمی‌دهند.",
@@ -486700,6 +486520,13 @@
       "reason": "catalog_snapshot_candidate_stale",
       "rejected_at": "2026-11-15T20:18:03.400685+00:00",
       "retry_after": "2026-11-15T20:38:03.400685+00:00"
+    },
+    "dkp-19295237": {
+      "current_price": 459000,
+      "original_price": 599000,
+      "reason": "selection_demand_evidence_missing_or_stale",
+      "rejected_at": "2026-12-09T09:43:16.156977+00:00",
+      "retry_after": "2026-12-09T10:03:16.156977+00:00"
     },
     "dkp-19924982": {
       "current_price": 39126350,
