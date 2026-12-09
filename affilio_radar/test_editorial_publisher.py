@@ -718,6 +718,59 @@ class EditorialPublisherTests(unittest.TestCase):
         self.assertIsNotNone(entry)
         self.assertEqual(entry["status"], "queued")
 
+    def test_video_only_editorial_retry_does_not_block_new_channel_editorial(self):
+        old_item = editorial_item("old-video-retry", "purchase-planning")
+        old_id = "editorial:old-video-retry"
+        old_editorial = {
+            "content_id": old_id,
+            "sequence_number": 10,
+            "status": "partial",
+            "scheduled_at": (NOW - timedelta(days=1)).isoformat(),
+            "related_product_id": "dkp-old-related",
+            "payload": old_item,
+            "photo_slot_attempted_at": (NOW - timedelta(days=1)).isoformat(),
+            "platforms": {
+                "telegram": {"status": "sent", "message_id": "tg-old"},
+                "bale": {"status": "sent", "message_id": "bale-old"},
+                "rubika": {"status": "sent", "message_id": "rubika-old"},
+                "eitaa": {"status": "not_connected"},
+                "youtube": {"status": "pending", "attempts": 0},
+                "aparat": {"status": "not_connected"},
+                "filo": {"status": "manual_review"},
+            },
+        }
+        next_product = {
+            "content_type": "product",
+            "status": "queued",
+            "scheduled_at": (NOW + timedelta(hours=2)).isoformat(),
+            "payload": {"product_id": "dkp-next", "title": "گوشی هوشمند"},
+            "platforms": {"telegram": {"status": "pending"}, "bale": {"status": "pending"}},
+        }
+        state = {
+            "last_channel_published_at": (NOW - timedelta(hours=1)).isoformat(),
+            "editorial_delivery_history": [{
+                "editorial_id": "older-confirmed",
+                "published_at": (NOW - timedelta(days=2)).isoformat(),
+                "destinations": {"telegram": {"status": "sent", "message_id": "tg-older"}},
+            }],
+            "editorial_delivery_queue": {old_id: old_editorial},
+            "content_delivery_queue": {"dkp-next": next_product},
+        }
+        add_confirmed_product_posts(state, count=6)
+
+        self.assertTrue(_channel_spacing_guard_applies(state))
+        entry = queue_editorial_if_due(
+            state,
+            [editorial_item("new-channel-editorial")],
+            now=NOW,
+            pending_destinations=("telegram", "bale", "rubika", "eitaa"),
+        )
+
+        self.assertIsNotNone(entry)
+        self.assertEqual(entry["payload"]["editorial_id"], "new-channel-editorial")
+        self.assertIn(old_id, state["editorial_delivery_queue"])
+        self.assertEqual(old_editorial["platforms"]["youtube"]["status"], "pending")
+
     def test_related_editorial_uses_shared_slot_before_its_product(self):
         product_at = NOW + timedelta(hours=2)
         product = {
