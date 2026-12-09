@@ -466,7 +466,7 @@ def queue_editorial_if_due(
     bank: list[dict],
     *,
     now: datetime | None = None,
-    mode: str = "channels",
+    mode: str = "all",
 ) -> dict | None:
     """Reserve one reviewed editorial inside the shared channel sequence after six products.
 
@@ -479,9 +479,18 @@ def queue_editorial_if_due(
     if current.tzinfo is None:
         current = current.replace(tzinfo=timezone.utc)
     current = current.astimezone(timezone.utc)
-    if mode not in {"channels", "videos"}:
-        raise ValueError("mode_must_be_channels_or_videos")
-    lane_destinations = CHANNEL_DESTINATIONS if mode == "channels" else VIDEO_DESTINATIONS
+    if mode not in {"channels", "videos", "all"}:
+        raise ValueError("mode_must_be_channels_videos_or_all")
+    lane_destinations = (
+        CHANNEL_DESTINATIONS if mode == "channels"
+        else VIDEO_DESTINATIONS if mode == "videos"
+        else tuple(PLATFORM_NAMES)
+    )
+    other_lane_destinations = (
+        VIDEO_DESTINATIONS if mode == "channels"
+        else CHANNEL_DESTINATIONS if mode == "videos"
+        else ()
+    )
 
     active = _active_editorial_entries(state)
     product_queue = state.get("content_delivery_queue")
@@ -520,17 +529,23 @@ def queue_editorial_if_due(
                 and _editorial_photo_delivery_started(queued_editorial)
             ):
                 if _has_pending_editorial_destinations(queued_editorial, lane_destinations):
-                    # Resume only the selected lane. A pending YouTube/Aparat/Filo
+                    # Resume only destinations in the selected lane. A pending video
                     # upload must never occupy the next photo-channel editorial slot.
                     valid_active.append(queued_editorial)
-                else:
-                    # Preserve the event for its other independent lane, but do not
-                    # return it to a worker whose destinations are already terminal.
+                    continue
+                if (
+                    other_lane_destinations
+                    and _has_pending_editorial_destinations(queued_editorial, other_lane_destinations)
+                ):
+                    # Keep the independent lane's retry alive, but let this worker
+                    # plan or deliver its own next slot.
                     print(
-                        "EDITORIAL_LANE_ALREADY_TERMINAL "
+                        "EDITORIAL_OTHER_LANE_PENDING "
                         f"mode={mode} content_id={queued_editorial.get('content_id')}"
                     )
-                continue
+                    continue
+                # Both delivery lanes are terminal. Fall through so stale or expired
+                # reservations can be removed instead of lingering forever.
             product_payload = (
                 product_entry.get("payload")
                 if isinstance(product_entry, dict) and isinstance(product_entry.get("payload"), dict)
