@@ -1844,6 +1844,63 @@ class AffilioRadarTests(unittest.TestCase):
             )
             self.assertIn("dkp-video-ready", saved["published"])
 
+    def test_video_only_editorial_retry_does_not_pin_channel_editorial_wakeup(self):
+        now = datetime(2026, 12, 9, 10, 0, tzinfo=timezone.utc)
+        product_at = now + timedelta(hours=2)
+        state = {
+            "last_channel_published_at": now.isoformat(),
+            "content_delivery_queue": {
+                "dkp-next-product": {
+                    "content_type": "product",
+                    "status": "queued",
+                    "scheduled_at": product_at.isoformat(),
+                    "platforms": {
+                        "telegram": {"status": "pending"},
+                        "bale": {"status": "pending"},
+                    },
+                },
+            },
+            "editorial_delivery_queue": {
+                "editorial:legacy-video-only": {
+                    "content_id": "editorial:legacy-video-only",
+                    "status": "partial",
+                    "scheduled_at": (now - timedelta(days=21)).isoformat(),
+                    "platforms": {
+                        "telegram": {"status": "sent", "message_id": "tg-old"},
+                        "bale": {"status": "sent", "message_id": "bale-old"},
+                        "rubika": {"status": "sent", "message_id": "rubika-old"},
+                        "eitaa": {"status": "not_connected"},
+                        "youtube": {"status": "pending"},
+                        "aparat": {"status": "not_connected"},
+                        "filo": {"status": "manual_review"},
+                    },
+                },
+            },
+            "published": {
+                f"dkp-{index + 1}": {
+                    "ts": (now - timedelta(hours=1)).timestamp(),
+                    "delivery_status": {"telegram": "sent"},
+                }
+                for index in range(7)
+            },
+        }
+
+        compact = radar_module.build_video_upload_dispatch_state(state, now=now)
+
+        self.assertEqual(compact["editorial_channel_queue"], [])
+        self.assertEqual(
+            compact["next_editorial_planning_at"],
+            (
+                now + timedelta(
+                    seconds=channel_post_interval_seconds("editorial-planning:dkp-next-product")
+                )
+            ).isoformat(),
+        )
+        self.assertEqual(
+            compact["editorial_video_queue"][0]["content_id"],
+            "editorial:legacy-video-only",
+        )
+
     def test_video_dispatch_state_does_not_keep_channel_slot_due_for_video_backlog(self):
         now = datetime(2026, 11, 15, 18, 0, tzinfo=timezone.utc)
         state = {
