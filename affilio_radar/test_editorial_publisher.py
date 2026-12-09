@@ -718,6 +718,83 @@ class EditorialPublisherTests(unittest.TestCase):
         self.assertIsNotNone(entry)
         self.assertEqual(entry["status"], "queued")
 
+    def test_pending_editorial_video_does_not_hold_back_next_channel_editorial_post(self):
+        previous = editorial_item("previous-guide", "purchase-planning")
+        current = editorial_item("next-guide", "device-compatibility")
+        previous_id = "editorial:previous-guide"
+        published_at = NOW - timedelta(hours=2)
+        state = {
+            "last_channel_published_at": (NOW - timedelta(minutes=20)).isoformat(),
+            "published": {},
+            "content_delivery_queue": {
+                "dkp-next": {
+                    "content_type": "product",
+                    "status": "queued",
+                    "scheduled_at": (NOW + timedelta(hours=2)).isoformat(),
+                    "payload": {
+                        "product_id": "dkp-next",
+                        "title": "گوشی هوشمند",
+                        "offerchin_four_factor": {"generality_group": "mobile_productivity"},
+                    },
+                    "platforms": {
+                        "telegram": {"status": "pending"},
+                        "bale": {"status": "pending"},
+                    },
+                }
+            },
+            "editorial_delivery_history": [{
+                "content_id": previous_id,
+                "editorial_id": "previous-guide",
+                "published_at": published_at.isoformat(),
+                "topic": previous["topic"],
+                "title": previous["title"],
+                "body": previous["body"],
+                "destinations": {
+                    "telegram": {"status": "sent", "message_id": "tg-old"},
+                    "bale": {"status": "sent", "message_id": "bale-old"},
+                    "rubika": {"status": "sent", "message_id": "rubika-old"},
+                    "eitaa": {"status": "not_connected"},
+                },
+            }],
+            "editorial_delivery_queue": {
+                previous_id: {
+                    "content_id": previous_id,
+                    "content_type": "editorial",
+                    "sequence_number": 1554,
+                    "status": "partial",
+                    "scheduled_at": (NOW - timedelta(days=1)).isoformat(),
+                    "next_attempt_at": (NOW - timedelta(days=1)).isoformat(),
+                    "related_product_id": "dkp-previous",
+                    "payload": {
+                        **previous,
+                        "content_type": "editorial",
+                        "content_id": previous_id,
+                    },
+                    "platforms": {
+                        "telegram": {"status": "sent", "message_id": "tg-old"},
+                        "bale": {"status": "sent", "message_id": "bale-old"},
+                        "rubika": {"status": "sent", "message_id": "rubika-old"},
+                        "eitaa": {"status": "not_connected"},
+                        "youtube": {"status": "pending"},
+                        "aparat": {"status": "not_connected"},
+                        "filo": {"status": "manual_review"},
+                    },
+                }
+            },
+        }
+        add_confirmed_product_posts(state, count=6, published_at=NOW - timedelta(minutes=50))
+
+        with patch("editorial_publisher.refresh_unpublished_selections"):
+            entry = queue_editorial_if_due(
+                state, [previous, current], now=NOW, mode="channels"
+            )
+
+        self.assertIsNotNone(entry)
+        self.assertEqual(entry["content_id"], "editorial:next-guide")
+        self.assertIn(previous_id, state["editorial_delivery_queue"])
+        self.assertEqual(state["editorial_delivery_queue"][previous_id]["platforms"]["youtube"]["status"], "pending")
+        self.assertEqual(entry["payload"]["topic"], "device-compatibility")
+
     def test_related_editorial_uses_shared_slot_before_its_product(self):
         product_at = NOW + timedelta(hours=2)
         product = {
