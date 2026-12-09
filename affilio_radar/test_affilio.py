@@ -13,7 +13,7 @@ from urllib.parse import parse_qs, urlsplit
 import affilio_radar as radar_module
 from PIL import Image, ImageDraw
 from offerchin_copy import MEMBERSHIP_BUTTON_TEXT, purchase_action_label
-from publication_policy import MIN_CHANNEL_POST_INTERVAL_SECONDS, channel_post_interval_seconds
+from publication_policy import MIN_CHANNEL_POST_INTERVAL_SECONDS, PRODUCTS_PER_EDITORIAL_POST, channel_post_interval_seconds
 
 from affilio_radar import (
     safe_product_url,
@@ -1691,7 +1691,7 @@ class AffilioRadarTests(unittest.TestCase):
                 "ts": (now - timedelta(hours=1)).timestamp(),
                 "delivery_status": {"telegram": "sent"},
             }
-            for index in range(6)
+            for index in range(PRODUCTS_PER_EDITORIAL_POST)
         }
         compact = radar_module.build_video_upload_dispatch_state(state, now=now)
         self.assertEqual(
@@ -1722,7 +1722,7 @@ class AffilioRadarTests(unittest.TestCase):
                 "ts": (now - timedelta(hours=1)).timestamp(),
                 "delivery_status": {"telegram": "sent"},
             }
-            for index in range(6)
+            for index in range(PRODUCTS_PER_EDITORIAL_POST)
         }
         compact = radar_module.build_video_upload_dispatch_state(state, now=now)
         self.assertEqual(
