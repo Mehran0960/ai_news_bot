@@ -3407,7 +3407,7 @@ PR #251 با commit ادغام `52ae2e4af60690f090c6db07a6156339c766ffd0` وار
 
 **تغییر/اقدام:** ثابت سیاست از ۶ به ۷ محصول تغییر کرد. مسیر انتخاب تحریریهٔ کانالی اکنون retryهای مستقل YouTube/Aparat/Filo را مانع انتخاب مطلب کانالی بعدی نمی‌داند؛ صف ویدئو برای workflow ویدئو باقی می‌ماند. اگر ناشر اصلی محصول سررسیدشده را به‌دلیل رد اعتبارسنجی زنده منتشر نکند، زمان‌بند می‌تواند مطلب تحریریهٔ معتبر و مرتبط را در نوبت بعدی قرار دهد و retry محصول را با رعایت فاصلهٔ مشترک ۳۶ دقیقه‌ای یا بیشتر پشت آن منتقل کند. هیچ‌یک از گیت‌های تقاضای زنده، قیمت، موجودی، لینک افیلیت، منبع/ادعا و بازبینی تحریریه حذف یا تضعیف نشده‌اند.
 
-**فایل‌ها/سامانه‌ها:** `affilio_radar/publication_policy.py`، `affilio_radar/editorial_publisher.py`، `affilio_radar/test_editorial_publisher.py`، `docs/OFFERCHIN_DIGIKALA_MAG_SOURCE_POLICY_FA.md`، این handbook و `docs/CHANGELOG_FA.md`.
+**فایل‌ها/سامانه‌ها:** `affilio_radar/publication_policy.py`، `affilio_radar/editorial_publisher.py`، `affilio_radar/test_editorial_publisher.py`، `docs/OFFERCHIN_DIGIKALA_MAG_SOURCE_POLICY_FA.md`، `.github/workflows/offerchin-editorial-contract.yml`، این handbook و `docs/CHANGELOG_FA.md`.
 
 **آزمون و نتیجه:** آزمون‌های رگرسیون برای آستانهٔ هفت محصول، بازیابی نوبت overdue و بی‌اثر بودن retry ویدئویی بر صف کانالی اضافه شده‌اند. اجرای CI مربوط به PR #276 در حال اجراست؛ تا دریافت نتیجهٔ نهایی، موفقیت آزمون‌ها یا انتشار عمومی جدید ادعا نمی‌شود.
 
