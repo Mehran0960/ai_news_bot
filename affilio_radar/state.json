@@ -4368,187 +4368,6 @@
   "content_delivery_history": [
     {
       "attempt_count": 1,
-      "content_id": "dkp-8933967",
-      "content_type": "product",
-      "last_attempt_at": "2026-12-04T18:01:40.203911+00:00",
-      "last_detail": "telegram=sent,bale=sent,rubika=sent,eitaa=not_connected",
-      "next_attempt_at": "2026-12-04T18:01:07.635064+00:00",
-      "payload": {
-        "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-8933967%2F",
-        "availability": "in_stock",
-        "availability_source": "digikala_api",
-        "brand": "نشر خوب",
-        "caption_experiment_id": "offerchin-caption-v1",
-        "caption_variant": "B",
-        "catalog_best_selling_category_id": "11601",
-        "catalog_best_selling_category_name": "کتاب سینما و تئاتر",
-        "catalog_best_selling_rank": 9,
-        "catalog_best_selling_ranks_by_category": {
-          "11601": {
-            "category_name": "کتاب سینما و تئاتر",
-            "observed_at": "2026-12-04T07:05:39.111593+00:00",
-            "rank": 9,
-            "rank_history": [
-              {
-                "category_name": "کتاب سینما و تئاتر",
-                "observed_at": "2026-12-04T07:05:39.111593+00:00",
-                "rank": 9
-              }
-            ]
-          }
-        },
-        "catalog_cycle_completed_at": "2026-12-04T08:13:25.496592+00:00",
-        "catalog_cycle_snapshot_rank": 731,
-        "catalog_rank_observed_at": "2026-12-04T07:05:39.111593+00:00",
-        "catalog_sort_mode": "best_selling",
-        "category": "books_stationery",
-        "checked_at": "2026-12-04T12:20:15.454847+00:00",
-        "click_count_30d": 0,
-        "content_id": "dkp-8933967",
-        "creative_experiment_id": "offerchin-creative-v1",
-        "creative_variant": "B",
-        "current_demand_verified": false,
-        "current_price": 176000,
-        "deal_expires_at": "",
-        "demand_observed_at": "",
-        "demand_signal_source": "",
-        "demand_window_hours": 0,
-        "discount_attractiveness_evidence": "live_retailer_markdown_only",
-        "discount_attractiveness_minimum_for_publication": 40.0,
-        "discount_attractiveness_score": 57.47,
-        "discount_percent": 45,
-        "discount_vs_30d_median_pct": 0,
-        "expiry_deadline_verified_directly": false,
-        "expiry_deadline_verified_from_site_card": false,
-        "expiry_estimated": false,
-        "expiry_source": "unavailable",
-        "has_affiliate_link": true,
-        "historical_deal_eligible": false,
-        "historical_discount_savings_toman": 0,
-        "history_checked_at": "2026-12-04T12:20:50.547055+00:00",
-        "history_days": 1,
-        "history_end_day": "2026-12-04",
-        "history_high_toman": 176000,
-        "history_low_toman": 176000,
-        "history_median_toman": 176000,
-        "history_source": "radar_daily_snapshots",
-        "history_stable_low_toman": null,
-        "history_start_day": "2026-12-04",
-        "history_status": "pending_history",
-        "image_url": "https://dkstatics-public.digikala.com/digikala-products/44ecf6ce10ba5c8caeccae58f23c61d6356c72c5_1657097604.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90",
-        "market_price_advantage_pct": null,
-        "market_publish_blocked": false,
-        "market_status": "not_checked",
-        "market_value_status": "unknown",
-        "merchant": "دیجی‌کالا",
-        "offerchin_four_factor": {
-          "balanced_score": 70.4,
-          "dimensions": [
-            "live_demand",
-            "generality",
-            "discount_attractiveness"
-          ],
-          "discount_attractiveness": 57.47,
-          "discount_evidence": "live_retailer_markdown_only",
-          "generality": 68.0,
-          "generality_group": "books_learning",
-          "live_demand": 95.18,
-          "policy_version": "offerchin_three_factor_harmonic_v5",
-          "price_independent": true,
-          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
-          "scored_at": "2026-12-04T12:21:00.469812+00:00",
-          "weakest_factor_score": 57.47
-        },
-        "original_price": 320000,
-        "pct_above_stable_low": null,
-        "product_id": "dkp-8933967",
-        "product_url": "https://www.digikala.com/product/dkp-8933967/",
-        "promo_score": 32,
-        "publication_policy": "offerchin_three_factor_harmonic_v5",
-        "qualifies_as_deal": true,
-        "recent_review_growth_7d": 0,
-        "recent_review_growth_window": 0,
-        "savings_toman": 144000,
-        "selection_bestseller_category_count": 1,
-        "selection_bestseller_rank": 9,
-        "selection_bestseller_rank_improvement": 0,
-        "selection_demand_evidence": "digikala_native_bestseller_rank",
-        "selection_demand_quality": "direct_relative_sales_rank_not_units_sold",
-        "selection_demand_scope": "digikala_store_only",
-        "selection_discount_band": "1%+",
-        "selection_discount_floor": 1,
-        "selection_fallback_mode": "normal",
-        "selection_four_factor": {
-          "balanced_score": 70.4,
-          "dimensions": [
-            "live_demand",
-            "generality",
-            "discount_attractiveness"
-          ],
-          "discount_attractiveness": 57.47,
-          "discount_evidence": "live_retailer_markdown_only",
-          "generality": 68.0,
-          "generality_group": "books_learning",
-          "live_demand": 95.18,
-          "policy_version": "offerchin_three_factor_harmonic_v5",
-          "price_independent": true,
-          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
-          "scored_at": "2026-12-04T12:21:00.469812+00:00",
-          "weakest_factor_score": 57.47
-        },
-        "selection_review_growth_evidence": "none",
-        "selection_value_evidence": "retailer_listed_markdown_only",
-        "sequence_number": 2144,
-        "title": "کتاب سایه ها اثر ری کارنی نشر خوب"
-      },
-      "platforms": {
-        "aparat": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "bale": {
-          "attempt_started_at": "2026-12-04T18:01:40.203911+00:00",
-          "attempts": 1,
-          "status": "sent",
-          "updated_at": "2026-12-04T18:01:49.126600+00:00"
-        },
-        "eitaa": {
-          "attempts": 0,
-          "last_error": "credentials_not_configured",
-          "status": "not_connected",
-          "updated_at": "2026-12-04T18:01:40.203911+00:00"
-        },
-        "filo": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "rubika": {
-          "attempt_started_at": "2026-12-04T18:01:40.203911+00:00",
-          "attempts": 1,
-          "status": "sent",
-          "updated_at": "2026-12-04T18:01:54.937798+00:00"
-        },
-        "telegram": {
-          "attempt_started_at": "2026-12-04T18:01:40.203911+00:00",
-          "attempts": 1,
-          "status": "sent",
-          "updated_at": "2026-12-04T18:01:48.540061+00:00"
-        },
-        "youtube": {
-          "attempts": 0,
-          "status": "pending"
-        }
-      },
-      "product_id": "dkp-8933967",
-      "product_plan_cycle_id": "2026-12-04T13:41:37.858855+00:00",
-      "scheduled_at": "2026-12-04T18:01:07.635064+00:00",
-      "selected_at": "2026-12-04T12:21:07.997871+00:00",
-      "sequence_number": 2144,
-      "status": "published",
-      "updated_at": "2026-12-04T18:01:55.765601+00:00"
-    },
-    {
-      "attempt_count": 1,
       "content_id": "dkp-17238209",
       "content_type": "product",
       "last_attempt_at": "2026-12-04T18:41:10.161277+00:00",
@@ -40943,6 +40762,193 @@
       "sequence_number": 2352,
       "status": "published",
       "updated_at": "2026-12-10T18:49:04.487782+00:00"
+    },
+    {
+      "attempt_count": 1,
+      "content_id": "dkp-37948",
+      "content_type": "product",
+      "last_attempt_at": "2026-12-10T19:29:20.861744+00:00",
+      "last_detail": "telegram=sent,bale=sent,rubika=sent,eitaa=not_connected",
+      "next_attempt_at": "2026-12-10T19:28:04.486448+00:00",
+      "payload": {
+        "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-37948%2F",
+        "availability": "in_stock",
+        "availability_source": "digikala_api",
+        "brand": "نشر ماهی",
+        "caption_experiment_id": "offerchin-caption-v1",
+        "caption_variant": "A",
+        "catalog_best_selling_category_id": "10563",
+        "catalog_best_selling_category_name": "کتاب رمان و ادبیات داستانی و نمایشی",
+        "catalog_best_selling_rank": 3,
+        "catalog_best_selling_ranks_by_category": {
+          "10563": {
+            "category_name": "کتاب رمان و ادبیات داستانی و نمایشی",
+            "observed_at": "2026-12-10T06:01:20.641868+00:00",
+            "rank": 3,
+            "rank_history": [
+              {
+                "category_name": "کتاب رمان و ادبیات داستانی و نمایشی",
+                "observed_at": "2026-12-10T06:01:20.641868+00:00",
+                "rank": 3
+              }
+            ]
+          }
+        },
+        "catalog_cycle_completed_at": "2026-12-10T11:41:22.609363+00:00",
+        "catalog_cycle_snapshot_rank": 287,
+        "catalog_rank_observed_at": "2026-12-10T06:01:20.641868+00:00",
+        "catalog_sort_mode": "best_selling",
+        "category": "books_stationery",
+        "checked_at": "2026-12-10T17:07:55.675226+00:00",
+        "click_count_30d": 0,
+        "content_id": "dkp-37948",
+        "creative_experiment_id": "offerchin-creative-v1",
+        "creative_variant": "A",
+        "current_demand_verified": false,
+        "current_price": 180300,
+        "deal_expires_at": "",
+        "demand_observed_at": "",
+        "demand_signal_source": "",
+        "demand_window_hours": 0.0,
+        "discount_attractiveness_evidence": "fresh_independent_history_or_market",
+        "discount_attractiveness_minimum_for_publication": 40.0,
+        "discount_attractiveness_score": 74.07,
+        "discount_percent": 45,
+        "discount_vs_30d_median_pct": 20,
+        "expiry_deadline_verified_directly": false,
+        "expiry_deadline_verified_from_site_card": false,
+        "expiry_estimated": false,
+        "expiry_source": "unavailable",
+        "has_affiliate_link": true,
+        "historical_deal_eligible": true,
+        "historical_discount_savings_toman": 46200,
+        "history_checked_at": "2026-12-10T17:09:28.541127+00:00",
+        "history_days": 30,
+        "history_end_day": "1405/09/18",
+        "history_high_toman": 278600,
+        "history_last_price_toman": 210770,
+        "history_low_toman": 159440,
+        "history_match_delta_pct": 17,
+        "history_median_toman": 226500,
+        "history_source": "digikala_price_chart",
+        "history_stable_low_toman": 172780,
+        "history_start_day": "1405/08/19",
+        "history_status": "verified",
+        "history_variant": "",
+        "history_variant_match": "closest_price",
+        "image_url": "https://dkstatics-public.digikala.com/digikala-products/15708edb3b23973f5d32b8c6ad4232b461f55e78_1658316575.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90",
+        "market_price_advantage_pct": null,
+        "market_publish_blocked": false,
+        "market_status": "not_checked",
+        "market_value_status": "unknown",
+        "merchant": "دیجی‌کالا",
+        "offerchin_four_factor": {
+          "balanced_score": 76.25,
+          "dimensions": [
+            "live_demand",
+            "generality",
+            "discount_attractiveness"
+          ],
+          "discount_attractiveness": 74.07,
+          "discount_evidence": "fresh_independent_history_or_market",
+          "generality": 68.0,
+          "generality_group": "books_learning",
+          "live_demand": 89.79,
+          "policy_version": "offerchin_three_factor_harmonic_v5",
+          "price_independent": true,
+          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
+          "scored_at": "2026-12-10T17:09:50.581450+00:00",
+          "weakest_factor_score": 68.0
+        },
+        "original_price": 330000,
+        "pct_above_stable_low": 4,
+        "product_id": "dkp-37948",
+        "product_url": "https://www.digikala.com/product/dkp-37948/",
+        "promo_score": 32,
+        "publication_policy": "offerchin_three_factor_harmonic_v5",
+        "qualifies_as_deal": true,
+        "rating": 4.53,
+        "recent_review_growth_7d": 0,
+        "recent_review_growth_window": 0,
+        "review_count": 1440,
+        "savings_toman": 149700,
+        "selection_bestseller_category_count": 1,
+        "selection_bestseller_rank": 3,
+        "selection_bestseller_rank_improvement": 0,
+        "selection_demand_evidence": "digikala_native_bestseller_rank",
+        "selection_demand_quality": "direct_relative_sales_rank_not_units_sold",
+        "selection_demand_scope": "digikala_store_only",
+        "selection_discount_band": "1%+",
+        "selection_discount_floor": 1,
+        "selection_fallback_mode": "normal",
+        "selection_four_factor": {
+          "balanced_score": 76.25,
+          "dimensions": [
+            "live_demand",
+            "generality",
+            "discount_attractiveness"
+          ],
+          "discount_attractiveness": 74.07,
+          "discount_evidence": "fresh_independent_history_or_market",
+          "generality": 68.0,
+          "generality_group": "books_learning",
+          "live_demand": 89.79,
+          "policy_version": "offerchin_three_factor_harmonic_v5",
+          "price_independent": true,
+          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
+          "scored_at": "2026-12-10T17:09:50.581450+00:00",
+          "weakest_factor_score": 68.0
+        },
+        "selection_review_growth_evidence": "none",
+        "selection_value_evidence": "independently_verified",
+        "sequence_number": 2353,
+        "title": "کتاب شب های روشن اثر فیودور داستایفسکی نشر ماهی"
+      },
+      "platforms": {
+        "aparat": {
+          "attempts": 0,
+          "status": "pending"
+        },
+        "bale": {
+          "attempt_started_at": "2026-12-10T19:29:20.861744+00:00",
+          "attempts": 1,
+          "status": "sent",
+          "updated_at": "2026-12-10T19:29:26.997841+00:00"
+        },
+        "eitaa": {
+          "attempts": 0,
+          "last_error": "credentials_not_configured",
+          "status": "not_connected",
+          "updated_at": "2026-12-10T19:29:20.861744+00:00"
+        },
+        "filo": {
+          "attempts": 0,
+          "status": "pending"
+        },
+        "rubika": {
+          "attempt_started_at": "2026-12-10T19:29:20.861744+00:00",
+          "attempts": 1,
+          "status": "sent",
+          "updated_at": "2026-12-10T19:29:30.472405+00:00"
+        },
+        "telegram": {
+          "attempt_started_at": "2026-12-10T19:29:20.861744+00:00",
+          "attempts": 1,
+          "status": "sent",
+          "updated_at": "2026-12-10T19:29:26.659156+00:00"
+        },
+        "youtube": {
+          "attempts": 0,
+          "status": "pending"
+        }
+      },
+      "product_id": "dkp-37948",
+      "product_plan_cycle_id": "2026-12-10T18:41:19.243277+00:00",
+      "scheduled_at": "2026-12-10T19:28:04.486448+00:00",
+      "selected_at": "2026-12-10T17:09:55.333424+00:00",
+      "sequence_number": 2353,
+      "status": "published",
+      "updated_at": "2026-12-10T19:29:30.892991+00:00"
     }
   ],
   "content_delivery_last_enqueue_summary": {
@@ -40957,7 +40963,7 @@
       "attempt_count": 0,
       "content_id": "dkp-13251085",
       "content_type": "product",
-      "next_attempt_at": "2026-12-10T20:09:04.486448+00:00",
+      "next_attempt_at": "2026-12-10T20:59:30.891963+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-13251085%2F",
         "availability": "in_stock",
@@ -41143,7 +41149,7 @@
       },
       "product_id": "dkp-13251085",
       "product_plan_cycle_id": "2026-12-10T18:41:19.243277+00:00",
-      "scheduled_at": "2026-12-10T20:09:04.486448+00:00",
+      "scheduled_at": "2026-12-10T20:59:30.891963+00:00",
       "selected_at": "2026-12-10T17:09:55.333424+00:00",
       "sequence_number": 2354,
       "status": "queued"
@@ -41152,7 +41158,7 @@
       "attempt_count": 0,
       "content_id": "dkp-22552460",
       "content_type": "product",
-      "next_attempt_at": "2026-12-10T21:21:04.486448+00:00",
+      "next_attempt_at": "2026-12-10T22:11:30.891963+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-22552460%2F",
         "availability": "in_stock",
@@ -41316,7 +41322,7 @@
       },
       "product_id": "dkp-22552460",
       "product_plan_cycle_id": "2026-12-10T18:41:19.243277+00:00",
-      "scheduled_at": "2026-12-10T21:21:04.486448+00:00",
+      "scheduled_at": "2026-12-10T22:11:30.891963+00:00",
       "selected_at": "2026-12-10T17:09:55.333424+00:00",
       "sequence_number": 2356,
       "status": "queued"
@@ -41325,7 +41331,7 @@
       "attempt_count": 0,
       "content_id": "dkp-3745772",
       "content_type": "product",
-      "next_attempt_at": "2026-12-10T20:45:04.486448+00:00",
+      "next_attempt_at": "2026-12-10T21:35:30.891963+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-3745772%2F",
         "availability": "in_stock",
@@ -41488,185 +41494,9 @@
       },
       "product_id": "dkp-3745772",
       "product_plan_cycle_id": "2026-12-10T18:41:19.243277+00:00",
-      "scheduled_at": "2026-12-10T20:45:04.486448+00:00",
+      "scheduled_at": "2026-12-10T21:35:30.891963+00:00",
       "selected_at": "2026-12-10T17:09:55.333424+00:00",
       "sequence_number": 2355,
-      "status": "queued"
-    },
-    "dkp-37948": {
-      "attempt_count": 0,
-      "content_id": "dkp-37948",
-      "content_type": "product",
-      "next_attempt_at": "2026-12-10T19:28:04.486448+00:00",
-      "payload": {
-        "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-37948%2F",
-        "availability": "in_stock",
-        "availability_source": "digikala_api",
-        "brand": "نشر ماهی",
-        "caption_experiment_id": "offerchin-caption-v1",
-        "caption_variant": "A",
-        "catalog_best_selling_category_id": "10563",
-        "catalog_best_selling_category_name": "کتاب رمان و ادبیات داستانی و نمایشی",
-        "catalog_best_selling_rank": 3,
-        "catalog_best_selling_ranks_by_category": {
-          "10563": {
-            "category_name": "کتاب رمان و ادبیات داستانی و نمایشی",
-            "observed_at": "2026-12-10T06:01:20.641868+00:00",
-            "rank": 3,
-            "rank_history": [
-              {
-                "category_name": "کتاب رمان و ادبیات داستانی و نمایشی",
-                "observed_at": "2026-12-10T06:01:20.641868+00:00",
-                "rank": 3
-              }
-            ]
-          }
-        },
-        "catalog_cycle_completed_at": "2026-12-10T11:41:22.609363+00:00",
-        "catalog_cycle_snapshot_rank": 287,
-        "catalog_rank_observed_at": "2026-12-10T06:01:20.641868+00:00",
-        "catalog_sort_mode": "best_selling",
-        "category": "books_stationery",
-        "checked_at": "2026-12-10T17:07:55.675226+00:00",
-        "click_count_30d": 0,
-        "content_id": "dkp-37948",
-        "creative_experiment_id": "offerchin-creative-v1",
-        "creative_variant": "A",
-        "current_demand_verified": false,
-        "current_price": 180300,
-        "deal_expires_at": "",
-        "demand_observed_at": "",
-        "demand_signal_source": "",
-        "demand_window_hours": 0.0,
-        "discount_attractiveness_evidence": "fresh_independent_history_or_market",
-        "discount_attractiveness_minimum_for_publication": 40.0,
-        "discount_attractiveness_score": 74.07,
-        "discount_percent": 45,
-        "discount_vs_30d_median_pct": 20,
-        "expiry_deadline_verified_directly": false,
-        "expiry_deadline_verified_from_site_card": false,
-        "expiry_estimated": false,
-        "expiry_source": "unavailable",
-        "has_affiliate_link": true,
-        "historical_deal_eligible": true,
-        "historical_discount_savings_toman": 46200,
-        "history_checked_at": "2026-12-10T17:09:28.541127+00:00",
-        "history_days": 30,
-        "history_end_day": "1405/09/18",
-        "history_high_toman": 278600,
-        "history_last_price_toman": 210770,
-        "history_low_toman": 159440,
-        "history_match_delta_pct": 17,
-        "history_median_toman": 226500,
-        "history_source": "digikala_price_chart",
-        "history_stable_low_toman": 172780,
-        "history_start_day": "1405/08/19",
-        "history_status": "verified",
-        "history_variant": "",
-        "history_variant_match": "closest_price",
-        "image_url": "https://dkstatics-public.digikala.com/digikala-products/15708edb3b23973f5d32b8c6ad4232b461f55e78_1658316575.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90",
-        "market_price_advantage_pct": null,
-        "market_publish_blocked": false,
-        "market_status": "not_checked",
-        "market_value_status": "unknown",
-        "merchant": "دیجی‌کالا",
-        "offerchin_four_factor": {
-          "balanced_score": 76.25,
-          "dimensions": [
-            "live_demand",
-            "generality",
-            "discount_attractiveness"
-          ],
-          "discount_attractiveness": 74.07,
-          "discount_evidence": "fresh_independent_history_or_market",
-          "generality": 68.0,
-          "generality_group": "books_learning",
-          "live_demand": 89.79,
-          "policy_version": "offerchin_three_factor_harmonic_v5",
-          "price_independent": true,
-          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
-          "scored_at": "2026-12-10T17:09:50.581450+00:00",
-          "weakest_factor_score": 68.0
-        },
-        "original_price": 330000,
-        "pct_above_stable_low": 4,
-        "product_id": "dkp-37948",
-        "product_url": "https://www.digikala.com/product/dkp-37948/",
-        "promo_score": 32,
-        "publication_policy": "offerchin_three_factor_harmonic_v5",
-        "qualifies_as_deal": true,
-        "rating": 4.53,
-        "recent_review_growth_7d": 0,
-        "recent_review_growth_window": 0,
-        "review_count": 1440,
-        "savings_toman": 149700,
-        "selection_bestseller_category_count": 1,
-        "selection_bestseller_rank": 3,
-        "selection_bestseller_rank_improvement": 0,
-        "selection_demand_evidence": "digikala_native_bestseller_rank",
-        "selection_demand_quality": "direct_relative_sales_rank_not_units_sold",
-        "selection_demand_scope": "digikala_store_only",
-        "selection_discount_band": "1%+",
-        "selection_discount_floor": 1,
-        "selection_fallback_mode": "normal",
-        "selection_four_factor": {
-          "balanced_score": 76.25,
-          "dimensions": [
-            "live_demand",
-            "generality",
-            "discount_attractiveness"
-          ],
-          "discount_attractiveness": 74.07,
-          "discount_evidence": "fresh_independent_history_or_market",
-          "generality": 68.0,
-          "generality_group": "books_learning",
-          "live_demand": 89.79,
-          "policy_version": "offerchin_three_factor_harmonic_v5",
-          "price_independent": true,
-          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
-          "scored_at": "2026-12-10T17:09:50.581450+00:00",
-          "weakest_factor_score": 68.0
-        },
-        "selection_review_growth_evidence": "none",
-        "selection_value_evidence": "independently_verified",
-        "sequence_number": 2353,
-        "title": "کتاب شب های روشن اثر فیودور داستایفسکی نشر ماهی"
-      },
-      "platforms": {
-        "aparat": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "bale": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "eitaa": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "filo": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "rubika": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "telegram": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "youtube": {
-          "attempts": 0,
-          "status": "pending"
-        }
-      },
-      "product_id": "dkp-37948",
-      "product_plan_cycle_id": "2026-12-10T18:41:19.243277+00:00",
-      "scheduled_at": "2026-12-10T19:28:04.486448+00:00",
-      "selected_at": "2026-12-10T17:09:55.333424+00:00",
-      "sequence_number": 2353,
       "status": "queued"
     }
   },
@@ -113956,9 +113786,7 @@
   ],
   "editorial_cycle": {
     "bank_ids": [
-      "repairability",
-      "service-center-before-buy",
-      "warranty-terms"
+      "repairability"
     ],
     "cycle_number": 2,
     "cycle_started_at": "2026-11-16T22:40:16.727223+00:00",
@@ -115821,6 +115649,74 @@
       "sequence_number": 1554,
       "status": "partial",
       "window_closes_at": null
+    },
+    "editorial:repairability": {
+      "attempt_count": 0,
+      "content_id": "editorial:repairability",
+      "content_type": "editorial",
+      "delivery_runway_seconds": 33,
+      "dispatch_runway_seconds": 93,
+      "next_attempt_at": "2026-12-10T20:15:30.891963+00:00",
+      "payload": {
+        "body": "پیش از خرید وسیله‌ای که قرار است چند سال استفاده شود، درباره امکان تعمیر، تأمین قطعات و روش دریافت خدمات سؤال کن. دسترسی به خدمات و قطعات می‌تواند در طول عمر مفید کالا اهمیت زیادی داشته باشد.",
+        "content_id": "editorial:repairability",
+        "content_type": "editorial",
+        "delivery_status": "selected_not_published",
+        "editorial_cycle_number": 2,
+        "editorial_id": "repairability",
+        "idempotency_key": "04a365af035f9e0f",
+        "related_product_id": "dkp-13251085",
+        "review_due_at": "2027-02-10T18:00:00Z",
+        "reviewed_at": "2026-11-12T18:00:00Z",
+        "sequence_number": 2357,
+        "sources": [
+          {
+            "source_id": "ftc-shopping",
+            "title": "راهنمای خرید و خدمات پس از فروش FTC",
+            "url": "https://consumer.ftc.gov/shopping-and-donating/shopping"
+          }
+        ],
+        "title": "قابلیت تعمیر را به فهرست معیارها اضافه کن",
+        "topic": "maintenance-and-care"
+      },
+      "platforms": {
+        "aparat": {
+          "attempts": 0,
+          "status": "pending"
+        },
+        "bale": {
+          "attempts": 0,
+          "status": "pending"
+        },
+        "eitaa": {
+          "attempts": 0,
+          "status": "pending"
+        },
+        "filo": {
+          "attempts": 0,
+          "status": "pending"
+        },
+        "rubika": {
+          "attempts": 0,
+          "status": "pending"
+        },
+        "telegram": {
+          "attempts": 0,
+          "status": "pending"
+        },
+        "youtube": {
+          "attempts": 0,
+          "status": "pending"
+        }
+      },
+      "related_product_id": "dkp-13251085",
+      "related_product_original_scheduled_at": "2026-12-10T20:10:30.891963+00:00",
+      "related_product_reserved_scheduled_at": "2026-12-10T20:59:30.891963+00:00",
+      "scheduled_at": "2026-12-10T20:15:30.891963+00:00",
+      "selected_at": "2026-12-10T19:29:31.568743+00:00",
+      "sequence_number": 2357,
+      "status": "queued",
+      "window_closes_at": "2026-12-10T20:23:30.891963+00:00"
     }
   },
   "emergency_continuity": {
@@ -116368,13 +116264,13 @@
       }
     }
   },
-  "last_channel_published_at": "2026-12-10T18:49:04.486448+00:00",
+  "last_channel_published_at": "2026-12-10T19:29:30.891963+00:00",
   "last_content_selection_at": "2026-12-10T17:09:55.333424+00:00",
-  "last_editorial_attempt_at": "2026-12-10T12:33:54.299729+00:00",
+  "last_editorial_attempt_at": "2026-12-10T19:29:31.568743+00:00",
   "last_editorial_confirmed_at": "2026-12-09T10:37:25.074021+00:00",
   "last_editorial_empty_bank_check_at": "2026-12-10T18:49:05.431847+00:00",
-  "last_product_channel_published_at": "2026-12-10T18:49:04.486448+00:00",
-  "last_published_at": "2026-12-10T18:49:04.486448+00:00",
+  "last_product_channel_published_at": "2026-12-10T19:29:30.891963+00:00",
+  "last_published_at": "2026-12-10T19:29:30.891963+00:00",
   "market_price_api_checks": {
     "dkp-10003939": {
       "checked_at": "2026-11-15T16:33:16.406305+00:00",
@@ -185642,8 +185538,8 @@
     }
   },
   "product_publication_cadence": {
-    "calculated_at": "2026-12-10T18:49:04.486457+00:00",
-    "candidate_count": 4,
+    "calculated_at": "2026-12-10T19:29:30.891970+00:00",
+    "candidate_count": 3,
     "catalog_cycle_id": "2026-12-10T18:41:19.243277+00:00",
     "current_cycle_started_at": "2026-12-10T18:41:19.673611+00:00",
     "daily_post_limit": 72,
@@ -185655,20 +185551,20 @@
     "interval_seconds": 2820.0,
     "last_clean_cycle_completed_at": "2026-12-10T18:41:19.243277+00:00",
     "maximum_product_interval_seconds": 2820,
-    "plan_anchor_at": "2026-12-10T18:49:04.486448+00:00",
+    "plan_anchor_at": "2026-12-10T19:29:30.891963+00:00",
     "plan_anchor_kind": "last_channel",
-    "planned_product_slots": 4,
+    "planned_product_slots": 3,
     "planned_window_end_at": "2026-12-11T01:41:15.673611+00:00",
     "policy": "shared_variable_36_to_47_minute_channel_spacing_with_product_max_interval_47_minutes_and_provisional_fallback",
     "scan_eta_is_provisional": false,
     "scan_eta_source": "last_observed_full_cycle_duration",
     "scheduled_product_count": 5,
-    "seconds_from_plan_anchor_to_next_scan": 24731.187163,
-    "seconds_until_estimated_next_clean_scan": 24731.187154
+    "seconds_from_plan_anchor_to_next_scan": 22304.781648,
+    "seconds_until_estimated_next_clean_scan": 22304.781641
   },
   "product_publication_interval_seconds": 2820.0,
   "product_publication_plan": {
-    "anchor_at": "2026-12-10T18:49:04.486448+00:00",
+    "anchor_at": "2026-12-10T19:29:30.891963+00:00",
     "anchor_kind": "last_channel",
     "catalog_cycle_id": "2026-12-10T18:41:19.243277+00:00",
     "first_slot_due_now": false,
@@ -185676,17 +185572,16 @@
     "interval_seconds": 2820.0,
     "maximum_product_interval_seconds": 2820,
     "next_clean_scan_at": "2026-12-11T01:41:15.673611+00:00",
-    "pending_product_count": 4,
+    "pending_product_count": 3,
     "product_ids": [
-      "dkp-37948",
       "dkp-13251085",
       "dkp-3745772",
       "dkp-22552460"
     ],
-    "scheduled_product_count": 4,
-    "updated_at": "2026-12-10T18:49:04.486457+00:00"
+    "scheduled_product_count": 3,
+    "updated_at": "2026-12-10T19:29:30.891970+00:00"
   },
-  "product_publication_plan_anchor_at": "2026-12-10T18:49:04.486448+00:00",
+  "product_publication_plan_anchor_at": "2026-12-10T19:29:30.891963+00:00",
   "product_publication_plan_anchor_kind": "last_channel",
   "product_publication_plan_cycle_id": "2026-12-10T18:41:19.243277+00:00",
   "publication_diversity_fallback_count": 5307,
@@ -249420,7 +249315,7 @@
       "ts": 1795994319.836366
     }
   },
-  "publication_sequence_counter": 2356,
+  "publication_sequence_counter": 2357,
   "published": {
     "dkp-10002098": {
       "aparat_upload_started_at": "2026-12-07T11:39:01.154223+00:00",
@@ -436200,93 +436095,223 @@
       "youtube_upload_status": "pending"
     },
     "dkp-37948": {
-      "aparat_skip_reason": "selection_outside_freshness_window",
-      "aparat_skip_recorded_at": "2026-11-18T21:25:40.291642+00:00",
-      "aparat_upload_status": "skipped_stale_after_freshness_window",
-      "bale_expired_deleted_at": "2026-11-03T13:57:55.325127+00:00",
-      "bale_expiry_status": "deleted",
-      "bale_message_id": 1369,
+      "aparat_upload_status": "pending",
+      "bale_message_id": 3226,
+      "bale_posted_at": "2026-12-10T19:29:26.997841+00:00",
+      "brand": "نشر ماهی",
       "caption_deadline_format_version": 14,
+      "caption_experiment_id": "offerchin-caption-v1",
+      "caption_variant": "A",
       "catalog_best_selling_category_id": "10563",
       "catalog_best_selling_category_name": "کتاب رمان و ادبیات داستانی و نمایشی",
-      "catalog_best_selling_rank": 1,
-      "catalog_rank_observed_at": "2026-11-02T17:01:59.185123+00:00",
+      "catalog_best_selling_rank": 3,
+      "catalog_best_selling_ranks_by_category": {
+        "10563": {
+          "category_name": "کتاب رمان و ادبیات داستانی و نمایشی",
+          "observed_at": "2026-12-10T06:01:20.641868+00:00",
+          "rank": 3,
+          "rank_history": [
+            {
+              "category_name": "کتاب رمان و ادبیات داستانی و نمایشی",
+              "observed_at": "2026-12-10T06:01:20.641868+00:00",
+              "rank": 3
+            }
+          ]
+        }
+      },
+      "catalog_category_id": "",
+      "catalog_category_ids": [],
+      "catalog_category_name": "",
+      "catalog_category_path": "",
+      "catalog_cycle_completed_at": "2026-12-10T11:41:22.609363+00:00",
+      "catalog_cycle_snapshot_rank": 287,
+      "catalog_rank_observed_at": "2026-12-10T06:01:20.641868+00:00",
       "catalog_sort_mode": "best_selling",
       "click_count_30d": 0,
       "click_tracking_url": "",
-      "current_demand_score": 40,
-      "current_demand_verified": false,
+      "content_id": "dkp-37948",
+      "content_type": "product",
+      "creative_experiment_id": "offerchin-creative-v1",
+      "creative_variant": "A",
       "delivery_attempts": {
         "aparat": 0,
         "bale": 1,
+        "eitaa": 0,
+        "filo": 0,
+        "rubika": 1,
         "telegram": 1,
         "youtube": 0
       },
+      "delivery_last_attempt_at": "2026-12-10T19:29:30.472429+00:00",
       "delivery_status": {
-        "aparat": "pending",
         "bale": "sent",
-        "telegram": "sent",
-        "youtube": "pending"
+        "eitaa": "not_connected",
+        "rubika": "sent",
+        "telegram": "sent"
       },
       "delivery_version": 1,
-      "demand_observed_at": "",
-      "demand_score": 40,
-      "demand_signal_source": "",
-      "demand_window_hours": 0.0,
-      "discount_vs_30d_median_pct": 0,
-      "distribution_queue_id": "dkp-37948:2026-11-03T05:31:45.657766+00:00",
-      "expired_deleted_at": "2026-11-03T13:57:55.325127+00:00",
-      "expires_at": "2026-11-03T13:57:36.856571+00:00",
-      "expiry_deadline_verified_directly": true,
+      "discount_vs_30d_median_pct": 20,
+      "distribution_queue_id": "dkp-37948:2026-12-10T17:09:55.333424+00:00",
+      "emergency_continuity_baseline_completed_at": "",
+      "emergency_continuity_quality_score": null,
+      "emergency_continuity_snapshot_sha256": "",
+      "expires_at": "",
+      "expiry_deadline_verified_directly": false,
       "expiry_deadline_verified_from_site_card": false,
       "expiry_estimated": false,
-      "expiry_last_direct_verification_at": "2026-11-03T13:57:36.856571+00:00",
-      "expiry_last_removal_check_at": "2026-11-03T13:57:36.856571+00:00",
-      "expiry_last_removal_check_result": "confirmed",
-      "expiry_reason": "price_mismatch",
-      "expiry_source": "live_product_stock_or_price",
-      "expiry_status": "deleted",
-      "filo_skip_reason": "selection_outside_freshness_window",
-      "filo_skip_recorded_at": "2026-11-18T21:35:17.788690+00:00",
-      "filo_upload_status": "skipped_stale_after_freshness_window",
-      "historical_deal_eligible": false,
-      "historical_popularity_score": 40,
-      "history_checked_at": "2026-11-03T05:31:45.222107+00:00",
-      "history_days": 1,
-      "history_status": "pending_history",
+      "expiry_source": "unavailable",
+      "filo_upload_status": "pending",
+      "historical_deal_eligible": true,
+      "history_checked_at": "2026-12-10T17:09:28.541127+00:00",
+      "history_days": 30,
+      "history_status": "verified",
       "image_url": "https://dkstatics-public.digikala.com/digikala-products/15708edb3b23973f5d32b8c6ad4232b461f55e78_1658316575.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90",
-      "last_seen_current_price": 190000,
-      "last_seen_in_stock": true,
       "market_price_advantage_pct": null,
       "market_price_checked_at": "",
       "market_reference_kind": "",
       "market_status": "not_checked",
-      "posted_current_price": 161500,
-      "posted_discount_percent": 15,
-      "posted_original_price": 190000,
-      "price_audit_invalidated_at": "2026-11-03T13:57:36.856571+00:00",
-      "price_audit_last_checked_at": "2026-11-03T13:57:36.856571+00:00",
-      "price_audit_live_price": 190000,
-      "price_audit_mismatch_fields": [
-        "current_price"
+      "platform_message_ids": {
+        "rubika": "2000949420021588651"
+      },
+      "post_history": [
+        {
+          "aparat_skip_reason": "selection_outside_freshness_window",
+          "aparat_skip_recorded_at": "2026-11-18T21:25:40.291642+00:00",
+          "aparat_upload_status": "skipped_stale_after_freshness_window",
+          "bale_expired_deleted_at": "2026-11-03T13:57:55.325127+00:00",
+          "bale_expiry_status": "deleted",
+          "bale_message_id": 1369,
+          "caption_deadline_format_version": 14,
+          "catalog_best_selling_category_id": "10563",
+          "catalog_best_selling_category_name": "کتاب رمان و ادبیات داستانی و نمایشی",
+          "catalog_best_selling_rank": 1,
+          "catalog_rank_observed_at": "2026-11-02T17:01:59.185123+00:00",
+          "catalog_sort_mode": "best_selling",
+          "click_count_30d": 0,
+          "click_tracking_url": "",
+          "current_demand_score": 40,
+          "current_demand_verified": false,
+          "delivery_attempts": {
+            "aparat": 0,
+            "bale": 1,
+            "telegram": 1,
+            "youtube": 0
+          },
+          "delivery_status": {
+            "aparat": "pending",
+            "bale": "sent",
+            "telegram": "sent",
+            "youtube": "pending"
+          },
+          "delivery_version": 1,
+          "demand_observed_at": "",
+          "demand_score": 40,
+          "demand_signal_source": "",
+          "demand_window_hours": 0.0,
+          "discount_vs_30d_median_pct": 0,
+          "distribution_queue_id": "dkp-37948:2026-11-03T05:31:45.657766+00:00",
+          "expired_deleted_at": "2026-11-03T13:57:55.325127+00:00",
+          "expires_at": "2026-11-03T13:57:36.856571+00:00",
+          "expiry_deadline_verified_directly": true,
+          "expiry_deadline_verified_from_site_card": false,
+          "expiry_estimated": false,
+          "expiry_last_direct_verification_at": "2026-11-03T13:57:36.856571+00:00",
+          "expiry_last_removal_check_at": "2026-11-03T13:57:36.856571+00:00",
+          "expiry_last_removal_check_result": "confirmed",
+          "expiry_reason": "price_mismatch",
+          "expiry_source": "live_product_stock_or_price",
+          "expiry_status": "deleted",
+          "filo_skip_reason": "selection_outside_freshness_window",
+          "filo_skip_recorded_at": "2026-11-18T21:35:17.788690+00:00",
+          "filo_upload_status": "skipped_stale_after_freshness_window",
+          "historical_deal_eligible": false,
+          "historical_popularity_score": 40,
+          "history_checked_at": "2026-11-03T05:31:45.222107+00:00",
+          "history_days": 1,
+          "history_status": "pending_history",
+          "image_url": "https://dkstatics-public.digikala.com/digikala-products/15708edb3b23973f5d32b8c6ad4232b461f55e78_1658316575.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90",
+          "last_seen_current_price": 190000,
+          "last_seen_in_stock": true,
+          "market_price_advantage_pct": null,
+          "market_price_checked_at": "",
+          "market_reference_kind": "",
+          "market_status": "not_checked",
+          "posted_current_price": 161500,
+          "posted_discount_percent": 15,
+          "posted_original_price": 190000,
+          "price_audit_invalidated_at": "2026-11-03T13:57:36.856571+00:00",
+          "price_audit_last_checked_at": "2026-11-03T13:57:36.856571+00:00",
+          "price_audit_live_price": 190000,
+          "price_audit_mismatch_fields": [
+            "current_price"
+          ],
+          "price_audit_next_check_at": "2026-11-03T14:02:36.856571+00:00",
+          "price_audit_posted_original_price": 190000,
+          "price_audit_posted_price": 161500,
+          "price_audit_reason": "price_mismatch",
+          "price_audit_status": "invalidated",
+          "product_url": "https://www.digikala.com/product/dkp-37948/",
+          "promo_score": 10,
+          "recent_review_growth_7d": 0,
+          "selection_discount_band": "1%+",
+          "selection_discount_floor": 1,
+          "telegram_message_id": 1067,
+          "title": "کتاب شب های روشن اثر فیودور داستایفسکی نشر ماهی",
+          "ts": 1793683906.030608,
+          "video_generation_status": "skipped_expiring_soon",
+          "youtube_skip_reason": "selection_outside_freshness_window",
+          "youtube_skip_recorded_at": "2026-11-18T21:30:04.118953+00:00",
+          "youtube_upload_status": "skipped_stale_after_freshness_window"
+        }
       ],
-      "price_audit_next_check_at": "2026-11-03T14:02:36.856571+00:00",
-      "price_audit_posted_original_price": 190000,
-      "price_audit_posted_price": 161500,
-      "price_audit_reason": "price_mismatch",
-      "price_audit_status": "invalidated",
+      "posted_current_price": 180300,
+      "posted_discount_percent": 45,
+      "posted_original_price": 330000,
       "product_url": "https://www.digikala.com/product/dkp-37948/",
-      "promo_score": 10,
-      "recent_review_growth_7d": 0,
+      "promo_score": 32,
+      "publication_category": "books_stationery",
+      "publication_family": "digikala_category:10563",
+      "publication_use_case": "books_learning",
+      "review_growth_proxy_count": 0,
+      "review_growth_proxy_observed_at": "",
+      "review_growth_proxy_source": "",
+      "review_growth_proxy_verified": false,
+      "review_growth_proxy_window_hours": 0.0,
+      "rubika_posted_at": "2026-12-10T19:29:30.472405+00:00",
+      "selection_bestseller_category_count": 1,
+      "selection_bestseller_rank": 3,
+      "selection_bestseller_rank_improvement": 0,
+      "selection_continuity_mode": "",
+      "selection_demand_evidence": "digikala_native_bestseller_rank",
+      "selection_demand_quality": "direct_relative_sales_rank_not_units_sold",
       "selection_discount_band": "1%+",
       "selection_discount_floor": 1,
-      "telegram_message_id": 1067,
+      "selection_four_factor": {
+        "balanced_score": 76.25,
+        "dimensions": [
+          "live_demand",
+          "generality",
+          "discount_attractiveness"
+        ],
+        "discount_attractiveness": 74.07,
+        "discount_evidence": "fresh_independent_history_or_market",
+        "generality": 68.0,
+        "generality_group": "books_learning",
+        "live_demand": 89.79,
+        "policy_version": "offerchin_three_factor_harmonic_v5",
+        "price_independent": true,
+        "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
+        "scored_at": "2026-12-10T17:09:50.581450+00:00",
+        "weakest_factor_score": 68.0
+      },
+      "selection_review_growth_evidence": "none",
+      "sequence_number": 2353,
+      "telegram_message_id": 2344,
+      "telegram_posted_at": "2026-12-10T19:29:26.659156+00:00",
       "title": "کتاب شب های روشن اثر فیودور داستایفسکی نشر ماهی",
-      "ts": 1793683906.030608,
-      "video_generation_status": "skipped_expiring_soon",
-      "youtube_skip_reason": "selection_outside_freshness_window",
-      "youtube_skip_recorded_at": "2026-11-18T21:30:04.118953+00:00",
-      "youtube_upload_status": "skipped_stale_after_freshness_window"
+      "ts": 1796930960.861744,
+      "video_generation_status": "pending",
+      "youtube_upload_status": "pending"
     },
     "dkp-3827062": {
       "aparat_upload_started_at": "2026-11-19T03:52:46.472789+00:00",
