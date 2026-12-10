@@ -1,9 +1,6 @@
 {
-  "product_publication_plan_cycle_id": "2026-12-10T00:01:09.904459+00:00",
-  "filo_next_upload_at": null,
-  "youtube_uploads_paused_until": null,
-  "next_channel_content_due_at": "2026-12-10T01:05:35.705862+00:00",
-  "pending_product_queue_count": 3,
+  "aparat_next_upload_at": null,
+  "editorial_channel_queue": [],
   "editorial_video_queue": [
     {
       "content_id": "editorial:measure-room-size",
@@ -42,18 +39,23 @@
       "status": "partial"
     }
   ],
-  "aparat_next_upload_at": null,
-  "filo_upload_interval_policy_version": 3,
   "emergency_continuity_active": false,
-  "editorial_channel_queue": [],
   "emergency_continuity_baseline_completed_at": null,
-  "youtube_upload_pause_reason": null,
-  "filo_login_verification_status": "verified",
+  "emergency_continuity_expires_at": null,
   "emergency_continuity_snapshot_sha256": null,
-  "youtube_next_upload_at": "2026-12-10T01:52:34.348964+00:00",
-  "schema_version": 2,
+  "filo_login_verification_status": "verified",
   "filo_login_verified_at": "2026-12-10T00:36:05.639663+00:00",
-  "generated_at": "2026-12-10T00:36:08.408928+00:00",
+  "filo_next_upload_at": null,
+  "filo_upload_interval_policy_version": 3,
+  "generated_at": "2026-12-10T00:37:30.484020+00:00",
+  "last_channel_published_at": "2026-12-10T00:29:35.705862+00:00",
+  "last_product_channel_published_at": "2026-12-10T00:29:35.705862+00:00",
+  "next_channel_content_due_at": "2026-12-10T01:05:35.705862+00:00",
+  "next_editorial_planning_at": "2026-11-18T03:07:19.173867+00:00",
+  "pending_product_queue_count": 3,
+  "product_publication_cadence_cycle_id": "2026-12-10T00:01:09.904459+00:00",
+  "product_publication_interval_seconds": 2820.0,
+  "product_publication_plan_cycle_id": "2026-12-10T00:01:09.904459+00:00",
   "published": {
     "dkp-10931695": {
       "aparat_upload_status": "uploaded",
@@ -521,11 +523,8 @@
       "youtube_upload_status": "pending"
     }
   },
-  "last_product_channel_published_at": "2026-12-10T00:29:35.705862+00:00",
-  "last_channel_published_at": "2026-12-10T00:29:35.705862+00:00",
-  "product_publication_interval_seconds": 2820.0,
-  "next_editorial_planning_at": "2026-11-18T03:07:19.173867+00:00",
-  "product_publication_cadence_cycle_id": "2026-12-10T00:01:09.904459+00:00",
-  "emergency_continuity_expires_at": null,
-  "editorial_delivery_queue": {}
+  "schema_version": 2,
+  "youtube_next_upload_at": "2026-12-10T01:52:34.348964+00:00",
+  "youtube_upload_pause_reason": null,
+  "youtube_uploads_paused_until": null
 }
