@@ -1,6 +1,6 @@
 {
-  "aparat_last_upload_attempt_at": "2026-12-10T16:07:27.025053+00:00",
-  "aparat_last_upload_success_at": "2026-12-10T16:07:31.951733+00:00",
+  "aparat_last_upload_attempt_at": "2026-12-10T16:49:34.015667+00:00",
+  "aparat_last_upload_success_at": "2026-12-10T16:49:40.863981+00:00",
   "catalog_sweep_handoff": {
     "deferred_ids": {},
     "last_handoff_at": "2026-12-10T11:43:26.701540+00:00",
@@ -348235,7 +348235,13 @@
       "youtube_upload_status": "skipped_stale_after_freshness_window"
     },
     "dkp-21408242": {
-      "aparat_upload_status": "pending",
+      "aparat_upload_started_at": "2026-12-10T16:49:34.015667+00:00",
+      "aparat_upload_status": "uploaded",
+      "aparat_uploaded_at": "2026-12-10T16:49:40.863981+00:00",
+      "aparat_video_hash": "qcfglln",
+      "aparat_video_record_id": "74663034",
+      "aparat_video_url": "https://www.aparat.com/v/qcfglln",
+      "aparat_visibility": "public",
       "bale_message_id": 3222,
       "bale_posted_at": "2026-12-10T16:47:37.735654+00:00",
       "brand": "توماما کیدز",
@@ -348359,8 +348365,16 @@
       "telegram_posted_at": "2026-12-10T16:47:36.927019+00:00",
       "title": "ربات توماما کیدز مدل TM382 طرح سگ مجموعه ۷ عددی",
       "ts": 1796921248.767983,
-      "video_generation_status": "pending",
-      "youtube_upload_status": "pending"
+      "video_file_name": "offerchin-dkp-21408242.mp4",
+      "video_file_names": {
+        "aparat": "offerchin-dkp-21408242.mp4"
+      },
+      "video_generated_at": "2026-12-10T16:49:27.465926+00:00",
+      "video_generation_status": "generated",
+      "video_style_version": 7,
+      "youtube_last_error": "",
+      "youtube_skip_reason": "credentials_not_configured",
+      "youtube_upload_status": "skipped_unavailable"
     },
     "dkp-21409421": {
       "aparat_upload_started_at": "2026-11-18T15:10:49.092674+00:00",
