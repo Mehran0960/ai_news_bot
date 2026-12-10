@@ -120514,11 +120514,11 @@
     "unchanged": 9,
     "updated": 0
   },
-  "filo_last_upload_attempt_at": "2026-12-10T07:44:15.829097+00:00",
-  "filo_last_upload_success_at": "2026-12-10T07:44:48.845123+00:00",
-  "filo_login_verification_attempted_at": "2026-12-10T08:24:34.945924+00:00",
+  "filo_last_upload_attempt_at": "2026-12-10T08:28:15.736284+00:00",
+  "filo_last_upload_success_at": "2026-12-10T08:28:54.486531+00:00",
+  "filo_login_verification_attempted_at": "2026-12-10T08:28:04.120605+00:00",
   "filo_login_verification_status": "verified",
-  "filo_login_verified_at": "2026-12-10T08:24:34.945924+00:00",
+  "filo_login_verified_at": "2026-12-10T08:28:04.120605+00:00",
   "filo_upload_interval_policy_version": 3,
   "growth_tracking": {
     "daily_member_counts": {
@@ -427141,7 +427141,14 @@
       "expiry_deadline_verified_from_site_card": false,
       "expiry_estimated": false,
       "expiry_source": "unavailable",
-      "filo_upload_status": "pending",
+      "filo_last_error": "",
+      "filo_review_required": false,
+      "filo_submitted_at": "2026-12-10T08:28:54.486531+00:00",
+      "filo_upload_started_at": "2026-12-10T08:28:15.736284+00:00",
+      "filo_upload_status": "submitted_pending_approval",
+      "filo_video_code": "fxnQU2t",
+      "filo_video_url": "https://ifilo.net/v/fxnQU2t",
+      "filo_visibility": "pending_review",
       "historical_deal_eligible": false,
       "history_checked_at": "2026-12-10T05:13:36.063792+00:00",
       "history_days": 3,
@@ -427202,9 +427209,10 @@
       "ts": 1796891001.422298,
       "video_file_name": "offerchin-dkp-23164184.mp4",
       "video_file_names": {
-        "aparat": "offerchin-dkp-23164184.mp4"
+        "aparat": "offerchin-dkp-23164184.mp4",
+        "filo": "offerchin-dkp-23164184.mp4"
       },
-      "video_generated_at": "2026-12-10T08:25:26.929155+00:00",
+      "video_generated_at": "2026-12-10T08:28:07.875196+00:00",
       "video_generation_status": "generated",
       "video_style_version": 7,
       "youtube_last_error": "",
