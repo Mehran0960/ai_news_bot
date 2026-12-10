@@ -1,6 +1,6 @@
 {
-  "aparat_last_upload_attempt_at": "2026-12-10T18:51:39.161099+00:00",
-  "aparat_last_upload_success_at": "2026-12-10T18:51:44.898430+00:00",
+  "aparat_last_upload_attempt_at": "2026-12-10T19:31:46.857364+00:00",
+  "aparat_last_upload_success_at": "2026-12-10T19:31:50.914848+00:00",
   "catalog_sweep_handoff": {
     "deferred_ids": {},
     "last_handoff_at": "2026-12-10T18:43:57.252961+00:00",
@@ -41149,7 +41149,7 @@
       },
       "product_id": "dkp-13251085",
       "product_plan_cycle_id": "2026-12-10T18:41:19.243277+00:00",
-      "scheduled_at": "2026-12-10T20:59:30.891963+00:00",
+      "scheduled_at": "2026-12-10T20:10:30.891963+00:00",
       "selected_at": "2026-12-10T17:09:55.333424+00:00",
       "sequence_number": 2354,
       "status": "queued"
@@ -41322,7 +41322,7 @@
       },
       "product_id": "dkp-22552460",
       "product_plan_cycle_id": "2026-12-10T18:41:19.243277+00:00",
-      "scheduled_at": "2026-12-10T22:11:30.891963+00:00",
+      "scheduled_at": "2026-12-10T21:22:30.891963+00:00",
       "selected_at": "2026-12-10T17:09:55.333424+00:00",
       "sequence_number": 2356,
       "status": "queued"
@@ -41494,7 +41494,7 @@
       },
       "product_id": "dkp-3745772",
       "product_plan_cycle_id": "2026-12-10T18:41:19.243277+00:00",
-      "scheduled_at": "2026-12-10T21:35:30.891963+00:00",
+      "scheduled_at": "2026-12-10T20:46:30.891963+00:00",
       "selected_at": "2026-12-10T17:09:55.333424+00:00",
       "sequence_number": 2355,
       "status": "queued"
@@ -115649,74 +115649,6 @@
       "sequence_number": 1554,
       "status": "partial",
       "window_closes_at": null
-    },
-    "editorial:repairability": {
-      "attempt_count": 0,
-      "content_id": "editorial:repairability",
-      "content_type": "editorial",
-      "delivery_runway_seconds": 33,
-      "dispatch_runway_seconds": 93,
-      "next_attempt_at": "2026-12-10T20:15:30.891963+00:00",
-      "payload": {
-        "body": "پیش از خرید وسیله‌ای که قرار است چند سال استفاده شود، درباره امکان تعمیر، تأمین قطعات و روش دریافت خدمات سؤال کن. دسترسی به خدمات و قطعات می‌تواند در طول عمر مفید کالا اهمیت زیادی داشته باشد.",
-        "content_id": "editorial:repairability",
-        "content_type": "editorial",
-        "delivery_status": "selected_not_published",
-        "editorial_cycle_number": 2,
-        "editorial_id": "repairability",
-        "idempotency_key": "04a365af035f9e0f",
-        "related_product_id": "dkp-13251085",
-        "review_due_at": "2027-02-10T18:00:00Z",
-        "reviewed_at": "2026-11-12T18:00:00Z",
-        "sequence_number": 2357,
-        "sources": [
-          {
-            "source_id": "ftc-shopping",
-            "title": "راهنمای خرید و خدمات پس از فروش FTC",
-            "url": "https://consumer.ftc.gov/shopping-and-donating/shopping"
-          }
-        ],
-        "title": "قابلیت تعمیر را به فهرست معیارها اضافه کن",
-        "topic": "maintenance-and-care"
-      },
-      "platforms": {
-        "aparat": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "bale": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "eitaa": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "filo": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "rubika": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "telegram": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "youtube": {
-          "attempts": 0,
-          "status": "pending"
-        }
-      },
-      "related_product_id": "dkp-13251085",
-      "related_product_original_scheduled_at": "2026-12-10T20:10:30.891963+00:00",
-      "related_product_reserved_scheduled_at": "2026-12-10T20:59:30.891963+00:00",
-      "scheduled_at": "2026-12-10T20:15:30.891963+00:00",
-      "selected_at": "2026-12-10T19:29:31.568743+00:00",
-      "sequence_number": 2357,
-      "status": "queued",
-      "window_closes_at": "2026-12-10T20:23:30.891963+00:00"
     }
   },
   "emergency_continuity": {
@@ -436095,7 +436027,13 @@
       "youtube_upload_status": "pending"
     },
     "dkp-37948": {
-      "aparat_upload_status": "pending",
+      "aparat_upload_started_at": "2026-12-10T19:31:46.857364+00:00",
+      "aparat_upload_status": "uploaded",
+      "aparat_uploaded_at": "2026-12-10T19:31:50.914848+00:00",
+      "aparat_video_hash": "viaweub",
+      "aparat_video_record_id": "74665695",
+      "aparat_video_url": "https://www.aparat.com/v/viaweub",
+      "aparat_visibility": "public",
       "bale_message_id": 3226,
       "bale_posted_at": "2026-12-10T19:29:26.997841+00:00",
       "brand": "نشر ماهی",
@@ -436310,8 +436248,16 @@
       "telegram_posted_at": "2026-12-10T19:29:26.659156+00:00",
       "title": "کتاب شب های روشن اثر فیودور داستایفسکی نشر ماهی",
       "ts": 1796930960.861744,
-      "video_generation_status": "pending",
-      "youtube_upload_status": "pending"
+      "video_file_name": "offerchin-dkp-37948.mp4",
+      "video_file_names": {
+        "aparat": "offerchin-dkp-37948.mp4"
+      },
+      "video_generated_at": "2026-12-10T19:31:38.831178+00:00",
+      "video_generation_status": "generated",
+      "video_style_version": 7,
+      "youtube_last_error": "",
+      "youtube_skip_reason": "credentials_not_configured",
+      "youtube_upload_status": "skipped_unavailable"
     },
     "dkp-3827062": {
       "aparat_upload_started_at": "2026-11-19T03:52:46.472789+00:00",
