@@ -1,6 +1,6 @@
 {
-  "aparat_last_upload_attempt_at": "2026-12-10T15:19:40.134781+00:00",
-  "aparat_last_upload_success_at": "2026-12-10T15:19:45.924228+00:00",
+  "aparat_last_upload_attempt_at": "2026-12-10T16:07:27.025053+00:00",
+  "aparat_last_upload_success_at": "2026-12-10T16:07:31.951733+00:00",
   "catalog_sweep_handoff": {
     "deferred_ids": {},
     "last_handoff_at": "2026-12-10T11:43:26.701540+00:00",
@@ -254812,7 +254812,13 @@
       "youtube_upload_status": "skipped_stale_after_freshness_window"
     },
     "dkp-10627459": {
-      "aparat_upload_status": "pending",
+      "aparat_upload_started_at": "2026-12-10T16:07:27.025053+00:00",
+      "aparat_upload_status": "uploaded",
+      "aparat_uploaded_at": "2026-12-10T16:07:31.951733+00:00",
+      "aparat_video_hash": "dgj2uk8",
+      "aparat_video_record_id": "74662208",
+      "aparat_video_url": "https://www.aparat.com/v/dgj2uk8",
+      "aparat_visibility": "public",
       "bale_message_id": 3221,
       "bale_posted_at": "2026-12-10T16:05:28.094878+00:00",
       "brand": "فیرو پلاس",
@@ -254936,8 +254942,16 @@
       "telegram_posted_at": "2026-12-10T16:05:27.614018+00:00",
       "title": "کوله پشتی کوهنوردی 60 لیتری فیرو پلاس مدل FP010",
       "ts": 1796918719.884597,
-      "video_generation_status": "pending",
-      "youtube_upload_status": "pending"
+      "video_file_name": "offerchin-dkp-10627459.mp4",
+      "video_file_names": {
+        "aparat": "offerchin-dkp-10627459.mp4"
+      },
+      "video_generated_at": "2026-12-10T16:07:20.238699+00:00",
+      "video_generation_status": "generated",
+      "video_style_version": 7,
+      "youtube_last_error": "",
+      "youtube_skip_reason": "credentials_not_configured",
+      "youtube_upload_status": "skipped_unavailable"
     },
     "dkp-10639585": {
       "aparat_skip_reason": "selection_outside_freshness_window",
