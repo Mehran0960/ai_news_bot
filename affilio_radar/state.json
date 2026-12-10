@@ -117720,11 +117720,11 @@
     "unchanged": 9,
     "updated": 0
   },
-  "filo_last_upload_attempt_at": "2026-12-10T12:36:11.098155+00:00",
-  "filo_last_upload_success_at": "2026-12-10T12:36:46.223375+00:00",
-  "filo_login_verification_attempted_at": "2026-12-10T14:34:37.086523+00:00",
+  "filo_last_upload_attempt_at": "2026-12-10T14:38:20.917620+00:00",
+  "filo_last_upload_success_at": "2026-12-10T14:38:52.220315+00:00",
+  "filo_login_verification_attempted_at": "2026-12-10T14:38:09.145092+00:00",
   "filo_login_verification_status": "verified",
-  "filo_login_verified_at": "2026-12-10T14:34:37.086523+00:00",
+  "filo_login_verified_at": "2026-12-10T14:38:09.145092+00:00",
   "filo_upload_interval_policy_version": 3,
   "growth_tracking": {
     "daily_member_counts": {
@@ -427516,7 +427516,14 @@
       "expiry_deadline_verified_from_site_card": false,
       "expiry_estimated": false,
       "expiry_source": "unavailable",
-      "filo_upload_status": "pending",
+      "filo_last_error": "",
+      "filo_review_required": false,
+      "filo_submitted_at": "2026-12-10T14:38:52.220315+00:00",
+      "filo_upload_started_at": "2026-12-10T14:38:20.917620+00:00",
+      "filo_upload_status": "submitted_pending_approval",
+      "filo_video_code": "mfmW3Ub",
+      "filo_video_url": "https://ifilo.net/v/mfmW3Ub",
+      "filo_visibility": "pending_review",
       "historical_deal_eligible": false,
       "history_checked_at": "2026-12-10T05:13:36.063883+00:00",
       "history_days": 3,
@@ -427577,9 +427584,10 @@
       "ts": 1796913203.36713,
       "video_file_name": "offerchin-dkp-23324118.mp4",
       "video_file_names": {
-        "aparat": "offerchin-dkp-23324118.mp4"
+        "aparat": "offerchin-dkp-23324118.mp4",
+        "filo": "offerchin-dkp-23324118.mp4"
       },
-      "video_generated_at": "2026-12-10T14:35:24.070705+00:00",
+      "video_generated_at": "2026-12-10T14:38:12.731594+00:00",
       "video_generation_status": "generated",
       "video_style_version": 7,
       "youtube_last_error": "",
