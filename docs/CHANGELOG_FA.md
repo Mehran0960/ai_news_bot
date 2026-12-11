@@ -3769,7 +3769,7 @@ affilio_radar/editorial_publisher.py، affilio_radar/test_editorial_publisher.py
 
 **یافتهٔ قبل از تغییر:** اندازهٔ مخزن حدود ۲٬۰۳۲٬۹۵۱ کیلوبایت بود و workflow استقرار از `fetch-depth: 0` استفاده می‌کرد؛ اجرای Pages پس از merge تا مرحلهٔ checkout پیش رفته بود و هنوز به تشخیص تغییرات نرسیده بود.
 
-**تغییر/اقدام:** افزودن `filter: blob:none` در کنار `fetch-depth: 0`. تاریخچهٔ commitها حفظ می‌شود اما blobهای تاریخی فقط در صورت نیاز دریافت می‌شوند.
+**تغییر/اقدام:** افزودن `filter: blob:none` در کنار `fetch-depth: 0`؛ تاریخچهٔ commitها حفظ می‌شود اما blobهای تاریخی فقط در صورت نیاز دریافت می‌شوند. همچنین گروه concurrency اعتبارسنجی PR از گروه Deployهای main جدا شده تا اجرای طولانی production، تست PR را در صف نگه ندارد.
 
 **فایل‌ها/سامانه‌ها:** `.github/workflows/deploy-offerchin-site.yml`، `docs/OFFERCHIN_PROJECT_HANDBOOK_FA.md` و این changelog؛ شاخهٔ `ops/partial-clone-offerchin-pages-2026-12-11`؛ PR #283.
 
