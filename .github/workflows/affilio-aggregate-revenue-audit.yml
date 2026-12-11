@@ -1,6 +1,11 @@
 name: Affilio Aggregate Revenue Audit
 
 on:
+  push:
+    branches: [feat/affilio-aggregate-report-audit-20261211]
+    paths:
+      - "affilio_radar/affilio_aggregate_revenue_audit.mjs"
+      - ".github/workflows/affilio-aggregate-revenue-audit.yml"
   pull_request:
     branches: [main]
     paths:
