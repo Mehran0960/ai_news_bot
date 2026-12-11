@@ -4688,189 +4688,6 @@
   "content_delivery_history": [
     {
       "attempt_count": 1,
-      "content_id": "dkp-3631508",
-      "content_type": "product",
-      "last_attempt_at": "2026-12-05T21:48:27.402115+00:00",
-      "last_detail": "telegram=sent,bale=sent,rubika=sent,eitaa=not_connected",
-      "next_attempt_at": "2026-12-05T21:45:18.888380+00:00",
-      "payload": {
-        "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-3631508%2F",
-        "availability": "in_stock",
-        "availability_source": "digikala_api",
-        "caption_experiment_id": "offerchin-caption-v1",
-        "caption_variant": "A",
-        "catalog_best_selling_category_id": "10987",
-        "catalog_best_selling_category_name": "چاقو",
-        "catalog_best_selling_rank": 37,
-        "catalog_best_selling_ranks_by_category": {
-          "10987": {
-            "category_name": "چاقو",
-            "observed_at": "2026-12-05T03:22:11.953636+00:00",
-            "rank": 37,
-            "rank_history": [
-              {
-                "category_name": "چاقو",
-                "observed_at": "2026-12-05T03:22:11.953636+00:00",
-                "rank": 37
-              }
-            ]
-          }
-        },
-        "catalog_cycle_completed_at": "2026-12-05T09:01:39.500705+00:00",
-        "catalog_cycle_snapshot_rank": 416,
-        "catalog_rank_observed_at": "2026-12-05T03:22:11.953636+00:00",
-        "catalog_sort_mode": "best_selling",
-        "category": "home",
-        "checked_at": "2026-12-05T14:12:46.955098+00:00",
-        "click_count_30d": 0,
-        "content_id": "dkp-3631508",
-        "creative_experiment_id": "offerchin-creative-v1",
-        "creative_variant": "B",
-        "current_demand_verified": false,
-        "current_price": 1900000,
-        "deal_expires_at": "",
-        "demand_observed_at": "",
-        "demand_signal_source": "",
-        "demand_window_hours": 18.2,
-        "discount_attractiveness_evidence": "live_retailer_markdown_only",
-        "discount_attractiveness_minimum_for_publication": 40.0,
-        "discount_attractiveness_score": 65.66,
-        "discount_percent": 50,
-        "discount_vs_30d_median_pct": 0,
-        "expiry_deadline_verified_directly": false,
-        "expiry_deadline_verified_from_site_card": false,
-        "expiry_estimated": false,
-        "expiry_source": "unavailable",
-        "has_affiliate_link": true,
-        "historical_deal_eligible": false,
-        "historical_discount_savings_toman": 0,
-        "history_checked_at": "2026-12-05T14:13:25.384636+00:00",
-        "history_days": 2,
-        "history_end_day": "2026-12-05",
-        "history_high_toman": 1900000,
-        "history_low_toman": 1900000,
-        "history_median_toman": 1900000,
-        "history_source": "radar_daily_snapshots",
-        "history_stable_low_toman": 1900000,
-        "history_start_day": "2026-12-04",
-        "history_status": "pending_history",
-        "image_url": "https://dkstatics-public.digikala.com/digikala-products/d5ac16b66b556f5544995a5a6f97290f495c293c_1782136001.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90",
-        "market_price_advantage_pct": null,
-        "market_publish_blocked": false,
-        "market_status": "not_checked",
-        "market_value_status": "unknown",
-        "merchant": "دیجی‌کالا",
-        "offerchin_four_factor": {
-          "balanced_score": 71.49,
-          "dimensions": [
-            "live_demand",
-            "generality",
-            "discount_attractiveness"
-          ],
-          "discount_attractiveness": 65.66,
-          "discount_evidence": "live_retailer_markdown_only",
-          "generality": 92.0,
-          "generality_group": "kitchen_food",
-          "live_demand": 63.03,
-          "policy_version": "offerchin_three_factor_harmonic_v5",
-          "price_independent": true,
-          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
-          "scored_at": "2026-12-05T14:13:37.498295+00:00",
-          "weakest_factor_score": 63.03
-        },
-        "original_price": 3800000,
-        "pct_above_stable_low": 0,
-        "product_id": "dkp-3631508",
-        "product_url": "https://www.digikala.com/product/dkp-3631508/",
-        "promo_score": 41,
-        "publication_policy": "offerchin_three_factor_harmonic_v5",
-        "qualifies_as_deal": true,
-        "rating": 4.12,
-        "recent_review_growth_7d": 0,
-        "recent_review_growth_window": 0,
-        "review_count": 12,
-        "savings_toman": 1900000,
-        "selection_bestseller_category_count": 1,
-        "selection_bestseller_rank": 37,
-        "selection_bestseller_rank_improvement": 0,
-        "selection_demand_evidence": "digikala_native_bestseller_rank",
-        "selection_demand_quality": "direct_relative_sales_rank_not_units_sold",
-        "selection_demand_scope": "digikala_store_only",
-        "selection_discount_band": "1%+",
-        "selection_discount_floor": 1,
-        "selection_fallback_mode": "normal",
-        "selection_four_factor": {
-          "balanced_score": 71.49,
-          "dimensions": [
-            "live_demand",
-            "generality",
-            "discount_attractiveness"
-          ],
-          "discount_attractiveness": 65.66,
-          "discount_evidence": "live_retailer_markdown_only",
-          "generality": 92.0,
-          "generality_group": "kitchen_food",
-          "live_demand": 63.03,
-          "policy_version": "offerchin_three_factor_harmonic_v5",
-          "price_independent": true,
-          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
-          "scored_at": "2026-12-05T14:13:37.498295+00:00",
-          "weakest_factor_score": 63.03
-        },
-        "selection_review_growth_evidence": "none",
-        "selection_value_evidence": "retailer_listed_markdown_only",
-        "sequence_number": 2182,
-        "title": "چاقو آشپزخانه حیدری کد023",
-        "variant_label": "قهوه ای تیره"
-      },
-      "platforms": {
-        "aparat": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "bale": {
-          "attempt_started_at": "2026-12-05T21:48:27.402115+00:00",
-          "attempts": 1,
-          "status": "sent",
-          "updated_at": "2026-12-05T21:48:33.474924+00:00"
-        },
-        "eitaa": {
-          "attempts": 0,
-          "last_error": "credentials_not_configured",
-          "status": "not_connected",
-          "updated_at": "2026-12-05T21:48:27.402115+00:00"
-        },
-        "filo": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "rubika": {
-          "attempt_started_at": "2026-12-05T21:48:27.402115+00:00",
-          "attempts": 1,
-          "status": "sent",
-          "updated_at": "2026-12-05T21:48:38.952099+00:00"
-        },
-        "telegram": {
-          "attempt_started_at": "2026-12-05T21:48:27.402115+00:00",
-          "attempts": 1,
-          "status": "sent",
-          "updated_at": "2026-12-05T21:48:33.193228+00:00"
-        },
-        "youtube": {
-          "attempts": 0,
-          "status": "pending"
-        }
-      },
-      "product_id": "dkp-3631508",
-      "product_plan_cycle_id": "2026-12-05T21:01:39.838680+00:00",
-      "scheduled_at": "2026-12-05T21:45:18.888380+00:00",
-      "selected_at": "2026-12-05T14:13:44.158471+00:00",
-      "sequence_number": 2182,
-      "status": "published",
-      "updated_at": "2026-12-05T21:48:39.331921+00:00"
-    },
-    {
-      "attempt_count": 1,
       "content_id": "dkp-21539571",
       "content_type": "product",
       "last_attempt_at": "2026-12-05T23:15:03.429131+00:00",
@@ -41272,20 +41089,13 @@
       "sequence_number": 2395,
       "status": "stale_selection",
       "updated_at": "2026-12-11T20:59:31.180439+00:00"
-    }
-  ],
-  "content_delivery_last_enqueue_summary": {
-    "added": 5,
-    "at": "2026-12-11T19:48:29.892277+00:00",
-    "queue_evicted": 0,
-    "queue_size": 7,
-    "skipped": 0
-  },
-  "content_delivery_queue": {
-    "dkp-15435394": {
-      "attempt_count": 0,
+    },
+    {
+      "attempt_count": 1,
       "content_id": "dkp-15435394",
       "content_type": "product",
+      "last_attempt_at": "2026-12-11T21:17:36.793681+00:00",
+      "last_detail": "selected_price_stale_selected=375000_live=585000",
       "next_attempt_at": "2026-12-11T21:16:37.832926+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-15435394%2F",
@@ -41468,13 +41278,23 @@
       "scheduled_at": "2026-12-11T21:16:37.832926+00:00",
       "selected_at": "2026-12-11T19:48:29.892277+00:00",
       "sequence_number": 2396,
-      "status": "queued"
-    },
+      "status": "stale_selection",
+      "updated_at": "2026-12-11T21:17:36.793681+00:00"
+    }
+  ],
+  "content_delivery_last_enqueue_summary": {
+    "added": 5,
+    "at": "2026-12-11T19:48:29.892277+00:00",
+    "queue_evicted": 0,
+    "queue_size": 7,
+    "skipped": 0
+  },
+  "content_delivery_queue": {
     "dkp-19895851": {
       "attempt_count": 0,
       "content_id": "dkp-19895851",
       "content_type": "product",
-      "next_attempt_at": "2026-12-12T00:02:37.832926+00:00",
+      "next_attempt_at": "2026-12-12T00:03:45.408468+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-19895851%2F",
         "availability": "in_stock",
@@ -41637,7 +41457,7 @@
       },
       "product_id": "dkp-19895851",
       "product_plan_cycle_id": "2026-12-11T19:01:16.687534+00:00",
-      "scheduled_at": "2026-12-12T00:02:37.832926+00:00",
+      "scheduled_at": "2026-12-12T00:03:45.408468+00:00",
       "selected_at": "2026-12-11T19:48:29.892277+00:00",
       "sequence_number": 2400,
       "status": "queued"
@@ -41646,7 +41466,7 @@
       "attempt_count": 0,
       "content_id": "dkp-22731101",
       "content_type": "product",
-      "next_attempt_at": "2026-12-11T23:23:37.832926+00:00",
+      "next_attempt_at": "2026-12-11T23:24:45.408468+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-22731101%2F",
         "availability": "in_stock",
@@ -41809,7 +41629,7 @@
       },
       "product_id": "dkp-22731101",
       "product_plan_cycle_id": "2026-12-11T19:01:16.687534+00:00",
-      "scheduled_at": "2026-12-11T23:23:37.832926+00:00",
+      "scheduled_at": "2026-12-11T23:24:45.408468+00:00",
       "selected_at": "2026-12-11T19:48:29.892277+00:00",
       "sequence_number": 2399,
       "status": "queued"
@@ -41818,7 +41638,7 @@
       "attempt_count": 0,
       "content_id": "dkp-2313536",
       "content_type": "product",
-      "next_attempt_at": "2026-12-11T22:38:37.832926+00:00",
+      "next_attempt_at": "2026-12-11T22:39:45.408468+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-2313536%2F",
         "availability": "in_stock",
@@ -41981,7 +41801,7 @@
       },
       "product_id": "dkp-2313536",
       "product_plan_cycle_id": "2026-12-11T19:01:16.687534+00:00",
-      "scheduled_at": "2026-12-11T22:38:37.832926+00:00",
+      "scheduled_at": "2026-12-11T22:39:45.408468+00:00",
       "selected_at": "2026-12-11T19:48:29.892277+00:00",
       "sequence_number": 2398,
       "status": "queued"
@@ -41990,7 +41810,7 @@
       "attempt_count": 0,
       "content_id": "dkp-4501625",
       "content_type": "product",
-      "next_attempt_at": "2026-12-11T21:54:37.832926+00:00",
+      "next_attempt_at": "2026-12-11T21:55:45.408468+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-4501625%2F",
         "availability": "in_stock",
@@ -42157,7 +41977,7 @@
       },
       "product_id": "dkp-4501625",
       "product_plan_cycle_id": "2026-12-11T19:01:16.687534+00:00",
-      "scheduled_at": "2026-12-11T21:54:37.832926+00:00",
+      "scheduled_at": "2026-12-11T21:55:45.408468+00:00",
       "selected_at": "2026-12-11T19:48:29.892277+00:00",
       "sequence_number": 2397,
       "status": "queued"
@@ -116966,27 +116786,45 @@
       "first_published_at": "2026-12-09T10:37:25.074021+00:00",
       "last_published_at": "2026-12-09T10:37:25.074021+00:00",
       "title": "گوشی را بر اساس نیاز و بودجه انتخاب کن، نه فقط مشخصات"
+    },
+    {
+      "body": "برای کالاهای فنی، از قبل مشخص کن در صورت خرابی باید با چه مرکزی تماس بگیری، چه مدارکی لازم است و خدمات حضوری یا ارسال کالا چگونه انجام می‌شود. اطلاعات مکتوب را نگه دار و به وعده شفاهی بسنده نکن.",
+      "content_fingerprint": "f10c374ed5226dd1670176fdd0f222a6a3ecbbefe1217042e62031eae92ebb56",
+      "delivery_count": 1,
+      "delivery_event_ids": [
+        "editorial:service-center-before-buy:sequence:2401"
+      ],
+      "editorial_ids": [
+        "service-center-before-buy"
+      ],
+      "first_published_at": "2026-12-11T21:17:45.408468+00:00",
+      "last_published_at": "2026-12-11T21:17:45.408468+00:00",
+      "title": "پیش از انتخاب، مسیر خدمات پس از فروش را پیدا کن"
     }
   ],
   "editorial_cycle": {
     "bank_ids": [
-      "repairability",
+      "compatibility-before-buy",
       "service-center-before-buy",
       "warranty-terms"
     ],
     "cycle_number": 2,
     "cycle_started_at": "2026-11-16T22:40:16.727223+00:00",
-    "last_editorial_id": "choose-phone-by-needs",
-    "last_topic": "device-compatibility",
-    "used_ids": []
+    "last_editorial_id": "service-center-before-buy",
+    "last_topic": "warranty-and-service",
+    "used_ids": [
+      "service-center-before-buy"
+    ]
   },
   "editorial_delivered_fingerprints": [
     "6879b6a9ecb7698c71449134da41ead6988530aa58471a198e4b2c075b49143d",
-    "dcb8f9b6a93188a1de15df20133b4c3c20d5155a713960b79ada237dc5eba1e5"
+    "dcb8f9b6a93188a1de15df20133b4c3c20d5155a713960b79ada237dc5eba1e5",
+    "f10c374ed5226dd1670176fdd0f222a6a3ecbbefe1217042e62031eae92ebb56"
   ],
   "editorial_delivered_ids": [
     "choose-phone-by-needs",
-    "measure-room-size"
+    "measure-room-size",
+    "service-center-before-buy"
   ],
   "editorial_delivery_attempts": [
     {
@@ -118651,6 +118489,60 @@
       "sequence_number": 2299,
       "title": "گوشی را بر اساس نیاز و بودجه انتخاب کن، نه فقط مشخصات",
       "topic": "device-compatibility"
+    },
+    {
+      "body": "برای کالاهای فنی، از قبل مشخص کن در صورت خرابی باید با چه مرکزی تماس بگیری، چه مدارکی لازم است و خدمات حضوری یا ارسال کالا چگونه انجام می‌شود. اطلاعات مکتوب را نگه دار و به وعده شفاهی بسنده نکن.",
+      "content_fingerprint": "f10c374ed5226dd1670176fdd0f222a6a3ecbbefe1217042e62031eae92ebb56",
+      "content_id": "editorial:service-center-before-buy",
+      "delivery_duration_seconds": 5.6,
+      "delivery_event_id": "editorial:service-center-before-buy:sequence:2401",
+      "destinations": {
+        "aparat": {
+          "attempts": 0,
+          "status": "pending"
+        },
+        "bale": {
+          "attempt_started_at": "2026-12-11T21:17:40.515217+00:00",
+          "attempts": 1,
+          "message_id": "3265",
+          "status": "sent",
+          "updated_at": "2026-12-11T21:17:43.196055+00:00"
+        },
+        "eitaa": {
+          "attempts": 0,
+          "last_error": "eitaa_not_enabled_or_credentials_missing",
+          "status": "not_connected",
+          "updated_at": "2026-12-11T21:17:40.515217+00:00"
+        },
+        "filo": {
+          "attempts": 0,
+          "status": "pending"
+        },
+        "rubika": {
+          "attempt_started_at": "2026-12-11T21:17:40.515217+00:00",
+          "attempts": 1,
+          "message_id": "2002344074968588651",
+          "status": "sent",
+          "updated_at": "2026-12-11T21:17:45.408468+00:00"
+        },
+        "telegram": {
+          "attempt_started_at": "2026-12-11T21:17:40.515217+00:00",
+          "attempts": 1,
+          "message_id": "2371",
+          "status": "sent",
+          "updated_at": "2026-12-11T21:17:42.578220+00:00"
+        },
+        "youtube": {
+          "attempts": 0,
+          "status": "pending"
+        }
+      },
+      "editorial_id": "service-center-before-buy",
+      "published_at": "2026-12-11T21:17:45.408468+00:00",
+      "related_product_id": "dkp-4501625",
+      "sequence_number": 2401,
+      "title": "پیش از انتخاب، مسیر خدمات پس از فروش را پیدا کن",
+      "topic": "warranty-and-service"
     }
   ],
   "editorial_delivery_queue": {
@@ -118835,6 +118727,92 @@
       "sequence_number": 1554,
       "status": "partial",
       "window_closes_at": null
+    },
+    "editorial:service-center-before-buy": {
+      "attempt_count": 0,
+      "content_id": "editorial:service-center-before-buy",
+      "content_type": "editorial",
+      "delivery_duration_seconds": 5.6,
+      "delivery_runway_seconds": 33,
+      "delivery_started_at": "2026-12-11T21:17:39.798831+00:00",
+      "dispatch_runway_seconds": 93,
+      "next_attempt_at": "2026-12-11T21:17:39.199811+00:00",
+      "payload": {
+        "body": "برای کالاهای فنی، از قبل مشخص کن در صورت خرابی باید با چه مرکزی تماس بگیری، چه مدارکی لازم است و خدمات حضوری یا ارسال کالا چگونه انجام می‌شود. اطلاعات مکتوب را نگه دار و به وعده شفاهی بسنده نکن.",
+        "content_id": "editorial:service-center-before-buy",
+        "content_type": "editorial",
+        "delivery_status": "selected_not_published",
+        "editorial_cycle_number": 2,
+        "editorial_id": "service-center-before-buy",
+        "idempotency_key": "4ec93278d3c800d9",
+        "related_product_id": "dkp-4501625",
+        "review_due_at": "2027-02-10T18:00:00Z",
+        "reviewed_at": "2026-11-12T18:00:00Z",
+        "sequence_number": 2401,
+        "sources": [
+          {
+            "source_id": "ftc-shopping",
+            "title": "راهنمای خرید و خدمات پس از فروش FTC",
+            "url": "https://consumer.ftc.gov/shopping-and-donating/shopping"
+          },
+          {
+            "source_id": "ftc-online-shopping",
+            "title": "راهنمای خرید اینترنتی FTC",
+            "url": "https://consumer.ftc.gov/articles/online-shopping"
+          }
+        ],
+        "title": "پیش از انتخاب، مسیر خدمات پس از فروش را پیدا کن",
+        "topic": "warranty-and-service"
+      },
+      "platforms": {
+        "aparat": {
+          "attempts": 0,
+          "status": "pending"
+        },
+        "bale": {
+          "attempt_started_at": "2026-12-11T21:17:40.515217+00:00",
+          "attempts": 1,
+          "message_id": "3265",
+          "status": "sent",
+          "updated_at": "2026-12-11T21:17:43.196055+00:00"
+        },
+        "eitaa": {
+          "attempts": 0,
+          "last_error": "eitaa_not_enabled_or_credentials_missing",
+          "status": "not_connected",
+          "updated_at": "2026-12-11T21:17:40.515217+00:00"
+        },
+        "filo": {
+          "attempts": 0,
+          "status": "pending"
+        },
+        "rubika": {
+          "attempt_started_at": "2026-12-11T21:17:40.515217+00:00",
+          "attempts": 1,
+          "message_id": "2002344074968588651",
+          "status": "sent",
+          "updated_at": "2026-12-11T21:17:45.408468+00:00"
+        },
+        "telegram": {
+          "attempt_started_at": "2026-12-11T21:17:40.515217+00:00",
+          "attempts": 1,
+          "message_id": "2371",
+          "status": "sent",
+          "updated_at": "2026-12-11T21:17:42.578220+00:00"
+        },
+        "youtube": {
+          "attempts": 0,
+          "status": "pending"
+        }
+      },
+      "related_product_id": "dkp-4501625",
+      "related_product_original_scheduled_at": "2026-12-11T21:54:37.832926+00:00",
+      "related_product_reserved_scheduled_at": "2026-12-11T22:03:39.199811+00:00",
+      "scheduled_at": "2026-12-11T21:17:39.199811+00:00",
+      "selected_at": "2026-12-11T21:17:39.199811+00:00",
+      "sequence_number": 2401,
+      "status": "partial",
+      "window_closes_at": "2026-12-11T21:27:39.199811+00:00"
     }
   },
   "emergency_continuity": {
@@ -119392,13 +119370,13 @@
       }
     }
   },
-  "last_channel_published_at": "2026-12-11T19:57:37.832926+00:00",
+  "last_channel_published_at": "2026-12-11T21:17:45.408468+00:00",
   "last_content_selection_at": "2026-12-11T19:48:29.892277+00:00",
-  "last_editorial_attempt_at": "2026-12-11T14:45:40.962089+00:00",
-  "last_editorial_confirmed_at": "2026-12-09T10:37:25.074021+00:00",
+  "last_editorial_attempt_at": "2026-12-11T21:17:39.199811+00:00",
+  "last_editorial_confirmed_at": "2026-12-11T21:17:45.408468+00:00",
   "last_editorial_empty_bank_check_at": "2026-12-11T20:59:31.180439+00:00",
   "last_product_channel_published_at": "2026-12-11T19:57:37.832926+00:00",
-  "last_published_at": "2026-12-11T19:57:37.832926+00:00",
+  "last_published_at": "2026-12-11T21:17:45.408468+00:00",
   "market_price_api_checks": {
     "dkp-10003939": {
       "checked_at": "2026-11-15T16:33:16.406305+00:00",
@@ -132374,23 +132352,6 @@
   "market_price_api_pause_until": "2026-12-11T19:48:51.486268+00:00",
   "mcp_offer_page_cursor": 5,
   "pending_queue": {
-    "dkp-15435394": {
-      "current_price": 375000,
-      "deal_expires_at": "",
-      "discount_percent": 50,
-      "first_seen_at": "2026-12-11T19:48:26.055112+00:00",
-      "last_publish_failure": "",
-      "last_publish_failure_at": "",
-      "next_publish_attempt_at": "",
-      "original_price": 750000,
-      "product_id": "dkp-15435394",
-      "product_url": "https://www.digikala.com/product/dkp-15435394/",
-      "promo_score": 37,
-      "publish_failure_count": 0,
-      "savings_toman": 375000,
-      "title": "لوبیا کشاورزی جستجو - 900 گرم",
-      "urgent": false
-    },
     "dkp-19895851": {
       "current_price": 1870000,
       "deal_expires_at": "",
@@ -189689,8 +189650,8 @@
     }
   },
   "product_publication_cadence": {
-    "calculated_at": "2026-12-11T19:57:37.832932+00:00",
-    "candidate_count": 6,
+    "calculated_at": "2026-12-11T21:17:45.408468+00:00",
+    "candidate_count": 4,
     "catalog_cycle_id": "2026-12-11T19:01:16.687534+00:00",
     "current_cycle_started_at": "2026-12-11T19:01:17.180828+00:00",
     "daily_post_limit": 72,
@@ -189702,20 +189663,20 @@
     "interval_seconds": 2820.0,
     "last_clean_cycle_completed_at": "2026-12-11T19:01:16.687534+00:00",
     "maximum_product_interval_seconds": 2820,
-    "plan_anchor_at": "2026-12-11T19:57:37.832926+00:00",
+    "plan_anchor_at": "2026-12-11T21:17:45.408468+00:00",
     "plan_anchor_kind": "last_channel",
-    "planned_product_slots": 6,
+    "planned_product_slots": 4,
     "planned_window_end_at": "2026-12-12T01:01:18.180828+00:00",
     "policy": "shared_variable_36_to_47_minute_channel_spacing_with_product_max_interval_47_minutes_and_provisional_fallback",
     "scan_eta_is_provisional": false,
     "scan_eta_source": "last_observed_full_cycle_duration",
     "scheduled_product_count": 7,
-    "seconds_from_plan_anchor_to_next_scan": 18220.347902,
-    "seconds_until_estimated_next_clean_scan": 18220.347896
+    "seconds_from_plan_anchor_to_next_scan": 13415.602608,
+    "seconds_until_estimated_next_clean_scan": 13415.602608
   },
   "product_publication_interval_seconds": 2820.0,
   "product_publication_plan": {
-    "anchor_at": "2026-12-11T19:57:37.832926+00:00",
+    "anchor_at": "2026-12-11T21:17:45.408468+00:00",
     "anchor_kind": "last_channel",
     "catalog_cycle_id": "2026-12-11T19:01:16.687534+00:00",
     "first_slot_due_now": false,
@@ -189723,19 +189684,17 @@
     "interval_seconds": 2820.0,
     "maximum_product_interval_seconds": 2820,
     "next_clean_scan_at": "2026-12-12T01:01:18.180828+00:00",
-    "pending_product_count": 6,
+    "pending_product_count": 4,
     "product_ids": [
-      "dkp-22231337",
-      "dkp-15435394",
       "dkp-4501625",
       "dkp-2313536",
       "dkp-22731101",
       "dkp-19895851"
     ],
-    "scheduled_product_count": 6,
-    "updated_at": "2026-12-11T19:57:37.832932+00:00"
+    "scheduled_product_count": 4,
+    "updated_at": "2026-12-11T21:17:45.408468+00:00"
   },
-  "product_publication_plan_anchor_at": "2026-12-11T19:57:37.832926+00:00",
+  "product_publication_plan_anchor_at": "2026-12-11T21:17:45.408468+00:00",
   "product_publication_plan_anchor_kind": "last_channel",
   "product_publication_plan_cycle_id": "2026-12-11T19:01:16.687534+00:00",
   "publication_diversity_fallback_count": 5307,
@@ -254225,7 +254184,7 @@
       "ts": 1795994319.836366
     }
   },
-  "publication_sequence_counter": 2400,
+  "publication_sequence_counter": 2401,
   "published": {
     "dkp-10002098": {
       "aparat_upload_started_at": "2026-12-07T11:39:01.154223+00:00",
@@ -503532,6 +503491,13 @@
       "reason": "selected_price_stale_selected=2500000_live=5345690",
       "rejected_at": "2026-11-01T20:53:51.884314+00:00",
       "retry_after": "2026-11-01T21:13:51.884314+00:00"
+    },
+    "dkp-15435394": {
+      "current_price": 375000,
+      "original_price": 750000,
+      "reason": "selected_price_stale_selected=375000_live=585000",
+      "rejected_at": "2026-12-11T21:17:36.793681+00:00",
+      "retry_after": "2026-12-11T21:37:36.793681+00:00"
     },
     "dkp-15839194": {
       "current_price": 1263500,
