@@ -1,0 +1,74 @@
+name: Deploy Affilio Conversion Ledger Worker
+
+on:
+  workflow_dispatch:
+    inputs:
+      confirm_production_deploy:
+        description: "Apply the additive D1 migration and deploy the Worker to production"
+        required: true
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: affiliate-deal-radar-worker-deploy
+  cancel-in-progress: false
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Check out the selected revision
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Check Worker syntax and regression tests
+        run: |
+          cp affilio_radar/affiliate-deal-radar-worker.js affilio_radar/affiliate-deal-radar-worker.mjs
+          node --check affilio_radar/affiliate-deal-radar-worker.mjs
+          node --test affilio_radar/test_affiliate_deal_radar_worker.mjs
+      - name: Validate additive D1 migration locally
+        run: |
+          python - <<'PY'
+          import sqlite3
+          from pathlib import Path
+          sql = Path("affilio_radar/migrations/0001_affilio_conversion_events.sql").read_text(encoding="utf-8")
+          db = sqlite3.connect(":memory:")
+          db.executescript(sql)
+          assert db.execute("SELECT COUNT(*) FROM sqlite_master WHERE type='table' AND name='affilio_conversion_events'").fetchone()[0] == 1
+          print("LOCAL_D1_MIGRATION_OK")
+          PY
+
+  deploy:
+    needs: validate
+    if: ${{ inputs.confirm_production_deploy == true }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - name: Check out the selected revision
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Require Cloudflare deployment credential
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ]; then
+            echo "::error::CLOUDFLARE_API_TOKEN is not configured."
+            exit 1
+          fi
+      - name: Apply additive production D1 migration
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: npx --yes wrangler@4 d1 migrations apply affiliate-deal-radar --remote --config affilio_radar/wrangler.toml
+      - name: Deploy production Worker
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: npx --yes wrangler@4 deploy --config affilio_radar/wrangler.toml
