@@ -3470,3 +3470,20 @@ PR #251 با commit ادغام `52ae2e4af60690f090c6db07a6156339c766ffd0` وار
 ### جداسازی صف اعتبارسنجی PR از Deploy تولیدی
 
 در workflow مربوط به Pages، گروه concurrency برای PRها بر اساس شمارهٔ PR و برای رویدادهای main بر اساس `github.ref` تعیین می‌شود. در نتیجه یک Deploy یا workflow_run طولانی روی main، اعتبارسنجی بدون Deploy یک PR مستقل را مسدود نمی‌کند. Deployهای main همچنان در یک گروه مشترک سریالی باقی می‌مانند تا دو انتشار تولیدی هم‌زمان اجرا نشوند.
+
+
+## ممیزی تجمیعی درآمد Affilio — ۱۱ دسامبر ۲۰۲۶
+
+**هدف:** فراهم‌کردن گزارش فقط‌خواندنی از عملکرد افیلیت برای تفکیک کلیک، تبدیل، درآمد گزارش‌شده و موجودی/درآمد نهایی‌شده؛ جلوگیری از اشتباه‌گرفتن تعداد انتشار یا کلیک با درآمد واقعی.
+
+**تغییر/اقدام:** اسکریپت `affilio_radar/affilio_aggregate_revenue_audit.mjs` و workflow دستی `.github/workflows/affilio-aggregate-revenue-audit.yml` اضافه شده‌اند. workflow در رویداد PR فقط self-test تجمیع را اجرا می‌کند و به پنل یا secrets دسترسی نمی‌گیرد؛ اجرای پنل فقط با `workflow_dispatch` و secretهای موجود انجام می‌شود. خروجی فقط aggregate است و ردیف خام، شناسه‌ها، اطلاعات شخصی، cookie یا token را چاپ نمی‌کند. خواندن لینک‌ها حداکثر تا ۱۰ صفحه در هر بازه محدود است و کامل‌بودن پوشش صریحاً گزارش می‌شود.
+
+**فایل‌ها/سامانه‌ها:** `affilio_radar/affilio_aggregate_revenue_audit.mjs`، `.github/workflows/affilio-aggregate-revenue-audit.yml`، `affilio_radar/AFFILIO_AGGREGATE_AUDIT.md`، این handbook و `docs/CHANGELOG_FA.md`.
+
+**آزمون و نتیجه:** در PR run شمارهٔ `48772108519` نصب Playwright و Chromium و self-test تجمیع با موفقیت انجام شد. مرحلهٔ دسترسی زنده به پنل به‌درستی skip شد، چون رویداد PR بود. گیت مستندات در run شمارهٔ `48772108482` به‌دلیل نبود تغییر handbook و changelog شکست خورد؛ این مدخل برای رفع همان الزام افزوده می‌شود. اجرای زندهٔ پنل و دریافت ارقام مالی هنوز انجام نشده است.
+
+**شواهد/شناسه:** PR [#284](https://github.com/Mehran0960/ai_news_bot/pull/284)؛ [self-test موفق](https://github.com/Mehran0960/ai_news_bot/actions/runs/48772108519)؛ [گیت مستندات](https://github.com/Mehran0960/ai_news_bot/actions/runs/48772108482).
+
+**ریسک/بازگشت:** گزارش پنل ممکن است به‌دلیل محدودیت pagination ناقص باشد؛ در این حالت `coverage_complete=false` است و جمع درآمد لینک‌ها نباید قطعی تلقی شود. معنای `total_income` نیز تا تطبیق با وضعیت finalized و payout قطعی نیست. تغییرات صرفاً خواندنی‌اند؛ با revert کردن PR قابل بازگشت‌اند. هیچ state، تنظیم پنل، لینک، کمپین، Worker یا منبع تولیدی تغییر نمی‌کند.
+
+**وضعیت:** کد و self-test ثبت شده و self-test موفق است؛ اصلاح مستندات در همین PR در حال انجام؛ ممیزی زنده و تأیید درآمد واقعی در انتظار اجرای دستی و تطبیق با پنل.

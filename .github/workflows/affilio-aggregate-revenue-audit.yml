@@ -1,0 +1,43 @@
+name: Affilio Aggregate Revenue Audit
+
+on:
+  push:
+    branches: [feat/affilio-aggregate-report-audit-20261211]
+    paths:
+      - "affilio_radar/affilio_aggregate_revenue_audit.mjs"
+      - ".github/workflows/affilio-aggregate-revenue-audit.yml"
+  pull_request:
+    branches: [main]
+    paths:
+      - "affilio_radar/affilio_aggregate_revenue_audit.mjs"
+      - ".github/workflows/affilio-aggregate-revenue-audit.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: affilio-aggregate-revenue-audit
+  cancel-in-progress: false
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Install browser dependency
+        run: |
+          npm install --no-save playwright
+          npx playwright install --with-deps chromium
+      - name: Verify aggregate-only summarizers
+        run: node affilio_radar/affilio_aggregate_revenue_audit.mjs --self-test
+      - name: Read-only 30/90 day panel audit
+        if: github.event_name == 'workflow_dispatch'
+        env:
+          AFFILIO_USER: ${{ secrets.AFFILIO_USER }}
+          AFFILIO_PASS: ${{ secrets.AFFILIO_PASS }}
+        run: node affilio_radar/affilio_aggregate_revenue_audit.mjs
