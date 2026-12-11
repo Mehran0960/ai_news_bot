@@ -3761,3 +3761,22 @@ affilio_radar/editorial_publisher.py، affilio_radar/test_editorial_publisher.py
 **ریسک/بازگشت:** خروجی فایل‌های checkout‌شده تغییر نمی‌کند و تاریخچهٔ commitها حفظ می‌شود. در صورت ناسازگاری runner یا checkout، حذف خط `filter: blob:none` بازگشت کامل به رفتار پیشین است.
 
 **وضعیت:** تغییر در PR مستقل؛ تا عبور گیت‌ها روی main اعمال نشده است.
+
+
+## ۲۰۲۶-۱۲-۱۱ — بهینه‌سازی partial clone برای انتشار فروشگاه OfferChin
+
+**هدف:** کاهش دانلود تاریخچه و مصرف پهنای‌باند GitHub Actions، بدون حذف قابلیت مقایسهٔ commit قبلی Cloudflare Pages با main.
+
+**یافتهٔ قبل از تغییر:** اندازهٔ مخزن حدود ۲٬۰۳۲٬۹۵۱ کیلوبایت بود و workflow استقرار از `fetch-depth: 0` استفاده می‌کرد؛ اجرای Pages پس از merge تا مرحلهٔ checkout پیش رفته بود و هنوز به تشخیص تغییرات نرسیده بود.
+
+**تغییر/اقدام:** افزودن `filter: blob:none` در کنار `fetch-depth: 0`. تاریخچهٔ commitها حفظ می‌شود اما blobهای تاریخی فقط در صورت نیاز دریافت می‌شوند.
+
+**فایل‌ها/سامانه‌ها:** `.github/workflows/deploy-offerchin-site.yml`، `docs/OFFERCHIN_PROJECT_HANDBOOK_FA.md` و این changelog؛ شاخهٔ `ops/partial-clone-offerchin-pages-2026-12-11`؛ PR #283.
+
+**آزمون و نتیجه:** در PR باید تست ساخت فروشگاه، تست‌های کیفیت کاتالوگ و بررسی sitemap/robots اجرا شوند. تست مستندات ابتدا به‌دلیل نبود توضیح در handbook شکست خورد؛ پس از افزودن این بخش، اجرای مجدد لازم است.
+
+**شواهد/شناسه:** مخزن GitHub با اندازهٔ ۲٬۰۳۲٬۹۵۱ کیلوبایت در ۲۰۲۶-۱۲-۱۱؛ مستندات رسمی actions/checkout ورودی `filter` را به‌عنوان partial clone پشتیبانی می‌کند.
+
+**ریسک/بازگشت:** خروجی build و منطق مقایسهٔ commitها دست‌نخورده می‌ماند. حذف `filter: blob:none` رفتار قبلی را بازمی‌گرداند؛ هیچ دادهٔ تولیدی تغییر نمی‌کند.
+
+**وضعیت:** در PR #283؛ ادغام پس از سبزشدن CI.
