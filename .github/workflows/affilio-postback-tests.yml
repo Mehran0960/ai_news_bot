@@ -6,7 +6,6 @@ on:
       - main
     paths:
       - "affilio_radar/affiliate-deal-radar-worker.js"
-      - "affilio_radar/test_affiliate_deal_radar-worker.mjs"
       - "affilio_radar/test_affiliate_deal_radar_worker.mjs"
       - "affilio_radar/migrations/**"
       - "affilio_radar/wrangler.toml"
