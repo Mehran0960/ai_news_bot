@@ -118379,14 +118379,14 @@
       "body": "برای وسایل خانه، ابتدا فضای نصب و مسیر عبور کالا را اندازه بگیر. عرض در، راه‌پله، آسانسور و محل قرارگیری را هم حساب کن. به ابعاد بسته‌بندی و خود محصول توجه کن؛ عکس‌ها همیشه مقیاس واقعی را نشان نمی‌دهند.",
       "content_fingerprint": "6879b6a9ecb7698c71449134da41ead6988530aa58471a198e4b2c075b49143d",
       "content_id": "editorial:measure-room-size",
-      "delivery_duration_seconds": 1.1,
+      "delivery_duration_seconds": 0.9,
       "delivery_event_id": "editorial:measure-room-size:sequence:1554",
       "destinations": {
         "aparat": {
           "attempts": 0,
           "last_error": "aparat_public_upload_not_enabled",
           "status": "not_connected",
-          "updated_at": "2026-12-11T21:41:28.605663+00:00"
+          "updated_at": "2026-12-11T21:43:24.871534+00:00"
         },
         "bale": {
           "attempt_started_at": "2026-11-18T02:10:41.814497+00:00",
@@ -118641,8 +118641,8 @@
       "attempt_count": 0,
       "content_id": "editorial:measure-room-size",
       "content_type": "editorial",
-      "delivery_duration_seconds": 1.1,
-      "delivery_started_at": "2026-12-11T21:41:28.063227+00:00",
+      "delivery_duration_seconds": 0.9,
+      "delivery_started_at": "2026-12-11T21:43:24.381562+00:00",
       "next_attempt_at": "2026-11-18T03:07:19.173867+00:00",
       "payload": {
         "body": "برای وسایل خانه، ابتدا فضای نصب و مسیر عبور کالا را اندازه بگیر. عرض در، راه‌پله، آسانسور و محل قرارگیری را هم حساب کن. به ابعاد بسته‌بندی و خود محصول توجه کن؛ عکس‌ها همیشه مقیاس واقعی را نشان نمی‌دهند.",
@@ -118677,7 +118677,7 @@
           "attempts": 0,
           "last_error": "aparat_public_upload_not_enabled",
           "status": "not_connected",
-          "updated_at": "2026-12-11T21:41:28.605663+00:00"
+          "updated_at": "2026-12-11T21:43:24.871534+00:00"
         },
         "bale": {
           "attempt_started_at": "2026-11-18T02:10:41.814497+00:00",
@@ -118725,6 +118725,96 @@
       "scheduled_at": "2026-11-18T03:07:19.173867+00:00",
       "selected_at": "2026-11-18T02:10:41.408666+00:00",
       "sequence_number": 1554,
+      "status": "partial",
+      "window_closes_at": null
+    },
+    "editorial:service-center-before-buy": {
+      "attempt_count": 0,
+      "content_id": "editorial:service-center-before-buy",
+      "content_type": "editorial",
+      "delivery_started_at": "2026-12-11T21:17:45.408468+00:00",
+      "next_attempt_at": "2026-12-11T21:43:23.125121+00:00",
+      "payload": {
+        "body": "برای کالاهای فنی، از قبل مشخص کن در صورت خرابی باید با چه مرکزی تماس بگیری، چه مدارکی لازم است و خدمات حضوری یا ارسال کالا چگونه انجام می‌شود. اطلاعات مکتوب را نگه دار و به وعده شفاهی بسنده نکن.",
+        "claims": [
+          {
+            "source_ids": [
+              "ftc-shopping",
+              "ftc-online-shopping"
+            ],
+            "text": "اطلاعات تماس و شرایط خدمات فروشنده را نگه دار"
+          }
+        ],
+        "content_id": "editorial:service-center-before-buy",
+        "editorial_id": "service-center-before-buy",
+        "priority": "normal",
+        "related_product_id": "dkp-4501625",
+        "review_due_at": "2027-02-10T18:00:00Z",
+        "reviewed_at": "2026-11-12T18:00:00Z",
+        "sequence_number": 2401,
+        "sources": [
+          {
+            "source_id": "ftc-shopping",
+            "title": "راهنمای خرید و خدمات پس از فروش FTC",
+            "url": "https://consumer.ftc.gov/shopping-and-donating/shopping"
+          },
+          {
+            "source_id": "ftc-online-shopping",
+            "title": "راهنمای خرید اینترنتی FTC",
+            "url": "https://consumer.ftc.gov/articles/online-shopping"
+          }
+        ],
+        "title": "پیش از انتخاب، مسیر خدمات پس از فروش را پیدا کن",
+        "topic": "warranty-and-service"
+      },
+      "photo_slot_attempted_at": "2026-12-11T21:17:45.408468+00:00",
+      "platforms": {
+        "aparat": {
+          "attempts": 0,
+          "status": "pending"
+        },
+        "bale": {
+          "attempt_started_at": "2026-12-11T21:17:40.515217+00:00",
+          "attempts": 1,
+          "message_id": "3265",
+          "status": "sent",
+          "updated_at": "2026-12-11T21:17:43.196055+00:00"
+        },
+        "eitaa": {
+          "attempts": 0,
+          "last_error": "eitaa_not_enabled_or_credentials_missing",
+          "status": "not_connected",
+          "updated_at": "2026-12-11T21:17:40.515217+00:00"
+        },
+        "filo": {
+          "attempts": 0,
+          "status": "pending"
+        },
+        "rubika": {
+          "attempt_started_at": "2026-12-11T21:17:40.515217+00:00",
+          "attempts": 1,
+          "message_id": "2002344074968588651",
+          "status": "sent",
+          "updated_at": "2026-12-11T21:17:45.408468+00:00"
+        },
+        "telegram": {
+          "attempt_started_at": "2026-12-11T21:17:40.515217+00:00",
+          "attempts": 1,
+          "message_id": "2371",
+          "status": "sent",
+          "updated_at": "2026-12-11T21:17:42.578220+00:00"
+        },
+        "youtube": {
+          "attempts": 0,
+          "status": "pending"
+        }
+      },
+      "recovered_from_delivery_history_at": "2026-12-11T21:43:23.125121+00:00",
+      "recovery_reason": "recent_orphaned_editorial_with_pending_video",
+      "related_product_id": "dkp-4501625",
+      "scheduled_at": "2026-12-11T21:43:23.125121+00:00",
+      "selected_at": "2026-12-11T21:17:45.408468+00:00",
+      "sequence_number": 2401,
       "status": "partial",
       "window_closes_at": null
     }
