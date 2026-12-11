@@ -1,6 +1,8 @@
 {
-  "aparat_next_upload_at": null,
-  "editorial_channel_queue": [],
+  "filo_login_verification_status": "verified",
+  "schema_version": 2,
+  "youtube_upload_pause_reason": null,
+  "filo_upload_interval_policy_version": 3,
   "editorial_video_queue": [
     {
       "content_id": "editorial:measure-room-size",
@@ -40,22 +42,13 @@
     }
   ],
   "emergency_continuity_active": false,
-  "emergency_continuity_baseline_completed_at": null,
-  "emergency_continuity_expires_at": null,
-  "emergency_continuity_snapshot_sha256": null,
-  "filo_login_verification_status": "verified",
-  "filo_login_verified_at": "2026-12-11T12:44:02.270252+00:00",
-  "filo_next_upload_at": null,
-  "filo_upload_interval_policy_version": 3,
-  "generated_at": "2026-12-11T12:45:21.512806+00:00",
   "last_channel_published_at": "2026-12-11T11:39:41.469109+00:00",
-  "last_product_channel_published_at": "2026-12-11T11:39:41.469109+00:00",
-  "next_channel_content_due_at": "2026-12-11T13:03:41.469109+00:00",
+  "aparat_next_upload_at": null,
   "next_editorial_planning_at": "2026-11-18T03:07:19.173867+00:00",
-  "pending_product_queue_count": 8,
-  "product_publication_cadence_cycle_id": "2026-12-11T06:41:28.108414+00:00",
   "product_publication_interval_seconds": 2160.0,
-  "product_publication_plan_cycle_id": "2026-12-11T06:41:28.108414+00:00",
+  "filo_next_upload_at": null,
+  "emergency_continuity_snapshot_sha256": null,
+  "filo_login_verified_at": "2026-12-11T12:45:58.342802+00:00",
   "published": {
     "dkp-10328022": {
       "aparat_upload_status": "uploaded",
@@ -726,8 +719,16 @@
       "youtube_upload_status": "pending"
     }
   },
-  "schema_version": 2,
+  "pending_product_queue_count": 8,
   "youtube_next_upload_at": "2026-12-11T19:46:32.228521+00:00",
-  "youtube_upload_pause_reason": null,
-  "youtube_uploads_paused_until": null
+  "product_publication_cadence_cycle_id": "2026-12-11T06:41:28.108414+00:00",
+  "product_publication_plan_cycle_id": "2026-12-11T06:41:28.108414+00:00",
+  "emergency_continuity_baseline_completed_at": null,
+  "next_channel_content_due_at": "2026-12-11T13:03:41.469109+00:00",
+  "emergency_continuity_expires_at": null,
+  "generated_at": "2026-12-11T12:46:01.148435+00:00",
+  "youtube_uploads_paused_until": null,
+  "last_product_channel_published_at": "2026-12-11T11:39:41.469109+00:00",
+  "editorial_channel_queue": [],
+  "editorial_delivery_queue": {}
 }
