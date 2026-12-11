@@ -3780,3 +3780,20 @@ affilio_radar/editorial_publisher.py، affilio_radar/test_editorial_publisher.py
 **ریسک/بازگشت:** خروجی build و منطق مقایسهٔ commitها دست‌نخورده می‌ماند. حذف `filter: blob:none` رفتار قبلی را بازمی‌گرداند؛ هیچ دادهٔ تولیدی تغییر نمی‌کند.
 
 **وضعیت:** در PR #283؛ ادغام پس از سبزشدن CI.
+
+
+## ۲۰۲۶-۱۲-۱۱ — افزودن ممیزی تجمیعی و فقط‌خواندنی درآمد Affilio
+
+**هدف:** سنجش درآمد واقعی OfferChin بر اساس داده‌های پنل Affilio و جلوگیری از تلقی انتشار، بازدید یا کلیک به‌عنوان فروش و کمیسیون قطعی.
+
+**تغییر/اقدام:** اسکریپت ممیزی تجمیعی پنل و workflow دستی اضافه شد. گزارش ۳۰ و ۹۰ روزهٔ عملکرد و لینک‌ها و snapshot کیف پول را می‌خواند؛ فقط aggregate metrics را چاپ می‌کند و هیچ ردیف خام، شناسه، دادهٔ شخصی، cookie یا token را در خروجی نمی‌آورد. اجرای PR فقط self-test می‌کند؛ خواندن پنل فقط با dispatch دستی انجام می‌شود. سقف pagination ده صفحه است و پوشش ناقص باید صریحاً مشخص شود.
+
+**فایل‌ها/سامانه‌ها:** `affilio_radar/affilio_aggregate_revenue_audit.mjs`، `.github/workflows/affilio-aggregate-revenue-audit.yml`، `affilio_radar/AFFILIO_AGGREGATE_AUDIT.md`، `docs/OFFERCHIN_PROJECT_HANDBOOK_FA.md` و این changelog؛ PR [#284](https://github.com/Mehran0960/ai_news_bot/pull/284).
+
+**آزمون و نتیجه:** اجرای PR run [48772108519](https://github.com/Mehran0960/ai_news_bot/actions/runs/48772108519) موفق شد؛ نصب وابستگی مرورگر و self-test تجمیع سبز شدند. اجرای زندهٔ پنل در PR عمداً skip شد. گیت مستندات run [48772108482](https://github.com/Mehran0960/ai_news_bot/actions/runs/48772108482) به‌دلیل نبود تغییر handbook و changelog شکست خورد؛ این دو سند اکنون در همین شاخه به‌روزرسانی می‌شوند. هنوز هیچ رقم درآمدی از پنل استخراج یا تأیید نشده است.
+
+**شواهد/شناسه:** PR #284؛ head کد ممیزی `66de7ecd657d6e5bfee9b423b91b7d432864a92f`؛ self-test run `48772108519`؛ documentation gate run `48772108482`.
+
+**ریسک/بازگشت:** سقف ده صفحه ممکن است پوشش لینک‌ها را ناقص کند؛ خروجی در صورت ناقص‌بودن نباید به‌عنوان درآمد کامل تلقی شود. `total_income` تا تطبیق با درآمد نهایی‌شده و payout، کمیسیون قطعی نیست. workflow فقط GET اجرا می‌کند و هیچ تنظیم یا دادهٔ تولیدی را تغییر نمی‌دهد. بازگشت با revert همین PR ممکن است؛ state و تنظیمات تولیدی نباید reset شوند.
+
+**وضعیت:** self-test موفق؛ مستندات در حال تکمیل؛ ممیزی زنده و تطبیق درآمد با پنل در انتظار.
