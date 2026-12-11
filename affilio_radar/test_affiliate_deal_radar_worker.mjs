@@ -171,7 +171,7 @@ test("HEAD validation does not create a click event", async () => {
     { CLICKS },
   );
   assert.equal(response.status, 302);
-  assert.equal(DB.rows.size, 0);
+  assert.equal(CLICKS.values.size, 0);
 });
 
 
@@ -222,7 +222,7 @@ test("Affilio postback rejects invalid tokens and malformed conversion data", as
     { DB, AFFILIO_POSTBACK_TOKEN: "correct-secret" },
   );
   assert.equal(unauthorized.status, 401);
-  assert.equal(CLICKS.values.size, 0);
+  assert.equal(DB.rows.size, 0);
 
   const malformed = await worker.fetch(
     new Request("https://worker.example/postback/affilio", {
@@ -253,7 +253,7 @@ test("Affilio postback rejects invalid tokens and malformed conversion data", as
     { DB, AFFILIO_POSTBACK_TOKEN: "correct-secret" },
   );
   assert.equal(invalidDeclined.status, 400);
-  assert.equal(CLICKS.values.size, 0);
+  assert.equal(DB.rows.size, 0);
 });
 
 test("Affilio postback stores pending, approved and declined events in D1 idempotently", async () => {
