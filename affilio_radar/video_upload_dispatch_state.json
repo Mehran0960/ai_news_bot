@@ -1,62 +1,35 @@
 {
-  "aparat_next_upload_at": null,
-  "editorial_channel_queue": [],
-  "editorial_video_queue": [
-    {
-      "content_id": "editorial:measure-room-size",
-      "platforms": {
-        "youtube": {
-          "attempt_started_at": null,
-          "next_attempt_at": null,
-          "status": "pending"
-        }
-      },
-      "scheduled_at": "2026-11-18T03:07:19.173867+00:00",
-      "sequence_number": 1554,
-      "status": "partial"
-    },
-    {
-      "content_id": "editorial:choose-phone-by-needs",
-      "platforms": {
-        "aparat": {
-          "attempt_started_at": null,
-          "next_attempt_at": null,
-          "status": "pending"
-        },
-        "filo": {
-          "attempt_started_at": null,
-          "next_attempt_at": null,
-          "status": "pending"
-        },
-        "youtube": {
-          "attempt_started_at": null,
-          "next_attempt_at": null,
-          "status": "pending"
-        }
-      },
-      "scheduled_at": "2026-12-09T13:15:34.802700+00:00",
-      "sequence_number": 2299,
-      "status": "partial"
-    }
-  ],
-  "emergency_continuity_active": false,
-  "emergency_continuity_baseline_completed_at": null,
-  "emergency_continuity_expires_at": null,
-  "emergency_continuity_snapshot_sha256": null,
-  "filo_login_verification_status": "verified",
-  "filo_login_verified_at": "2026-12-11T03:03:58.228558+00:00",
-  "filo_next_upload_at": null,
-  "filo_upload_interval_policy_version": 3,
-  "generated_at": "2026-12-11T03:05:56.911272+00:00",
-  "last_channel_published_at": "2026-12-11T02:19:37.055220+00:00",
-  "last_product_channel_published_at": "2026-12-11T02:19:37.055220+00:00",
-  "next_channel_content_due_at": "2026-12-11T03:05:37.055220+00:00",
-  "next_editorial_planning_at": "2026-11-18T03:07:19.173867+00:00",
-  "pending_product_queue_count": 5,
-  "product_publication_cadence_cycle_id": "2026-12-11T00:41:16.057005+00:00",
-  "product_publication_interval_seconds": 2820.0,
-  "product_publication_plan_cycle_id": "2026-12-11T00:41:16.057005+00:00",
   "published": {
+    "dkp-10328022": {
+      "aparat_upload_status": "uploaded",
+      "bale_message_id": 3225,
+      "content_id": "dkp-10328022",
+      "content_type": "product",
+      "delivery_status": {
+        "bale": "sent",
+        "eitaa": "not_connected",
+        "rubika": "sent",
+        "telegram": "sent"
+      },
+      "distribution_queue_id": "dkp-10328022:2026-12-10T17:09:55.333424+00:00",
+      "expiry_deadline_verified_directly": false,
+      "expiry_deadline_verified_from_site_card": false,
+      "expiry_estimated": false,
+      "expiry_source": "unavailable",
+      "filo_review_required": false,
+      "filo_submitted_at": "2026-12-10T18:59:40.634077+00:00",
+      "filo_upload_attempts": 1,
+      "filo_upload_status": "submitted_pending_approval",
+      "filo_video_code": "s6AYxP2",
+      "filo_video_url": "https://ifilo.net/v/s6AYxP2",
+      "filo_visibility": "pending_review",
+      "sequence_number": 2352,
+      "telegram_message_id": 2343,
+      "ts": 1796928532.345592,
+      "video_dispatch_eligible": true,
+      "video_generation_status": "generated",
+      "youtube_upload_status": "pending"
+    },
     "dkp-10627459": {
       "aparat_upload_status": "uploaded",
       "bale_message_id": 3221,
@@ -82,6 +55,64 @@
       "sequence_number": 2340,
       "telegram_message_id": 2340,
       "ts": 1796918719.884597,
+      "video_dispatch_eligible": true,
+      "video_generation_status": "generated",
+      "youtube_upload_status": "pending"
+    },
+    "dkp-13155153": {
+      "aparat_upload_status": "uploaded",
+      "bale_message_id": 3235,
+      "content_id": "dkp-13155153",
+      "content_type": "product",
+      "delivery_status": {
+        "bale": "sent",
+        "eitaa": "not_connected",
+        "rubika": "sent",
+        "telegram": "sent"
+      },
+      "distribution_queue_id": "dkp-13155153:2026-12-10T21:25:20.017071+00:00",
+      "expiry_deadline_verified_directly": false,
+      "expiry_deadline_verified_from_site_card": false,
+      "expiry_estimated": false,
+      "expiry_source": "unavailable",
+      "filo_review_required": false,
+      "filo_submitted_at": "2026-12-11T00:50:49.179062+00:00",
+      "filo_upload_status": "submitted_pending_approval",
+      "filo_video_code": "keC255C",
+      "filo_video_url": "https://ifilo.net/v/keC255C",
+      "filo_visibility": "pending_review",
+      "sequence_number": 2361,
+      "telegram_message_id": 2350,
+      "ts": 1796950062.609132,
+      "video_dispatch_eligible": true,
+      "video_generation_status": "generated",
+      "youtube_upload_status": "pending"
+    },
+    "dkp-13251085": {
+      "aparat_upload_status": "uploaded",
+      "bale_message_id": 3227,
+      "content_id": "dkp-13251085",
+      "content_type": "product",
+      "delivery_status": {
+        "bale": "sent",
+        "eitaa": "not_connected",
+        "rubika": "sent",
+        "telegram": "sent"
+      },
+      "distribution_queue_id": "dkp-13251085:2026-12-10T17:09:55.333424+00:00",
+      "expiry_deadline_verified_directly": false,
+      "expiry_deadline_verified_from_site_card": false,
+      "expiry_estimated": false,
+      "expiry_source": "unavailable",
+      "filo_review_required": false,
+      "filo_submitted_at": "2026-12-10T21:06:57.828964+00:00",
+      "filo_upload_status": "submitted_pending_approval",
+      "filo_video_code": "ga659Ew",
+      "filo_video_url": "https://ifilo.net/v/ga659Ew",
+      "filo_visibility": "pending_review",
+      "sequence_number": 2354,
+      "telegram_message_id": 2345,
+      "ts": 1796936489.760229,
       "video_dispatch_eligible": true,
       "video_generation_status": "generated",
       "youtube_upload_status": "pending"
@@ -115,64 +146,6 @@
       "video_generation_status": "generated",
       "youtube_upload_status": "pending"
     },
-    "dkp-15954483": {
-      "aparat_upload_status": "uploaded",
-      "bale_message_id": 3195,
-      "content_id": "dkp-15954483",
-      "content_type": "product",
-      "delivery_status": {
-        "bale": "sent",
-        "eitaa": "not_connected",
-        "rubika": "sent",
-        "telegram": "sent"
-      },
-      "distribution_queue_id": "dkp-15954483:2026-12-09T17:02:58.393908+00:00",
-      "expiry_deadline_verified_directly": false,
-      "expiry_deadline_verified_from_site_card": false,
-      "expiry_estimated": false,
-      "expiry_source": "unavailable",
-      "filo_review_required": false,
-      "filo_submitted_at": "2026-12-09T23:02:35.829968+00:00",
-      "filo_upload_status": "submitted_pending_approval",
-      "filo_video_code": "eMMBytK",
-      "filo_video_url": "https://ifilo.net/v/eMMBytK",
-      "filo_visibility": "pending_review",
-      "sequence_number": 2314,
-      "telegram_message_id": 2322,
-      "ts": 1796857158.337735,
-      "video_dispatch_eligible": true,
-      "video_generation_status": "generated",
-      "youtube_upload_status": "pending"
-    },
-    "dkp-16777119": {
-      "aparat_upload_status": "uploaded",
-      "bale_message_id": 3191,
-      "content_id": "dkp-16777119",
-      "content_type": "product",
-      "delivery_status": {
-        "bale": "sent",
-        "eitaa": "not_connected",
-        "rubika": "sent",
-        "telegram": "sent"
-      },
-      "distribution_queue_id": "dkp-16777119:2026-12-09T17:02:58.393908+00:00",
-      "expiry_deadline_verified_directly": false,
-      "expiry_deadline_verified_from_site_card": false,
-      "expiry_estimated": false,
-      "expiry_source": "unavailable",
-      "filo_review_required": false,
-      "filo_submitted_at": "2026-12-09T21:36:10.297474+00:00",
-      "filo_upload_status": "submitted_pending_approval",
-      "filo_video_code": "XDaFtFV",
-      "filo_video_url": "https://ifilo.net/v/XDaFtFV",
-      "filo_visibility": "pending_review",
-      "sequence_number": 2312,
-      "telegram_message_id": 2320,
-      "ts": 1796851903.647859,
-      "video_dispatch_eligible": true,
-      "video_generation_status": "generated",
-      "youtube_upload_status": "pending"
-    },
     "dkp-17320327": {
       "aparat_upload_status": "uploaded",
       "bale_message_id": 3210,
@@ -202,10 +175,10 @@
       "video_generation_status": "generated",
       "youtube_upload_status": "pending"
     },
-    "dkp-17511588": {
+    "dkp-18346234": {
       "aparat_upload_status": "uploaded",
-      "bale_message_id": 3200,
-      "content_id": "dkp-17511588",
+      "bale_message_id": 3233,
+      "content_id": "dkp-18346234",
       "content_type": "product",
       "delivery_status": {
         "bale": "sent",
@@ -213,20 +186,20 @@
         "rubika": "sent",
         "telegram": "sent"
       },
-      "distribution_queue_id": "dkp-17511588:2026-12-09T17:59:43.032923+00:00",
+      "distribution_queue_id": "dkp-18346234:2026-12-10T21:25:20.017071+00:00",
       "expiry_deadline_verified_directly": false,
       "expiry_deadline_verified_from_site_card": false,
       "expiry_estimated": false,
       "expiry_source": "unavailable",
       "filo_review_required": false,
-      "filo_submitted_at": "2026-12-10T02:39:13.282935+00:00",
+      "filo_submitted_at": "2026-12-10T22:58:49.518686+00:00",
       "filo_upload_status": "submitted_pending_approval",
-      "filo_video_code": "DkAyweX",
-      "filo_video_url": "https://ifilo.net/v/DkAyweX",
+      "filo_video_code": "CTP6v1O",
+      "filo_video_url": "https://ifilo.net/v/CTP6v1O",
       "filo_visibility": "pending_review",
-      "sequence_number": 2319,
-      "telegram_message_id": 2326,
-      "ts": 1796870121.985156,
+      "sequence_number": 2358,
+      "telegram_message_id": 2348,
+      "ts": 1796943332.391707,
       "video_dispatch_eligible": true,
       "video_generation_status": "generated",
       "youtube_upload_status": "pending"
@@ -318,35 +291,6 @@
       "video_generation_status": "generated",
       "youtube_upload_status": "pending"
     },
-    "dkp-20310852": {
-      "aparat_upload_status": "uploaded",
-      "bale_message_id": 3198,
-      "content_id": "dkp-20310852",
-      "content_type": "product",
-      "delivery_status": {
-        "bale": "sent",
-        "eitaa": "not_connected",
-        "rubika": "sent",
-        "telegram": "sent"
-      },
-      "distribution_queue_id": "dkp-20310852:2026-12-09T17:02:58.393908+00:00",
-      "expiry_deadline_verified_directly": false,
-      "expiry_deadline_verified_from_site_card": false,
-      "expiry_estimated": false,
-      "expiry_source": "unavailable",
-      "filo_review_required": false,
-      "filo_submitted_at": "2026-12-10T00:32:54.227937+00:00",
-      "filo_upload_status": "submitted_pending_approval",
-      "filo_video_code": "6Gd45mQ",
-      "filo_video_url": "https://ifilo.net/v/6Gd45mQ",
-      "filo_visibility": "pending_review",
-      "sequence_number": 2316,
-      "telegram_message_id": 2324,
-      "ts": 1796862563.818263,
-      "video_dispatch_eligible": true,
-      "video_generation_status": "generated",
-      "youtube_upload_status": "pending"
-    },
     "dkp-20904286": {
       "aparat_upload_status": "uploaded",
       "bale_message_id": 3203,
@@ -376,35 +320,6 @@
       "video_generation_status": "generated",
       "youtube_upload_status": "pending"
     },
-    "dkp-21197463": {
-      "aparat_upload_status": "uploaded",
-      "bale_message_id": 3197,
-      "content_id": "dkp-21197463",
-      "content_type": "product",
-      "delivery_status": {
-        "bale": "sent",
-        "eitaa": "not_connected",
-        "rubika": "sent",
-        "telegram": "sent"
-      },
-      "distribution_queue_id": "dkp-21197463:2026-12-09T17:02:58.393908+00:00",
-      "expiry_deadline_verified_directly": false,
-      "expiry_deadline_verified_from_site_card": false,
-      "expiry_estimated": false,
-      "expiry_source": "unavailable",
-      "filo_review_required": false,
-      "filo_submitted_at": "2026-12-09T23:46:38.514290+00:00",
-      "filo_upload_status": "submitted_pending_approval",
-      "filo_video_code": "hkdRwoA",
-      "filo_video_url": "https://ifilo.net/v/hkdRwoA",
-      "filo_visibility": "pending_review",
-      "sequence_number": 2315,
-      "telegram_message_id": 2323,
-      "ts": 1796859687.198418,
-      "video_dispatch_eligible": true,
-      "video_generation_status": "generated",
-      "youtube_upload_status": "pending"
-    },
     "dkp-21357335": {
       "aparat_upload_status": "uploaded",
       "bale_message_id": 3218,
@@ -430,6 +345,35 @@
       "sequence_number": 2333,
       "telegram_message_id": 2337,
       "ts": 1796906006.150389,
+      "video_dispatch_eligible": true,
+      "video_generation_status": "generated",
+      "youtube_upload_status": "pending"
+    },
+    "dkp-21368433": {
+      "aparat_upload_status": "uploaded",
+      "bale_message_id": 3236,
+      "content_id": "dkp-21368433",
+      "content_type": "product",
+      "delivery_status": {
+        "bale": "sent",
+        "eitaa": "not_connected",
+        "rubika": "sent",
+        "telegram": "sent"
+      },
+      "distribution_queue_id": "dkp-21368433:2026-12-11T01:09:26.640513+00:00",
+      "expiry_deadline_verified_directly": false,
+      "expiry_deadline_verified_from_site_card": false,
+      "expiry_estimated": false,
+      "expiry_source": "unavailable",
+      "filo_review_required": false,
+      "filo_submitted_at": "2026-12-11T02:22:41.707116+00:00",
+      "filo_upload_status": "submitted_pending_approval",
+      "filo_video_code": "ozaOVf5",
+      "filo_video_url": "https://ifilo.net/v/ozaOVf5",
+      "filo_visibility": "pending_review",
+      "sequence_number": 2369,
+      "telegram_message_id": 2351,
+      "ts": 1796955567.522563,
       "video_dispatch_eligible": true,
       "video_generation_status": "generated",
       "youtube_upload_status": "pending"
@@ -492,10 +436,10 @@
       "video_generation_status": "generated",
       "youtube_upload_status": "pending"
     },
-    "dkp-22009668": {
+    "dkp-22383733": {
       "aparat_upload_status": "uploaded",
-      "bale_message_id": 3199,
-      "content_id": "dkp-22009668",
+      "bale_message_id": 3234,
+      "content_id": "dkp-22383733",
       "content_type": "product",
       "delivery_status": {
         "bale": "sent",
@@ -503,20 +447,49 @@
         "rubika": "sent",
         "telegram": "sent"
       },
-      "distribution_queue_id": "dkp-22009668:2026-12-09T17:59:43.032923+00:00",
+      "distribution_queue_id": "dkp-22383733:2026-12-10T21:25:20.017071+00:00",
       "expiry_deadline_verified_directly": false,
       "expiry_deadline_verified_from_site_card": false,
       "expiry_estimated": false,
       "expiry_source": "unavailable",
       "filo_review_required": false,
-      "filo_submitted_at": "2026-12-10T01:10:34.990750+00:00",
+      "filo_submitted_at": "2026-12-10T23:41:02.999683+00:00",
       "filo_upload_status": "submitted_pending_approval",
-      "filo_video_code": "hUBxoIz",
-      "filo_video_url": "https://ifilo.net/v/hUBxoIz",
+      "filo_video_code": "Y68YKT6",
+      "filo_video_url": "https://ifilo.net/v/Y68YKT6",
       "filo_visibility": "pending_review",
-      "sequence_number": 2318,
-      "telegram_message_id": 2325,
-      "ts": 1796864847.87845,
+      "sequence_number": 2359,
+      "telegram_message_id": 2349,
+      "ts": 1796945844.486151,
+      "video_dispatch_eligible": true,
+      "video_generation_status": "generated",
+      "youtube_upload_status": "pending"
+    },
+    "dkp-22552460": {
+      "aparat_upload_status": "uploaded",
+      "bale_message_id": 3231,
+      "content_id": "dkp-22552460",
+      "content_type": "product",
+      "delivery_status": {
+        "bale": "sent",
+        "eitaa": "not_connected",
+        "rubika": "sent",
+        "telegram": "sent"
+      },
+      "distribution_queue_id": "dkp-22552460:2026-12-10T17:09:55.333424+00:00",
+      "expiry_deadline_verified_directly": false,
+      "expiry_deadline_verified_from_site_card": false,
+      "expiry_estimated": false,
+      "expiry_source": "unavailable",
+      "filo_review_required": false,
+      "filo_submitted_at": "2026-12-10T22:20:44.126289+00:00",
+      "filo_upload_status": "submitted_pending_approval",
+      "filo_video_code": "YR43NwG",
+      "filo_video_url": "https://ifilo.net/v/YR43NwG",
+      "filo_visibility": "pending_review",
+      "sequence_number": 2356,
+      "telegram_message_id": 2347,
+      "ts": 1796941041.522161,
       "video_dispatch_eligible": true,
       "video_generation_status": "generated",
       "youtube_upload_status": "pending"
@@ -608,35 +581,6 @@
       "video_generation_status": "generated",
       "youtube_upload_status": "pending"
     },
-    "dkp-2817671": {
-      "aparat_upload_status": "uploaded",
-      "bale_message_id": 3193,
-      "content_id": "dkp-2817671",
-      "content_type": "product",
-      "delivery_status": {
-        "bale": "sent",
-        "eitaa": "not_connected",
-        "rubika": "sent",
-        "telegram": "sent"
-      },
-      "distribution_queue_id": "dkp-2817671:2026-12-09T17:02:58.393908+00:00",
-      "expiry_deadline_verified_directly": false,
-      "expiry_deadline_verified_from_site_card": false,
-      "expiry_estimated": false,
-      "expiry_source": "unavailable",
-      "filo_review_required": false,
-      "filo_submitted_at": "2026-12-09T22:22:56.810318+00:00",
-      "filo_upload_status": "submitted_pending_approval",
-      "filo_video_code": "H7On5BI",
-      "filo_video_url": "https://ifilo.net/v/H7On5BI",
-      "filo_visibility": "pending_review",
-      "sequence_number": 2313,
-      "telegram_message_id": 2321,
-      "ts": 1796854641.973624,
-      "video_dispatch_eligible": true,
-      "video_generation_status": "generated",
-      "youtube_upload_status": "pending"
-    },
     "dkp-3047915": {
       "aparat_upload_status": "uploaded",
       "bale_message_id": 3206,
@@ -664,10 +608,10 @@
       "video_generation_status": "generated",
       "youtube_upload_status": "pending"
     },
-    "dkp-3787103": {
+    "dkp-3745772": {
       "aparat_upload_status": "uploaded",
-      "bale_message_id": 3187,
-      "content_id": "dkp-3787103",
+      "bale_message_id": 3229,
+      "content_id": "dkp-3745772",
       "content_type": "product",
       "delivery_status": {
         "bale": "sent",
@@ -675,20 +619,49 @@
         "rubika": "sent",
         "telegram": "sent"
       },
-      "distribution_queue_id": "dkp-3787103:2026-12-09T17:02:58.393908+00:00",
+      "distribution_queue_id": "dkp-3745772:2026-12-10T17:09:55.333424+00:00",
       "expiry_deadline_verified_directly": false,
       "expiry_deadline_verified_from_site_card": false,
       "expiry_estimated": false,
       "expiry_source": "unavailable",
       "filo_review_required": false,
-      "filo_submitted_at": "2026-12-09T20:59:26.016935+00:00",
+      "filo_submitted_at": "2026-12-10T21:42:56.906134+00:00",
       "filo_upload_status": "submitted_pending_approval",
-      "filo_video_code": "L4LfAXQ",
-      "filo_video_url": "https://ifilo.net/v/L4LfAXQ",
+      "filo_video_code": "hH3IYvT",
+      "filo_video_url": "https://ifilo.net/v/hH3IYvT",
       "filo_visibility": "pending_review",
-      "sequence_number": 2311,
-      "telegram_message_id": 2319,
-      "ts": 1796849368.647799,
+      "sequence_number": 2355,
+      "telegram_message_id": 2346,
+      "ts": 1796938776.056631,
+      "video_dispatch_eligible": true,
+      "video_generation_status": "generated",
+      "youtube_upload_status": "pending"
+    },
+    "dkp-37948": {
+      "aparat_upload_status": "uploaded",
+      "bale_message_id": 3226,
+      "content_id": "dkp-37948",
+      "content_type": "product",
+      "delivery_status": {
+        "bale": "sent",
+        "eitaa": "not_connected",
+        "rubika": "sent",
+        "telegram": "sent"
+      },
+      "distribution_queue_id": "dkp-37948:2026-12-10T17:09:55.333424+00:00",
+      "expiry_deadline_verified_directly": false,
+      "expiry_deadline_verified_from_site_card": false,
+      "expiry_estimated": false,
+      "expiry_source": "unavailable",
+      "filo_review_required": false,
+      "filo_submitted_at": "2026-12-10T19:38:52.338084+00:00",
+      "filo_upload_status": "submitted_pending_approval",
+      "filo_video_code": "jZsTphK",
+      "filo_video_url": "https://ifilo.net/v/jZsTphK",
+      "filo_visibility": "pending_review",
+      "sequence_number": 2353,
+      "telegram_message_id": 2344,
+      "ts": 1796930960.861744,
       "video_dispatch_eligible": true,
       "video_generation_status": "generated",
       "youtube_upload_status": "pending"
@@ -721,39 +694,68 @@
       "video_dispatch_eligible": true,
       "video_generation_status": "generated",
       "youtube_upload_status": "pending"
-    },
-    "dkp-7458141": {
-      "aparat_upload_status": "uploaded",
-      "bale_message_id": 3201,
-      "content_id": "dkp-7458141",
-      "content_type": "product",
-      "delivery_status": {
-        "bale": "sent",
-        "eitaa": "not_connected",
-        "rubika": "sent",
-        "telegram": "sent"
-      },
-      "distribution_queue_id": "dkp-7458141:2026-12-09T17:59:43.032923+00:00",
-      "expiry_deadline_verified_directly": false,
-      "expiry_deadline_verified_from_site_card": false,
-      "expiry_estimated": false,
-      "expiry_source": "unavailable",
-      "filo_review_required": false,
-      "filo_submitted_at": "2026-12-10T03:25:16.227989+00:00",
-      "filo_upload_status": "submitted_pending_approval",
-      "filo_video_code": "edmhU1m",
-      "filo_video_url": "https://ifilo.net/v/edmhU1m",
-      "filo_visibility": "pending_review",
-      "sequence_number": 2320,
-      "telegram_message_id": 2327,
-      "ts": 1796872881.714884,
-      "video_dispatch_eligible": true,
-      "video_generation_status": "generated",
-      "youtube_upload_status": "pending"
     }
   },
+  "last_channel_published_at": "2026-12-11T02:19:37.055220+00:00",
+  "next_editorial_planning_at": "2026-11-18T03:07:19.173867+00:00",
+  "emergency_continuity_active": false,
+  "next_channel_content_due_at": "2026-12-11T03:05:37.055220+00:00",
   "schema_version": 2,
-  "youtube_next_upload_at": null,
+  "product_publication_plan_cycle_id": "2026-12-11T00:41:16.057005+00:00",
+  "youtube_uploads_paused_until": null,
+  "emergency_continuity_snapshot_sha256": null,
+  "last_product_channel_published_at": "2026-12-11T02:19:37.055220+00:00",
+  "emergency_continuity_baseline_completed_at": null,
   "youtube_upload_pause_reason": null,
-  "youtube_uploads_paused_until": null
+  "editorial_channel_queue": [],
+  "filo_login_verified_at": "2026-12-11T03:03:58.228558+00:00",
+  "filo_login_verification_status": "verified",
+  "emergency_continuity_expires_at": null,
+  "youtube_next_upload_at": "2026-12-11T11:21:04.345864+00:00",
+  "editorial_video_queue": [
+    {
+      "content_id": "editorial:measure-room-size",
+      "platforms": {
+        "youtube": {
+          "attempt_started_at": null,
+          "next_attempt_at": null,
+          "status": "pending"
+        }
+      },
+      "scheduled_at": "2026-11-18T03:07:19.173867+00:00",
+      "sequence_number": 1554,
+      "status": "partial"
+    },
+    {
+      "content_id": "editorial:choose-phone-by-needs",
+      "platforms": {
+        "aparat": {
+          "attempt_started_at": null,
+          "next_attempt_at": null,
+          "status": "pending"
+        },
+        "filo": {
+          "attempt_started_at": null,
+          "next_attempt_at": null,
+          "status": "pending"
+        },
+        "youtube": {
+          "attempt_started_at": null,
+          "next_attempt_at": null,
+          "status": "pending"
+        }
+      },
+      "scheduled_at": "2026-12-09T13:15:34.802700+00:00",
+      "sequence_number": 2299,
+      "status": "partial"
+    }
+  ],
+  "pending_product_queue_count": 5,
+  "generated_at": "2026-12-11T03:06:04.720971+00:00",
+  "product_publication_cadence_cycle_id": "2026-12-11T00:41:16.057005+00:00",
+  "product_publication_interval_seconds": 2820.0,
+  "filo_upload_interval_policy_version": 3,
+  "aparat_next_upload_at": null,
+  "filo_next_upload_at": null,
+  "editorial_delivery_queue": {}
 }
