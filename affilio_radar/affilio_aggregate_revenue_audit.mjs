@@ -37,7 +37,7 @@ function summarizeLinks(payload) {
     clicks: sum(rows, "click_count"),
     income_items: sum(rows, "income_items_count"),
     total_income: sum(rows, "total_income"),
-    coverage_complete: rows.length >= n(d?.total)
+    coverage_complete: typeof d?.total === "number" && !Boolean(d?.total_is_capped) && rows.length >= n(d?.total)
   };
 }
 
@@ -89,7 +89,10 @@ async function main() {
     return await page.evaluate(async ({ url, headers }) => {
       const response = await fetch(url, { method: "GET", credentials: "include", headers });
       if (!response.ok) throw new Error("api_http_" + response.status);
-      try { return await response.json(); } catch { return { __parse_error: true }; }
+      let payload;
+      try { payload = await response.json(); } catch { throw new Error("api_json_parse_failed"); }
+      if (payload?.success === false) throw new Error("api_report_rejected");
+      return payload;
     }, { url, headers });
   }
 
@@ -119,6 +122,10 @@ async function main() {
     const walletReq = apiRequests.get("/api/v1/users/me/wallet-summary");
     if (!dashboardReq || !linksReq) throw new Error("required_report_routes_not_observed");
 
+    const walletSnapshot = walletReq ? summarizeWallet(await fetchJson(walletReq.url, walletReq.headers)) : null;
+    if (!walletSnapshot) throw new Error("wallet_summary_route_not_observed");
+    console.log(JSON.stringify({ source: "Affilio current wallet snapshot", wallet: walletSnapshot }));
+
     const ranges = [30, 90];
     for (const days of ranges) {
       const from = dateDaysAgo(days);
@@ -138,6 +145,8 @@ async function main() {
       const linksPayload = await fetchJson(linksUrl.toString(), linksReq.headers);
       const linksSummary = summarizeLinks(linksPayload);
       const linksData = dataOf(linksPayload);
+      if (!Array.isArray(linksData?.items) || !Number.isFinite(Number(linksData?.total))) throw new Error("links_report_schema_unexpected");
+      if (Object.keys(summarizeDashboard(dashboard)).length === 0) throw new Error("dashboard_report_schema_unexpected");
       const reportedRows = n(linksData?.total);
       const totalIsCapped = Boolean(linksData?.total_is_capped);
       const firstRows = Array.isArray(linksData?.items) ? linksData.items : [];
@@ -156,8 +165,6 @@ async function main() {
         incomeItems += sum(rows, "income_items_count");
         totalIncome += sum(rows, "total_income");
       }
-      const wallet = walletReq ? await fetchJson(walletReq.url, walletReq.headers) : null;
-
       console.log(JSON.stringify({
         source: "Affilio publisher panel",
         period_days: days,
@@ -174,7 +181,6 @@ async function main() {
           total_income: totalIncome,
           coverage_complete: !totalIsCapped && rowCount >= reportedRows
         },
-        wallet: wallet ? summarizeWallet(wallet) : null,
         note: "Only aggregate metrics are emitted. No names, IDs, report rows, cookies, tokens, or personal profile fields are logged."
       }));
     }
