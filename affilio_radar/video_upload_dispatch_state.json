@@ -1,7 +1,8 @@
 {
-  "filo_login_verified_at": "2026-12-11T19:06:08.171776+00:00",
-  "schema_version": 2,
-  "emergency_continuity_baseline_completed_at": null,
+  "product_publication_cadence_cycle_id": "2026-12-11T19:01:16.687534+00:00",
+  "filo_login_verified_at": "2026-12-11T19:08:20.500235+00:00",
+  "last_product_channel_published_at": "2026-12-11T19:07:59.877164+00:00",
+  "emergency_continuity_expires_at": null,
   "published": {
     "dkp-10328022": {
       "aparat_upload_status": "uploaded",
@@ -696,23 +697,24 @@
       "youtube_upload_status": "pending"
     }
   },
-  "emergency_continuity_active": false,
-  "last_product_channel_published_at": "2026-12-11T19:07:59.877164+00:00",
-  "product_publication_interval_seconds": 2820.0,
-  "emergency_continuity_snapshot_sha256": null,
-  "next_editorial_planning_at": "2026-11-18T03:07:19.173867+00:00",
   "filo_upload_interval_policy_version": 3,
-  "generated_at": "2026-12-11T19:08:02.275119+00:00",
-  "youtube_next_upload_at": "2026-12-11T19:46:32.228521+00:00",
-  "next_channel_content_due_at": "2026-12-11T19:54:59.877164+00:00",
-  "youtube_uploads_paused_until": null,
-  "product_publication_plan_cycle_id": "2026-12-11T19:01:16.687534+00:00",
-  "emergency_continuity_expires_at": null,
   "filo_login_verification_status": "verified",
-  "filo_next_upload_at": null,
+  "product_publication_interval_seconds": 2820.0,
+  "next_channel_content_due_at": "2026-12-11T19:54:59.877164+00:00",
+  "emergency_continuity_baseline_completed_at": null,
+  "emergency_continuity_snapshot_sha256": null,
+  "product_publication_plan_cycle_id": "2026-12-11T19:01:16.687534+00:00",
+  "youtube_next_upload_at": "2026-12-11T19:46:32.228521+00:00",
+  "next_editorial_planning_at": "2026-11-18T03:07:19.173867+00:00",
+  "aparat_next_upload_at": null,
   "editorial_channel_queue": [],
+  "youtube_uploads_paused_until": null,
+  "last_channel_published_at": "2026-12-11T19:07:59.877164+00:00",
   "pending_product_queue_count": 2,
-  "youtube_upload_pause_reason": null,
+  "emergency_continuity_active": false,
+  "schema_version": 2,
+  "generated_at": "2026-12-11T19:08:23.498671+00:00",
+  "filo_next_upload_at": null,
   "editorial_video_queue": [
     {
       "content_id": "editorial:measure-room-size",
@@ -751,8 +753,6 @@
       "status": "partial"
     }
   ],
-  "product_publication_cadence_cycle_id": "2026-12-11T19:01:16.687534+00:00",
-  "aparat_next_upload_at": null,
-  "last_channel_published_at": "2026-12-11T19:07:59.877164+00:00",
+  "youtube_upload_pause_reason": null,
   "editorial_delivery_queue": {}
 }
