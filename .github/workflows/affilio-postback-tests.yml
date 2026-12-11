@@ -6,15 +6,23 @@ on:
       - main
     paths:
       - "affilio_radar/affiliate-deal-radar-worker.js"
+      - "affilio_radar/test_affiliate_deal_radar-worker.mjs"
       - "affilio_radar/test_affiliate_deal_radar_worker.mjs"
+      - "affilio_radar/migrations/**"
+      - "affilio_radar/wrangler.toml"
       - ".github/workflows/affilio-postback-tests.yml"
+      - ".github/workflows/deploy-affilio-postback-worker.yml"
   push:
     branches:
       - main
     paths:
       - "affilio_radar/affiliate-deal-radar-worker.js"
+      - "affilio_radar/test_affiliate_deal_radar-worker.mjs"
       - "affilio_radar/test_affiliate_deal_radar_worker.mjs"
+      - "affilio_radar/migrations/**"
+      - "affilio_radar/wrangler.toml"
       - ".github/workflows/affilio-postback-tests.yml"
+      - ".github/workflows/deploy-affilio-postback-worker.yml"
 
 permissions:
   contents: read
@@ -39,3 +47,34 @@ jobs:
 
       - name: Run click tracker and Affilio postback tests
         run: node --test affilio_radar/test_affiliate_deal_radar_worker.mjs
+
+      - name: Validate D1 conversion ledger migration with SQLite
+        run: |
+          python - <<'PY'
+          import sqlite3
+          from pathlib import Path
+
+          migration = Path("affilio_radar/migrations/0001_affilio_conversion_events.sql").read_text(encoding="utf-8")
+          db = sqlite3.connect(":memory:")
+          db.executescript(migration)
+          columns = {row[1] for row in db.execute("PRAGMA table_info(affilio_conversion_events)")}
+          required = {
+              "conversion_id", "event_type", "status", "event_timestamp",
+              "aff_sub", "payout_toman", "amount_toman", "items_json", "received_at"
+          }
+          assert required <= columns, f"Missing columns: {required - columns}"
+          row = ("sample-1", "sale", "pending", "2026-12-11T00:00:00Z", "offerchin_test", None, 1000, "[]", "2026-12-11T00:00:01Z")
+          db.execute("""
+              INSERT INTO affilio_conversion_events
+              (conversion_id,event_type,status,event_timestamp,aff_sub,payout_toman,amount_toman,items_json,received_at)
+              VALUES (?,?,?,?,?,?,?,?,?)
+          """, row)
+          db.execute("""
+              INSERT INTO affilio_conversion_events
+              (conversion_id,event_type,status,event_timestamp,aff_sub,payout_toman,amount_toman,items_json,received_at)
+              VALUES (?,?,?,?,?,?,?,?,?)
+              ON CONFLICT(conversion_id,status) DO NOTHING
+          """, row)
+          assert db.execute("SELECT COUNT(*) FROM affilio_conversion_events").fetchone()[0] == 1
+          print("D1_LEDGER_SCHEMA_VALID: append-only uniqueness verified")
+          PY
