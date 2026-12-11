@@ -1,7 +1,7 @@
 {
   "approved_commission": null,
   "caption_experiment_assignment_active": true,
-  "caption_experiment_assignment_coverage_percent": 46.41,
+  "caption_experiment_assignment_coverage_percent": 46.5,
   "caption_experiment_attribution_active": false,
   "caption_experiment_attribution_supported_by_worker": true,
   "caption_experiment_measurement_status": "blocked_live_cta_bypasses_click_tracker",
@@ -12,7 +12,7 @@
       "clicks_per_published_post": null,
       "ctr": null,
       "orders": null,
-      "published_posts": 386,
+      "published_posts": 387,
       "sales_amount": null,
       "tracked_clicks_30d": null
     },
@@ -21,7 +21,7 @@
       "clicks_per_published_post": null,
       "ctr": null,
       "orders": null,
-      "published_posts": 442,
+      "published_posts": 444,
       "sales_amount": null,
       "tracked_clicks_30d": null
     }
@@ -34,7 +34,7 @@
       "clicks_per_published_post": null,
       "ctr": null,
       "orders": null,
-      "published_posts": 463,
+      "published_posts": 466,
       "sales_amount": null,
       "tracked_clicks_30d": null
     },
@@ -50,13 +50,13 @@
   },
   "ctr": null,
   "experiment_assignment_active": true,
-  "experiment_assignment_coverage_percent": 51.79,
+  "experiment_assignment_coverage_percent": 51.87,
   "experiment_attribution_active": false,
   "experiment_attribution_available": true,
   "experiment_attribution_supported_by_worker": true,
   "experiment_measurement_status": "blocked_live_cta_bypasses_click_tracker",
   "experiment_publication_status": "partially_assigned",
-  "generated_at": "2026-12-11T04:55:34.403859+00:00",
+  "generated_at": "2026-12-11T06:47:17.468087+00:00",
   "impressions": null,
   "interpretation": "Tracked clicks and clicks per published post are descriptive signals, not CTR or causal lift. Live purchase buttons intentionally use direct Affilio URLs and bypass the Cloudflare click tracker; Worker capability and historical tagged events do not establish attribution for current live CTAs. Official Affilio SubID support or an order/report export is required for verified source attribution. Impressions, orders, sales and commission are not inferred from clicks.",
   "live_purchase_attribution_blocker": "requires_official_affilio_subid_or_report_export",
@@ -64,17 +64,17 @@
   "live_purchase_link_mode": "direct_affilio_link",
   "live_purchase_source_attribution_available": false,
   "orders": null,
-  "published_caption_experiment_posts": 828,
-  "published_experiment_posts": 924,
+  "published_caption_experiment_posts": 831,
+  "published_experiment_posts": 927,
   "published_posts_by_caption_variant": {
-    "offerchin-caption-v1:A": 386,
-    "offerchin-caption-v1:B": 442
+    "offerchin-caption-v1:A": 387,
+    "offerchin-caption-v1:B": 444
   },
   "published_posts_by_platform": {
     "aparat": 41,
-    "bale": 1775,
-    "rubika": 942,
-    "telegram": 1782,
+    "bale": 1778,
+    "rubika": 945,
+    "telegram": 1785,
     "youtube": 247
   },
   "published_posts_by_product": {
@@ -21472,6 +21472,24 @@
       "selection_demand_evidence": null,
       "selection_demand_quality": null
     },
+    "dkp-22775129": {
+      "bestseller_category_count": 1,
+      "bestseller_rank": 6,
+      "caption_experiment_id": "offerchin-caption-v1",
+      "caption_variant": "A",
+      "creative_experiment_id": "offerchin-creative-v1",
+      "creative_variant": "A",
+      "delivery_status": {
+        "bale": "sent",
+        "eitaa": "not_connected",
+        "rubika": "sent",
+        "telegram": "sent"
+      },
+      "demand_evidence_scope": "legacy_unknown",
+      "discount_percent": 40,
+      "selection_demand_evidence": "digikala_native_bestseller_rank",
+      "selection_demand_quality": "direct_relative_sales_rank_not_units_sold"
+    },
     "dkp-22781732": {
       "bestseller_category_count": 0,
       "bestseller_rank": null,
@@ -26870,6 +26888,24 @@
       "selection_demand_evidence": null,
       "selection_demand_quality": null
     },
+    "dkp-4178472": {
+      "bestseller_category_count": 1,
+      "bestseller_rank": 6,
+      "caption_experiment_id": "offerchin-caption-v1",
+      "caption_variant": "B",
+      "creative_experiment_id": "offerchin-creative-v1",
+      "creative_variant": "A",
+      "delivery_status": {
+        "bale": "sent",
+        "eitaa": "not_connected",
+        "rubika": "sent",
+        "telegram": "sent"
+      },
+      "demand_evidence_scope": "legacy_unknown",
+      "discount_percent": 15,
+      "selection_demand_evidence": "digikala_native_bestseller_rank",
+      "selection_demand_quality": "direct_relative_sales_rank_not_units_sold"
+    },
     "dkp-4181053": {
       "bestseller_category_count": 0,
       "bestseller_rank": null,
@@ -26901,6 +26937,24 @@
       },
       "demand_evidence_scope": "legacy_unknown",
       "discount_percent": 42,
+      "selection_demand_evidence": "digikala_native_bestseller_rank",
+      "selection_demand_quality": "direct_relative_sales_rank_not_units_sold"
+    },
+    "dkp-4215674": {
+      "bestseller_category_count": 1,
+      "bestseller_rank": 20,
+      "caption_experiment_id": "offerchin-caption-v1",
+      "caption_variant": "B",
+      "creative_experiment_id": "offerchin-creative-v1",
+      "creative_variant": "A",
+      "delivery_status": {
+        "bale": "sent",
+        "eitaa": "not_connected",
+        "rubika": "sent",
+        "telegram": "sent"
+      },
+      "demand_evidence_scope": "legacy_unknown",
+      "discount_percent": 36,
       "selection_demand_evidence": "digikala_native_bestseller_rank",
       "selection_demand_quality": "direct_relative_sales_rank_not_units_sold"
     },
@@ -31612,10 +31666,10 @@
     }
   },
   "published_posts_by_variant": {
-    "offerchin-creative-v1:A": 463,
+    "offerchin-creative-v1:A": 466,
     "offerchin-creative-v1:B": 461
   },
-  "published_product_count": 1784,
+  "published_product_count": 1787,
   "sales_amount": null,
   "sales_data_status": "unavailable_until_official_Affilio_report_or_export_is_connected",
   "source_attribution_available": false,
