@@ -3728,12 +3728,17 @@ affilio_radar/editorial_publisher.py، affilio_radar/test_editorial_publisher.py
 
 **هدف:** فراهم‌کردن ثبت ماندگار، append-only و idempotent رویدادهای تبدیل؛ جدا از KV تحلیل کلیک، تا درآمد pending/approved/declined قابل حسابرسی باشد.
 
-**یافتهٔ تولید پیش از تغییر:** Worker `affiliate-deal-radar` فقط binding مربوط به `CLICKS` (KV) داشت و هیچ Secretای برای Worker ثبت نشده بود؛ بنابراین `AFFILIO_POSTBACK_TOKEN` وجود نداشت و مسیر `/postback/affilio` غیرفعال بود. دیتابیس D1 موجود `affiliate-deal-radar` جدول تبدیل نداشت و صرفاً داده‌های کاتالوگ/قیمت را نگه می‌داشت.
+**یافتهٔ تولید پیش از تغییر:** Worker `affiliate-deal-radar` فقط binding مربوط به `CLICKS` (KV) داشت و هیچ Secretای به آن متصل نبود؛ بنابراین `AFFILIO_POSTBACK_TOKEN` وجود نداشت و مسیر `/postback/affilio` غیرفعال بود. دیتابیس D1 موجود `affiliate-deal-radar` جدول تبدیل نداشت و صرفاً داده‌های کاتالوگ/قیمت را نگه می‌داشت.
 
-**تغییر پیشنهادی در شاخهٔ `revenue/affilio-d1-ledger-2026-12-11`:** افزودن جدول `affilio_conversion_events` با کلید یکتای `(conversion_id, status)`، شاخص‌های status/time و `aff_sub`، انتقال ذخیرهٔ Postback به D1 و حفظ KV برای کلیک/آمار کلیک. Workflow تست Node و بررسی migration با SQLite پوشش می‌دهد؛ workflow استقرار فقط `workflow_dispatch` دارد و به‌صورت پیش‌فرض Deploy را اجرا نمی‌کند.
+**تغییر/اقدام:** افزودن جدول `affilio_conversion_events` با کلید یکتای `(conversion_id, status)`، شاخص‌های status/time و `aff_sub`؛ انتقال ذخیرهٔ Postback به D1 و حفظ KV برای کلیک/آمار کلیک. افزودن Wrangler config اختصاصی و workflow استقرار دستی با تأیید صریح که به‌طور پیش‌فرض Deploy نمی‌کند.
 
-**آزمون/وضعیت:** پس از ایجاد PR، CI باید syntax، آزمون‌های click/postback و schema migration را اجرا کند. هیچ migration راه‌دور، deploy، افزودن Secret، تغییر CTA یا فعال‌سازی افیلیت در این مرحله انجام نشده است.
+**فایل‌ها/سامانه‌ها:** `affilio_radar/affiliate-deal-radar-worker.js`، `affilio_radar/test_affiliate_deal_radar_worker.mjs`، `affilio_radar/migrations/0001_affilio_conversion_events.sql`، `affilio_radar/wrangler.toml`، `.github/workflows/affilio-postback-tests.yml`، `.github/workflows/deploy-affilio-postback-worker.yml`، roadmap، handbook و این changelog؛ PR #282.
 
-**ریسک/بازگشت:** تغییر ledger فقط پس از اجرای migration افزایشی و استقرار Worker همراه با binding D1 قابل استفاده است. تا آن زمان و نیز تا زمان دریافت Secret رسمی Affilio، endpoint باید fail-closed بماند و هیچ تبدیل به‌عنوان درآمد قطعی گزارش نشود. بازگشت کد با revert PR ممکن است؛ جدول افزوده‌شده نباید خودکار حذف شود.
+**آزمون و نتیجه:** در اجرای PR شمارهٔ `48751274338` هر ۹ آزمون Node موفق شدند و migration افزایشی با SQLite اجرا و یکتایی `conversion_id + status` تأیید شد. گیت مستندات در اجرای نخست به‌دلیل نبود فیلدهای ساختاری همین مدخل شکست خورد؛ پس از اصلاح این مدخل باید دوباره اجرا شود. هیچ آزمون یا ادعای تولیدی برای دریافت واقعی Postback انجام نشده است.
 
-**وضعیت:** کد/مهاجرت/آزمون در شاخهٔ PR؛ تولید هنوز فعال نشده است.
+**شواهد/شناسه:** [PR #282](https://github.com/Mehran0960/ai_news_bot/pull/282)؛ [اجرای موفق آزمون Postback و migration](https://github.com/Mehran0960/ai_news_bot/actions/runs/48751274338)؛ وضعیت Cloudflare بررسی‌شده در ۲۰۲۶-۱۲-۱۱.
+
+**ریسک/بازگشت:** تغییر ledger فقط پس از اجرای migration افزایشی و استقرار Worker همراه با binding D1 قابل استفاده است. تا زمان دریافت Secret رسمی Affilio، endpoint باید fail-closed بماند و هیچ تبدیل به‌عنوان درآمد قطعی گزارش نشود. بازگشت کد با revert PR ممکن است؛ جدول افزوده‌شده نباید خودکار حذف شود.
+
+**وضعیت:** کد، migration و آزمون‌ها در PR #282 ثبت شده‌اند؛ آزمون اختصاصی سبز است؛ گیت مستندات پس از اصلاح در انتظار نتیجهٔ تکرار است؛ تولید هنوز فعال نشده است.
+
