@@ -35,6 +35,37 @@ function mockKV() {
   };
 }
 
+function mockD1({ failRun = false } = {}) {
+  const rows = new Map();
+  return {
+    rows,
+    prepare(sql) {
+      assert.match(sql, /INSERT INTO affilio_conversion_events/);
+      assert.match(sql, /ON CONFLICT \(conversion_id, status\) DO NOTHING/);
+      return {
+        bind(...values) {
+          return {
+            async run() {
+              if (failRun) throw new Error("D1 unavailable");
+              const [
+                conversion_id, event_type, status, event_timestamp, aff_sub,
+                payout_toman, amount_toman, items_json, received_at
+              ] = values;
+              const key = conversion_id + ":" + status;
+              if (rows.has(key)) return { success: true, meta: { changes: 0 } };
+              rows.set(key, {
+                conversion_id, event_type, status, event_timestamp, aff_sub,
+                payout_toman, amount_toman, items_json, received_at
+              });
+              return { success: true, meta: { changes: 1 } };
+            }
+          };
+        }
+      };
+    }
+  };
+}
+
 test("health advertises experiment attribution support", async () => {
   const response = await worker.fetch(
     new Request("https://worker.example/health"),
@@ -44,6 +75,7 @@ test("health advertises experiment attribution support", async () => {
   const body = await response.json();
   assert.equal(body.ok, true);
   assert.equal(body.clickStoreReady, true);
+  assert.equal(body.conversionStoreReady, false);
   assert.equal(body.experimentAttribution, true);
   assert.equal(body.captionExperimentAttribution, true);
   assert.equal(body.conversionPostbackConfigured, false);
@@ -143,21 +175,34 @@ test("HEAD validation does not create a click event", async () => {
 });
 
 
-test("Affilio postback stays disabled until a secret is configured", async () => {
+test("Affilio postback stays disabled until the official secret is configured", async () => {
   const response = await worker.fetch(
     new Request("https://worker.example/postback/affilio", {
       method: "POST",
       headers: { "content-type": "application/json", "X-Affilio-Token": "anything" },
       body: JSON.stringify({ conversion_id: "conv-1", type: "sale", status: "pending", timestamp: "2026-11-19T17:00:00Z", payout: null, amount: 1000 })
     }),
-    { CLICKS: mockKV() },
+    { DB: mockD1() },
   );
   assert.equal(response.status, 503);
   assert.equal((await response.json()).error, "postback_not_configured");
 });
 
+test("Affilio postback returns retryable failure when D1 is not bound", async () => {
+  const response = await worker.fetch(
+    new Request("https://worker.example/postback/affilio", {
+      method: "POST",
+      headers: { "content-type": "application/json", "X-Affilio-Token": "correct-secret" },
+      body: JSON.stringify({ conversion_id: "conv-no-db", type: "lead", status: "pending", timestamp: "2026-11-19T17:00:00Z", payout: null })
+    }),
+    { AFFILIO_POSTBACK_TOKEN: "correct-secret" },
+  );
+  assert.equal(response.status, 503);
+  assert.equal((await response.json()).error, "conversion_store_unavailable");
+});
+
 test("Affilio postback rejects invalid tokens and malformed conversion data", async () => {
-  const CLICKS = mockKV();
+  const DB = mockD1();
   const payload = {
     conversion_id: "conv-2026-1",
     type: "sale",
@@ -174,10 +219,10 @@ test("Affilio postback rejects invalid tokens and malformed conversion data", as
       headers: { "content-type": "application/json", "X-Affilio-Token": "wrong" },
       body: JSON.stringify(payload)
     }),
-    { CLICKS, AFFILIO_POSTBACK_TOKEN: "correct-secret" },
+    { DB, AFFILIO_POSTBACK_TOKEN: "correct-secret" },
   );
   assert.equal(unauthorized.status, 401);
-  assert.equal(CLICKS.values.size, 0);
+  assert.equal(DB.rows.size, 0);
 
   const malformed = await worker.fetch(
     new Request("https://worker.example/postback/affilio", {
@@ -185,7 +230,7 @@ test("Affilio postback rejects invalid tokens and malformed conversion data", as
       headers: { "content-type": "application/json", "X-Affilio-Token": "correct-secret" },
       body: JSON.stringify({ ...payload, aff_sub: "invalid source!" })
     }),
-    { CLICKS, AFFILIO_POSTBACK_TOKEN: "correct-secret" },
+    { DB, AFFILIO_POSTBACK_TOKEN: "correct-secret" },
   );
   assert.equal(malformed.status, 400);
 
@@ -195,7 +240,7 @@ test("Affilio postback rejects invalid tokens and malformed conversion data", as
       headers: { "content-type": "application/json", "X-Affilio-Token": "correct-secret" },
       body: JSON.stringify({ ...payload, status: "approved", payout: null })
     }),
-    { CLICKS, AFFILIO_POSTBACK_TOKEN: "correct-secret" },
+    { DB, AFFILIO_POSTBACK_TOKEN: "correct-secret" },
   );
   assert.equal(invalidApproved.status, 400);
 
@@ -205,14 +250,14 @@ test("Affilio postback rejects invalid tokens and malformed conversion data", as
       headers: { "content-type": "application/json", "X-Affilio-Token": "correct-secret" },
       body: JSON.stringify({ ...payload, status: "declined", payout: 100 })
     }),
-    { CLICKS, AFFILIO_POSTBACK_TOKEN: "correct-secret" },
+    { DB, AFFILIO_POSTBACK_TOKEN: "correct-secret" },
   );
   assert.equal(invalidDeclined.status, 400);
-  assert.equal(CLICKS.values.size, 0);
+  assert.equal(DB.rows.size, 0);
 });
 
-test("Affilio postback stores pending, approved and declined events idempotently", async () => {
-  const CLICKS = mockKV();
+test("Affilio postback stores pending, approved and declined events in D1 idempotently", async () => {
+  const DB = mockD1();
   const token = "test-postback-secret";
   const base = {
     conversion_id: "conv-2026-2",
@@ -228,7 +273,7 @@ test("Affilio postback stores pending, approved and declined events idempotently
       headers: { "content-type": "application/json", "X-Affilio-Token": token },
       body: JSON.stringify({ ...base, status, payout })
     }),
-    { CLICKS, AFFILIO_POSTBACK_TOKEN: token },
+    { DB, AFFILIO_POSTBACK_TOKEN: token },
   );
 
   const pending = await send("pending", null);
@@ -244,16 +289,17 @@ test("Affilio postback stores pending, approved and declined events idempotently
   const declined = await send("declined", 0);
   assert.equal(declined.status, 202);
 
-  assert.equal(CLICKS.values.size, 3);
-  const pendingEvent = JSON.parse(CLICKS.values.get("affilio:conversion:v1:conv-2026-2:pending"));
-  const approvedEvent = JSON.parse(CLICKS.values.get("affilio:conversion:v1:conv-2026-2:approved"));
-  const declinedEvent = JSON.parse(CLICKS.values.get("affilio:conversion:v1:conv-2026-2:declined"));
-  assert.equal(pendingEvent.payout, null);
-  assert.equal(approvedEvent.payout, 18000);
+  assert.equal(DB.rows.size, 3);
+  const pendingEvent = DB.rows.get("conv-2026-2:pending");
+  const approvedEvent = DB.rows.get("conv-2026-2:approved");
+  const declinedEvent = DB.rows.get("conv-2026-2:declined");
+  assert.equal(pendingEvent.payout_toman, null);
+  assert.equal(approvedEvent.payout_toman, 18000);
   assert.equal(approvedEvent.status, "approved");
   assert.equal(approvedEvent.aff_sub, "oc_dkp123_bale");
-  assert.equal(declinedEvent.payout, 0);
+  assert.equal(declinedEvent.payout_toman, 0);
   assert.equal(declinedEvent.status, "declined");
+  assert.equal(JSON.parse(approvedEvent.items_json)[0].quantity, 2);
 });
 
 test("Affilio postback endpoint accepts POST only and returns retryable failure when persistence is unavailable", async () => {
@@ -278,7 +324,7 @@ test("Affilio postback endpoint accepts POST only and returns retryable failure 
     }),
     {
       AFFILIO_POSTBACK_TOKEN: "secret",
-      CLICKS: { async get() { return null; }, async put() { throw new Error("kv unavailable"); } }
+      DB: mockD1({ failRun: true })
     },
   );
   assert.equal(noStore.status, 503);

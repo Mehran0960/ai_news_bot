@@ -1,0 +1,26 @@
+name = "affiliate-deal-radar"
+main = "affiliate-deal-radar-worker.js"
+account_id = "10dc992b8d84b77f509975e21ce5499d"
+compatibility_date = "2026-10-16"
+workers_dev = true
+keep_vars = true
+
+[[kv_namespaces]]
+binding = "CLICKS"
+id = "1a8cbf193df54abf96e99d1025c7f7be"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "affiliate-deal-radar"
+database_id = "ff8da0f0-7b6e-425e-b2d9-7fa55a2edf02"
+migrations_dir = "migrations"
+
+[observability]
+enabled = true
+head_sampling_rate = 1.0
+
+[observability.logs]
+enabled = true
+head_sampling_rate = 1.0
+invocation_logs = true
+persist = true

@@ -89,7 +89,7 @@ async function receiveAffilioPostback(request, env) {
   if (!env.AFFILIO_POSTBACK_TOKEN) {
     return jsonResponse({ ok: false, error: "postback_not_configured" }, 503);
   }
-  if (!env.CLICKS) {
+  if (!env.DB || typeof env.DB.prepare !== "function") {
     return jsonResponse({ ok: false, error: "conversion_store_unavailable" }, 503);
   }
   if (!String(request.headers.get("content-type") || "").toLowerCase().includes("application/json")) {
@@ -162,34 +162,43 @@ async function receiveAffilioPostback(request, env) {
     }
   }
 
-  // Append-only event keys make repeated callbacks idempotent by conversion_id + status.
-  // A later approved/declined status is a separate event and never overwrites history.
-  const key = "affilio:conversion:v1:" +
-    encodeURIComponent(conversionId) + ":" + status;
+  // D1 provides durable, atomic idempotency. KV remains dedicated to click analytics.
+  const receivedAt = new Date().toISOString();
   try {
-    const existing = await env.CLICKS.get(key);
-    if (existing != null) {
-      return jsonResponse({ ok: true, accepted: true, duplicate: true }, 200);
-    }
-    const event = {
-      schema_version: 1,
-      source: "affilio_postback",
-      conversion_id: conversionId,
+    const result = await env.DB.prepare(
+      `INSERT INTO affilio_conversion_events (
+        conversion_id, event_type, status, event_timestamp, aff_sub,
+        payout_toman, amount_toman, items_json, received_at
+      ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)
+      ON CONFLICT (conversion_id, status) DO NOTHING`
+    ).bind(
+      conversionId,
       type,
       status,
       timestamp,
-      aff_sub: affSub || null,
+      affSub || null,
       payout,
-      amount: type === "sale" ? payload.amount : null,
-      items,
-      received_at: new Date().toISOString()
-    };
-    await env.CLICKS.put(key, JSON.stringify(event), { expirationTtl: 31536000 });
+      type === "sale" ? payload.amount : null,
+      JSON.stringify(items),
+      receivedAt
+    ).run();
+
+    if (result?.success === false) {
+      throw new Error("D1 rejected conversion event");
+    }
+    const changes = Number(result?.meta?.changes);
+    if (!Number.isFinite(changes)) {
+      throw new Error("D1 did not return an affected-row count");
+    }
+    const duplicate = changes === 0;
+    return jsonResponse(
+      { ok: true, accepted: true, duplicate },
+      duplicate ? 200 : 202
+    );
   } catch (_) {
     // Return non-2xx so Affilio retries instead of silently losing a conversion.
     return jsonResponse({ ok: false, error: "conversion_persistence_failed" }, 503);
   }
-  return jsonResponse({ ok: true, accepted: true, duplicate: false }, 202);
 }
 
 export default {
@@ -209,10 +218,11 @@ export default {
         ok: true,
         service: "affiliate-deal-radar",
         clickStoreReady: !!env.CLICKS,
+        conversionStoreReady: !!env.DB,
         experimentAttribution: true,
         captionExperimentAttribution: true,
-        routes: ["/health", "/stats", "/postback/affilio (POST; authenticated; disabled until secret is configured)", "/p/<dkp-or-snp-product-id>?u=<verified-aflo-link>&src=<telegram|bale|rubika|eitaa|youtube|aparat|filo>&exp=<visual-experiment>&variant=<a|b>&cexp=<caption-experiment>&cvariant=<a|b>"],
-        conversionPostbackConfigured: Boolean(env.AFFILIO_POSTBACK_TOKEN && env.CLICKS),
+        routes: ["/health", "/stats", "/postback/affilio (POST; authenticated; disabled until D1 binding and official secret are configured)", "/p/<dkp-or-snp-product-id>?u=<verified-aflo-link>&src=<telegram|bale|rubika|eitaa|youtube|aparat|filo>&exp=<visual-experiment>&variant=<a|b>&cexp=<caption-experiment>&cvariant=<a|b>"],
+        conversionPostbackConfigured: Boolean(env.AFFILIO_POSTBACK_TOKEN && env.DB),
         stats: "Aggregated product and source click counts for the last 30 days only"
       });
     }

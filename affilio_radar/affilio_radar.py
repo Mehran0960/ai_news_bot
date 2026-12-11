@@ -26,8 +26,10 @@ import requests
 from publication_policy import (
     DEFAULT_DAILY_CHANNEL_POST_LIMIT,
     MIN_CHANNEL_POST_INTERVAL_SECONDS,
+    PRODUCTS_PER_EDITORIAL_POST,
     channel_post_interval_seconds,
     editorial_frequency_allowed,
+    products_published_since_last_editorial,
 )
 from offer_expiry import extract_offer_expiry, parse_absolute_deadline
 from product_quality import (
@@ -5479,8 +5481,17 @@ def build_video_upload_dispatch_state(state: dict, now: datetime | None = None) 
             already_checked_after_product = bool(
                 last_empty_check and last_empty_check > anchor_at
             )
-            if (
+            # Wake the planner one product early when the next queued product
+            # is expected to be the seventh confirmed channel post. This only
+            # schedules content planning; the publisher's final eligibility gate
+            # still requires seven confirmed product posts before publication.
+            confirmed_product_posts = products_published_since_last_editorial(state)
+            planning_threshold_reached = (
                 editorial_frequency_allowed(state)
+                or confirmed_product_posts >= PRODUCTS_PER_EDITORIAL_POST - 1
+            )
+            if (
+                planning_threshold_reached
                 and not already_linked
                 and not already_checked_after_product
             ):
