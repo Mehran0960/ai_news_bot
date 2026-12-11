@@ -3722,3 +3722,18 @@ affilio_radar/editorial_publisher.py، affilio_radar/test_editorial_publisher.py
 **ریسک/بازگشت:** زمان‌بندی فقط وقتی انجام می‌شود که بانک تحریریه مطلب معتبر و مرتبط داشته باشد و محصول بعدی در صف انتخاب شده باشد. گیت‌های منبع/ادعا، تقاضای زنده، قیمت، موجودی، CTA و فاصلهٔ کانالی حفظ می‌شوند. در صورت بروز خطا، PR را revert کنید و state/صف جاری را reset نکنید.
 
 **وضعیت:** اصلاح در PR #280 ثبت شده؛ ادغام فقط پس از سبز شدن آزمون‌ها انجام می‌شود.
+
+
+## ۲۰۲۶-۱۲-۱۱ — انتقال دفتر Postback افیلیو از KV به D1 (شاخهٔ مستقل)
+
+**هدف:** فراهم‌کردن ثبت ماندگار، append-only و idempotent رویدادهای تبدیل؛ جدا از KV تحلیل کلیک، تا درآمد pending/approved/declined قابل حسابرسی باشد.
+
+**یافتهٔ تولید پیش از تغییر:** Worker `affiliate-deal-radar` فقط binding مربوط به `CLICKS` (KV) داشت و هیچ Secretای برای Worker ثبت نشده بود؛ بنابراین `AFFILIO_POSTBACK_TOKEN` وجود نداشت و مسیر `/postback/affilio` غیرفعال بود. دیتابیس D1 موجود `affiliate-deal-radar` جدول تبدیل نداشت و صرفاً داده‌های کاتالوگ/قیمت را نگه می‌داشت.
+
+**تغییر پیشنهادی در شاخهٔ `revenue/affilio-d1-ledger-2026-12-11`:** افزودن جدول `affilio_conversion_events` با کلید یکتای `(conversion_id, status)`، شاخص‌های status/time و `aff_sub`، انتقال ذخیرهٔ Postback به D1 و حفظ KV برای کلیک/آمار کلیک. Workflow تست Node و بررسی migration با SQLite پوشش می‌دهد؛ workflow استقرار فقط `workflow_dispatch` دارد و به‌صورت پیش‌فرض Deploy را اجرا نمی‌کند.
+
+**آزمون/وضعیت:** پس از ایجاد PR، CI باید syntax، آزمون‌های click/postback و schema migration را اجرا کند. هیچ migration راه‌دور، deploy، افزودن Secret، تغییر CTA یا فعال‌سازی افیلیت در این مرحله انجام نشده است.
+
+**ریسک/بازگشت:** تغییر ledger فقط پس از اجرای migration افزایشی و استقرار Worker همراه با binding D1 قابل استفاده است. تا آن زمان و نیز تا زمان دریافت Secret رسمی Affilio، endpoint باید fail-closed بماند و هیچ تبدیل به‌عنوان درآمد قطعی گزارش نشود. بازگشت کد با revert PR ممکن است؛ جدول افزوده‌شده نباید خودکار حذف شود.
+
+**وضعیت:** کد/مهاجرت/آزمون در شاخهٔ PR؛ تولید هنوز فعال نشده است.
