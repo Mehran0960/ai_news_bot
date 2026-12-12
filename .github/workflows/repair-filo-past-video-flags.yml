@@ -5,6 +5,10 @@ on:
   push:
     paths:
       - ".github/workflows/repair-filo-past-video-flags.yml"
+      - "affilio_radar/repair_filo_past_video_flags.py"
+      - "affilio_radar/filo_uploader.py"
+      - "affilio_radar/test_filo_uploader.py"
+      - "affilio_radar/test_filo_archive_repair.py"
 
 permissions:
   contents: read
@@ -54,7 +58,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: offerchin-filo-historical-repair-${{ github.run_id }}
+          name: offerchin-filo-historical-repair
           path: out/offerchin-filo-history-repair.json
           if-no-files-found: warn
           retention-days: 30
