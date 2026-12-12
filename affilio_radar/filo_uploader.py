@@ -705,9 +705,41 @@ def verify_filo_login(*, env: Mapping[str, str] | None = None) -> dict:
             page = context.new_page()
             page.set_default_timeout(15_000)
             _login(page, username, password)
+            upload_route_available = urlparse(page.url).path.startswith("/upload")
+            # Read the upload form's checkbox metadata only. This diagnostic never
+            # selects a file, changes a setting, or submits a video.
+            page.goto(FILO_ORIGIN + FILO_UPLOAD_PATH,
+                      wait_until="domcontentloaded", timeout=30_000)
+            time.sleep(0.8)
+            checkboxes = page.locator("input[type='checkbox']").evaluate_all(
+                """nodes => nodes.map((el, index) => {
+                  const labels = Array.from(el.labels || []);
+                  const ownLabel = el.closest('label');
+                  if (ownLabel && !labels.includes(ownLabel)) labels.push(ownLabel);
+                  const labelTexts = labels.map(x =>
+                    String(x.innerText || x.textContent || '').trim().replace(/\\s+/g, ' ')
+                  ).filter(Boolean);
+                  const parentTexts = [];
+                  let parent = el.parentElement;
+                  for (let depth = 0; parent && depth < 3; depth++, parent = parent.parentElement) {
+                    const value = String(parent.innerText || parent.textContent || '')
+                      .trim().replace(/\\s+/g, ' ');
+                    if (value && value.length <= 240) parentTexts.push(value);
+                  }
+                  return {
+                    index,
+                    checked: Boolean(el.checked),
+                    disabled: Boolean(el.disabled),
+                    labelTexts,
+                    ariaLabel: String(el.getAttribute('aria-label') || ''),
+                    parentTexts
+                  };
+                })"""
+            )
             return {
                 "status": "login_verified",
-                "upload_route_available": urlparse(page.url).path.startswith("/upload"),
+                "upload_route_available": upload_route_available,
+                "upload_form_checkboxes": checkboxes,
             }
     except FiloUploadError:
         raise
