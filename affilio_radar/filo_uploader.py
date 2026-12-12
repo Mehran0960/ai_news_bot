@@ -268,126 +268,101 @@ def _find_publish_button(page):
 
 
 FILO_DISABLED_AUDIENCE_FLAGS = (
-    ("kids", ("محتوای مناسب کودکان",)),
+    (
+        "kids",
+        (
+            "محتوای مناسب کودکان",
+            "ویدئوی اختصاصی برای کودکان",
+            "ویدیو اختصاصی برای کودکان",
+            "این ویدئو مخصوص کودکان است",
+            "این ویدیو مخصوص کودکان است",
+        ),
+    ),
     (
         "under18",
         (
             "محتوای نامناسب برای افراد زیر ۱۸ سال",
             "محتوای نامناسب برای افراد زیر 18 سال",
+            "عدم نمایش ویدیو به افراد زیر ۱۸ سال",
+            "عدم نمایش ویدیو به افراد زیر 18 سال",
+            "عدم نمایش ویدئو به افراد زیر ۱۸ سال",
+            "عدم نمایش ویدئو به افراد زیر 18 سال",
         ),
     ),
 )
 
 
-def _ensure_filo_audience_flags_disabled(page) -> dict[str, bool]:
-    """Fail closed unless both audience checkboxes are found and verified unchecked."""
-    checkbox_locator = page.locator("input[type='checkbox']")
-    candidates = checkbox_locator.evaluate_all(
-        """nodes => nodes.map((el, index) => {
-          const labelNodes = Array.from(el.labels || []);
-          const closestLabel = el.closest('label');
-          if (closestLabel && !labelNodes.includes(closestLabel)) labelNodes.push(closestLabel);
-          const labelTexts = labelNodes.map(node => String(node.innerText || node.textContent || '')
-            .trim().replace(/\\s+/g, ' ')).filter(Boolean);
-          const ancestorTexts = [];
-          let parent = el.parentElement;
-          for (let depth = 0; parent && depth < 4; depth++, parent = parent.parentElement) {
-            const value = String(parent.innerText || parent.textContent || '')
-              .trim().replace(/\\s+/g, ' ');
-            if (value && value.length <= 240) ancestorTexts.push(value);
-          }
-          const visible = Boolean(el.getBoundingClientRect().width && el.getBoundingClientRect().height) &&
-            getComputedStyle(el).visibility !== 'hidden' && getComputedStyle(el).display !== 'none';
-          return {
-            index,
-            id: String(el.id || ''),
-            name: String(el.getAttribute('name') || ''),
-            checked: Boolean(el.checked),
-            disabled: Boolean(el.disabled) || Boolean(el.closest('fieldset[disabled]')),
-            visible,
-            labelTexts,
-            ariaLabel: String(el.getAttribute('aria-label') || ''),
-            ancestorTexts,
-            labelIndex: labelNodes.length
-              ? Array.from(document.querySelectorAll('label')).indexOf(labelNodes[0])
-              : -1
-          };
-        })"""
+def _set_filo_checkbox_state(
+    page, flag_name: str, label_variants: tuple[str, ...], desired_checked: bool
+) -> bool:
+    """Set one Filo checkbox by stable ID/direct label and verify its final state."""
+    checkbox, candidate = _find_filo_checkbox_by_label(
+        page, flag_name, label_variants
     )
-    if not candidates:
-        raise FiloUploadError("filo_audience_checkboxes_missing")
+    try:
+        current = bool(checkbox.is_checked())
+    except Exception as exc:
+        raise FiloUploadError(f"filo_flag_{flag_name}_state_unreadable") from exc
 
-    # Filo's video edit form uses these stable IDs. Prefer them when present:
-    # broad wrapper text can contain both neighbouring audience labels and match
-    # several unrelated checkboxes, which previously stopped every upload.
-    stable_ids = {
-        "kids": {"madeForKids"},
-        "under18": {"over18"},
-    }
-    verified: dict[str, bool] = {}
-    for flag_name, label_variants in FILO_DISABLED_AUDIENCE_FLAGS:
-        expected_ids = stable_ids.get(flag_name, set())
-        id_matches = [
-            candidate for candidate in candidates
-            if candidate.get("id") in expected_ids or candidate.get("name") in expected_ids
-        ]
-        normalized_labels = tuple(_normalize_text(label) for label in label_variants)
-
-        def matches_direct_label(candidate) -> bool:
-            texts = [
-                *(candidate.get("labelTexts") or []),
-                candidate.get("ariaLabel") or "",
-            ]
-            return any(
-                expected and expected in _normalize_text(text)
-                for expected in normalized_labels
-                for text in texts
-            )
-
-        # Only use a checkbox's own label/aria-label as a fallback. Never infer
-        # ownership from ancestor text: a shared container can describe several controls.
-        matches = id_matches or [
-            candidate for candidate in candidates
-            if matches_direct_label(candidate)
-        ]
-        if len(matches) != 1:
-            raise FiloUploadError(f"filo_audience_flag_{flag_name}_not_unique")
-
-        candidate = matches[0]
-        if candidate.get("disabled"):
-            raise FiloUploadError(f"filo_audience_flag_{flag_name}_disabled")
-        checkbox = checkbox_locator.nth(int(candidate["index"]))
+    if current != bool(desired_checked):
         try:
-            checked = checkbox.is_checked()
-        except Exception as exc:
-            raise FiloUploadError(f"filo_audience_flag_{flag_name}_state_unreadable") from exc
-
-        if checked:
-            try:
-                if checkbox.is_visible() and checkbox.is_enabled():
-                    checkbox.uncheck()
+            if checkbox.is_visible() and checkbox.is_enabled():
+                if desired_checked:
+                    checkbox.check()
                 else:
-                    label_index = int(candidate.get("labelIndex", -1))
-                    if label_index < 0:
-                        raise FiloUploadError(f"filo_audience_flag_{flag_name}_not_interactable")
-                    label = page.locator("label").nth(label_index)
-                    if not label.is_visible() or not label.is_enabled():
-                        raise FiloUploadError(f"filo_audience_flag_{flag_name}_not_interactable")
-                    label.click()
-            except FiloUploadError:
-                raise
-            except Exception as exc:
-                raise FiloUploadError(f"filo_audience_flag_{flag_name}_could_not_uncheck") from exc
-
-        try:
-            if checkbox.is_checked():
-                raise FiloUploadError(f"filo_audience_flag_{flag_name}_still_checked")
+                    checkbox.uncheck()
+            else:
+                label_index = int(candidate.get("labelIndex", -1))
+                if label_index < 0:
+                    raise FiloUploadError(f"filo_flag_{flag_name}_not_interactable")
+                label = page.locator("label").nth(label_index)
+                if not label.is_visible() or not label.is_enabled():
+                    raise FiloUploadError(f"filo_flag_{flag_name}_not_interactable")
+                label.click()
         except FiloUploadError:
             raise
         except Exception as exc:
-            raise FiloUploadError(f"filo_audience_flag_{flag_name}_verification_failed") from exc
-        verified[flag_name] = False
+            action = "check" if desired_checked else "uncheck"
+            raise FiloUploadError(f"filo_flag_{flag_name}_could_not_{action}") from exc
 
+    try:
+        actual = bool(checkbox.is_checked())
+    except Exception as exc:
+        raise FiloUploadError(f"filo_flag_{flag_name}_verification_failed") from exc
+    if actual != bool(desired_checked):
+        state = "checked" if desired_checked else "unchecked"
+        raise FiloUploadError(f"filo_flag_{flag_name}_not_{state}")
+    return bool(desired_checked)
+
+
+def _ensure_filo_audience_flags_disabled(page) -> dict[str, bool | None]:
+    """Best-effort audience flags: record problems, but never block a Filo upload.
+
+    A uniquely identified control is always set and verified. Missing, ambiguous or
+    inaccessible controls are logged independently so the other flag and the upload
+    can continue; ambiguous controls are never clicked.
+    """
+    verified: dict[str, bool | None] = {}
+    for flag_name, label_variants in FILO_DISABLED_AUDIENCE_FLAGS:
+        try:
+            _set_filo_checkbox_state(
+                page, flag_name, label_variants, desired_checked=False
+            )
+            verified[flag_name] = False
+            print(f"FILO_FORM_FLAG_SET flag={flag_name} checked=false")
+        except FiloUploadError as exc:
+            verified[flag_name] = None
+            print(
+                "FILO_FORM_FLAG_WARNING "
+                f"flag={flag_name} error={exc.code} publish_will_continue=true"
+            )
+        except Exception as exc:
+            verified[flag_name] = None
+            print(
+                "FILO_FORM_FLAG_WARNING "
+                f"flag={flag_name} error={type(exc).__name__} "
+                "publish_will_continue=true"
+            )
     return verified
 
 
@@ -396,6 +371,8 @@ FILO_ORIGINAL_VIDEO_FLAG_LABELS = (
     "تولید ویدیو توسط خودم",
     "ویدئو را خودم تولید کرده‌ام",
     "ویدیو را خودم تولید کرده‌ام",
+    "این ویدئو را خودم تولید کرده‌ام",
+    "این ویدیو را خودم تولید کرده‌ام",
 )
 
 
@@ -440,12 +417,14 @@ def _find_filo_checkbox_by_label(page, flag_name: str, label_variants: tuple[str
     stable_identifiers = {
         "made_by_me": {"ismadebyme", "madebyme"},
         "comments": {"hascomment"},
+        "kids": {"madeforkids"},
+        "under18": {"over18"},
     }
     expected_ids = stable_identifiers.get(flag_name, set())
     identifier_matches = [
         candidate for candidate in candidates
-        if str(candidate.get("id") or "").strip().lower() in expected_ids
-        or str(candidate.get("name") or "").strip().lower() in expected_ids
+        if _normalize_text(candidate.get("id") or "") in expected_ids
+        or _normalize_text(candidate.get("name") or "") in expected_ids
     ]
 
     normalized_labels = tuple(_normalize_text(label) for label in label_variants)
@@ -568,6 +547,50 @@ def _ensure_filo_comments_enabled(page) -> bool:
     except Exception as exc:
         raise FiloUploadError("filo_flag_comments_could_not_enable") from exc
     return True
+
+
+def _apply_filo_form_flags_best_effort(page) -> dict[str, bool | None]:
+    """Apply all OfferChin checkbox preferences without holding the publication FIFO.
+
+    Required preferences: self-produced video checked; child-exclusive and under-18
+    restriction unchecked. Comments remain enabled. Each failure is isolated, logged,
+    and never prevents the final publish action.
+    """
+    results: dict[str, bool | None] = _ensure_filo_audience_flags_disabled(page)
+    for flag_name, setter, desired in (
+        ("made_by_me", _ensure_filo_original_ownership_flag_enabled, True),
+        ("comments", _ensure_filo_comments_enabled, True),
+    ):
+        try:
+            setter(page)
+            results[flag_name] = desired
+            print(
+                f"FILO_FORM_FLAG_SET flag={flag_name} "
+                f"checked={str(desired).lower()}"
+            )
+        except FiloUploadError as exc:
+            results[flag_name] = None
+            print(
+                "FILO_FORM_FLAG_WARNING "
+                f"flag={flag_name} error={exc.code} publish_will_continue=true"
+            )
+        except Exception as exc:
+            results[flag_name] = None
+            print(
+                "FILO_FORM_FLAG_WARNING "
+                f"flag={flag_name} error={type(exc).__name__} "
+                "publish_will_continue=true"
+            )
+
+    print(
+        "FILO_FORM_FLAGS_SUMMARY "
+        f"kids={'unchecked' if results.get('kids') is False else 'unverified'} "
+        f"under18={'unchecked' if results.get('under18') is False else 'unverified'} "
+        f"made_by_me={'checked' if results.get('made_by_me') is True else 'unverified'} "
+        f"comments={'enabled' if results.get('comments') is True else 'unverified'} "
+        "publish_will_continue=true"
+    )
+    return results
 
 
 def _login(page, username: str, password: str) -> None:
@@ -1093,14 +1116,10 @@ def upload_filo_video(
             if not re.search(r"\bselected\b", tile.get_attribute("class") or ""):
                 raise FiloUploadError("filo_thumbnail_not_selected")
 
-            # Both audience flags are mandatory and must be visibly unchecked before
-            # the final publish action. A missing/ambiguous/unverifiable control blocks
-            # submission instead of silently publishing with an unknown audience setting.
-            _ensure_filo_audience_flags_disabled(page)
-            _ensure_filo_comments_enabled(page)
-            # OfferChin creates its own rendered product and editorial videos.
-            # Do not reuse this flag in the Goushibaaz native-republication adapter.
-            _ensure_filo_original_ownership_flag_enabled(page)
+            # Apply the requested account-level checkbox preferences independently.
+            # A missing/ambiguous form control is logged for repair but must never hold
+            # the continuous publication queue or cause duplicate retry churn.
+            _apply_filo_form_flags_best_effort(page)
 
             publish_button = _find_publish_button(page)
             if publish_button is None:
