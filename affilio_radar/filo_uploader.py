@@ -354,14 +354,14 @@ def _ensure_filo_audience_flags_disabled(page) -> dict[str, bool | None]:
             verified[flag_name] = None
             print(
                 "FILO_FORM_FLAG_WARNING "
-                f"flag={flag_name} error={exc.code} publish_will_continue=true"
+                f"flag={flag_name} error={exc.code} strict_gate_will_block=true"
             )
         except Exception as exc:
             verified[flag_name] = None
             print(
                 "FILO_FORM_FLAG_WARNING "
                 f"flag={flag_name} error={type(exc).__name__} "
-                "publish_will_continue=true"
+                "strict_gate_will_block=true"
             )
     return verified
 
