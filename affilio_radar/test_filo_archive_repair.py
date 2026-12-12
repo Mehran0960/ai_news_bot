@@ -1,9 +1,30 @@
 import unittest
 
-from repair_filo_past_video_flags import collect_offerchin_filo_videos
+from repair_filo_past_video_flags import (
+    collect_offerchin_filo_videos,
+    TARGET_FLAGS,
+    VIDEO_EDIT_DETAILS_PANEL_SELECTOR,
+    VIDEO_EDIT_DETAILS_TAB_LABEL,
+)
 
 
 class OfferChinHistoricalFiloRepairTests(unittest.TestCase):
+    def test_repair_uses_active_details_tab_and_expected_flags(self):
+        self.assertEqual(VIDEO_EDIT_DETAILS_TAB_LABEL, "اطلاعات تکمیلی")
+        self.assertEqual(
+            VIDEO_EDIT_DETAILS_PANEL_SELECTOR,
+            '.resp-contents[aria-hidden="false"]',
+        )
+        self.assertEqual(
+            TARGET_FLAGS,
+            {
+                "hasComment": True,
+                "madeForKids": False,
+                "over18": False,
+                "isMadeByMe": True,
+            },
+        )
+
     def test_extracts_unique_offerchin_codes_from_nested_state(self):
         state = {
             "published": {
