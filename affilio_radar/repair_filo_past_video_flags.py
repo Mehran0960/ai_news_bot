@@ -2,8 +2,8 @@
 """Repair metadata on OfferChin videos already submitted to Filo, one video at a time.
 
 The script never publishes or uploads media. It opens each known OfferChin video
-edit page, sets the four required metadata checkboxes, saves, reloads, and verifies
-the persisted state. Each previously submitted video is handled separately.
+edit page, activates the Additional Information tab, changes the required metadata
+flags, saves, reloads, and verifies the state persisted by Filo.
 """
 from __future__ import annotations
 
@@ -16,21 +16,21 @@ import time
 from pathlib import Path
 from urllib.parse import urlparse
 
-from playwright.sync_api import sync_playwright
+from playwright.sync_api import sync_playwright, TimeoutError as PlaywrightTimeoutError
 
-from filo_uploader import (
-    FILO_ORIGINAL_VIDEO_FLAG_LABELS,
-    FILO_ORIGIN,
-    FiloUploadError,
-    _ensure_filo_audience_flags_disabled,
-    _ensure_filo_comments_enabled,
-    _ensure_filo_original_ownership_flag_enabled,
-    _login,
-    _read_filo_original_ownership_flag,
-    _title_matches,
-)
+from filo_uploader import FILO_ORIGIN, FiloUploadError, _login, _title_matches
 
 VIDEO_CODE_RE = re.compile(r"^[A-Za-z0-9_-]{5,40}$")
+VIDEO_EDIT_DETAILS_TAB_LABEL = "اطلاعات تکمیلی"
+VIDEO_EDIT_DETAILS_PANEL_SELECTOR = '.resp-contents[aria-hidden="false"]'
+TARGET_FLAGS = {
+    "hasComment": True,
+    "madeForKids": False,
+    "over18": False,
+    "isMadeByMe": True,
+}
+
+
 def collect_offerchin_filo_videos(state: object) -> list[dict[str, str]]:
     """Collect all unique OfferChin Filo video IDs from product and editorial state."""
     found: dict[str, dict[str, str]] = {}
@@ -96,33 +96,146 @@ def collect_offerchin_filo_videos(state: object) -> list[dict[str, str]]:
     visit(state)
     return sorted(found.values(), key=lambda item: item["code"])
 
-def _read_edit_flags(page, code: str) -> dict[str, object]:
+
+def _active_details_panel(page):
+    """Activate the exact Filo tab containing the checkbox controls."""
+    lock_box = page.locator(".lock-box")
+    if lock_box.count() and lock_box.first.is_visible():
+        raise FiloUploadError("historical_video_locked")
+
+    tab = page.get_by_text(VIDEO_EDIT_DETAILS_TAB_LABEL, exact=True).first
+    if not tab.count() or not tab.is_visible():
+        raise FiloUploadError("historical_video_details_tab_missing")
+    tab.click()
+
     page.wait_for_function(
         """() => {
-          const title = document.querySelector('input[name="title"]');
-          return Boolean(
-            title && title.value.trim().length > 0 &&
-            document.querySelector('#hasComment') &&
-            document.querySelector('#madeForKids') &&
-            document.querySelector('#over18')
+          const panels = Array.from(document.querySelectorAll(
+            '.resp-contents[aria-hidden="false"]'
+          ));
+          return panels.some(panel =>
+            ['hasComment', 'madeForKids', 'over18', 'isMadeByMe'].every(id =>
+              panel.querySelectorAll('input[type="checkbox"]#' + id).length === 1
+            )
           );
         }""",
+        timeout=20_000,
+    )
+    panel = page.locator(
+        VIDEO_EDIT_DETAILS_PANEL_SELECTOR + ":has(#isMadeByMe)"
+    ).first
+    if panel.count() != 1:
+        raise FiloUploadError("historical_video_active_details_panel_not_unique")
+    return panel
+
+
+def _read_active_flag(panel, checkbox_id: str) -> bool:
+    checkbox = panel.locator(f'input[type="checkbox"]#{checkbox_id}')
+    if checkbox.count() != 1:
+        raise FiloUploadError(f"historical_video_flag_{checkbox_id}_not_unique")
+    try:
+        return bool(checkbox.is_checked())
+    except Exception as exc:
+        raise FiloUploadError(f"historical_video_flag_{checkbox_id}_unreadable") from exc
+
+
+def _set_active_flag(panel, checkbox_id: str, desired: bool) -> bool:
+    """Set one exact checkbox in the active tab; never target hidden duplicate controls."""
+    checkbox = panel.locator(f'input[type="checkbox"]#{checkbox_id}')
+    if checkbox.count() != 1:
+        raise FiloUploadError(f"historical_video_flag_{checkbox_id}_not_unique")
+    try:
+        current = bool(checkbox.is_checked())
+        if current != bool(desired):
+            label = panel.locator(f'label[for="{checkbox_id}"]')
+            if label.count() == 1 and label.is_visible():
+                label.click()
+            elif checkbox.is_visible() and checkbox.is_enabled():
+                if desired:
+                    checkbox.check()
+                else:
+                    checkbox.uncheck()
+            else:
+                raise FiloUploadError(f"historical_video_flag_{checkbox_id}_not_interactable")
+        actual = bool(checkbox.is_checked())
+    except FiloUploadError:
+        raise
+    except Exception as exc:
+        raise FiloUploadError(f"historical_video_flag_{checkbox_id}_could_not_set") from exc
+
+    if actual != bool(desired):
+        raise FiloUploadError(f"historical_video_flag_{checkbox_id}_verification_failed")
+    return actual
+
+
+def _read_edit_flags(page, code: str) -> dict[str, object]:
+    page.wait_for_function(
+        """() => Boolean(
+          document.querySelector('.lock-box') ||
+          document.querySelector('input[name="title"]')
+        )""",
         timeout=30_000,
     )
-    flags = page.evaluate(
-        """() => ({
-          videoCode: document.querySelector('input[name="videoCode"]')?.value ||
-            new URL(location.href).searchParams.get('c') || '',
-          title: document.querySelector('input[name="title"]')?.value || '',
-          hasComment: Boolean(document.querySelector('#hasComment')?.checked),
-          madeForKids: Boolean(document.querySelector('#madeForKids')?.checked),
-          over18: Boolean(document.querySelector('#over18')?.checked)
-        })"""
-    )
-    flags["isMadeByMe"] = _read_filo_original_ownership_flag(page)
-    if flags["videoCode"] != code:
+    lock_box = page.locator(".lock-box")
+    if lock_box.count() and lock_box.first.is_visible():
+        raise FiloUploadError("historical_video_locked")
+
+    try:
+        title = page.locator('input[name="title"]').first.input_value()
+        video_code = page.locator('input[name="videoCode"]').first.input_value()
+    except Exception as exc:
+        raise FiloUploadError("historical_video_identity_unreadable") from exc
+
+    if video_code != code:
         raise FiloUploadError("historical_video_identity_mismatch")
-    return flags
+
+    panel = _active_details_panel(page)
+    return {
+        "videoCode": video_code,
+        "title": title,
+        "hasComment": _read_active_flag(panel, "hasComment"),
+        "madeForKids": _read_active_flag(panel, "madeForKids"),
+        "over18": _read_active_flag(panel, "over18"),
+        "isMadeByMe": _read_active_flag(panel, "isMadeByMe"),
+    }
+
+
+def _save_edit_form(page, panel) -> tuple[int | None, bool]:
+    save_button = panel.locator("button.saveEditVideo:visible").first
+    if not save_button.is_visible() or not save_button.is_enabled():
+        raise FiloUploadError("historical_video_save_button_not_ready")
+
+    response_status: int | None = None
+    response_observed = False
+    try:
+        with page.expect_response(
+            lambda response: (
+                urlparse(response.url).hostname in {"ifilo.net", "www.ifilo.net"}
+                and urlparse(response.url).path == "/api/v1/video/edit"
+                and response.request.method == "PUT"
+            ),
+            timeout=30_000,
+        ) as response_info:
+            save_button.click()
+
+            # Filo explicitly asks for confirmation when an existing video is
+            # in its review state. Handle that confirmation without re-uploading.
+            confirm = page.get_by_text("ارسال برای تأیید", exact=True).last
+            try:
+                confirm.wait_for(state="visible", timeout=1_500)
+                confirm.click()
+            except PlaywrightTimeoutError:
+                pass
+
+        response = response_info.value
+        response_status = response.status
+        response_observed = True
+    except Exception:
+        # A dropped browser response is not proof that the save failed. The caller
+        # reloads the same edit page and verifies the server-persisted checkbox values.
+        response_observed = False
+
+    return response_status, response_observed
 
 
 def repair_one_video(page, item: dict[str, str]) -> dict[str, object]:
@@ -130,19 +243,14 @@ def repair_one_video(page, item: dict[str, str]) -> dict[str, object]:
     title = item.get("title") or ""
     if not VIDEO_CODE_RE.fullmatch(code):
         raise FiloUploadError("historical_video_code_invalid")
+
     edit_url = f"{FILO_ORIGIN}/video/edit?c={code}"
     page.goto(edit_url, wait_until="domcontentloaded", timeout=25_000)
     before = _read_edit_flags(page, code)
     if title and not _title_matches(before["title"], title):
         raise FiloUploadError("historical_video_title_mismatch")
 
-    target = {
-        "hasComment": True,
-        "madeForKids": False,
-        "over18": False,
-        "isMadeByMe": True,
-    }
-    changed = any(before[key] is not expected for key, expected in target.items())
+    changed = any(before[key] is not expected for key, expected in TARGET_FLAGS.items())
     if not changed:
         return {
             "code": code,
@@ -153,44 +261,24 @@ def repair_one_video(page, item: dict[str, str]) -> dict[str, object]:
             "verified": True,
         }
 
-    _ensure_filo_audience_flags_disabled(page)
-    _ensure_filo_comments_enabled(page)
-    _ensure_filo_original_ownership_flag_enabled(page)
+    panel = _active_details_panel(page)
+    for checkbox_id, expected in TARGET_FLAGS.items():
+        _set_active_flag(panel, checkbox_id, expected)
 
-    response_status = None
-    response_observed = False
-    save_button = page.locator("button.saveEditVideo:visible").first
-    if not save_button.is_visible() or not save_button.is_enabled():
-        raise FiloUploadError("historical_video_save_button_not_ready")
+    response_status, response_observed = _save_edit_form(page, panel)
 
-    try:
-        with page.expect_response(
-            lambda response: (
-                urlparse(response.url).hostname == "ifilo.net"
-                and urlparse(response.url).path == "/api/v1/video/edit"
-                and response.request.method == "PUT"
-            ),
-            timeout=20_000,
-        ) as response_info:
-            save_button.click()
-        response = response_info.value
-        response_status = response.status
-        response_observed = True
-    except Exception:
-        # A dropped browser response is not proof that the save failed. Reload and
-        # verify the persisted form state before deciding the outcome.
-        response_observed = False
-
+    # Re-open the same video and Details tab; only persisted server state counts.
     page.goto(edit_url, wait_until="domcontentloaded", timeout=25_000)
     after = _read_edit_flags(page, code)
-    verified = (
-        after["hasComment"] is True
-        and after["madeForKids"] is False
-        and after["over18"] is False
-        and after["isMadeByMe"] is True
-    )
+    verified = all(after[key] is expected for key, expected in TARGET_FLAGS.items())
+
     status = "corrected_and_verified" if verified else "verification_failed"
-    if response_observed and response_status is not None and not 200 <= response_status < 400:
+    if (
+        response_observed
+        and response_status is not None
+        and not 200 <= response_status < 400
+        and not verified
+    ):
         status = "save_http_error"
     return {
         "code": code,
@@ -237,18 +325,25 @@ def main() -> int:
         "note": (
             "No upload or publish operation is performed. Every unique Filo video ID "
             "recorded for OfferChin, including product and editorial deliveries, is "
-            "edited separately and reloaded to verify all four required checkboxes."
+            "edited separately and reloaded to verify all required checkboxes."
         ),
     }
     try:
         with sync_playwright() as playwright:
             browser = playwright.chromium.launch(headless=True)
-            context = browser.new_context(locale="fa-IR")
+            context = browser.new_context(
+                locale="fa-IR",
+                viewport={"width": 1365, "height": 1000},
+            )
             page = context.new_page()
             page.set_default_timeout(15_000)
             try:
                 _login(page, username, password)
-                page.goto(FILO_ORIGIN + "/my/videos", wait_until="domcontentloaded", timeout=25_000)
+                page.goto(
+                    FILO_ORIGIN + "/my/videos",
+                    wait_until="domcontentloaded",
+                    timeout=25_000,
+                )
                 report["authenticated"] = True
 
                 for index, item in enumerate(videos, start=1):
@@ -264,7 +359,7 @@ def main() -> int:
                         }
                     report["processed"].append(result)
                     if index % 25 == 0:
-                        print(f"OFFERCHIN_FIL0_HISTORY_PROGRESS {index}/{len(videos)}")
+                        print(f"OFFERCHIN_FILO_HISTORY_PROGRESS {index}/{len(videos)}")
                     time.sleep(0.15)
             finally:
                 context.clear_cookies()
@@ -274,18 +369,33 @@ def main() -> int:
 
     results = report["processed"]
     report["summary"] = {
-        "corrected_and_verified": sum(x.get("status") == "corrected_and_verified" for x in results),
-        "already_correct": sum(x.get("status") == "already_correct" for x in results),
+        "corrected_and_verified": sum(
+            item.get("status") == "corrected_and_verified" for item in results
+        ),
+        "already_correct": sum(
+            item.get("status") == "already_correct" for item in results
+        ),
         "errors_or_unverified": sum(
-            x.get("status") not in {"corrected_and_verified", "already_correct"}
-            for x in results
+            item.get("status") not in {"corrected_and_verified", "already_correct"}
+            for item in results
         ),
     }
     report_path = Path(args.report)
     report_path.parent.mkdir(parents=True, exist_ok=True)
-    report_path.write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
-    print("OFFERCHIN_FILO_HISTORY_REPAIR " + json.dumps(report["summary"], ensure_ascii=False))
-    return 0 if report.get("authenticated") and report["summary"]["errors_or_unverified"] == 0 else 1
+    report_path.write_text(
+        json.dumps(report, ensure_ascii=False, indent=2),
+        encoding="utf-8",
+    )
+    print(
+        "OFFERCHIN_FILO_HISTORY_REPAIR "
+        + json.dumps(report["summary"], ensure_ascii=False)
+    )
+    return (
+        0
+        if report.get("authenticated")
+        and report["summary"]["errors_or_unverified"] == 0
+        else 1
+    )
 
 
 if __name__ == "__main__":
