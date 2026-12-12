@@ -154,6 +154,7 @@ class FiloUploaderUnitTests(unittest.TestCase):
     def test_audience_flag_missing_fails_closed(self):
         page = Mock()
         collection = Mock()
+        kids = Mock()
         collection.evaluate_all.return_value = [
             {
                 "index": 0,
@@ -166,13 +167,15 @@ class FiloUploaderUnitTests(unittest.TestCase):
                 "labelIndex": 0,
             }
         ]
+        collection.nth.return_value = kids
+        kids.is_checked.side_effect = [False, False]
         page.locator.return_value = collection
 
         with self.assertRaises(FiloUploadError) as caught:
             _ensure_filo_audience_flags_disabled(page)
 
         self.assertEqual(caught.exception.code, "filo_audience_flag_under18_not_unique")
-        collection.nth.assert_not_called()
+        collection.nth.assert_called_once_with(0)
 
     def test_ambiguous_audience_flag_fails_closed(self):
         page = Mock()
