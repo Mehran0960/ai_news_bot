@@ -383,6 +383,115 @@ def _ensure_filo_audience_flags_disabled(page) -> dict[str, bool]:
 
     return verified
 
+
+FILO_ORIGINAL_VIDEO_FLAG_LABELS = (
+    "تولید ویدئو توسط خودم",
+    "تولید ویدیو توسط خودم",
+    "ویدئو را خودم تولید کرده‌ام",
+    "ویدیو را خودم تولید کرده‌ام",
+)
+
+
+def _find_filo_checkbox_by_label(page, flag_name: str, label_variants: tuple[str, ...]):
+    """Return one uniquely identified Filo checkbox; fail closed on ambiguity."""
+    checkbox_locator = page.locator("input[type='checkbox']")
+    candidates = checkbox_locator.evaluate_all(
+        """nodes => nodes.map((el, index) => {
+          const labelNodes = Array.from(el.labels || []);
+          const closestLabel = el.closest('label');
+          if (closestLabel && !labelNodes.includes(closestLabel)) labelNodes.push(closestLabel);
+          const labelTexts = labelNodes.map(node => String(node.innerText || node.textContent || '')
+            .trim().replace(/\\s+/g, ' ')).filter(Boolean);
+          const ancestorTexts = [];
+          let parent = el.parentElement;
+          for (let depth = 0; parent && depth < 4; depth++, parent = parent.parentElement) {
+            const value = String(parent.innerText || parent.textContent || '')
+              .trim().replace(/\\s+/g, ' ');
+            if (value && value.length <= 240) ancestorTexts.push(value);
+          }
+          return {
+            index,
+            disabled: Boolean(el.disabled) || Boolean(el.closest('fieldset[disabled]')),
+            labelTexts,
+            ariaLabel: String(el.getAttribute('aria-label') || ''),
+            ancestorTexts,
+            labelIndex: labelNodes.length
+              ? Array.from(document.querySelectorAll('label')).indexOf(labelNodes[0])
+              : -1
+          };
+        })"""
+    )
+    if not candidates:
+        raise FiloUploadError(f"filo_flag_{flag_name}_checkboxes_missing")
+
+    normalized_labels = tuple(_normalize_text(label) for label in label_variants)
+
+    def matches_text(candidate, include_ancestors: bool) -> bool:
+        texts = [
+            *(candidate.get("labelTexts") or []),
+            candidate.get("ariaLabel") or "",
+        ]
+        if include_ancestors:
+            texts.extend(candidate.get("ancestorTexts") or [])
+        return any(
+            expected and expected in _normalize_text(text)
+            for expected in normalized_labels
+            for text in texts
+        )
+
+    direct_matches = [
+        candidate for candidate in candidates
+        if matches_text(candidate, False)
+    ]
+    matches = direct_matches or [
+        candidate for candidate in candidates
+        if matches_text(candidate, True)
+    ]
+    if len(matches) != 1:
+        raise FiloUploadError(f"filo_flag_{flag_name}_not_unique")
+
+    candidate = matches[0]
+    if candidate.get("disabled"):
+        raise FiloUploadError(f"filo_flag_{flag_name}_disabled")
+    return checkbox_locator.nth(int(candidate["index"])), candidate
+
+
+def _read_filo_original_ownership_flag(page) -> bool:
+    checkbox, _ = _find_filo_checkbox_by_label(
+        page, "made_by_me", FILO_ORIGINAL_VIDEO_FLAG_LABELS
+    )
+    try:
+        return bool(checkbox.is_checked())
+    except Exception as exc:
+        raise FiloUploadError("filo_flag_made_by_me_state_unreadable") from exc
+
+
+def _ensure_filo_original_ownership_flag_enabled(page) -> bool:
+    """Enable and verify the self-produced-video checkbox on OfferChin uploads."""
+    checkbox, candidate = _find_filo_checkbox_by_label(
+        page, "made_by_me", FILO_ORIGINAL_VIDEO_FLAG_LABELS
+    )
+    try:
+        if not checkbox.is_checked():
+            if checkbox.is_visible() and checkbox.is_enabled():
+                checkbox.check()
+            else:
+                label_index = int(candidate.get("labelIndex", -1))
+                if label_index < 0:
+                    raise FiloUploadError("filo_flag_made_by_me_not_interactable")
+                label = page.locator("label").nth(label_index)
+                if not label.is_visible() or not label.is_enabled():
+                    raise FiloUploadError("filo_flag_made_by_me_not_interactable")
+                label.click()
+        if not checkbox.is_checked():
+            raise FiloUploadError("filo_flag_made_by_me_still_unchecked")
+    except FiloUploadError:
+        raise
+    except Exception as exc:
+        raise FiloUploadError("filo_flag_made_by_me_could_not_check") from exc
+    return True
+
+
 def _login(page, username: str, password: str) -> None:
     from playwright.sync_api import TimeoutError as PlaywrightTimeoutError
 
@@ -910,6 +1019,9 @@ def upload_filo_video(
             # the final publish action. A missing/ambiguous/unverifiable control blocks
             # submission instead of silently publishing with an unknown audience setting.
             _ensure_filo_audience_flags_disabled(page)
+            # OfferChin creates its own rendered product and editorial videos.
+            # Do not reuse this flag in the Goushibaaz native-republication adapter.
+            _ensure_filo_original_ownership_flag_enabled(page)
 
             publish_button = _find_publish_button(page)
             if publish_button is None:
