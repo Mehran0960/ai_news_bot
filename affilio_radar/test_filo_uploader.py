@@ -358,11 +358,14 @@ class FiloUploaderUnitTests(unittest.TestCase):
 
     def test_offerchin_comments_flag_is_checked_and_verified(self):
         page = Mock()
+        locator = Mock()
         checkbox = Mock()
+        locator.count.return_value = 1
+        locator.first = checkbox
         checkbox.is_checked.side_effect = [False, True]
         checkbox.is_visible.return_value = True
         checkbox.is_enabled.return_value = True
-        page.locator.return_value = checkbox
+        page.locator.return_value = locator
 
         self.assertTrue(_ensure_filo_comments_enabled(page))
         checkbox.check.assert_called_once_with()
