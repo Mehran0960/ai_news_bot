@@ -323,6 +323,39 @@ class FiloUploadScheduleTests(unittest.TestCase):
         self.assertEqual(state["published"]["old_flag_failure"]["filo_upload_status"], "skipped_after_retries")
         self.assertEqual(_requeue_filo_audience_flag_failures(state, now=self.now), 0)
 
+    def test_filo_ownership_flag_error_migration_requeues_retry_once(self):
+        state = {
+            "filo_audience_flag_retry_migration_version": 1,
+            "published": {
+                "ambiguous_ownership_flag": {
+                    "ts": self.now.timestamp(),
+                    "video_generation_status": "generated",
+                    "filo_upload_status": "retry",
+                    "filo_last_error": "filo_flag_made_by_me_not_unique",
+                    "filo_upload_attempts": 1,
+                    "filo_next_attempt_at": (self.now + timedelta(minutes=5)).isoformat(),
+                },
+                "unrelated_retry": {
+                    "ts": self.now.timestamp(),
+                    "video_generation_status": "generated",
+                    "filo_upload_status": "retry",
+                    "filo_last_error": "filo_network_error",
+                    "filo_upload_attempts": 1,
+                },
+            }
+        }
+
+        requeued = _requeue_filo_audience_flag_failures(state, now=self.now)
+
+        self.assertEqual(requeued, 1)
+        item = state["published"]["ambiguous_ownership_flag"]
+        self.assertEqual(item["filo_upload_status"], "retry")
+        self.assertEqual(item["filo_upload_attempts"], 0)
+        self.assertEqual(item["filo_previous_last_error"], "filo_flag_made_by_me_not_unique")
+        self.assertNotIn("filo_next_attempt_at", item)
+        self.assertEqual(state["published"]["unrelated_retry"]["filo_upload_attempts"], 1)
+        self.assertEqual(_requeue_filo_audience_flag_failures(state, now=self.now), 0)
+
 
 if __name__ == "__main__":
     unittest.main()

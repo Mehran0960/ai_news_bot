@@ -409,19 +409,23 @@ def _find_filo_checkbox_by_label(page, flag_name: str, label_variants: tuple[str
           if (closestLabel && !labelNodes.includes(closestLabel)) labelNodes.push(closestLabel);
           const labelTexts = labelNodes.map(node => String(node.innerText || node.textContent || '')
             .trim().replace(/\\s+/g, ' ')).filter(Boolean);
-          const ancestorTexts = [];
-          let parent = el.parentElement;
-          for (let depth = 0; parent && depth < 4; depth++, parent = parent.parentElement) {
-            const value = String(parent.innerText || parent.textContent || '')
-              .trim().replace(/\\s+/g, ' ');
-            if (value && value.length <= 240) ancestorTexts.push(value);
-          }
+          const styleVisible = node => {
+            const style = getComputedStyle(node);
+            const rect = node.getBoundingClientRect();
+            return Boolean(rect.width && rect.height) &&
+              style.visibility !== 'hidden' && style.display !== 'none';
+          };
           return {
             index,
+            id: String(el.id || ''),
+            name: String(el.getAttribute('name') || ''),
+            value: String(el.value || ''),
+            checked: Boolean(el.checked),
+            visible: styleVisible(el),
+            labelVisible: labelNodes.some(styleVisible),
             disabled: Boolean(el.disabled) || Boolean(el.closest('fieldset[disabled]')),
             labelTexts,
             ariaLabel: String(el.getAttribute('aria-label') || ''),
-            ancestorTexts,
             labelIndex: labelNodes.length
               ? Array.from(document.querySelectorAll('label')).indexOf(labelNodes[0])
               : -1
@@ -431,30 +435,63 @@ def _find_filo_checkbox_by_label(page, flag_name: str, label_variants: tuple[str
     if not candidates:
         raise FiloUploadError(f"filo_flag_{flag_name}_checkboxes_missing")
 
+    # Prefer semantic control identifiers when the form exposes them. These are
+    # DOM id/name candidates only; they are not inferred from surrounding text.
+    stable_identifiers = {
+        "made_by_me": {"ismadebyme", "madebyme"},
+        "comments": {"hascomment"},
+    }
+    expected_ids = stable_identifiers.get(flag_name, set())
+    identifier_matches = [
+        candidate for candidate in candidates
+        if str(candidate.get("id") or "").strip().lower() in expected_ids
+        or str(candidate.get("name") or "").strip().lower() in expected_ids
+    ]
+
     normalized_labels = tuple(_normalize_text(label) for label in label_variants)
-
-    def matches_text(candidate, include_ancestors: bool) -> bool:
-        texts = [
-            *(candidate.get("labelTexts") or []),
-            candidate.get("ariaLabel") or "",
-        ]
-        if include_ancestors:
-            texts.extend(candidate.get("ancestorTexts") or [])
-        return any(
-            expected and expected in _normalize_text(text)
-            for expected in normalized_labels
-            for text in texts
-        )
-
     direct_matches = [
         candidate for candidate in candidates
-        if matches_text(candidate, False)
+        if any(
+            expected and expected in _normalize_text(text)
+            for expected in normalized_labels
+            for text in [
+                *(candidate.get("labelTexts") or []),
+                candidate.get("ariaLabel") or "",
+            ]
+        )
     ]
-    matches = direct_matches or [
-        candidate for candidate in candidates
-        if matches_text(candidate, True)
-    ]
+
+    matches = identifier_matches or direct_matches
+    if len(matches) > 1:
+        # Some forms keep hidden mobile/desktop copies. Prefer a single candidate
+        # that is actually visible (or has a visible associated label); if that
+        # still does not identify exactly one control, stop instead of guessing.
+        interactive_matches = [
+            candidate for candidate in matches
+            if candidate.get("visible") or candidate.get("labelVisible")
+        ]
+        if len(interactive_matches) == 1:
+            matches = interactive_matches
+
     if len(matches) != 1:
+        diagnostic = [
+            {
+                "index": item.get("index"),
+                "id": item.get("id"),
+                "name": item.get("name"),
+                "value": item.get("value"),
+                "checked": item.get("checked"),
+                "visible": item.get("visible"),
+                "labelVisible": item.get("labelVisible"),
+                "labels": item.get("labelTexts"),
+                "ariaLabel": item.get("ariaLabel"),
+            }
+            for item in candidates
+        ]
+        print(
+            "FILO_CHECKBOX_MATCH_DIAGNOSTIC "
+            f"flag={flag_name} candidates={json.dumps(diagnostic, ensure_ascii=False)}"
+        )
         raise FiloUploadError(f"filo_flag_{flag_name}_not_unique")
 
     candidate = matches[0]

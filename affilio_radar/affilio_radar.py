@@ -13008,11 +13008,12 @@ def run_filo_login_check_only() -> int:
         return 1
 
 
-FILO_AUDIENCE_FLAG_RETRY_MIGRATION_VERSION = 1
+FILO_AUDIENCE_FLAG_RETRY_MIGRATION_VERSION = 2
 FILO_AUDIENCE_FLAG_RETRYABLE_ERRORS = {
     "filo_audience_flag_kids_not_unique",
     "filo_audience_flag_under18_not_unique",
     "filo_audience_checkboxes_missing",
+    "filo_flag_made_by_me_not_unique",
 }
 
 
@@ -13044,11 +13045,17 @@ def _requeue_filo_audience_flag_failures(
         for record in published.values():
             if not isinstance(record, dict):
                 continue
-            if str(record.get("filo_upload_status") or "") != "skipped_after_retries":
+            status = str(record.get("filo_upload_status") or "")
+            last_error = str(record.get("filo_last_error") or "")
+            if last_error not in FILO_AUDIENCE_FLAG_RETRYABLE_ERRORS:
                 continue
-            if str(record.get("filo_skip_reason") or "") != "retry_budget_exhausted":
-                continue
-            if str(record.get("filo_last_error") or "") not in FILO_AUDIENCE_FLAG_RETRYABLE_ERRORS:
+            if status == "skipped_after_retries":
+                if str(record.get("filo_skip_reason") or "") != "retry_budget_exhausted":
+                    continue
+            elif not (
+                last_error == "filo_flag_made_by_me_not_unique"
+                and status == "retry"
+            ):
                 continue
             try:
                 created_at = float(record.get("ts") or 0)
@@ -13057,7 +13064,7 @@ def _requeue_filo_audience_flag_failures(
             if created_at <= 0 or current.timestamp() - created_at > 24 * 3600:
                 continue
 
-            record["filo_previous_last_error"] = str(record.get("filo_last_error") or "")
+            record["filo_previous_last_error"] = last_error
             record["filo_upload_status"] = "retry"
             record["filo_upload_attempts"] = 0
             record["filo_audience_flag_retry_migration_version"] = (

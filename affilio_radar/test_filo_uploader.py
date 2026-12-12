@@ -396,6 +396,78 @@ class FiloUploaderUnitTests(unittest.TestCase):
         self.assertEqual(caught.exception.code, "filo_flag_made_by_me_not_unique")
         collection.nth.assert_not_called()
 
+    def test_offerchin_original_ownership_uses_stable_id_when_label_is_unassociated(self):
+        page = Mock()
+        collection = Mock()
+        checkbox = Mock()
+        collection.evaluate_all.return_value = [{
+            "index": 2, "id": "isMadeByMe", "name": "", "value": "true",
+            "checked": False, "visible": True, "labelVisible": False,
+            "disabled": False, "labelTexts": [], "ariaLabel": "", "labelIndex": -1,
+        }]
+        collection.nth.return_value = checkbox
+        checkbox.is_checked.side_effect = [False, True]
+        checkbox.is_visible.return_value = True
+        checkbox.is_enabled.return_value = True
+        page.locator.return_value = collection
+
+        self.assertTrue(_ensure_filo_original_ownership_flag_enabled(page))
+        collection.nth.assert_called_once_with(2)
+        checkbox.check.assert_called_once_with()
+
+    def test_offerchin_original_ownership_prefers_single_visible_duplicate(self):
+        page = Mock()
+        collection = Mock()
+        checkbox = Mock()
+        collection.evaluate_all.return_value = [
+            {
+                "index": 0, "id": "desktop-copy", "name": "", "value": "true",
+                "checked": False, "visible": False, "labelVisible": False,
+                "disabled": False, "labelTexts": ["تولید ویدئو توسط خودم"],
+                "ariaLabel": "", "labelIndex": 0,
+            },
+            {
+                "index": 1, "id": "mobile-copy", "name": "", "value": "true",
+                "checked": False, "visible": True, "labelVisible": True,
+                "disabled": False, "labelTexts": ["تولید ویدئو توسط خودم"],
+                "ariaLabel": "", "labelIndex": 1,
+            },
+        ]
+        collection.nth.return_value = checkbox
+        checkbox.is_checked.side_effect = [False, True]
+        checkbox.is_visible.return_value = True
+        checkbox.is_enabled.return_value = True
+        page.locator.return_value = collection
+
+        self.assertTrue(_ensure_filo_original_ownership_flag_enabled(page))
+        collection.nth.assert_called_once_with(1)
+        checkbox.check.assert_called_once_with()
+
+    def test_offerchin_original_ownership_never_matches_shared_ancestor_text(self):
+        page = Mock()
+        collection = Mock()
+        collection.evaluate_all.return_value = [
+            {
+                "index": 0, "id": "unrelated-a", "name": "", "value": "",
+                "checked": False, "visible": True, "labelVisible": False,
+                "disabled": False, "labelTexts": [], "ariaLabel": "",
+                "ancestorTexts": ["تولید ویدئو توسط خودم"], "labelIndex": -1,
+            },
+            {
+                "index": 1, "id": "unrelated-b", "name": "", "value": "",
+                "checked": False, "visible": True, "labelVisible": False,
+                "disabled": False, "labelTexts": [], "ariaLabel": "",
+                "ancestorTexts": ["تولید ویدئو توسط خودم"], "labelIndex": -1,
+            },
+        ]
+        page.locator.return_value = collection
+
+        with self.assertRaises(FiloUploadError) as caught:
+            _ensure_filo_original_ownership_flag_enabled(page)
+
+        self.assertEqual(caught.exception.code, "filo_flag_made_by_me_not_unique")
+        collection.nth.assert_not_called()
+
     def test_offerchin_original_ownership_flag_reader_reports_checked_state(self):
         page = Mock()
         collection = Mock()
