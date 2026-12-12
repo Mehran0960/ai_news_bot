@@ -159,7 +159,7 @@ def repair_one_video(page, item: dict[str, str]) -> dict[str, object]:
 
     response_status = None
     response_observed = False
-    save_button = page.locator("button.saveEditVideo:visible").first()
+    save_button = page.locator("button.saveEditVideo:visible").first
     if not save_button.is_visible() or not save_button.is_enabled():
         raise FiloUploadError("historical_video_save_button_not_ready")
 
