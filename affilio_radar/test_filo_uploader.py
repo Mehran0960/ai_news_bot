@@ -10,6 +10,7 @@ from filo_uploader import (
     _ensure_filo_comments_enabled,
     _ensure_filo_original_ownership_flag_enabled,
     _apply_filo_form_flags_best_effort,
+    _apply_filo_form_flags_strict,
     _read_filo_original_ownership_flag,
     _visible_enabled_first,
     _wait_for_filo_login_form_hydration,
@@ -561,6 +562,43 @@ class FiloUploaderUnitTests(unittest.TestCase):
             "comments": None,
         })
         comments_setter.assert_called_once()
+
+
+    def test_strict_flag_gate_requires_all_requested_flags(self):
+        with patch(
+            "filo_uploader._ensure_filo_audience_flags_disabled",
+            return_value={"kids": False, "under18": False},
+        ), patch(
+            "filo_uploader._ensure_filo_original_ownership_flag_enabled",
+            return_value=True,
+        ), patch(
+            "filo_uploader._ensure_filo_comments_enabled",
+            return_value=True,
+        ):
+            result = _apply_filo_form_flags_strict(Mock())
+
+        self.assertEqual(result, {
+            "kids": False,
+            "under18": False,
+            "made_by_me": True,
+            "comments": True,
+        })
+
+    def test_strict_flag_gate_blocks_submit_when_any_flag_is_unverified(self):
+        with patch(
+            "filo_uploader._ensure_filo_audience_flags_disabled",
+            return_value={"kids": None, "under18": False},
+        ), patch(
+            "filo_uploader._ensure_filo_original_ownership_flag_enabled",
+            return_value=True,
+        ), patch(
+            "filo_uploader._ensure_filo_comments_enabled",
+            return_value=True,
+        ):
+            with self.assertRaises(FiloUploadError) as caught:
+                _apply_filo_form_flags_strict(Mock())
+
+        self.assertTrue(caught.exception.code.startswith("filo_form_flags_unverified"))
 
 if __name__ == "__main__":
     unittest.main()
