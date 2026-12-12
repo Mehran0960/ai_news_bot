@@ -1,0 +1,40 @@
+name: Filo Historical Ownership Flag Audit
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - affilio_radar/filo_historical_video_flag_audit.py
+      - .github/workflows/filo-historical-ownership-flag-audit.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: filo-historical-ownership-flag-audit
+  cancel-in-progress: false
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: affilio_radar/requirements.txt
+      - name: Install dependencies
+        run: |
+          python -m pip install -r affilio_radar/requirements.txt
+          python -m pip install "playwright>=1.48,<2"
+          python -m playwright install --with-deps chromium
+      - name: Inspect historical Filo videos and edit controls
+        env:
+          FILO_USER: ${{ secrets.FILO_USER }}
+          FILO_PASS: ${{ secrets.FILO_PASS }}
+          PYTHONUNBUFFERED: "1"
+        run: python affilio_radar/filo_historical_video_flag_audit.py
