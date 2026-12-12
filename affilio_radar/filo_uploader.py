@@ -354,14 +354,14 @@ def _ensure_filo_audience_flags_disabled(page) -> dict[str, bool | None]:
             verified[flag_name] = None
             print(
                 "FILO_FORM_FLAG_WARNING "
-                f"flag={flag_name} error={exc.code} publish_will_continue=true"
+                f"flag={flag_name} error={exc.code} flag_value_unverified=true"
             )
         except Exception as exc:
             verified[flag_name] = None
             print(
                 "FILO_FORM_FLAG_WARNING "
                 f"flag={flag_name} error={type(exc).__name__} "
-                "publish_will_continue=true"
+                "flag_value_unverified=true"
             )
     return verified
 
@@ -592,6 +592,50 @@ def _apply_filo_form_flags_best_effort(page) -> dict[str, bool | None]:
     )
     return results
 
+
+
+def _apply_filo_form_flags_strict(page) -> dict[str, bool]:
+    """Require requested metadata checkboxes to be verified before submission.
+
+    Any missing, ambiguous or non-interactable control blocks the publish step.
+    """
+    results: dict[str, bool | None] = _ensure_filo_audience_flags_disabled(page)
+    errors: list[str] = []
+
+    for flag_name, setter, desired in (
+        ("made_by_me", _ensure_filo_original_ownership_flag_enabled, True),
+        ("comments", _ensure_filo_comments_enabled, True),
+    ):
+        try:
+            setter(page)
+            results[flag_name] = desired
+            print(f"FILO_FORM_FLAG_SET flag={flag_name} checked={str(desired).lower()}")
+        except FiloUploadError as exc:
+            results[flag_name] = None
+            errors.append(f"{flag_name}:{exc.code}")
+        except Exception as exc:
+            results[flag_name] = None
+            errors.append(f"{flag_name}:{type(exc).__name__}")
+
+    for flag_name in ("kids", "under18"):
+        if results.get(flag_name) is not False:
+            errors.append(f"{flag_name}:unverified")
+    if results.get("made_by_me") is not True:
+        errors.append("made_by_me:unverified")
+    if results.get("comments") is not True:
+        errors.append("comments:unverified")
+
+    print(
+        "FILO_FORM_FLAGS_STRICT_SUMMARY "
+        f"kids={'unchecked' if results.get('kids') is False else 'unverified'} "
+        f"under18={'unchecked' if results.get('under18') is False else 'unverified'} "
+        f"made_by_me={'checked' if results.get('made_by_me') is True else 'unverified'} "
+        f"comments={'enabled' if results.get('comments') is True else 'unverified'} "
+        f"publish_blocked={str(bool(errors)).lower()}"
+    )
+    if errors:
+        raise FiloUploadError("filo_form_flags_unverified:" + ",".join(errors)[:180])
+    return {"kids": False, "under18": False, "made_by_me": True, "comments": True}
 
 def _login(page, username: str, password: str) -> None:
     from playwright.sync_api import TimeoutError as PlaywrightTimeoutError
@@ -1116,10 +1160,9 @@ def upload_filo_video(
             if not re.search(r"\bselected\b", tile.get_attribute("class") or ""):
                 raise FiloUploadError("filo_thumbnail_not_selected")
 
-            # Apply the requested account-level checkbox preferences independently.
-            # A missing/ambiguous form control is logged for repair but must never hold
-            # the continuous publication queue or cause duplicate retry churn.
-            _apply_filo_form_flags_best_effort(page)
+            # Strict gate: all requested ownership and audience flags must be verified
+            # before the publish boundary. Never submit an incorrectly marked video.
+            _apply_filo_form_flags_strict(page)
 
             publish_button = _find_publish_button(page)
             if publish_button is None:
