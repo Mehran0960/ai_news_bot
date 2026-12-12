@@ -354,14 +354,14 @@ def _ensure_filo_audience_flags_disabled(page) -> dict[str, bool | None]:
             verified[flag_name] = None
             print(
                 "FILO_FORM_FLAG_WARNING "
-                f"flag={flag_name} error={exc.code} publish_will_continue=true"
+                f"flag={flag_name} error={exc.code} publish_blocked_until_required_flags_verified=true"
             )
         except Exception as exc:
             verified[flag_name] = None
             print(
                 "FILO_FORM_FLAG_WARNING "
                 f"flag={flag_name} error={type(exc).__name__} "
-                "publish_will_continue=true"
+                "publish_blocked_until_required_flags_verified=true"
             )
     return verified
 
@@ -556,46 +556,54 @@ def _apply_filo_form_flags_strict(page) -> dict[str, bool | None]:
     Comment permission is also enabled as the existing account preference, but an
     unrelated comments-control failure does not weaken the three mandatory checks.
     """
-
     results: dict[str, bool | None] = _ensure_filo_audience_flags_disabled(page)
-    for flag_name, setter, desired in (
-        ("made_by_me", _ensure_filo_original_ownership_flag_enabled, True),
-        ("comments", _ensure_filo_comments_enabled, True),
-    ):
-        try:
-            setter(page)
-            results[flag_name] = desired
-            print(
-                f"FILO_FORM_FLAG_SET flag={flag_name} "
-                f"checked={str(desired).lower()}"
-            )
-        except FiloUploadError as exc:
-            results[flag_name] = None
-            print(
-                "FILO_FORM_FLAG_WARNING "
-                f"flag={flag_name} error={exc.code} publish_blocked=true"
-            )
-        except Exception as exc:
-            results[flag_name] = None
-            print(
-                "FILO_FORM_FLAG_WARNING "
-                f"flag={flag_name} error={type(exc).__name__} "
-                "publish_blocked=true"
-            )
 
-    print(
-        "FILO_FORM_FLAGS_SUMMARY "
-        f"kids={'unchecked' if results.get('kids') is False else 'unverified'} "
-        f"under18={'unchecked' if results.get('under18') is False else 'unverified'} "
-        f"made_by_me={'checked' if results.get('made_by_me') is True else 'unverified'} "
-        f"comments={'enabled' if results.get('comments') is True else 'unverified'} "
-        "publish_blocked=true"
-    )
+    try:
+        _ensure_filo_original_ownership_flag_enabled(page)
+        results["made_by_me"] = True
+        print("FILO_FORM_FLAG_SET flag=made_by_me checked=true")
+    except FiloUploadError as exc:
+        results["made_by_me"] = None
+        print(
+            "FILO_FORM_FLAG_WARNING "
+            f"flag=made_by_me error={exc.code} publish_blocked=true"
+        )
+    except Exception as exc:
+        results["made_by_me"] = None
+        print(
+            "FILO_FORM_FLAG_WARNING "
+            f"flag=made_by_me error={type(exc).__name__} publish_blocked=true"
+        )
+
+    try:
+        _ensure_filo_comments_enabled(page)
+        results["comments"] = True
+        print("FILO_FORM_FLAG_SET flag=comments checked=true")
+    except FiloUploadError as exc:
+        results["comments"] = None
+        print(
+            "FILO_FORM_FLAG_WARNING "
+            f"flag=comments error={exc.code} non_required=true"
+        )
+    except Exception as exc:
+        results["comments"] = None
+        print(
+            "FILO_FORM_FLAG_WARNING "
+            f"flag=comments error={type(exc).__name__} non_required=true"
+        )
+
     required = {"kids": False, "under18": False, "made_by_me": True}
     unverified = [
         name for name, expected in required.items()
         if results.get(name) is not expected
     ]
+    print(
+        "FILO_FORM_FLAGS_SUMMARY "
+        f"kids={'unchecked' if results.get('kids') is False else 'unverified'} "
+        f"under18={'unchecked' if results.get('under18') is False else 'unverified'} "
+        f"made_by_me={'checked' if results.get('made_by_me') is True else 'unverified'} "
+        f"required_flags={'verified' if not unverified else 'unverified'}"
+    )
     if unverified:
         print(
             "FILO_FORM_FLAGS_BLOCKED "
@@ -610,7 +618,6 @@ def _apply_filo_form_flags_strict(page) -> dict[str, bool | None]:
         "publish_will_continue=true"
     )
     return results
-
 
 
 def _login(page, username: str, password: str) -> None:
