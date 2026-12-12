@@ -151,6 +151,36 @@ class FiloUploaderUnitTests(unittest.TestCase):
         kids.uncheck.assert_called_once_with()
         under18.uncheck.assert_not_called()
 
+    def test_direct_checkbox_label_wins_over_shared_ancestor_text(self):
+        page = Mock()
+        collection = Mock()
+        kids = Mock()
+        under18 = Mock()
+        collection.evaluate_all.return_value = [
+            {
+                "index": 0, "checked": False, "disabled": False, "visible": True,
+                "labelTexts": ["محتوای مناسب کودکان"], "ariaLabel": "",
+                "ancestorTexts": ["محتوای مناسب کودکان محتوای نامناسب برای افراد زیر ۱۸ سال"],
+                "labelIndex": 0,
+            },
+            {
+                "index": 1, "checked": False, "disabled": False, "visible": True,
+                "labelTexts": ["محتوای نامناسب برای افراد زیر ۱۸ سال"], "ariaLabel": "",
+                "ancestorTexts": ["محتوای مناسب کودکان محتوای نامناسب برای افراد زیر ۱۸ سال"],
+                "labelIndex": 1,
+            },
+        ]
+        collection.nth.side_effect = [kids, under18]
+        kids.is_checked.return_value = False
+        under18.is_checked.return_value = False
+        page.locator.return_value = collection
+
+        result = _ensure_filo_audience_flags_disabled(page)
+
+        self.assertEqual(result, {"kids": False, "under18": False})
+        collection.nth.assert_any_call(0)
+        collection.nth.assert_any_call(1)
+
     def test_audience_flag_missing_fails_closed(self):
         page = Mock()
         collection = Mock()
