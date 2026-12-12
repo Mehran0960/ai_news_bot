@@ -266,6 +266,112 @@ def _find_publish_button(page):
     return None
 
 
+
+FILO_DISABLED_AUDIENCE_FLAGS = (
+    ("kids", ("محتوای مناسب کودکان",)),
+    (
+        "under18",
+        (
+            "محتوای نامناسب برای افراد زیر ۱۸ سال",
+            "محتوای نامناسب برای افراد زیر 18 سال",
+        ),
+    ),
+)
+
+
+def _ensure_filo_audience_flags_disabled(page) -> dict[str, bool]:
+    """Fail closed unless both audience checkboxes are found and verified unchecked."""
+    checkbox_locator = page.locator("input[type='checkbox']")
+    candidates = checkbox_locator.evaluate_all(
+        """nodes => nodes.map((el, index) => {
+          const labelNodes = Array.from(el.labels || []);
+          const closestLabel = el.closest('label');
+          if (closestLabel && !labelNodes.includes(closestLabel)) labelNodes.push(closestLabel);
+          const labelTexts = labelNodes.map(node => String(node.innerText || node.textContent || '')
+            .trim().replace(/\\s+/g, ' ')).filter(Boolean);
+          const ancestorTexts = [];
+          let parent = el.parentElement;
+          for (let depth = 0; parent && depth < 4; depth++, parent = parent.parentElement) {
+            const value = String(parent.innerText || parent.textContent || '')
+              .trim().replace(/\\s+/g, ' ');
+            if (value && value.length <= 240) ancestorTexts.push(value);
+          }
+          const visible = Boolean(el.getBoundingClientRect().width && el.getBoundingClientRect().height) &&
+            getComputedStyle(el).visibility !== 'hidden' && getComputedStyle(el).display !== 'none';
+          return {
+            index,
+            checked: Boolean(el.checked),
+            disabled: Boolean(el.disabled) || Boolean(el.closest('fieldset[disabled]')),
+            visible,
+            labelTexts,
+            ariaLabel: String(el.getAttribute('aria-label') || ''),
+            ancestorTexts,
+            labelIndex: labelNodes.length
+              ? Array.from(document.querySelectorAll('label')).indexOf(labelNodes[0])
+              : -1
+          };
+        })"""
+    )
+    if not candidates:
+        raise FiloUploadError("filo_audience_checkboxes_missing")
+
+    verified: dict[str, bool] = {}
+    for flag_name, label_variants in FILO_DISABLED_AUDIENCE_FLAGS:
+        normalized_labels = tuple(_normalize_text(label) for label in label_variants)
+        matches = []
+        for candidate in candidates:
+            texts = [
+                *(candidate.get("labelTexts") or []),
+                candidate.get("ariaLabel") or "",
+                *(candidate.get("ancestorTexts") or []),
+            ]
+            if any(
+                expected and expected in _normalize_text(text)
+                for expected in normalized_labels
+                for text in texts
+            ):
+                matches.append(candidate)
+
+        if len(matches) != 1:
+            raise FiloUploadError(f"filo_audience_flag_{flag_name}_not_unique")
+
+        candidate = matches[0]
+        if candidate.get("disabled"):
+            raise FiloUploadError(f"filo_audience_flag_{flag_name}_disabled")
+        checkbox = checkbox_locator.nth(int(candidate["index"]))
+        try:
+            checked = checkbox.is_checked()
+        except Exception as exc:
+            raise FiloUploadError(f"filo_audience_flag_{flag_name}_state_unreadable") from exc
+
+        if checked:
+            try:
+                if checkbox.is_visible() and checkbox.is_enabled():
+                    checkbox.uncheck()
+                else:
+                    label_index = int(candidate.get("labelIndex", -1))
+                    if label_index < 0:
+                        raise FiloUploadError(f"filo_audience_flag_{flag_name}_not_interactable")
+                    label = page.locator("label").nth(label_index)
+                    if not label.is_visible() or not label.is_enabled():
+                        raise FiloUploadError(f"filo_audience_flag_{flag_name}_not_interactable")
+                    label.click()
+            except FiloUploadError:
+                raise
+            except Exception as exc:
+                raise FiloUploadError(f"filo_audience_flag_{flag_name}_could_not_uncheck") from exc
+
+        try:
+            if checkbox.is_checked():
+                raise FiloUploadError(f"filo_audience_flag_{flag_name}_still_checked")
+        except FiloUploadError:
+            raise
+        except Exception as exc:
+            raise FiloUploadError(f"filo_audience_flag_{flag_name}_verification_failed") from exc
+        verified[flag_name] = False
+
+    return verified
+
 def _login(page, username: str, password: str) -> None:
     from playwright.sync_api import TimeoutError as PlaywrightTimeoutError
 
@@ -756,6 +862,11 @@ def upload_filo_video(
             time.sleep(0.5)
             if not re.search(r"\bselected\b", tile.get_attribute("class") or ""):
                 raise FiloUploadError("filo_thumbnail_not_selected")
+
+            # Both audience flags are mandatory and must be visibly unchecked before
+            # the final publish action. A missing/ambiguous/unverifiable control blocks
+            # submission instead of silently publishing with an unknown audience setting.
+            _ensure_filo_audience_flags_disabled(page)
 
             publish_button = _find_publish_button(page)
             if publish_button is None:

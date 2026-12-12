@@ -6,6 +6,7 @@ from filo_uploader import (
     FiloUploadError,
     _find_login_captcha_field,
     _find_publish_button,
+    _ensure_filo_audience_flags_disabled,
     _visible_enabled_first,
     _wait_for_filo_login_form_hydration,
     _normalize_text,
@@ -108,6 +109,155 @@ class FiloUploaderUnitTests(unittest.TestCase):
                               env={"FILO_USER": "user", "FILO_PASS": "pass"})
         self.assertEqual(caught.exception.code, "filo_video_file_invalid")
         self.assertFalse(caught.exception.submission_started)
+
+
+    def test_audience_flags_are_forced_unchecked_and_verified(self):
+        page = Mock()
+        collection = Mock()
+        kids = Mock()
+        under18 = Mock()
+        collection.evaluate_all.return_value = [
+            {
+                "index": 0,
+                "checked": True,
+                "disabled": False,
+                "visible": True,
+                "labelTexts": ["محتوای مناسب کودکان"],
+                "ariaLabel": "",
+                "ancestorTexts": [],
+                "labelIndex": 0,
+            },
+            {
+                "index": 1,
+                "checked": False,
+                "disabled": False,
+                "visible": True,
+                "labelTexts": ["محتوای نامناسب برای افراد زیر ۱۸ سال"],
+                "ariaLabel": "",
+                "ancestorTexts": [],
+                "labelIndex": 1,
+            },
+        ]
+        collection.nth.side_effect = [kids, under18]
+        kids.is_checked.side_effect = [True, False]
+        kids.is_visible.return_value = True
+        kids.is_enabled.return_value = True
+        under18.is_checked.side_effect = [False, False]
+        page.locator.return_value = collection
+
+        result = _ensure_filo_audience_flags_disabled(page)
+
+        self.assertEqual(result, {"kids": False, "under18": False})
+        kids.uncheck.assert_called_once_with()
+        under18.uncheck.assert_not_called()
+
+    def test_audience_flag_missing_fails_closed(self):
+        page = Mock()
+        collection = Mock()
+        kids = Mock()
+        collection.evaluate_all.return_value = [
+            {
+                "index": 0,
+                "checked": False,
+                "disabled": False,
+                "visible": True,
+                "labelTexts": ["محتوای مناسب کودکان"],
+                "ariaLabel": "",
+                "ancestorTexts": [],
+                "labelIndex": 0,
+            }
+        ]
+        collection.nth.return_value = kids
+        kids.is_checked.side_effect = [False, False]
+        page.locator.return_value = collection
+
+        with self.assertRaises(FiloUploadError) as caught:
+            _ensure_filo_audience_flags_disabled(page)
+
+        self.assertEqual(caught.exception.code, "filo_audience_flag_under18_not_unique")
+        collection.nth.assert_called_once_with(0)
+
+    def test_ambiguous_audience_flag_fails_closed(self):
+        page = Mock()
+        collection = Mock()
+        collection.evaluate_all.return_value = [
+            {
+                "index": 0,
+                "checked": False,
+                "disabled": False,
+                "visible": True,
+                "labelTexts": ["محتوای مناسب کودکان"],
+                "ariaLabel": "",
+                "ancestorTexts": [],
+                "labelIndex": 0,
+            },
+            {
+                "index": 1,
+                "checked": False,
+                "disabled": False,
+                "visible": True,
+                "labelTexts": ["محتوای مناسب کودکان"],
+                "ariaLabel": "",
+                "ancestorTexts": [],
+                "labelIndex": 1,
+            },
+            {
+                "index": 2,
+                "checked": False,
+                "disabled": False,
+                "visible": True,
+                "labelTexts": ["محتوای نامناسب برای افراد زیر ۱۸ سال"],
+                "ariaLabel": "",
+                "ancestorTexts": [],
+                "labelIndex": 2,
+            },
+        ]
+        page.locator.return_value = collection
+
+        with self.assertRaises(FiloUploadError) as caught:
+            _ensure_filo_audience_flags_disabled(page)
+
+        self.assertEqual(caught.exception.code, "filo_audience_flag_kids_not_unique")
+        collection.nth.assert_not_called()
+
+    def test_audience_flag_that_remains_checked_blocks_submission(self):
+        page = Mock()
+        collection = Mock()
+        kids = Mock()
+        under18 = Mock()
+        collection.evaluate_all.return_value = [
+            {
+                "index": 0,
+                "checked": True,
+                "disabled": False,
+                "visible": True,
+                "labelTexts": ["محتوای مناسب کودکان"],
+                "ariaLabel": "",
+                "ancestorTexts": [],
+                "labelIndex": 0,
+            },
+            {
+                "index": 1,
+                "checked": False,
+                "disabled": False,
+                "visible": True,
+                "labelTexts": ["محتوای نامناسب برای افراد زیر ۱۸ سال"],
+                "ariaLabel": "",
+                "ancestorTexts": [],
+                "labelIndex": 1,
+            },
+        ]
+        collection.nth.side_effect = [kids, under18]
+        kids.is_checked.side_effect = [True, True]
+        kids.is_visible.return_value = True
+        kids.is_enabled.return_value = True
+        page.locator.return_value = collection
+
+        with self.assertRaises(FiloUploadError) as caught:
+            _ensure_filo_audience_flags_disabled(page)
+
+        self.assertEqual(caught.exception.code, "filo_audience_flag_kids_still_checked")
+        kids.uncheck.assert_called_once_with()
 
 
 if __name__ == "__main__":
