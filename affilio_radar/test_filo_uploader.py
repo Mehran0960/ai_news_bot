@@ -7,6 +7,8 @@ from filo_uploader import (
     _find_login_captcha_field,
     _find_publish_button,
     _ensure_filo_audience_flags_disabled,
+    _ensure_filo_original_ownership_flag_enabled,
+    _read_filo_original_ownership_flag,
     _visible_enabled_first,
     _wait_for_filo_login_form_hydration,
     _normalize_text,
@@ -288,6 +290,70 @@ class FiloUploaderUnitTests(unittest.TestCase):
 
         self.assertEqual(caught.exception.code, "filo_audience_flag_kids_still_checked")
         kids.uncheck.assert_called_once_with()
+
+
+    def test_offerchin_original_ownership_flag_is_checked_and_verified(self):
+        page = Mock()
+        collection = Mock()
+        checkbox = Mock()
+        collection.evaluate_all.return_value = [{
+            "index": 0,
+            "disabled": False,
+            "labelTexts": ["تولید ویدئو توسط خودم"],
+            "ariaLabel": "",
+            "ancestorTexts": [],
+            "labelIndex": 0,
+        }]
+        collection.nth.return_value = checkbox
+        checkbox.is_checked.side_effect = [False, True]
+        checkbox.is_visible.return_value = True
+        checkbox.is_enabled.return_value = True
+        page.locator.return_value = collection
+
+        self.assertTrue(_ensure_filo_original_ownership_flag_enabled(page))
+        checkbox.check.assert_called_once_with()
+
+    def test_offerchin_original_ownership_flag_ambiguous_fails_closed(self):
+        page = Mock()
+        collection = Mock()
+        collection.evaluate_all.return_value = [
+            {
+                "index": 0, "disabled": False,
+                "labelTexts": ["تولید ویدئو توسط خودم"], "ariaLabel": "",
+                "ancestorTexts": [], "labelIndex": 0,
+            },
+            {
+                "index": 1, "disabled": False,
+                "labelTexts": ["تولید ویدئو توسط خودم"], "ariaLabel": "",
+                "ancestorTexts": [], "labelIndex": 1,
+            },
+        ]
+        page.locator.return_value = collection
+
+        with self.assertRaises(FiloUploadError) as caught:
+            _ensure_filo_original_ownership_flag_enabled(page)
+
+        self.assertEqual(caught.exception.code, "filo_flag_made_by_me_not_unique")
+        collection.nth.assert_not_called()
+
+    def test_offerchin_original_ownership_flag_reader_reports_checked_state(self):
+        page = Mock()
+        collection = Mock()
+        checkbox = Mock()
+        collection.evaluate_all.return_value = [{
+            "index": 0,
+            "disabled": False,
+            "labelTexts": ["تولید ویدئو توسط خودم"],
+            "ariaLabel": "",
+            "ancestorTexts": [],
+            "labelIndex": 0,
+        }]
+        collection.nth.return_value = checkbox
+        checkbox.is_checked.return_value = True
+        page.locator.return_value = collection
+
+        self.assertTrue(_read_filo_original_ownership_flag(page))
+
 
 
 if __name__ == "__main__":
