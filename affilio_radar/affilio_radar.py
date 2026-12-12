@@ -13008,9 +13008,80 @@ def run_filo_login_check_only() -> int:
         return 1
 
 
+FILO_AUDIENCE_FLAG_RETRY_MIGRATION_VERSION = 1
+FILO_AUDIENCE_FLAG_RETRYABLE_ERRORS = {
+    "filo_audience_flag_kids_not_unique",
+    "filo_audience_flag_under18_not_unique",
+    "filo_audience_checkboxes_missing",
+}
+
+
+def _requeue_filo_audience_flag_failures(
+    state: dict,
+    now: datetime | None = None,
+) -> int:
+    """Requeue recent Filo videos skipped only because audience flags were ambiguous.
+
+    This migration runs once. It does not revive stale offers, rejected submissions,
+    or unknown upload outcomes, and it leaves other platform statuses untouched.
+    """
+    if not isinstance(state, dict):
+        return 0
+    try:
+        version = int(state.get("filo_audience_flag_retry_migration_version", 0) or 0)
+    except (TypeError, ValueError, OverflowError):
+        version = 0
+    if version >= FILO_AUDIENCE_FLAG_RETRY_MIGRATION_VERSION:
+        return 0
+
+    current = now or datetime.now(timezone.utc)
+    if current.tzinfo is None:
+        current = current.replace(tzinfo=timezone.utc)
+    current = current.astimezone(timezone.utc)
+    published = state.get("published")
+    requeued = 0
+    if isinstance(published, dict):
+        for record in published.values():
+            if not isinstance(record, dict):
+                continue
+            if str(record.get("filo_upload_status") or "") != "skipped_after_retries":
+                continue
+            if str(record.get("filo_skip_reason") or "") != "retry_budget_exhausted":
+                continue
+            if str(record.get("filo_last_error") or "") not in FILO_AUDIENCE_FLAG_RETRYABLE_ERRORS:
+                continue
+            try:
+                created_at = float(record.get("ts") or 0)
+            except (TypeError, ValueError, OverflowError):
+                created_at = 0
+            if created_at <= 0 or current.timestamp() - created_at > 24 * 3600:
+                continue
+
+            record["filo_previous_last_error"] = str(record.get("filo_last_error") or "")
+            record["filo_upload_status"] = "retry"
+            record["filo_upload_attempts"] = 0
+            record["filo_audience_flag_retry_migration_version"] = (
+                FILO_AUDIENCE_FLAG_RETRY_MIGRATION_VERSION
+            )
+            record.pop("filo_skip_reason", None)
+            record.pop("filo_next_attempt_at", None)
+            requeued += 1
+
+    state["filo_audience_flag_retry_migration_version"] = (
+        FILO_AUDIENCE_FLAG_RETRY_MIGRATION_VERSION
+    )
+    return requeued
+
+
 def run_filo_uploads_only() -> int:
     """Process the persisted video queue for Filo only; never run product discovery."""
     state = load_state()
+    prior_migration_version = state.get("filo_audience_flag_retry_migration_version")
+    requeued = _requeue_filo_audience_flag_failures(state)
+    if requeued or prior_migration_version != state.get("filo_audience_flag_retry_migration_version"):
+        save_json(STATE, state)
+    if requeued:
+        print(f"FILO_AUDIENCE_FLAG_FAILURES_REQUEUED count={requeued} migration_version={FILO_AUDIENCE_FLAG_RETRY_MIGRATION_VERSION}")
     processed = 0
     while processed < MAX_SHORT_VIDEOS_PER_RUN:
         if not process_pending_short_video(

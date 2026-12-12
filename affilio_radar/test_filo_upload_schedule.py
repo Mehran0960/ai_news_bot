@@ -9,6 +9,7 @@ from affilio_radar import (
     FILO_UPLOAD_INTERVAL_POLICY_VERSION,
     video_deadline_allows_upload,
     _filo_upload_slot_due,
+    _requeue_filo_audience_flag_failures,
     _initialize_filo_upload_slot,
     _filo_login_verified,
     build_video_upload_dispatch_state,
@@ -279,6 +280,48 @@ class FiloUploadScheduleTests(unittest.TestCase):
         }
         self.assertTrue(_filo_upload_slot_due(state, self.now, credentials_ready=True))
         self.assertNotIn("filo_next_upload_at", state)
+
+    def test_filo_flag_failure_migration_requeues_recent_records_once(self):
+        state = {
+            "published": {
+                "fresh_flag_failure": {
+                    "ts": self.now.timestamp(),
+                    "video_generation_status": "generated",
+                    "filo_upload_status": "skipped_after_retries",
+                    "filo_skip_reason": "retry_budget_exhausted",
+                    "filo_last_error": "filo_audience_flag_kids_not_unique",
+                    "filo_upload_attempts": 3,
+                },
+                "unrelated_failure": {
+                    "ts": self.now.timestamp(),
+                    "video_generation_status": "generated",
+                    "filo_upload_status": "skipped_after_retries",
+                    "filo_skip_reason": "retry_budget_exhausted",
+                    "filo_last_error": "filo_network_error",
+                    "filo_upload_attempts": 3,
+                },
+                "old_flag_failure": {
+                    "ts": (self.now - timedelta(hours=25)).timestamp(),
+                    "video_generation_status": "generated",
+                    "filo_upload_status": "skipped_after_retries",
+                    "filo_skip_reason": "retry_budget_exhausted",
+                    "filo_last_error": "filo_audience_flag_under18_not_unique",
+                    "filo_upload_attempts": 3,
+                },
+            }
+        }
+
+        requeued = _requeue_filo_audience_flag_failures(state, now=self.now)
+
+        self.assertEqual(requeued, 1)
+        fresh = state["published"]["fresh_flag_failure"]
+        self.assertEqual(fresh["filo_upload_status"], "retry")
+        self.assertEqual(fresh["filo_upload_attempts"], 0)
+        self.assertEqual(fresh["filo_previous_last_error"], "filo_audience_flag_kids_not_unique")
+        self.assertNotIn("filo_skip_reason", fresh)
+        self.assertEqual(state["published"]["unrelated_failure"]["filo_upload_status"], "skipped_after_retries")
+        self.assertEqual(state["published"]["old_flag_failure"]["filo_upload_status"], "skipped_after_retries")
+        self.assertEqual(_requeue_filo_audience_flag_failures(state, now=self.now), 0)
 
 
 if __name__ == "__main__":

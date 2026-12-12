@@ -300,6 +300,8 @@ def _ensure_filo_audience_flags_disabled(page) -> dict[str, bool]:
             getComputedStyle(el).visibility !== 'hidden' && getComputedStyle(el).display !== 'none';
           return {
             index,
+            id: String(el.id || ''),
+            name: String(el.getAttribute('name') || ''),
             checked: Boolean(el.checked),
             disabled: Boolean(el.disabled) || Boolean(el.closest('fieldset[disabled]')),
             visible,
@@ -315,34 +317,39 @@ def _ensure_filo_audience_flags_disabled(page) -> dict[str, bool]:
     if not candidates:
         raise FiloUploadError("filo_audience_checkboxes_missing")
 
+    # Filo's video edit form uses these stable IDs. Prefer them when present:
+    # broad wrapper text can contain both neighbouring audience labels and match
+    # several unrelated checkboxes, which previously stopped every upload.
+    stable_ids = {
+        "kids": {"madeForKids"},
+        "under18": {"over18"},
+    }
     verified: dict[str, bool] = {}
     for flag_name, label_variants in FILO_DISABLED_AUDIENCE_FLAGS:
+        expected_ids = stable_ids.get(flag_name, set())
+        id_matches = [
+            candidate for candidate in candidates
+            if candidate.get("id") in expected_ids or candidate.get("name") in expected_ids
+        ]
         normalized_labels = tuple(_normalize_text(label) for label in label_variants)
-        # Prefer the checkbox's own label/aria-label. Ancestor containers often
-        # include the text of several neighboring controls and can falsely make
-        # one audience flag appear ambiguous.
-        def matches_text(candidate, fields):
+
+        def matches_direct_label(candidate) -> bool:
             texts = [
                 *(candidate.get("labelTexts") or []),
                 candidate.get("ariaLabel") or "",
             ]
-            if "ancestorTexts" in fields:
-                texts.extend(candidate.get("ancestorTexts") or [])
             return any(
                 expected and expected in _normalize_text(text)
                 for expected in normalized_labels
                 for text in texts
             )
 
-        direct_matches = [
+        # Only use a checkbox's own label/aria-label as a fallback. Never infer
+        # ownership from ancestor text: a shared container can describe several controls.
+        matches = id_matches or [
             candidate for candidate in candidates
-            if matches_text(candidate, ("labelTexts", "ariaLabel"))
+            if matches_direct_label(candidate)
         ]
-        matches = direct_matches or [
-            candidate for candidate in candidates
-            if matches_text(candidate, ("ancestorTexts",))
-        ]
-
         if len(matches) != 1:
             raise FiloUploadError(f"filo_audience_flag_{flag_name}_not_unique")
 

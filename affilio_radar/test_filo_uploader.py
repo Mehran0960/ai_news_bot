@@ -154,6 +154,65 @@ class FiloUploaderUnitTests(unittest.TestCase):
         kids.uncheck.assert_called_once_with()
         under18.uncheck.assert_not_called()
 
+    def test_audience_flags_use_stable_filo_ids_when_labels_are_not_associated(self):
+        page = Mock()
+        collection = Mock()
+        kids = Mock()
+        under18 = Mock()
+        collection.evaluate_all.return_value = [
+            {
+                "index": 0, "id": "madeForKids", "name": "", "checked": False,
+                "disabled": False, "visible": False, "labelTexts": [],
+                "ariaLabel": "", "ancestorTexts": [
+                    "محتوای مناسب کودکان محتوای نامناسب برای افراد زیر ۱۸ سال"
+                ], "labelIndex": -1,
+            },
+            {
+                "index": 1, "id": "over18", "name": "", "checked": False,
+                "disabled": False, "visible": False, "labelTexts": [],
+                "ariaLabel": "", "ancestorTexts": [
+                    "محتوای مناسب کودکان محتوای نامناسب برای افراد زیر ۱۸ سال"
+                ], "labelIndex": -1,
+            },
+        ]
+        collection.nth.side_effect = [kids, under18]
+        kids.is_checked.return_value = False
+        under18.is_checked.return_value = False
+        page.locator.return_value = collection
+
+        result = _ensure_filo_audience_flags_disabled(page)
+
+        self.assertEqual(result, {"kids": False, "under18": False})
+        collection.nth.assert_any_call(0)
+        collection.nth.assert_any_call(1)
+
+    def test_shared_ancestor_text_is_not_used_to_guess_audience_checkbox(self):
+        page = Mock()
+        collection = Mock()
+        collection.evaluate_all.return_value = [
+            {
+                "index": 0, "id": "other1", "name": "", "checked": False,
+                "disabled": False, "visible": True, "labelTexts": [],
+                "ariaLabel": "", "ancestorTexts": [
+                    "محتوای مناسب کودکان محتوای نامناسب برای افراد زیر ۱۸ سال"
+                ], "labelIndex": -1,
+            },
+            {
+                "index": 1, "id": "other2", "name": "", "checked": False,
+                "disabled": False, "visible": True, "labelTexts": [],
+                "ariaLabel": "", "ancestorTexts": [
+                    "محتوای مناسب کودکان محتوای نامناسب برای افراد زیر ۱۸ سال"
+                ], "labelIndex": -1,
+            },
+        ]
+        page.locator.return_value = collection
+
+        with self.assertRaises(FiloUploadError) as caught:
+            _ensure_filo_audience_flags_disabled(page)
+
+        self.assertEqual(caught.exception.code, "filo_audience_flag_kids_not_unique")
+        collection.nth.assert_not_called()
+
     def test_direct_checkbox_label_wins_over_shared_ancestor_text(self):
         page = Mock()
         collection = Mock()
