@@ -98,7 +98,7 @@ def collect_offerchin_filo_videos(state: object) -> list[dict[str, str]]:
 
 
 def _active_details_panel(page):
-    """Activate the exact Filo tab containing the checkbox controls."""
+    """Activate the metadata tab and locate its audience-checkbox panel."""
     lock_box = page.locator(".lock-box")
     if lock_box.count() and lock_box.first.is_visible():
         raise FiloUploadError("historical_video_locked")
@@ -114,7 +114,7 @@ def _active_details_panel(page):
             '.resp-contents[aria-hidden="false"]'
           ));
           return panels.some(panel =>
-            ['hasComment', 'madeForKids', 'over18', 'isMadeByMe'].every(id =>
+            ['hasComment', 'madeForKids', 'over18'].every(id =>
               panel.querySelectorAll('input[type="checkbox"]#' + id).length === 1
             )
           );
@@ -122,7 +122,7 @@ def _active_details_panel(page):
         timeout=20_000,
     )
     panel = page.locator(
-        VIDEO_EDIT_DETAILS_PANEL_SELECTOR + ":has(#isMadeByMe)"
+        VIDEO_EDIT_DETAILS_PANEL_SELECTOR + ":has(#hasComment):has(#madeForKids):has(#over18)"
     ).first
     if panel.count() != 1:
         raise FiloUploadError("historical_video_active_details_panel_not_unique")
@@ -190,13 +190,19 @@ def _read_edit_flags(page, code: str) -> dict[str, object]:
         raise FiloUploadError("historical_video_identity_mismatch")
 
     panel = _active_details_panel(page)
+    ownership_control = panel.locator('input[type="checkbox"]#isMadeByMe')
+    ownership_count = ownership_control.count()
+    if ownership_count > 1:
+        raise FiloUploadError("historical_video_flag_isMadeByMe_not_unique")
+    ownership_available = ownership_count == 1
     return {
         "videoCode": video_code,
         "title": title,
         "hasComment": _read_active_flag(panel, "hasComment"),
         "madeForKids": _read_active_flag(panel, "madeForKids"),
         "over18": _read_active_flag(panel, "over18"),
-        "isMadeByMe": _read_active_flag(panel, "isMadeByMe"),
+        "isMadeByMe": _read_active_flag(panel, "isMadeByMe") if ownership_available else None,
+        "ownership_available": ownership_available,
     }
 
 
@@ -250,19 +256,23 @@ def repair_one_video(page, item: dict[str, str]) -> dict[str, object]:
     if title and not _title_matches(before["title"], title):
         raise FiloUploadError("historical_video_title_mismatch")
 
-    changed = any(before[key] is not expected for key, expected in TARGET_FLAGS.items())
+    editable_targets = {
+        key: expected for key, expected in TARGET_FLAGS.items()
+        if key != "isMadeByMe" or before["ownership_available"]
+    }
+    changed = any(before[key] is not expected for key, expected in editable_targets.items())
     if not changed:
         return {
             "code": code,
             "title": before["title"],
-            "status": "already_correct",
+            "status": "already_correct" if before["ownership_available"] else "ownership_unavailable",
             "before": before,
             "after": before,
-            "verified": True,
+            "verified": bool(before["ownership_available"]),
         }
 
     panel = _active_details_panel(page)
-    for checkbox_id, expected in TARGET_FLAGS.items():
+    for checkbox_id, expected in editable_targets.items():
         _set_active_flag(panel, checkbox_id, expected)
 
     response_status, response_observed = _save_edit_form(page, panel)
@@ -270,16 +280,25 @@ def repair_one_video(page, item: dict[str, str]) -> dict[str, object]:
     # Re-open the same video and Details tab; only persisted server state counts.
     page.goto(edit_url, wait_until="domcontentloaded", timeout=25_000)
     after = _read_edit_flags(page, code)
-    verified = all(after[key] is expected for key, expected in TARGET_FLAGS.items())
+    audience_verified = (
+        after["hasComment"] is True
+        and after["madeForKids"] is False
+        and after["over18"] is False
+    )
+    ownership_verified = (
+        after["ownership_available"]
+        and after["isMadeByMe"] is True
+    )
+    verified = audience_verified and ownership_verified
 
-    status = "corrected_and_verified" if verified else "verification_failed"
-    if (
-        response_observed
-        and response_status is not None
-        and not 200 <= response_status < 400
-        and not verified
-    ):
+    if response_observed and response_status is not None and not 200 <= response_status < 400 and not verified:
         status = "save_http_error"
+    elif verified:
+        status = "corrected_and_verified"
+    elif audience_verified and not after["ownership_available"]:
+        status = "audience_corrected_ownership_unavailable"
+    else:
+        status = "verification_failed"
     return {
         "code": code,
         "title": after["title"],
@@ -288,6 +307,8 @@ def repair_one_video(page, item: dict[str, str]) -> dict[str, object]:
         "after": after,
         "save_http_status": response_status,
         "response_observed": response_observed,
+        "audience_verified": audience_verified,
+        "ownership_verified": ownership_verified,
         "verified": verified,
     }
 
@@ -325,7 +346,9 @@ def main() -> int:
         "note": (
             "No upload or publish operation is performed. Every unique Filo video ID "
             "recorded for OfferChin, including product and editorial deliveries, is "
-            "edited separately and reloaded to verify all required checkboxes."
+            "edited separately and reloaded to verify audience flags and, where Filo "
+            "exposes it, the self-produced flag. Native republished videos do not "
+            "expose that ownership control and are reported separately."
         ),
     }
     try:
@@ -374,6 +397,10 @@ def main() -> int:
         ),
         "already_correct": sum(
             item.get("status") == "already_correct" for item in results
+        ),
+        "ownership_unavailable": sum(
+            item.get("status") in {"ownership_unavailable", "audience_corrected_ownership_unavailable"}
+            for item in results
         ),
         "errors_or_unverified": sum(
             item.get("status") not in {"corrected_and_verified", "already_correct"}
