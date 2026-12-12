@@ -3850,3 +3850,20 @@ affilio_radar/editorial_publisher.py، affilio_radar/test_editorial_publisher.py
 **ریسک/بازگشت:** اگر فرم فیلو کنترل ثبت نظر یا سایر برچسب‌ها را تغییر دهد، گارد fail-closed انتشار جدید و اسکریپت اصلاح را متوقف می‌کند. بازگشت با revert کردن commitهای کد و آزمون ممکن است؛ state، صف‌ها و ویدئوهای عمومی نباید reset یا دوباره منتشر شوند.
 
 **وضعیت:** کد و آزمون‌های جدید به شاخهٔ اصلی ارسال شده‌اند؛ اجرای CI و احراز هویت موفق فیلو و تأیید تک‌به‌تک اصلاح تاریخی هنوز در انتظار است.
+
+
+## ۲۰۲۶-۱۲-۱۲ — اصلاح خطای تیک مخاطب فیلو و بازیابی محدود صف انتشار
+
+**هدف:** رفع خطای انتخاب چک‌باکس «محتوای مناسب کودکان» که باعث شکست پی‌درپی آپلودهای جدید OfferChin در فیلو می‌شد؛ حفظ الزام روشن‌بودن «تولید ویدئو توسط خودم» و خاموش‌بودن دو گزینهٔ مخاطب؛ بازگرداندن موارد تازه‌ای که فقط بر اثر همین خطا از صف خارج شده بودند.
+
+**تغییر/اقدام:** آداپتور فیلو شناسه‌های پایدار `madeForKids` و `over18` را پیش از fallback به label/aria-label مستقیم بررسی می‌کند و دیگر از متن والدهای مشترک برای حدس‌زدن checkbox استفاده نمی‌کند. یک migration یک‌باره، فقط ویدئوهای حداکثر ۲۴ ساعت اخیر با وضعیت `skipped_after_retries` و خطای دقیق `filo_audience_flag_kids_not_unique`، `filo_audience_flag_under18_not_unique` یا `filo_audience_checkboxes_missing` را به retry بازمی‌گرداند؛ سایر پلتفرم‌ها و موارد rejected/unknown/stale دست‌نخورده می‌مانند. مسیر اصلاح آرشیو به‌صورت مستقل و تک‌به‌تک فعال شده و ویدئوها را دوباره منتشر نمی‌کند.
+
+**فایل‌ها/سامانه‌ها:** `affilio_radar/filo_uploader.py`، `affilio_radar/affilio_radar.py`، `affilio_radar/test_filo_uploader.py`، `affilio_radar/test_filo_upload_schedule.py`، workflow `.github/workflows/repair-filo-past-video-flags.yml`، این handbook و changelog.
+
+**آزمون و نتیجه:** تست سینتکس Python و JavaScript در workflow اصلی موفق شدند؛ تست‌های کامل رگرسیون و workflow اصلاح آرشیو در حال اجرا هستند. workflowهای موفق قبلی Filo/Aparat در دو اجرای آخر هیچ ویدئوی جدیدی پردازش نکرده بودند؛ لاگ‌های Filo خطای checkbox را برای چندین ویدئوی اخیر ثبت می‌کردند. تکمیل اصلاح آرشیو فقط پس از گزارش و راستی‌آزمایی هر ویدئو اعلام می‌شود.
+
+**شواهد/شناسه:** commit کد `e7b5ea7beca8abd315a4677d4e26f774a2f72574`؛ [اصلاح آرشیو](https://github.com/Mehran0960/ai_news_bot/actions/runs/49011985638)؛ [رگرسیون اصلی](https://github.com/Mehran0960/ai_news_bot/actions/runs/49011985719)؛ [اولین گیت مستندات](https://github.com/Mehran0960/ai_news_bot/actions/runs/49011985628) که به‌دلیل نبود همین مدخل رد شد.
+
+**ریسک/بازگشت:** اگر selectorها با فرم احراز هویت‌شدهٔ فیلو تطبیق نداشته باشند، آپلود fail-closed متوقف می‌شود؛ هیچ checkbox مبهمی تصادفی تغییر نمی‌کند. rollback با revert کردن commit کد امکان‌پذیر است؛ وضعیت و صف سایر پلتفرم‌ها پاک یا reset نمی‌شوند.
+
+**وضعیت:** رفع کد و migration یک‌باره در `main` ثبت شده‌اند؛ تست‌های نهایی، اجرای مجدد upload و نتیجهٔ اصلاح تک‌به‌تک ویدئوهای گذشته هنوز در انتظار تأیید اجرای GitHub Actions هستند.
