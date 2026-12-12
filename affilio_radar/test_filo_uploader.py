@@ -7,6 +7,7 @@ from filo_uploader import (
     _find_login_captcha_field,
     _find_publish_button,
     _ensure_filo_audience_flags_disabled,
+    _ensure_filo_comments_enabled,
     _ensure_filo_original_ownership_flag_enabled,
     _read_filo_original_ownership_flag,
     _visible_enabled_first,
@@ -353,6 +354,29 @@ class FiloUploaderUnitTests(unittest.TestCase):
         page.locator.return_value = collection
 
         self.assertTrue(_read_filo_original_ownership_flag(page))
+
+
+    def test_offerchin_comments_flag_is_checked_and_verified(self):
+        page = Mock()
+        checkbox = Mock()
+        checkbox.is_checked.side_effect = [False, True]
+        checkbox.is_visible.return_value = True
+        checkbox.is_enabled.return_value = True
+        page.locator.return_value = checkbox
+
+        self.assertTrue(_ensure_filo_comments_enabled(page))
+        checkbox.check.assert_called_once_with()
+
+    def test_offerchin_comments_flag_ambiguous_fails_closed(self):
+        page = Mock()
+        locator = Mock()
+        locator.count.return_value = 2
+        page.locator.return_value = locator
+
+        with self.assertRaises(FiloUploadError) as caught:
+            _ensure_filo_comments_enabled(page)
+
+        self.assertEqual(caught.exception.code, "filo_flag_comments_not_unique")
 
 
 
