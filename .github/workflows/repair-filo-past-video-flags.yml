@@ -1,0 +1,60 @@
+name: Repair historical OfferChin Filo video flags
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - ".github/workflows/repair-filo-past-video-flags.yml"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: offerchin-filo-historical-flag-repair
+  cancel-in-progress: false
+
+jobs:
+  repair:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - name: Check out OfferChin state and repair code
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: affilio_radar/requirements.txt
+
+      - name: Install Playwright and project dependencies
+        run: |
+          python -m pip install -r affilio_radar/requirements.txt
+          python -m pip install "playwright>=1.48,<2"
+          python -m playwright install --with-deps chromium
+
+      - name: Validate Filo upload and historical repair logic
+        run: |
+          python -m py_compile affilio_radar/filo_uploader.py affilio_radar/repair_filo_past_video_flags.py
+          cd affilio_radar
+          python -m unittest -v test_filo_uploader.py test_filo_upload_schedule.py test_filo_archive_repair.py
+
+      - name: Repair each previously submitted OfferChin video individually
+        env:
+          FILO_USER: \${{ secrets.FILO_USER }}
+          FILO_PASS: \${{ secrets.FILO_PASS }}
+          PYTHONUNBUFFERED: "1"
+        run: python affilio_radar/repair_filo_past_video_flags.py --max-videos 2500
+
+      - name: Upload per-video verification report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: offerchin-filo-historical-repair-\${{ github.run_id }}
+          path: out/offerchin-filo-history-repair.json
+          if-no-files-found: warn
+          retention-days: 30
