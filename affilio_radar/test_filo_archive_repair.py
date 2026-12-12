@@ -52,5 +52,30 @@ class OfferChinHistoricalFiloRepairTests(unittest.TestCase):
         self.assertEqual(collect_offerchin_filo_videos(state), [])
 
 
+    def test_includes_editorial_destinations_and_queue_urls_without_duplicates(self):
+        state = {
+            "editorial_delivery_history": [
+                {
+                    "title": "ویدئوی تحریریه اول",
+                    "destinations": {"filo": {"url": "https://ifilo.net/v/Edt1234"}},
+                }
+            ],
+            "editorial_delivery_queue": {
+                "editorial:one": {
+                    "payload": {"title": "ویدئوی تحریریه اول"},
+                    "platforms": {"filo": {"url": "https://ifilo.net/v/Edt1234"}},
+                },
+                "editorial:two": {
+                    "platforms": {"filo": {"url": "https://ifilo.net/v/Edt5678"}},
+                },
+            },
+        }
+
+        result = collect_offerchin_filo_videos(state)
+
+        self.assertEqual([item["code"] for item in result], ["Edt1234", "Edt5678"])
+        self.assertEqual(result[0]["title"], "ویدئوی تحریریه اول")
+
+
 if __name__ == "__main__":
     unittest.main()
