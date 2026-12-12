@@ -2,8 +2,8 @@
 """Repair metadata on OfferChin videos already submitted to Filo, one video at a time.
 
 The script never publishes or uploads media. It opens each known OfferChin video
-edit page, changes only the three explicitly requested checkboxes, saves, reloads,
-and verifies the persisted state. Clearly child-directed videos are left untouched.
+edit page, sets the four required metadata checkboxes, saves, reloads, and verifies
+the persisted state. Each previously submitted video is handled separately.
 """
 from __future__ import annotations
 
@@ -23,6 +23,7 @@ from filo_uploader import (
     FILO_ORIGIN,
     FiloUploadError,
     _ensure_filo_audience_flags_disabled,
+    _ensure_filo_comments_enabled,
     _ensure_filo_original_ownership_flag_enabled,
     _login,
     _read_filo_original_ownership_flag,
@@ -30,45 +31,61 @@ from filo_uploader import (
 )
 
 VIDEO_CODE_RE = re.compile(r"^[A-Za-z0-9_-]{5,40}$")
-CHILD_DIRECTED_PATTERN = re.compile(
-    r"(?:برنامه\s*کودک|کودکانه|آهنگ\s*کودکانه|کارتون|باب\s*اسفنجی|کوکوملون|"
-    r"ناستیا|ولاد\s*و\s*نیکی|نی\s*نی\s*کوچولو|سگهای\s*نگهبان|"
-    r"دختر\s*کفشدوزکی|تام\s*و\s*جری|اسباب\s*بازی|نقاشی\s*کودکانه)",
-    re.IGNORECASE,
-)
-
-
 def collect_offerchin_filo_videos(state: object) -> list[dict[str, str]]:
-    """Collect deduplicated Filo codes only when URL and optional code agree."""
+    """Collect all unique OfferChin Filo video IDs from product and editorial state."""
     found: dict[str, dict[str, str]] = {}
+
+    def add_video(url_value: object, title: str = "", supplied_code: str = "") -> None:
+        url = str(url_value or "").strip()
+        if not url:
+            return
+        parsed = urlparse(url)
+        match = re.fullmatch(r"/v/([A-Za-z0-9_-]{5,40})/?", parsed.path or "")
+        if (
+            parsed.scheme != "https"
+            or parsed.hostname not in {"ifilo.net", "www.ifilo.net"}
+            or not match
+        ):
+            return
+        url_code = match.group(1)
+        if supplied_code and supplied_code != url_code:
+            return
+        previous = found.get(url_code, {})
+        found[url_code] = {
+            "code": url_code,
+            "url": f"{FILO_ORIGIN}/v/{url_code}",
+            "title": title or previous.get("title", ""),
+        }
 
     def visit(value: object) -> None:
         if isinstance(value, dict):
-            url = str(value.get("filo_video_url") or "").strip()
-            if url:
-                parsed = urlparse(url)
-                match = re.fullmatch(r"/v/([A-Za-z0-9_-]{5,40})/?", parsed.path or "")
-                supplied_code = str(value.get("filo_video_code") or "").strip()
-                if (
-                    parsed.scheme == "https"
-                    and parsed.hostname in {"ifilo.net", "www.ifilo.net"}
-                    and match
-                ):
-                    url_code = match.group(1)
-                    if not supplied_code or supplied_code == url_code:
-                        title = str(
-                            value.get("title")
-                            or value.get("product_title")
-                            or value.get("name")
-                            or ""
-                        ).strip()
-                        if not title and isinstance(value.get("payload"), dict):
-                            title = str(value["payload"].get("title") or "").strip()
-                        found[url_code] = {
-                            "code": url_code,
-                            "url": f"{FILO_ORIGIN}/v/{url_code}",
-                            "title": title,
-                        }
+            title = str(
+                value.get("title")
+                or value.get("product_title")
+                or value.get("name")
+                or ""
+            ).strip()
+            if not title and isinstance(value.get("payload"), dict):
+                title = str(value["payload"].get("title") or "").strip()
+
+            add_video(
+                value.get("filo_video_url"),
+                title,
+                str(value.get("filo_video_code") or "").strip(),
+            )
+
+            # Editorial deliveries keep their Filo URL in a destination map,
+            # unlike product uploads, which use filo_video_url directly.
+            for container_key in ("destinations", "platforms"):
+                destinations = value.get(container_key)
+                filo_entry = destinations.get("filo") if isinstance(destinations, dict) else None
+                if isinstance(filo_entry, dict):
+                    add_video(
+                        filo_entry.get("url") or filo_entry.get("video_url"),
+                        title,
+                        str(filo_entry.get("video_code") or filo_entry.get("code") or "").strip(),
+                    )
+
             for child in value.values():
                 if isinstance(child, (dict, list)):
                     visit(child)
@@ -79,13 +96,13 @@ def collect_offerchin_filo_videos(state: object) -> list[dict[str, str]]:
     visit(state)
     return sorted(found.values(), key=lambda item: item["code"])
 
-
 def _read_edit_flags(page, code: str) -> dict[str, object]:
     page.wait_for_function(
         """() => {
           const title = document.querySelector('input[name="title"]');
           return Boolean(
             title && title.value.trim().length > 0 &&
+            document.querySelector('#hasComment') &&
             document.querySelector('#madeForKids') &&
             document.querySelector('#over18')
           );
@@ -97,6 +114,7 @@ def _read_edit_flags(page, code: str) -> dict[str, object]:
           videoCode: document.querySelector('input[name="videoCode"]')?.value ||
             new URL(location.href).searchParams.get('c') || '',
           title: document.querySelector('input[name="title"]')?.value || '',
+          hasComment: Boolean(document.querySelector('#hasComment')?.checked),
           madeForKids: Boolean(document.querySelector('#madeForKids')?.checked),
           over18: Boolean(document.querySelector('#over18')?.checked)
         })"""
@@ -112,16 +130,18 @@ def repair_one_video(page, item: dict[str, str]) -> dict[str, object]:
     title = item.get("title") or ""
     if not VIDEO_CODE_RE.fullmatch(code):
         raise FiloUploadError("historical_video_code_invalid")
-    if title and CHILD_DIRECTED_PATTERN.search(title):
-        return {"code": code, "title": title, "status": "skipped_child_directed"}
-
     edit_url = f"{FILO_ORIGIN}/video/edit?c={code}"
     page.goto(edit_url, wait_until="domcontentloaded", timeout=25_000)
     before = _read_edit_flags(page, code)
     if title and not _title_matches(before["title"], title):
         raise FiloUploadError("historical_video_title_mismatch")
 
-    target = {"madeForKids": False, "over18": False, "isMadeByMe": True}
+    target = {
+        "hasComment": True,
+        "madeForKids": False,
+        "over18": False,
+        "isMadeByMe": True,
+    }
     changed = any(before[key] is not expected for key, expected in target.items())
     if not changed:
         return {
@@ -134,6 +154,7 @@ def repair_one_video(page, item: dict[str, str]) -> dict[str, object]:
         }
 
     _ensure_filo_audience_flags_disabled(page)
+    _ensure_filo_comments_enabled(page)
     _ensure_filo_original_ownership_flag_enabled(page)
 
     response_status = None
@@ -163,7 +184,8 @@ def repair_one_video(page, item: dict[str, str]) -> dict[str, object]:
     page.goto(edit_url, wait_until="domcontentloaded", timeout=25_000)
     after = _read_edit_flags(page, code)
     verified = (
-        after["madeForKids"] is False
+        after["hasComment"] is True
+        and after["madeForKids"] is False
         and after["over18"] is False
         and after["isMadeByMe"] is True
     )
@@ -213,9 +235,9 @@ def main() -> int:
         "target_count": len(videos),
         "processed": [],
         "note": (
-            "No upload or publish operation is performed. Each known OfferChin Filo "
-            "video is edited separately and reloaded for verification. Clearly "
-            "child-directed videos are skipped to avoid incorrect audience labels."
+            "No upload or publish operation is performed. Every unique Filo video ID "
+            "recorded for OfferChin, including product and editorial deliveries, is "
+            "edited separately and reloaded to verify all four required checkboxes."
         ),
     }
     try:
@@ -254,9 +276,8 @@ def main() -> int:
     report["summary"] = {
         "corrected_and_verified": sum(x.get("status") == "corrected_and_verified" for x in results),
         "already_correct": sum(x.get("status") == "already_correct" for x in results),
-        "skipped_child_directed": sum(x.get("status") == "skipped_child_directed" for x in results),
         "errors_or_unverified": sum(
-            x.get("status") not in {"corrected_and_verified", "already_correct", "skipped_child_directed"}
+            x.get("status") not in {"corrected_and_verified", "already_correct"}
             for x in results
         ),
     }
