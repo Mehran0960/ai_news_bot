@@ -318,19 +318,30 @@ def _ensure_filo_audience_flags_disabled(page) -> dict[str, bool]:
     verified: dict[str, bool] = {}
     for flag_name, label_variants in FILO_DISABLED_AUDIENCE_FLAGS:
         normalized_labels = tuple(_normalize_text(label) for label in label_variants)
-        matches = []
-        for candidate in candidates:
+        # Prefer the checkbox's own label/aria-label. Ancestor containers often
+        # include the text of several neighboring controls and can falsely make
+        # one audience flag appear ambiguous.
+        def matches_text(candidate, fields):
             texts = [
                 *(candidate.get("labelTexts") or []),
                 candidate.get("ariaLabel") or "",
-                *(candidate.get("ancestorTexts") or []),
             ]
-            if any(
+            if "ancestorTexts" in fields:
+                texts.extend(candidate.get("ancestorTexts") or [])
+            return any(
                 expected and expected in _normalize_text(text)
                 for expected in normalized_labels
                 for text in texts
-            ):
-                matches.append(candidate)
+            )
+
+        direct_matches = [
+            candidate for candidate in candidates
+            if matches_text(candidate, ("labelTexts", "ariaLabel"))
+        ]
+        matches = direct_matches or [
+            candidate for candidate in candidates
+            if matches_text(candidate, ("ancestorTexts",))
+        ]
 
         if len(matches) != 1:
             raise FiloUploadError(f"filo_audience_flag_{flag_name}_not_unique")
