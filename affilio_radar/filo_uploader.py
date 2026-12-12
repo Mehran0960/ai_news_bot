@@ -492,6 +492,40 @@ def _ensure_filo_original_ownership_flag_enabled(page) -> bool:
     return True
 
 
+FILO_COMMENTS_ENABLED_FLAG_LABELS = (
+    "اجازه ثبت نظر",
+    "ثبت نظر توسط کاربران",
+    "ثبت نظر",
+)
+
+
+def _ensure_filo_comments_enabled(page) -> bool:
+    """Enable and verify Filo's comments checkbox before publishing or saving."""
+    checkbox_locator = page.locator("#hasComment")
+    count = checkbox_locator.count()
+    if count > 1:
+        raise FiloUploadError("filo_flag_comments_not_unique")
+    if count == 0:
+        checkbox, _ = _find_filo_checkbox_by_label(
+            page, "comments", FILO_COMMENTS_ENABLED_FLAG_LABELS
+        )
+    else:
+        checkbox = checkbox_locator.first
+
+    try:
+        if not checkbox.is_checked():
+            if not checkbox.is_visible() or not checkbox.is_enabled():
+                raise FiloUploadError("filo_flag_comments_not_interactable")
+            checkbox.check()
+        if not checkbox.is_checked():
+            raise FiloUploadError("filo_flag_comments_still_disabled")
+    except FiloUploadError:
+        raise
+    except Exception as exc:
+        raise FiloUploadError("filo_flag_comments_could_not_enable") from exc
+    return True
+
+
 def _login(page, username: str, password: str) -> None:
     from playwright.sync_api import TimeoutError as PlaywrightTimeoutError
 
@@ -1019,6 +1053,7 @@ def upload_filo_video(
             # the final publish action. A missing/ambiguous/unverifiable control blocks
             # submission instead of silently publishing with an unknown audience setting.
             _ensure_filo_audience_flags_disabled(page)
+            _ensure_filo_comments_enabled(page)
             # OfferChin creates its own rendered product and editorial videos.
             # Do not reuse this flag in the Goushibaaz native-republication adapter.
             _ensure_filo_original_ownership_flag_enabled(page)
