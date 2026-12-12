@@ -3867,3 +3867,20 @@ affilio_radar/editorial_publisher.py، affilio_radar/test_editorial_publisher.py
 **ریسک/بازگشت:** اگر selectorها با فرم احراز هویت‌شدهٔ فیلو تطبیق نداشته باشند، آپلود fail-closed متوقف می‌شود؛ هیچ checkbox مبهمی تصادفی تغییر نمی‌کند. rollback با revert کردن commit کد امکان‌پذیر است؛ وضعیت و صف سایر پلتفرم‌ها پاک یا reset نمی‌شوند.
 
 **وضعیت:** رفع کد و migration یک‌باره در `main` ثبت شده‌اند؛ تست‌های نهایی، اجرای مجدد upload و نتیجهٔ اصلاح تک‌به‌تک ویدئوهای گذشته هنوز در انتظار تأیید اجرای GitHub Actions هستند.
+
+
+## ۲۰۲۶-۱۲-۱۲ — اصلاح دوم selector تیک «تولید ویدئو توسط خودم»
+
+**هدف:** رفع خطای جدید filo_flag_made_by_me_not_unique که پس از اصلاح چک‌باکس‌های مخاطب در اولین اجرای واقعی دوباره نمایان شد.
+
+**تغییر/اقدام:** helper انتخاب checkbox دیگر از متن والدهای مشترک استفاده نمی‌کند؛ شناسه/نام معنایی دقیق را اولویت می‌دهد و سپس label/aria-label مستقیم را می‌سنجد. در صورت تکرار label، فقط یک کنترل واقعاً نمایان یا دارای label نمایان می‌تواند انتخاب شود؛ ابهام باقی‌مانده با لاگ تشخیصی و توقف fail-closed گزارش می‌شود. migration نسخهٔ ۲، رکورد تازهٔ retry با خطای دقیق self-produced ambiguity را فقط یک بار بازنشانی می‌کند.
+
+**فایل‌ها/سامانه‌ها:** affilio_radar/filo_uploader.py، affilio_radar/test_filo_uploader.py، affilio_radar/affilio_radar.py، affilio_radar/test_filo_upload_schedule.py، handbook و changelog.
+
+**آزمون و نتیجه:** در انتظار اجرای تست‌های CI روی commit جدید و یک تلاش واقعی آپلود فیلو. اجرای واقعی قبلی audience selector را پشت سر گذاشت اما پیش از submit در تیک تولیدکننده با خطای ambiguity متوقف شد؛ هیچ انتشار موفق جدیدی از آن run تأیید نشده است.
+
+**شواهد/شناسه:** commit اصلاح اول e7b5ea7beca8abd315a4677d4e26f774a2f72574؛ اولین run پس از اصلاح 49012081655؛ گزارش وضعیت state نشان داد ۹ رکورد audience به retry برگشته‌اند و یک رکورد در تلاش اول با filo_flag_made_by_me_not_unique متوقف شده است؛ commit اصلاح دوم 9c031b2362b4e97210232cb9343fe46191cb8bed.
+
+**ریسک/بازگشت:** selector مبهم هرگز کنترل دلخواهی را تغییر نمی‌دهد و قبل از submit متوقف می‌شود. بازگشت با revert همین تغییر؛ migrationهای قبلی همچنان versioned و یک‌باره‌اند.
+
+**وضعیت:** اصلاح selector دوم و تست‌ها ثبت شده‌اند؛ موفقیت live upload و اصلاح آرشیو قدیمی هنوز در انتظار تأیید runها است.
