@@ -1,6 +1,6 @@
 import unittest
 from pathlib import Path
-from unittest.mock import Mock
+from unittest.mock import Mock, patch
 
 from filo_uploader import (
     FiloUploadError,
@@ -9,6 +9,7 @@ from filo_uploader import (
     _ensure_filo_audience_flags_disabled,
     _ensure_filo_comments_enabled,
     _ensure_filo_original_ownership_flag_enabled,
+    _apply_filo_form_flags_best_effort,
     _read_filo_original_ownership_flag,
     _visible_enabled_first,
     _wait_for_filo_login_form_hydration,
@@ -207,12 +208,10 @@ class FiloUploaderUnitTests(unittest.TestCase):
         ]
         page.locator.return_value = collection
 
-        with self.assertRaises(FiloUploadError) as caught:
-            _ensure_filo_audience_flags_disabled(page)
+        result = _ensure_filo_audience_flags_disabled(page)
 
-        self.assertEqual(caught.exception.code, "filo_audience_flag_kids_not_unique")
+        self.assertEqual(result, {"kids": None, "under18": None})
         collection.nth.assert_not_called()
-
     def test_direct_checkbox_label_wins_over_shared_ancestor_text(self):
         page = Mock()
         collection = Mock()
@@ -243,7 +242,7 @@ class FiloUploaderUnitTests(unittest.TestCase):
         collection.nth.assert_any_call(0)
         collection.nth.assert_any_call(1)
 
-    def test_audience_flag_missing_fails_closed(self):
+    def test_audience_flag_missing_is_reported_without_blocking_other_flags(self):
         page = Mock()
         collection = Mock()
         kids = Mock()
@@ -260,18 +259,17 @@ class FiloUploaderUnitTests(unittest.TestCase):
             }
         ]
         collection.nth.return_value = kids
-        kids.is_checked.side_effect = [False, False]
+        kids.is_checked.return_value = False
         page.locator.return_value = collection
 
-        with self.assertRaises(FiloUploadError) as caught:
-            _ensure_filo_audience_flags_disabled(page)
+        result = _ensure_filo_audience_flags_disabled(page)
 
-        self.assertEqual(caught.exception.code, "filo_audience_flag_under18_not_unique")
+        self.assertEqual(result, {"kids": False, "under18": None})
         collection.nth.assert_called_once_with(0)
-
-    def test_ambiguous_audience_flag_fails_closed(self):
+    def test_ambiguous_audience_flag_is_reported_without_blocking_under18_flag(self):
         page = Mock()
         collection = Mock()
+        under18 = Mock()
         collection.evaluate_all.return_value = [
             {
                 "index": 0,
@@ -304,15 +302,15 @@ class FiloUploaderUnitTests(unittest.TestCase):
                 "labelIndex": 2,
             },
         ]
+        collection.nth.return_value = under18
+        under18.is_checked.return_value = False
         page.locator.return_value = collection
 
-        with self.assertRaises(FiloUploadError) as caught:
-            _ensure_filo_audience_flags_disabled(page)
+        result = _ensure_filo_audience_flags_disabled(page)
 
-        self.assertEqual(caught.exception.code, "filo_audience_flag_kids_not_unique")
-        collection.nth.assert_not_called()
-
-    def test_audience_flag_that_remains_checked_blocks_submission(self):
+        self.assertEqual(result, {"kids": None, "under18": False})
+        collection.nth.assert_called_once_with(2)
+    def test_audience_flag_that_remains_checked_is_reported_without_blocking_submit_stage(self):
         page = Mock()
         collection = Mock()
         kids = Mock()
@@ -343,15 +341,13 @@ class FiloUploaderUnitTests(unittest.TestCase):
         kids.is_checked.side_effect = [True, True]
         kids.is_visible.return_value = True
         kids.is_enabled.return_value = True
+        under18.is_checked.return_value = False
         page.locator.return_value = collection
 
-        with self.assertRaises(FiloUploadError) as caught:
-            _ensure_filo_audience_flags_disabled(page)
+        result = _ensure_filo_audience_flags_disabled(page)
 
-        self.assertEqual(caught.exception.code, "filo_audience_flag_kids_still_checked")
+        self.assertEqual(result, {"kids": None, "under18": False})
         kids.uncheck.assert_called_once_with()
-
-
     def test_offerchin_original_ownership_flag_is_checked_and_verified(self):
         page = Mock()
         collection = Mock()
@@ -513,6 +509,58 @@ class FiloUploaderUnitTests(unittest.TestCase):
         self.assertEqual(caught.exception.code, "filo_flag_comments_not_unique")
 
 
+
+    def test_audience_flags_accept_the_exact_requested_filo_labels(self):
+        page = Mock()
+        collection = Mock()
+        kids = Mock()
+        under18 = Mock()
+        collection.evaluate_all.return_value = [
+            {
+                "index": 0, "id": "madeForKids", "name": "", "checked": False,
+                "disabled": False, "visible": True,
+                "labelTexts": ["ویدئوی اختصاصی برای کودکان"],
+                "ariaLabel": "", "labelIndex": 0,
+            },
+            {
+                "index": 1, "id": "over18", "name": "", "checked": False,
+                "disabled": False, "visible": True,
+                "labelTexts": ["عدم نمایش ویدیو به افراد زیر 18 سال"],
+                "ariaLabel": "", "labelIndex": 1,
+            },
+        ]
+        collection.nth.side_effect = [kids, under18]
+        kids.is_checked.return_value = False
+        under18.is_checked.return_value = False
+        page.locator.return_value = collection
+
+        result = _ensure_filo_audience_flags_disabled(page)
+
+        self.assertEqual(result, {"kids": False, "under18": False})
+        collection.nth.assert_any_call(0)
+        collection.nth.assert_any_call(1)
+
+    def test_checkbox_control_failures_never_block_publish_stage(self):
+        audience_result = {"kids": None, "under18": False}
+        with patch(
+            "filo_uploader._ensure_filo_audience_flags_disabled",
+            return_value=audience_result,
+        ), patch(
+            "filo_uploader._ensure_filo_original_ownership_flag_enabled",
+            side_effect=FiloUploadError("filo_flag_made_by_me_not_unique"),
+        ), patch(
+            "filo_uploader._ensure_filo_comments_enabled",
+            side_effect=FiloUploadError("filo_flag_comments_not_unique"),
+        ) as comments_setter:
+            result = _apply_filo_form_flags_best_effort(Mock())
+
+        self.assertEqual(result, {
+            "kids": None,
+            "under18": False,
+            "made_by_me": None,
+            "comments": None,
+        })
+        comments_setter.assert_called_once()
 
 if __name__ == "__main__":
     unittest.main()
