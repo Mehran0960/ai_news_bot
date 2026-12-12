@@ -316,7 +316,6 @@ def _ensure_filo_audience_flags_disabled(page) -> dict[str, bool]:
         raise FiloUploadError("filo_audience_checkboxes_missing")
 
     verified: dict[str, bool] = {}
-    all_labels = [label for _, labels in FILO_DISABLED_AUDIENCE_FLAGS for label in labels]
     for flag_name, label_variants in FILO_DISABLED_AUDIENCE_FLAGS:
         normalized_labels = tuple(_normalize_text(label) for label in label_variants)
         matches = []
