@@ -3,6 +3,8 @@ name: Repair historical OfferChin Filo video flags
 on:
   workflow_dispatch:
   push:
+    branches:
+      - main
     paths:
       - ".github/workflows/repair-filo-past-video-flags.yml"
       - "affilio_radar/repair_filo_past_video_flags.py"
