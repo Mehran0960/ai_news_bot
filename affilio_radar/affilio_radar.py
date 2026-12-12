@@ -12971,7 +12971,16 @@ def run_filo_login_check_only() -> int:
             state["filo_login_verification_status"] = "verified"
             state["filo_login_verification_attempted_at"] = checked_at.isoformat()
             _persist_filo_login_state(state, checked_at)
-            print("FILO_LOGIN_CHECK_OK upload_route_available=true public_upload_performed=false")
+            checkbox_diagnostics = json.dumps(
+                result.get("upload_form_checkboxes", []),
+                ensure_ascii=False,
+                separators=(",", ":"),
+            )
+            print(
+                "FILO_LOGIN_CHECK_OK upload_route_available=true "
+                f"upload_form_checkboxes={checkbox_diagnostics} "
+                "public_upload_performed=false"
+            )
             return 0
         state.pop("filo_login_verified_at", None)
         state["filo_login_verification_status"] = "failed"
