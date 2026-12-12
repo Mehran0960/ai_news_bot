@@ -45,8 +45,8 @@ jobs:
 
       - name: Repair each previously submitted OfferChin video individually
         env:
-          FILO_USER: \${{ secrets.FILO_USER }}
-          FILO_PASS: \${{ secrets.FILO_PASS }}
+          FILO_USER: ${{ secrets.FILO_USER }}
+          FILO_PASS: ${{ secrets.FILO_PASS }}
           PYTHONUNBUFFERED: "1"
         run: python affilio_radar/repair_filo_past_video_flags.py --max-videos 2500
 
@@ -54,7 +54,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: offerchin-filo-historical-repair-\${{ github.run_id }}
+          name: offerchin-filo-historical-repair-${{ github.run_id }}
           path: out/offerchin-filo-history-repair.json
           if-no-files-found: warn
           retention-days: 30
