@@ -1,7 +1,7 @@
 {
   "approved_commission": null,
   "caption_experiment_assignment_active": true,
-  "caption_experiment_assignment_coverage_percent": 47.9,
+  "caption_experiment_assignment_coverage_percent": 47.93,
   "caption_experiment_attribution_active": false,
   "caption_experiment_attribution_supported_by_worker": true,
   "caption_experiment_measurement_status": "blocked_live_cta_bypasses_click_tracker",
@@ -21,7 +21,7 @@
       "clicks_per_published_post": null,
       "ctr": null,
       "orders": null,
-      "published_posts": 463,
+      "published_posts": 464,
       "sales_amount": null,
       "tracked_clicks_30d": null
     }
@@ -43,20 +43,20 @@
       "clicks_per_published_post": null,
       "ctr": null,
       "orders": null,
-      "published_posts": 487,
+      "published_posts": 488,
       "sales_amount": null,
       "tracked_clicks_30d": null
     }
   },
   "ctr": null,
   "experiment_assignment_active": true,
-  "experiment_assignment_coverage_percent": 53.08,
+  "experiment_assignment_coverage_percent": 53.11,
   "experiment_attribution_active": false,
   "experiment_attribution_available": true,
   "experiment_attribution_supported_by_worker": true,
   "experiment_measurement_status": "blocked_live_cta_bypasses_click_tracker",
   "experiment_publication_status": "partially_assigned",
-  "generated_at": "2026-12-13T07:30:52.868863+00:00",
+  "generated_at": "2026-12-13T08:26:35.966857+00:00",
   "impressions": null,
   "interpretation": "Tracked clicks and clicks per published post are descriptive signals, not CTR or causal lift. Live purchase buttons intentionally use direct Affilio URLs and bypass the Cloudflare click tracker; Worker capability and historical tagged events do not establish attribution for current live CTAs. Official Affilio SubID support or an order/report export is required for verified source attribution. Impressions, orders, sales and commission are not inferred from clicks.",
   "live_purchase_attribution_blocker": "requires_official_affilio_subid_or_report_export",
@@ -64,17 +64,17 @@
   "live_purchase_link_mode": "direct_affilio_link",
   "live_purchase_source_attribution_available": false,
   "orders": null,
-  "published_caption_experiment_posts": 878,
-  "published_experiment_posts": 973,
+  "published_caption_experiment_posts": 879,
+  "published_experiment_posts": 974,
   "published_posts_by_caption_variant": {
     "offerchin-caption-v1:A": 415,
-    "offerchin-caption-v1:B": 463
+    "offerchin-caption-v1:B": 464
   },
   "published_posts_by_platform": {
     "aparat": 41,
-    "bale": 1824,
+    "bale": 1825,
     "rubika": 972,
-    "telegram": 1831,
+    "telegram": 1832,
     "youtube": 253
   },
   "published_posts_by_product": {
@@ -13938,6 +13938,27 @@
       "discount_percent": 82,
       "selection_demand_evidence": null,
       "selection_demand_quality": null
+    },
+    "dkp-21423032": {
+      "bestseller_category_count": 1,
+      "bestseller_rank": 27,
+      "caption_experiment_id": "offerchin-caption-v1",
+      "caption_variant": "B",
+      "creative_experiment_id": "offerchin-creative-v1",
+      "creative_variant": "B",
+      "delivery_status": {
+        "aparat": "pending",
+        "bale": "sent",
+        "eitaa": "not_connected",
+        "filo": "pending",
+        "rubika": "failed",
+        "telegram": "sent",
+        "youtube": "pending"
+      },
+      "demand_evidence_scope": "legacy_unknown",
+      "discount_percent": 29,
+      "selection_demand_evidence": "digikala_native_bestseller_rank",
+      "selection_demand_quality": "direct_relative_sales_rank_not_units_sold"
     },
     "dkp-21436208": {
       "bestseller_category_count": 1,
@@ -32552,9 +32573,9 @@
   },
   "published_posts_by_variant": {
     "offerchin-creative-v1:A": 486,
-    "offerchin-creative-v1:B": 487
+    "offerchin-creative-v1:B": 488
   },
-  "published_product_count": 1833,
+  "published_product_count": 1834,
   "sales_amount": null,
   "sales_data_status": "unavailable_until_official_Affilio_report_or_export_is_connected",
   "source_attribution_available": false,
