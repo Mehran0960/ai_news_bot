@@ -422,7 +422,16 @@ def inspect_card_tab_read_only(page):
     after_video_picker_lines=[line.strip() for line in after_video_picker_body.splitlines() if line.strip()]
     video_selector_count=page.locator(".video-modal").count()
     video_selector_visible=video_selector_count>0 and page.locator(".video-modal").first.is_visible()
-    video_selector_controls=page.locator(".video-modal button:visible, .video-modal input:visible, .video-modal [role='button']:visible").evaluate_all(
+    selector_overlay=page.locator(".modal-overlay").filter(has_text="ویدیوی موردنظرت رو انتخاب کن.")
+    selector_overlay_count=selector_overlay.count()
+    selector_overlay_visible=selector_overlay_count>0 and selector_overlay.first.is_visible()
+    successful_video_list=any(
+        event.get("path")=="/api/v1/my/videos" and event.get("event")=="response"
+        and 200<=int(event.get("status") or 0)<300 and int(event.get("item_count") or 0)>0
+        for event in picker_network_events
+    )
+    video_selector_visible=video_selector_visible or (selector_overlay_visible and successful_video_list)
+    video_selector_controls=selector_overlay.locator("button:visible, input:visible, [role='button']:visible").evaluate_all(
         """nodes => nodes.slice(0,60).map(el=>({
           tag:el.tagName.toLowerCase(),type:String(el.type||''),
           text:String(el.innerText||el.value||'').replace(/\\s+/g,' ').trim().slice(0,140),
@@ -514,6 +523,9 @@ def inspect_card_tab_read_only(page):
         "video_chooser_clicked": video_chooser_clicked,
         "video_selector_count": video_selector_count,
         "video_selector_visible": video_selector_visible,
+        "selector_overlay_count": selector_overlay_count,
+        "selector_overlay_visible": selector_overlay_visible,
+        "successful_video_list": successful_video_list,
         "video_selector_controls": video_selector_controls,
         "video_picker_error": video_picker_error,
         "video_panel_visible_before_toggle": video_panel_visible_before_toggle,
