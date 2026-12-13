@@ -4411,3 +4411,20 @@ affilio_radar/editorial_publisher.py، affilio_radar/test_editorial_publisher.py
 **ریسک/بازگشت:** فقط دادهٔ مصنوعی در آزمون استفاده می‌شود؛ توکن OIDC در log یا artifact چاپ نمی‌شود. publisher، صف، cadence، state و تنظیمات انتشار دست‌نخورده هستند. بازگشت با revert کردن workflow/bridge و حذف Worker/KV اختصاصی ممکن است.
 
 **وضعیت:** در انتظار تکمیل validation و preflight واقعی OIDC؛ ذخیره کارت واقعی همچنان غیرفعال است تا backup و restore عملی تأیید شوند.
+
+
+## ۲۰۲۶-۱۲-۱۳ — افزودن پایلوت محدود کارت دنبال‌کردن OfferChin
+
+**هدف:** آزمودن ثبت واقعی یک کارت native فیلو، بدون ریسک تغییر metadata یا اختلال در انتشارهای عادی.
+
+**تغییر/اقدام:** workflow تراکنش کارت اکنون دو حالت دارد: preflight مصنوعی (حالت پیش‌فرض) و apply_follow محدود. حالت دوم فقط ویدئوی ثابت QO6tdMI را در مخزن ai_news_bot و فقط در ثانیهٔ ۵ می‌پذیرد. قبل از PUT، مدل کامل فرم با GitHub OIDC در Cloudflare Vault رمزگذاری و round-trip آن تأیید می‌شود. پس از ذخیره، کارت و metadata با بازخوانی مجدد کنترل می‌شوند؛ در صورت شکست verification، مدل اولیه بازیابی می‌شود. کارت follow از نوع f و data خالی است؛ انتشار یا حذف ویدئو در این تراکنش انجام نمی‌شود.
+
+**فایل‌ها/سامانه‌ها:** affilio_radar/filo_card_apply_pilot.py؛ affilio_radar/test_filo_card_apply_pilot.py؛ .github/workflows/filo-card-transaction.yml؛ .github/workflows/chatgpt-dispatch-bridge.yml؛ .github/workflows/filo-card-ui-probe.yml؛ docs/OFFERCHIN_PROJECT_HANDBOOK_FA.md؛ docs/FILO-CARD-AUTOMATION-PLAN.md؛ docs/CHANGELOG_FA.md.
+
+**آزمون و نتیجه:** آزمون‌های واحد و syntax در CI اجرا می‌شوند؛ probe زنده همچنان فقط‌خواندنی است. اجرای تراکنش واقعی پس از ادغام PR #313 و موفقیت تمام checkها انجام می‌شود؛ تا پیش از آن هیچ کارت جدیدی در OfferChin ذخیره نمی‌شود.
+
+**شواهد/شناسه:** PR #313؛ شاخهٔ feat/offerchin-follow-card-pilot؛ ویدئوی پایلوت QO6tdMI؛ اجرای تراکنش پس از ادغام ثبت خواهد شد.
+
+**ریسک/بازگشت:** ورودی‌ها به مخزن، ویدئو و زمان ثابت محدودند؛ backup رمزگذاری‌شده ۷ روز نگهداری می‌شود؛ rollback مدل کامل در صورت شکست verification تلاش می‌شود. publisher، cadence، صف و state انتشار تغییر نمی‌کنند.
+
+**وضعیت:** پایلوت محدود آمادهٔ اعتبارسنجی CI است؛ اجرای واقعی در انتظار ادغام و تکمیل آزمون‌هاست.
