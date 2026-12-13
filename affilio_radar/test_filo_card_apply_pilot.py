@@ -1,5 +1,5 @@
 import unittest
-from filo_card_apply_pilot import (
+from affilio_radar.filo_card_apply_pilot import (
     assert_pilot_target, build_follow_card, build_form_model, normalize_metadata,
 )
 
@@ -17,11 +17,11 @@ class PilotTests(unittest.TestCase):
             "category_id": 4, "status_id": 1, "has_comment": 1, "allow_download": 1,
             "only_in_filo": 0, "made_for_kids": 0, "over18": 0, "can_republish": 1,
             "made_by_me": 1, "video_url": "https://example.invalid/video.mp4",
-            "cards": [{"type": "v", "startTime": [0, 0, 5], "data": {"video_code": "abc"}, "position": 0}],
+            "cards": [{"type": "v", "startTime": [0, 0, 5], "data": {"video_code": "abc"}, "position": 0}],\n            "playlist_id": None, "category_id": None,
             "subtitle_file_name": "sub.srt",
         }
         model = build_form_model(source, False)
-        self.assertEqual(model["id"], 123)
+        self.assertEqual(model["id"], 123)\n        self.assertEqual(model["playlist_id"], 0)\n        self.assertEqual(model["category_id"], 0)
         self.assertEqual(model["cards"], source["cards"])
         self.assertFalse(model["made_for_kids"])
         self.assertFalse(model["over18"])
