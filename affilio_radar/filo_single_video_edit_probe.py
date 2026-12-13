@@ -634,7 +634,7 @@ def main():
         edit_url=f"{FILO_ORIGIN}/video/edit?c={video_code}"
         page.goto(edit_url,wait_until="domcontentloaded",timeout=25000)
         page.wait_for_timeout(700)
-        form={"product_id":product_id,"video_code":video_code,
+        form={"video_title":video_title[:160],"video_code":video_code,
               "url":page.url.split("?")[0],"title":page.title()[:160],
               "fields":fields(page),"controls":controls(page)[:120]}
         print("FILO_EDIT_PROBE_FORM "+json.dumps(form,ensure_ascii=False))
