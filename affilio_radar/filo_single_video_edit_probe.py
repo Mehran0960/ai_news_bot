@@ -241,6 +241,8 @@ def inspect_card_tab_read_only(page):
                 options:el.tagName.toLowerCase()==='select'?Array.from(el.options||[]).map(o=>({
                   value:o.value,text:String(o.textContent||'').trim(),selected:Boolean(o.selected),disabled:Boolean(o.disabled)
                 })):[],
+                parentText:String(el.parentElement&&el.parentElement.innerText||'').trim().replace(/\\s+/g,' ').slice(0,220),
+                parentHTML:String(el.parentElement&&el.parentElement.outerHTML||'').slice(0,1200),
                 outerHTML:el.outerHTML.slice(0,1200)
               })),
               buttons:Array.from(root.querySelectorAll('button')).map((el,index)=>({
@@ -267,6 +269,48 @@ def inspect_card_tab_read_only(page):
                 follow_type_change["error"]=type(error).__name__
             break
     modal_fields_follow_type=_card_modal_fields()
+
+    video_type_change={"attempted":False,"changed":False,"error":None,"select_index":None}
+    current_type_selects=page.locator(".add-card-modal select")
+    for select_index in range(current_type_selects.count()):
+        candidate_select=current_type_selects.nth(select_index)
+        option_texts=candidate_select.locator("option").all_text_contents()
+        if any("ویدیو" in str(label) for label in option_texts) and any("دنبال کردن" in str(label) for label in option_texts):
+            video_type_change["attempted"]=True
+            video_type_change["select_index"]=select_index
+            try:
+                candidate_select.select_option(label="ویدیو",timeout=5000)
+                video_type_change["changed"]=True
+                page.wait_for_timeout(500)
+            except Exception as error:
+                video_type_change["error"]=type(error).__name__
+            break
+
+    modal_fields_video_type=_card_modal_fields()
+    video_picker=page.locator("#openAddSuggestVideo")
+    video_picker_count=video_picker.count()
+    video_picker_visible=video_picker_count==1 and video_picker.is_visible()
+    video_picker_clicked=False
+    video_picker_error=None
+    if video_picker_visible and video_picker.is_enabled():
+        try:
+            video_picker.click(timeout=5000)
+            video_picker_clicked=True
+            page.wait_for_timeout(650)
+        except Exception as error:
+            video_picker_error=type(error).__name__
+    after_video_picker_body=page.locator("body").inner_text(timeout=5000)
+    after_video_picker_lines=[line.strip() for line in after_video_picker_body.splitlines() if line.strip()]
+    video_picker_dialogs=page.locator(
+        '[role="dialog"],[role="menu"],[class*="modal"],[class*="Modal"],[class*="dialog"],[class*="Dialog"],[class*="dropdown"],[class*="Dropdown"]'
+    ).evaluate_all(
+        """nodes => nodes.map(el => {
+          const r=el.getBoundingClientRect(),s=getComputedStyle(el);
+          return {tag:el.tagName.toLowerCase(),text:String(el.innerText||'').trim().replace(/\\s+/g,' ').slice(0,1400),
+            visible:Boolean(r.width&&r.height)&&s.visibility!=='hidden'&&s.display!=='none',
+            className:String(el.className||'').slice(0,180)}
+        }).filter(x=>x.visible).slice(0,30)"""
+    )
     return {
         "detected": True,
         "opened": True,
@@ -296,6 +340,14 @@ def inspect_card_tab_read_only(page):
         "modal_fields_before_type_change": modal_fields_before_type_change,
         "follow_type_change": follow_type_change,
         "modal_fields_follow_type": modal_fields_follow_type,
+        "video_type_change": video_type_change,
+        "modal_fields_video_type": modal_fields_video_type,
+        "video_picker_count": video_picker_count,
+        "video_picker_visible": video_picker_visible,
+        "video_picker_clicked": video_picker_clicked,
+        "video_picker_error": video_picker_error,
+        "after_video_picker_visible_text": after_video_picker_lines[-140:],
+        "video_picker_dialogs": video_picker_dialogs,
         "blocked_write_requests": blocked_requests[:40],
         "card_fields": [
             item for item in fields(page)
