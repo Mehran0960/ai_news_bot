@@ -290,6 +290,20 @@ def inspect_card_tab_read_only(page):
             break
 
     modal_fields_video_type=_card_modal_fields()
+    # A zero time can keep the Filo video chooser closed. Try a valid local start
+    # time (00:00:05) only in this temporary unsaved form.
+    time_inputs=page.locator(".add-card-modal .time-box input")
+    local_time_probe={"input_count":time_inputs.count(),"attempted":False,"values_before":[],"values_after":[],"error":None}
+    if local_time_probe["input_count"]==3:
+        local_time_probe["values_before"]=[time_inputs.nth(i).input_value() for i in range(3)]
+        try:
+            for index,value in enumerate(["0","0","5"]):
+                time_inputs.nth(index).fill(value)
+            local_time_probe["attempted"]=True
+            local_time_probe["values_after"]=[time_inputs.nth(i).input_value() for i in range(3)]
+        except Exception as error:
+            local_time_probe["error"]=type(error).__name__
+
     video_picker=page.locator("#openAddSuggestVideo")
     video_picker_count=video_picker.count()
     video_picker_visible=video_picker_count==1 and video_picker.is_visible()
@@ -445,6 +459,7 @@ def inspect_card_tab_read_only(page):
         "modal_fields_follow_type": modal_fields_follow_type,
         "video_type_change": video_type_change,
         "modal_fields_video_type": modal_fields_video_type,
+        "local_time_probe": local_time_probe,
         "video_picker_count": video_picker_count,
         "video_picker_visible": video_picker_visible,
         "video_picker_clicked": video_picker_clicked,
