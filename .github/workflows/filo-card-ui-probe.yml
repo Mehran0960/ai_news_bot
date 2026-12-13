@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - "affilio_radar/filo_single_video_edit_probe.py"
+      - "affilio_radar/test_filo_card_schema_probe.py"
       - ".github/workflows/filo-card-ui-probe.yml"
   workflow_dispatch:
 
@@ -36,8 +37,10 @@ jobs:
           python -m pip install "playwright>=1.48,<2"
           python -m playwright install --with-deps chromium
 
-      - name: Validate probe syntax
-        run: python -m py_compile affilio_radar/filo_single_video_edit_probe.py
+      - name: Validate probe syntax and test safe summaries
+        run: |
+          python -m py_compile affilio_radar/filo_single_video_edit_probe.py affilio_radar/test_filo_card_schema_probe.py
+          python -m unittest affilio_radar.test_filo_card_schema_probe
 
       - name: Inspect one existing video and its card tab only
         env:
