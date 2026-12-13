@@ -631,11 +631,42 @@ def main():
         print("FILO_UPLOAD_CARD_TAB_PROBE "+json.dumps(upload_card_probe,ensure_ascii=False))
 
         # Use a code returned by the authenticated account's own public-video list.
+        edit_api_events=[]
+        def record_edit_api_response(response):
+            parsed=urlparse(response.url)
+            if parsed.hostname not in {"ifilo.net","www.ifilo.net"} or parsed.path!="/api/v1/video/edit":
+                return
+            event={"method":response.request.method,"status":response.status}
+            try:
+                payload=response.json()
+                if isinstance(payload,dict):
+                    event["response_keys"]=list(payload.keys())[:30]
+                    data=payload.get("data",payload.get("d",payload))
+                    if isinstance(data,dict):
+                        event["data_keys"]=list(data.keys())[:40]
+                        event["has_title"]=bool(str(data.get("title") or "").strip())
+            except Exception:
+                event["json_readable"]=False
+            edit_api_events.append(event)
+        page.on("response",record_edit_api_response)
         edit_url=f"{FILO_ORIGIN}/video/edit?c={video_code}"
         page.goto(edit_url,wait_until="domcontentloaded",timeout=25000)
-        page.wait_for_timeout(700)
+        page.wait_for_timeout(1800)
+        edit_form_ready=False
+        try:
+            page.wait_for_function(
+                """() => {
+                  const el=document.querySelector('input[name="title"]');
+                  return Boolean(el && el.offsetParent!==null && String(el.value||'').trim());
+                }""",
+                timeout=8000,
+            )
+            edit_form_ready=True
+        except Exception:
+            pass
         form={"video_title":video_title[:160],"video_code":video_code,
               "url":page.url.split("?")[0],"title":page.title()[:160],
+              "edit_form_ready":edit_form_ready,"edit_api_events":edit_api_events[:10],
               "fields":fields(page),"controls":controls(page)[:120]}
         print("FILO_EDIT_PROBE_FORM "+json.dumps(form,ensure_ascii=False))
         card_probe=inspect_card_tab_read_only(page)
