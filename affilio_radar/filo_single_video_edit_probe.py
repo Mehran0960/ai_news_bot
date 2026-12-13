@@ -163,6 +163,46 @@ def inspect_card_tab_read_only(page):
         })).slice(0,3)"""
     )
     asset_probe=inspect_card_asset_scripts_read_only(page)
+
+    # Guard all write methods, plus suspicious GET endpoints that look like mutations.
+    blocked_requests=[]
+    def _block_card_writes(route):
+        request=route.request
+        method=str(request.method or "GET").upper()
+        request_path=urlparse(request.url).path
+        suspicious_get=(method=="GET" and "/api/" in request_path and
+                        re.search(r"(?:add|create|save|update|edit|delete|remove|store)",request_path,re.I))
+        if method not in {"GET","HEAD","OPTIONS"} or suspicious_get:
+            blocked_requests.append({"method":method,"path":request_path})
+            route.abort()
+        else:
+            route.continue_()
+    page.route("**/*",_block_card_writes)
+
+    add_button=page.locator("#addCardFollowBtn")
+    add_button_count=add_button.count()
+    add_button_clicked=False
+    add_button_error=None
+    if add_button_count==1 and add_button.is_visible() and add_button.is_enabled():
+        try:
+            add_button.click(timeout=5000)
+            add_button_clicked=True
+            page.wait_for_timeout(700)
+        except Exception as error:
+            add_button_error=type(error).__name__
+
+    after_click_body=page.locator("body").inner_text(timeout=5000)
+    after_click_lines=[line.strip() for line in after_click_body.splitlines() if line.strip()]
+    dialog_probe=page.locator(
+        '[role="dialog"],[role="menu"],[class*="modal"],[class*="Modal"],[class*="dialog"],[class*="Dialog"]'
+    ).evaluate_all(
+        """nodes => nodes.map(el => {
+          const r=el.getBoundingClientRect(),s=getComputedStyle(el);
+          return {tag:el.tagName.toLowerCase(),text:String(el.innerText||'').trim().replace(/\\s+/g,' ').slice(0,500),
+            visible:Boolean(r.width&&r.height)&&s.visibility!=='hidden'&&s.display!=='none',
+            className:String(el.className||'').slice(0,160)}
+        }).filter(x=>x.visible).slice(0,20)"""
+    )
     return {
         "detected": True,
         "opened": True,
@@ -177,6 +217,13 @@ def inspect_card_tab_read_only(page):
         ][:80],
         "card_button_details": button_details,
         "card_editor_assets": asset_probe,
+        "add_button_clicked": add_button_clicked,
+        "add_button_error": add_button_error,
+        "add_button_count": add_button_count,
+        "after_click_visible_text": after_click_lines[-100:],
+        "after_click_visible_controls": controls(page)[:160],
+        "dialogs": dialog_probe,
+        "blocked_write_requests": blocked_requests[:40],
         "card_fields": [
             item for item in fields(page)
             if item.get("type") in {"checkbox","radio"} or item.get("tag")=="select"
@@ -184,7 +231,7 @@ def inspect_card_tab_read_only(page):
         "read_only": True,
         "card_saved": False,
         "publish_clicked": False,
-        "add_card_button_clicked": False,
+        "save_button_clicked": False,
     }
 
 def first_state_video_url():
