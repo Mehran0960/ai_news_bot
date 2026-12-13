@@ -422,7 +422,16 @@ def inspect_card_tab_read_only(page):
     after_video_picker_lines=[line.strip() for line in after_video_picker_body.splitlines() if line.strip()]
     video_selector_count=page.locator(".video-modal").count()
     video_selector_visible=video_selector_count>0 and page.locator(".video-modal").first.is_visible()
-    video_selector_controls=page.locator(".video-modal button:visible, .video-modal input:visible, .video-modal [role='button']:visible").evaluate_all(
+    selector_overlay=page.locator(".modal-overlay").filter(has_text="ویدیوی موردنظرت رو انتخاب کن.")
+    selector_overlay_count=selector_overlay.count()
+    selector_overlay_visible=selector_overlay_count>0 and selector_overlay.first.is_visible()
+    successful_video_list=any(
+        event.get("path")=="/api/v1/my/videos" and event.get("event")=="response"
+        and 200<=int(event.get("status") or 0)<300 and int(event.get("item_count") or 0)>0
+        for event in picker_network_events
+    )
+    video_selector_visible=video_selector_visible or (selector_overlay_visible and successful_video_list)
+    video_selector_controls=selector_overlay.locator("button:visible, input:visible, [role='button']:visible").evaluate_all(
         """nodes => nodes.slice(0,60).map(el=>({
           tag:el.tagName.toLowerCase(),type:String(el.type||''),
           text:String(el.innerText||el.value||'').replace(/\\s+/g,' ').trim().slice(0,140),
@@ -514,6 +523,9 @@ def inspect_card_tab_read_only(page):
         "video_chooser_clicked": video_chooser_clicked,
         "video_selector_count": video_selector_count,
         "video_selector_visible": video_selector_visible,
+        "selector_overlay_count": selector_overlay_count,
+        "selector_overlay_visible": selector_overlay_visible,
+        "successful_video_list": successful_video_list,
         "video_selector_controls": video_selector_controls,
         "video_picker_error": video_picker_error,
         "video_panel_visible_before_toggle": video_panel_visible_before_toggle,
@@ -553,12 +565,53 @@ def first_state_video_url():
     raise RuntimeError("no_historical_filo_video_url_in_state")
 
 
+
+def account_video_rows(payload):
+    """Extract the account's own video rows from the Filo my/videos response."""
+    if isinstance(payload, list):
+        return [item for item in payload if isinstance(item, dict)]
+    if not isinstance(payload, dict):
+        return []
+    for key in ("data", "items", "videos", "rows", "list", "result"):
+        value = payload.get(key)
+        if isinstance(value, list):
+            rows = [item for item in value if isinstance(item, dict)]
+            if rows:
+                return rows
+        if isinstance(value, dict):
+            rows = account_video_rows(value)
+            if rows:
+                return rows
+    for value in payload.values():
+        if isinstance(value, list) and value and isinstance(value[0], dict):
+            return value
+    return []
+
+
+def select_account_video(page):
+    """Select an existing public video from the authenticated account, not stale local state."""
+    response = page.request.post(
+        FILO_ORIGIN + "/api/v1/my/videos",
+        data=json.dumps({"status": 1, "page": 1, "rowCount": 24, "title": ""}),
+        headers={"Accept": "application/json", "Content-Type": "application/json"},
+        timeout=20_000,
+    )
+    if response.status >= 400:
+        raise RuntimeError(f"account_video_list_http_{response.status}")
+    payload = response.json()
+    rows = account_video_rows(payload)
+    for row in rows:
+        code = str(row.get("video_code") or row.get("videoCode") or "").strip()
+        title = str(row.get("title") or "").strip()
+        if VIDEO_CODE_RE.fullmatch(code) and title:
+            return code, title, len(rows)
+    raise RuntimeError("no_public_account_video_in_my_videos_response")
+
 def main():
     username=os.environ.get("FILO_USER","").strip()
     password=os.environ.get("FILO_PASS","").strip()
     if not username or not password:
         raise SystemExit("FILO_CREDENTIALS_MISSING")
-    product_id,video_url=first_state_video_url()
     from playwright.sync_api import sync_playwright
     with sync_playwright() as p:
         browser=p.chromium.launch(headless=True)
@@ -566,6 +619,11 @@ def main():
         page=context.new_page()
         page.set_default_timeout(12000)
         _login(page,username,password)
+        video_code,video_title,account_video_count=select_account_video(page)
+        print("FILO_ACCOUNT_VIDEO_SELECTED "+json.dumps({
+            "video_code":video_code,"title":video_title[:160],
+            "account_video_count":account_video_count,"source":"authenticated_my_videos"
+        },ensure_ascii=False))
 
         # Inspect the normal upload page before selecting or uploading any media.
         page.goto(FILO_ORIGIN+FILO_UPLOAD_PATH,wait_until="domcontentloaded",timeout=25000)
@@ -584,16 +642,43 @@ def main():
         upload_card_probe=inspect_card_tab_read_only(page)
         print("FILO_UPLOAD_CARD_TAB_PROBE "+json.dumps(upload_card_probe,ensure_ascii=False))
 
-        # Use the known Filo edit route directly; the public watch page may not
-        # expose an edit control even when the account can edit the video.
-        video_code=video_url.rstrip("/").rsplit("/",1)[-1].split("?",1)[0]
-        if not VIDEO_CODE_RE.fullmatch(video_code):
-            raise RuntimeError("historical_video_code_invalid")
+        # Use a code returned by the authenticated account's own public-video list.
+        edit_api_events=[]
+        def record_edit_api_response(response):
+            parsed=urlparse(response.url)
+            if parsed.hostname not in {"ifilo.net","www.ifilo.net"} or parsed.path!="/api/v1/video/edit":
+                return
+            event={"method":response.request.method,"status":response.status}
+            try:
+                payload=response.json()
+                if isinstance(payload,dict):
+                    event["response_keys"]=list(payload.keys())[:30]
+                    data=payload.get("data",payload.get("d",payload))
+                    if isinstance(data,dict):
+                        event["data_keys"]=list(data.keys())[:40]
+                        event["has_title"]=bool(str(data.get("title") or "").strip())
+            except Exception:
+                event["json_readable"]=False
+            edit_api_events.append(event)
+        page.on("response",record_edit_api_response)
         edit_url=f"{FILO_ORIGIN}/video/edit?c={video_code}"
         page.goto(edit_url,wait_until="domcontentloaded",timeout=25000)
-        page.wait_for_timeout(700)
-        form={"product_id":product_id,"video_code":video_code,
+        page.wait_for_timeout(1800)
+        edit_form_ready=False
+        try:
+            page.wait_for_function(
+                """() => {
+                  const el=document.querySelector('input[name="title"]');
+                  return Boolean(el && el.offsetParent!==null && String(el.value||'').trim());
+                }""",
+                timeout=8000,
+            )
+            edit_form_ready=True
+        except Exception:
+            pass
+        form={"video_title":video_title[:160],"video_code":video_code,
               "url":page.url.split("?")[0],"title":page.title()[:160],
+              "edit_form_ready":edit_form_ready,"edit_api_events":edit_api_events[:10],
               "fields":fields(page),"controls":controls(page)[:120]}
         print("FILO_EDIT_PROBE_FORM "+json.dumps(form,ensure_ascii=False))
         card_probe=inspect_card_tab_read_only(page)
