@@ -263,9 +263,10 @@ def main() -> None:
             card = build_follow_card(start_seconds)
             updated = {**snapshot, "cards": [*snapshot["cards"], card], "jost_save_cards": True}
             write_guard["enabled"] = True
-            put_edit_model(page, updated)
-
             try:
+                # Include the write request itself in the guarded recovery block:
+                # a timeout or malformed response can happen after the server commits.
+                put_edit_model(page, updated)
                 verified_body, verified = read_edit_model(page, video_code)
                 if verified["cards"] != updated["cards"]:
                     raise AssertionError("saved_card_array_mismatch")
