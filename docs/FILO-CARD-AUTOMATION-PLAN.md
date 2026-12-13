@@ -5,7 +5,7 @@
 - The editor supports two card types: `f` (follow) and `v` (video).
 - Each card has `type`, `startTime` ([hours, minutes, seconds]), `data`, and `position`.
 - The editor caps a video at five cards and exposes a save operation through the video edit API.
-- Read-only probes confirmed the editor tab, card modal, and video selector. A controlled Goushibaaz follow-card pilot was saved and re-read successfully with metadata preserved and an encrypted rollback snapshot retained. OfferChin remains limited to its own fixed pilot until that transaction is independently verified.
+- Read-only probes confirmed the editor tab, card modal, and video selector. Controlled follow-card pilots in both Goushibaaz and OfferChin were saved and re-read successfully with metadata preserved and encrypted rollback snapshots retained. Both remain limited to their respective fixed pilot videos; broad rollout and video-card type v are still pending.
 
 ## Required execution order
 1. Confirm a unique video code and verify that the video is public and active.
