@@ -292,6 +292,73 @@ def inspect_card_tab_read_only(page):
     video_picker_visible=video_picker_count==1 and video_picker.is_visible()
     video_picker_clicked=False
     video_picker_error=None
+    picker_network_events=[]
+
+    def _record_picker_request(request):
+        parsed=urlparse(request.url)
+        if parsed.hostname not in {"ifilo.net","www.ifilo.net"}:
+            return
+        if request.resource_type not in {"xhr","fetch"}:
+            return
+        picker_network_events.append({
+            "event":"request","method":request.method,
+            "path":parsed.path,"resource_type":request.resource_type
+        })
+
+    def _record_picker_response(response):
+        parsed=urlparse(response.url)
+        if parsed.hostname not in {"ifilo.net","www.ifilo.net"}:
+            return
+        request=response.request
+        if request.resource_type not in {"xhr","fetch"}:
+            return
+        try:
+            headers=response.all_headers()
+            content_type=str(headers.get("content-type",""))
+        except Exception:
+            content_type=""
+        event={
+            "event":"response","method":request.method,
+            "path":parsed.path,"resource_type":request.resource_type,
+            "status":response.status,"content_type":content_type[:120]
+        }
+        if request.method.upper()=="GET" and "json" in content_type.lower():
+            try:
+                payload=json.loads(response.text())
+                if isinstance(payload,dict):
+                    event["json_keys"]=list(payload.keys())[:30]
+                    data=payload.get("data",payload.get("d",payload.get("items")))
+                    if isinstance(data,list):
+                        event["item_count"]=len(data)
+                        first=data[0] if data else None
+                    elif isinstance(data,dict):
+                        event["data_keys"]=list(data.keys())[:30]
+                        nested=next((v for v in data.values() if isinstance(v,list)),None)
+                        event["item_count"]=len(nested) if isinstance(nested,list) else None
+                        first=nested[0] if isinstance(nested,list) and nested else None
+                    else:
+                        first=None
+                    if isinstance(first,dict):
+                        event["first_item_keys"]=list(first.keys())[:30]
+                        event["first_item_preview"]={
+                            key:str(value)[:100] for key,value in first.items()
+                            if re.search(r"id|code|title|name|video",str(key),re.I)
+                        }
+                elif isinstance(payload,list):
+                    event["item_count"]=len(payload)
+                    if payload and isinstance(payload[0],dict):
+                        event["first_item_keys"]=list(payload[0].keys())[:30]
+                        event["first_item_preview"]={
+                            key:str(value)[:100] for key,value in payload[0].items()
+                            if re.search(r"id|code|title|name|video",str(key),re.I)
+                        }
+            except Exception:
+                event["json_parse"]="failed"
+        picker_network_events.append(event)
+
+    page.on("request",_record_picker_request)
+    page.on("response",_record_picker_response)
+
     if video_picker_visible and video_picker.is_enabled():
         try:
             video_picker.click(timeout=5000)
@@ -302,6 +369,20 @@ def inspect_card_tab_read_only(page):
     after_video_picker_body=page.locator("body").inner_text(timeout=5000)
     after_video_picker_lines=[line.strip() for line in after_video_picker_body.splitlines() if line.strip()]
     modal_fields_after_video_picker=_card_modal_fields()
+    video_picker_sections=page.locator(".add-card-modal").evaluate_all(
+        """roots => roots.slice(0,2).flatMap(root =>
+          ['.add-video-box','.suggest-set-card','.add-card-video-container','.chose-video','#myVideoCart','#text-content']
+            .flatMap(selector=>Array.from(root.querySelectorAll(selector)).slice(0,5).map(el=>{
+              const r=el.getBoundingClientRect(),s=getComputedStyle(el);
+              return {selector,tag:el.tagName.toLowerCase(),id:String(el.id||''),
+                className:String(el.className||'').slice(0,180),
+                text:String(el.innerText||'').trim().replace(/\\s+/g,' ').slice(0,700),
+                visible:Boolean(r.width&&r.height)&&s.visibility!=='hidden'&&s.display!=='none',
+                display:s.display,visibility:s.visibility,style:String(el.getAttribute('style')||''),
+                html:el.outerHTML.slice(0,6500)}
+            }))
+        )"""
+    )
     video_picker_dom=page.locator(".add-card-modal").evaluate_all(
         """roots => roots.slice(0,2).map(root => ({
           innerHTMLLength:String(root.innerHTML||'').length,
@@ -368,6 +449,8 @@ def inspect_card_tab_read_only(page):
         "after_video_picker_visible_text": after_video_picker_lines[-140:],
         "modal_fields_after_video_picker": modal_fields_after_video_picker,
         "video_picker_dom": video_picker_dom,
+        "video_picker_sections": video_picker_sections,
+        "picker_network_events": picker_network_events[:100],
         "video_picker_dialogs": video_picker_dialogs,
         "blocked_write_requests": blocked_requests[:40],
         "card_fields": [
