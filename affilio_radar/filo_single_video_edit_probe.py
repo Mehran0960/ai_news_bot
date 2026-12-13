@@ -229,6 +229,41 @@ def inspect_card_tab_read_only(page):
             className:String(el.className||'').slice(0,160)}
         }).filter(x=>x.visible).slice(0,25)"""
     )
+
+    def _card_modal_fields():
+        return page.locator(".add-card-modal").evaluate_all(
+            """roots => roots.slice(0,3).map(root => ({
+              text:String(root.innerText||'').trim().replace(/\\s+/g,' ').slice(0,1200),
+              fields:Array.from(root.querySelectorAll('input,select,textarea')).map((el,index)=>({
+                index,tag:el.tagName.toLowerCase(),type:String(el.type||''),id:String(el.id||''),
+                name:String(el.name||''),value:String(el.value||''),placeholder:String(el.placeholder||''),
+                visible:(()=>{const r=el.getBoundingClientRect(),s=getComputedStyle(el);return Boolean(r.width&&r.height)&&s.visibility!=='hidden'&&s.display!=='none'})(),
+                options:el.tagName.toLowerCase()==='select'?Array.from(el.options||[]).map(o=>({
+                  value:o.value,text:String(o.textContent||'').trim(),selected:Boolean(o.selected),disabled:Boolean(o.disabled)
+                })):[],
+                outerHTML:el.outerHTML.slice(0,1200)
+              })),
+              buttons:Array.from(root.querySelectorAll('button')).map((el,index)=>({
+                index,text:String(el.innerText||'').trim().replace(/\\s+/g,' '),
+                id:String(el.id||''),disabled:Boolean(el.disabled),outerHTML:el.outerHTML.slice(0,1000)
+              }))
+            }))"""
+        )
+
+    modal_fields_before_type_change=_card_modal_fields()
+    follow_type_change={"attempted":False,"changed":False,"error":None}
+    type_select=page.locator(".add-card-modal select").filter(
+        has=page.locator("option",has_text=re.compile(r"دنبال کردن"))
+    )
+    if type_select.count()==1:
+        follow_type_change["attempted"]=True
+        try:
+            type_select.select_option(label=re.compile(r"دنبال کردن"),timeout=5000)
+            follow_type_change["changed"]=True
+            page.wait_for_timeout(450)
+        except Exception as error:
+            follow_type_change["error"]=type(error).__name__
+    modal_fields_follow_type=_card_modal_fields()
     return {
         "detected": True,
         "opened": True,
@@ -255,6 +290,9 @@ def inspect_card_tab_read_only(page):
         "after_nested_add_visible_text": after_nested_lines[-120:],
         "after_nested_add_visible_controls": controls(page)[:180],
         "nested_dialogs": nested_dialog_probe,
+        "modal_fields_before_type_change": modal_fields_before_type_change,
+        "follow_type_change": follow_type_change,
+        "modal_fields_follow_type": modal_fields_follow_type,
         "blocked_write_requests": blocked_requests[:40],
         "card_fields": [
             item for item in fields(page)
