@@ -16,9 +16,16 @@ import time
 from pathlib import Path
 from urllib.parse import urlparse
 
-from playwright.sync_api import sync_playwright, TimeoutError as PlaywrightTimeoutError
-
-from filo_uploader import FILO_ORIGIN, FiloUploadError, _login, _title_matches
+from filo_uploader import (
+    FILO_ORIGIN,
+    FILO_DOWNLOADS_ENABLED_FLAG_LABELS,
+    FILO_REPUBLISH_REVENUE_ENABLED_FLAG_LABELS,
+    FiloUploadError,
+    _find_filo_checkbox_by_label,
+    _login,
+    _set_filo_checkbox_state,
+    _title_matches,
+)
 
 VIDEO_CODE_RE = re.compile(r"^[A-Za-z0-9_-]{5,40}$")
 VIDEO_EDIT_DETAILS_TAB_LABEL = "اطلاعات تکمیلی"
@@ -28,6 +35,8 @@ TARGET_FLAGS = {
     "madeForKids": False,
     "over18": False,
     "isMadeByMe": True,
+    "allowDownloads": True,
+    "canRepublish": True,
 }
 
 
@@ -168,6 +177,25 @@ def _set_active_flag(panel, checkbox_id: str, desired: bool) -> bool:
     return actual
 
 
+def _read_named_flag(panel, flag_name: str, label_variants: tuple[str, ...]) -> bool | None:
+    """Read one label-identified checkbox; never guess when the control is missing or ambiguous."""
+    try:
+        checkbox, _ = _find_filo_checkbox_by_label(panel, flag_name, label_variants)
+        return bool(checkbox.is_checked())
+    except FiloUploadError as exc:
+        print(f"FILO_HISTORICAL_FLAG_UNAVAILABLE flag={flag_name} error={exc.code}")
+        return None
+    except Exception as exc:
+        print(f"FILO_HISTORICAL_FLAG_UNAVAILABLE flag={flag_name} error={type(exc).__name__}")
+        return None
+
+
+def _set_named_flag(panel, flag_name: str, label_variants: tuple[str, ...], desired: bool) -> bool:
+    return _set_filo_checkbox_state(
+        panel, flag_name, label_variants, desired_checked=desired
+    )
+
+
 def _read_edit_flags(page, code: str) -> dict[str, object]:
     page.wait_for_function(
         """() => Boolean(
@@ -203,6 +231,8 @@ def _read_edit_flags(page, code: str) -> dict[str, object]:
         "over18": _read_active_flag(panel, "over18"),
         "isMadeByMe": _read_active_flag(panel, "isMadeByMe") if ownership_available else None,
         "ownership_available": ownership_available,
+        "allowDownloads": _read_named_flag(page, "downloads", FILO_DOWNLOADS_ENABLED_FLAG_LABELS),
+        "canRepublish": _read_named_flag(page, "can_republish", FILO_REPUBLISH_REVENUE_ENABLED_FLAG_LABELS),
     }
 
 
@@ -230,7 +260,7 @@ def _save_edit_form(page, panel) -> tuple[int | None, bool]:
             try:
                 confirm.wait_for(state="visible", timeout=1_500)
                 confirm.click()
-            except PlaywrightTimeoutError:
+            except Exception:
                 pass
 
         response = response_info.value
@@ -258,22 +288,30 @@ def repair_one_video(page, item: dict[str, str]) -> dict[str, object]:
 
     editable_targets = {
         key: expected for key, expected in TARGET_FLAGS.items()
-        if key != "isMadeByMe" or before["ownership_available"]
+        if before.get(key) is not None
+        and (key != "isMadeByMe" or before["ownership_available"])
     }
     changed = any(before[key] is not expected for key, expected in editable_targets.items())
     if not changed:
+        complete = all(before.get(key) is expected for key, expected in TARGET_FLAGS.items())
         return {
             "code": code,
             "title": before["title"],
-            "status": "already_correct" if before["ownership_available"] else "ownership_unavailable",
+            "status": "already_correct" if complete else "some_flags_unavailable",
             "before": before,
             "after": before,
-            "verified": bool(before["ownership_available"]),
+            "verified": complete,
+            "unavailable_flags": [key for key in TARGET_FLAGS if before.get(key) is None],
         }
 
     panel = _active_details_panel(page)
     for checkbox_id, expected in editable_targets.items():
-        _set_active_flag(panel, checkbox_id, expected)
+        if checkbox_id == "allowDownloads":
+            _set_named_flag(page, "downloads", FILO_DOWNLOADS_ENABLED_FLAG_LABELS, expected)
+        elif checkbox_id == "canRepublish":
+            _set_named_flag(page, "can_republish", FILO_REPUBLISH_REVENUE_ENABLED_FLAG_LABELS, expected)
+        else:
+            _set_active_flag(panel, checkbox_id, expected)
 
     response_status, response_observed = _save_edit_form(page, panel)
 
@@ -289,12 +327,19 @@ def repair_one_video(page, item: dict[str, str]) -> dict[str, object]:
         after["ownership_available"]
         and after["isMadeByMe"] is True
     )
-    verified = audience_verified and ownership_verified
+    downloads_verified = after.get("allowDownloads") is True
+    republish_verified = after.get("canRepublish") is True
+    verified = (
+        audience_verified and ownership_verified
+        and downloads_verified and republish_verified
+    )
 
     if response_observed and response_status is not None and not 200 <= response_status < 400 and not verified:
         status = "save_http_error"
     elif verified:
         status = "corrected_and_verified"
+    elif audience_verified and ownership_verified and (not downloads_verified or not republish_verified):
+        status = "core_flags_correct_additional_flags_unavailable"
     elif audience_verified and not after["ownership_available"]:
         status = "audience_corrected_ownership_unavailable"
     else:
@@ -309,6 +354,9 @@ def repair_one_video(page, item: dict[str, str]) -> dict[str, object]:
         "response_observed": response_observed,
         "audience_verified": audience_verified,
         "ownership_verified": ownership_verified,
+        "downloads_verified": downloads_verified,
+        "republish_verified": republish_verified,
+        "unavailable_flags": [key for key in TARGET_FLAGS if after.get(key) is None],
         "verified": verified,
     }
 
@@ -319,6 +367,12 @@ def main() -> int:
     parser.add_argument("--report", default="out/offerchin-filo-history-repair.json")
     parser.add_argument("--max-videos", type=int, default=2500)
     args = parser.parse_args()
+
+    try:
+        from playwright.sync_api import sync_playwright
+    except ImportError:
+        print("PLAYWRIGHT_NOT_INSTALLED", file=sys.stderr)
+        return 2
 
     username = os.environ.get("FILO_USER", "").strip()
     password = os.environ.get("FILO_PASS", "").strip()
@@ -346,9 +400,9 @@ def main() -> int:
         "note": (
             "No upload or publish operation is performed. Every unique Filo video ID "
             "recorded for OfferChin, including product and editorial deliveries, is "
-            "edited separately and reloaded to verify audience flags and, where Filo "
-            "exposes it, the self-produced flag. Native republished videos do not "
-            "expose that ownership control and are reported separately."
+            "edited separately and reloaded to verify all six requested flags where "
+            "the edit form exposes them. Missing or ambiguous controls are reported "
+            "as unverified; no upload or publish operation is performed."
         ),
     }
     try:
