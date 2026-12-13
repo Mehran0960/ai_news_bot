@@ -14,10 +14,12 @@ sys.path.insert(0,str(ROOT))
 from filo_uploader import FILO_ORIGIN,FILO_MY_VIDEOS_PATH,_login,_safe_video_links  # noqa: E402
 
 EDIT_WORDS=re.compile(r"ویرایش|edit|مدیریت|تنظیمات",re.I)
+CARD_TAB_PATTERN=re.compile(r"^(?:اضافه|افزودن)\s+کردن\s+کارت$",re.I)
+CARD_TERMS=re.compile(r"کارت|پیشنهاد|دنبال|follow|suggest",re.I)
 
 
 def controls(page):
-    return page.locator("a,button,[role='button'],input[type='button'],input[type='submit']").evaluate_all(
+    return page.locator("a,button,[role='tab'],[role='button'],input[type='button'],input[type='submit']").evaluate_all(
         """nodes => nodes.map((el,index) => {
           const r=el.getBoundingClientRect(),s=getComputedStyle(el);
           const visible=Boolean(r.width&&r.height)&&s.visibility!=='hidden'&&s.display!=='none';
@@ -40,6 +42,72 @@ def fields(page):
         })"""
     )
 
+
+
+def inspect_card_tab_read_only(page):
+    """Open only the explicit 'Add card' tab and inspect it; never add or save a card."""
+    visible = controls(page)
+    candidates = [
+        item for item in visible
+        if CARD_TAB_PATTERN.fullmatch(re.sub(r"\\s+", " ", str(item.get("text") or "")).strip())
+    ]
+    if len(candidates) != 1:
+        return {
+            "detected": bool(candidates),
+            "opened": False,
+            "reason": "card_tab_not_unique",
+            "candidate_count": len(candidates),
+            "card_related_controls": [
+                item for item in visible
+                if CARD_TERMS.search(" ".join([
+                    str(item.get("text") or ""), str(item.get("aria") or ""),
+                    str(item.get("title") or "")
+                ]))
+            ][:40],
+            "read_only": True,
+            "card_saved": False,
+        }
+
+    candidate = candidates[0]
+    selector = "a,button,[role='tab'],[role='button'],input[type='button'],input[type='submit']"
+    locator = page.locator(selector).nth(candidate["index"])
+    if not locator.is_visible() or not locator.is_enabled():
+        return {
+            "detected": True, "opened": False,
+            "reason": "card_tab_not_interactable",
+            "read_only": True, "card_saved": False,
+        }
+
+    locator.click()
+    page.wait_for_timeout(500)
+    body = page.locator("body").inner_text(timeout=5000)
+    card_lines = [
+        line.strip() for line in body.splitlines()
+        if line.strip() and CARD_TERMS.search(line)
+    ]
+    card_controls = [
+        item for item in controls(page)
+        if CARD_TERMS.search(" ".join([
+            str(item.get("text") or ""), str(item.get("aria") or ""),
+            str(item.get("title") or "")
+        ]))
+    ]
+    card_fields = [
+        item for item in fields(page)
+        if item.get("type") in {"checkbox", "radio"} or
+           item.get("tag") == "select"
+    ]
+    return {
+        "detected": True,
+        "opened": True,
+        "tab": candidate,
+        "card_related_text": card_lines[:80],
+        "card_related_controls": card_controls[:80],
+        "card_fields": card_fields[:40],
+        "read_only": True,
+        "card_saved": False,
+        "publish_clicked": False,
+    }
 
 def first_state_video_url():
     state_path=PROJECT_ROOT/"affilio_radar"/"state.json"
@@ -96,6 +164,8 @@ def main():
             form={"url":page.url.split("?")[0],"title":page.title()[:160],
                   "fields":fields(page),"controls":controls(page)[:120]}
             print("FILO_EDIT_PROBE_FORM "+json.dumps(form,ensure_ascii=False))
+            card_probe=inspect_card_tab_read_only(page)
+            print("FILO_CARD_TAB_PROBE "+json.dumps(card_probe,ensure_ascii=False))
         else:
             print("FILO_EDIT_PROBE_FORM "+json.dumps({
                 "opened":False,"reason":"no_unique_explicit_edit_control",
