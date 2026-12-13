@@ -1,0 +1,28 @@
+name: Validate OfferChin Filo Card Transaction Model
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - "affilio_radar/filo_card_transaction.py"
+      - "affilio_radar/test_filo_card_transaction.py"
+      - ".github/workflows/filo-card-transaction.yml"
+      - ".github/workflows/chatgpt-dispatch-bridge.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  model-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate syntax and run normalization tests
+        run: |
+          python -m py_compile affilio_radar/filo_card_transaction.py affilio_radar/test_filo_card_transaction.py
+          python -m unittest affilio_radar.test_filo_card_transaction

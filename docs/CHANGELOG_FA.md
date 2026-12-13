@@ -4411,3 +4411,37 @@ affilio_radar/editorial_publisher.py، affilio_radar/test_editorial_publisher.py
 **ریسک/بازگشت:** فقط دادهٔ مصنوعی در آزمون استفاده می‌شود؛ توکن OIDC در log یا artifact چاپ نمی‌شود. publisher، صف، cadence، state و تنظیمات انتشار دست‌نخورده هستند. بازگشت با revert کردن workflow/bridge و حذف Worker/KV اختصاصی ممکن است.
 
 **وضعیت:** در انتظار تکمیل validation و preflight واقعی OIDC؛ ذخیره کارت واقعی همچنان غیرفعال است تا backup و restore عملی تأیید شوند.
+
+
+## ۲۰۲۶-۱۲-۱۳ — مهاجرت storage پشتیبان از KV به D1
+
+**هدف:** جایگزینی KV پس از مشاهدهٔ مصرف‌شدن سقف روزانهٔ نوشتن در حساب Cloudflare.
+
+**تغییر/اقدام:** Worker همان endpoint، OIDC و رمزنگاری AES-GCM را حفظ می‌کند اما storage را به D1 اختصاصی با jurisdiction=EU منتقل می‌کند. جدول فقط شناسه، ciphertext و زمان ایجاد/انقضا را نگه می‌دارد؛ کلید در Worker Secret باقی می‌ماند. رکورد پس از ۷ روز منقضی می‌شود.
+
+**فایل‌ها/سامانه‌ها:** Cloudflare Worker filo-card-rollback-vault؛ D1 database filo-card-rollback-vault؛ workflow مستقل filo-card-transaction.yml؛ handbook.
+
+**آزمون و نتیجه:** preflight synthetic در هر دو مخزن پس از انتقال به D1 موفق شد: سلامت Worker، OIDC، ذخیره، بازیابی، مقایسهٔ دقیق و پاک‌سازی دادهٔ مصنوعی.
+
+**شواهد/شناسه:** Goushibaaz run #49150018361؛ OfferChin run #49150015870؛ D1 jurisdiction EU.
+
+**ریسک/بازگشت:** داده‌ها قبل از ذخیره با AES-GCM رمز می‌شوند و دسترسی فقط به workflow مشخص دو مخزن محدود است. هیچ‌یک از پایگاه‌های معاملاتی، publisher، صف، cadence یا state تغییر نکرده است.
+
+**وضعیت:** D1 فعال و preflight سبز؛ پشتیبان واقعی هنوز در انتظار اجرای backup-only است.
+
+
+## ۲۰۲۶-۱۲-۱۳ — آماده‌سازی پشتیبان‌گیری فقط‌خواندنی از ویدئوی واقعی آفرچین
+
+**هدف:** گرفتن پشتیبان رمزگذاری‌شده از مدل کامل یک ویدئوی منتشرشده، پیش از هر تغییر کارت.
+
+**تغییر/اقدام:** workflow مستقل filo-card-transaction.yml اکنون دو حالت دارد: preflight مصنوعی و backup-only. حالت backup-only فقط کد ویدئوی ثابت JViW1PF را می‌پذیرد، آن را در فهرست عمومی حساب احراز‌شده پیدا می‌کند، فرم ویرایش را فقط می‌خواند، مدل را نرمال‌سازی می‌کند و پشتیبان D1 رمزگذاری‌شده را می‌نویسد و بازیابی آن را با ورودی مقایسه می‌کند.
+
+**فایل‌ها/سامانه‌ها:** affilio_radar/filo_card_transaction.py؛ affilio_radar/test_filo_card_transaction.py؛ .github/workflows/filo-card-transaction.yml؛ .github/workflows/filo-card-transaction-tests.yml؛ .github/workflows/chatgpt-dispatch-bridge.yml.
+
+**آزمون و نتیجه:** تست‌های واحد مدل ردکردن ویدئوی قفل‌شده، کد/وضعیت نامعتبر، شناسهٔ مفقود و بیش از ۵ کارت را بررسی می‌کنند. preflight مصنوعی OIDC و round-trip رمزگذاری‌شده در هر دو مخزن موفق شده است. backup-only واقعی هنوز اجرا نشده است.
+
+**شواهد/شناسه:** PR پشتیبان‌گیری واقعی؛ ویدئوی allowlist شده JViW1PF؛ D1 jurisdiction EU.
+
+**ریسک/بازگشت:** این workflow هیچ درخواست PUT به فیلو ارسال نمی‌کند و هیچ کارت، metadata، انتشار یا حذف ویدئویی انجام نمی‌دهد. publisher، cadence، صف و state دست‌نخورده هستند.
+
+**وضعیت:** در انتظار CI و اجرای زندهٔ backup-only؛ ذخیره کارت واقعی ممنوع باقی می‌ماند.
