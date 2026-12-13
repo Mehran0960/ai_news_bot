@@ -548,18 +548,50 @@ def _ensure_filo_comments_enabled(page) -> bool:
         raise FiloUploadError("filo_flag_comments_could_not_enable") from exc
     return True
 
+FILO_DOWNLOADS_ENABLED_FLAG_LABELS = (
+    "اجازه بارگیری ویدیو",
+    "اجازه‌ی بارگیری ویدیو",
+    "اجازه بارگیری ویدئو",
+    "اجازه دانلود ویدیو",
+    "اجازه دانلود ویدئو",
+)
+
+FILO_REPUBLISH_REVENUE_ENABLED_FLAG_LABELS = (
+    "این ویدیو می‌تونه توسط بقیه مجدد منتشر بشه",
+    "این ویدئو می‌تواند توسط دیگران بازنشر شود",
+    "بازنشر توسط دیگران",
+    "بخشی از درآمد حاصل از ویدیوی جدید برای من",
+)
+
+
+def _ensure_filo_downloads_enabled(page) -> bool:
+    """Enable and verify user video downloads on OfferChin Filo uploads."""
+    return _set_filo_checkbox_state(
+        page, "downloads", FILO_DOWNLOADS_ENABLED_FLAG_LABELS, desired_checked=True
+    )
+
+
+def _ensure_filo_republish_revenue_enabled(page) -> bool:
+    """Enable and verify revenue-sharing republication on OfferChin Filo uploads."""
+    return _set_filo_checkbox_state(
+        page, "can_republish", FILO_REPUBLISH_REVENUE_ENABLED_FLAG_LABELS,
+        desired_checked=True,
+    )
+
 
 def _apply_filo_form_flags_best_effort(page) -> dict[str, bool | None]:
     """Apply all OfferChin checkbox preferences without holding the publication FIFO.
 
-    Required preferences: self-produced video checked; child-exclusive and under-18
-    restriction unchecked. Comments remain enabled. Each failure is isolated, logged,
-    and never prevents the final publish action.
+    Required preferences: comments, downloads, self-produced-video and revenue-sharing
+    republication checked; child-exclusive and under-18 restriction unchecked. Each
+    failure is isolated and logged; checkbox problems never block the publishing FIFO.
     """
     results: dict[str, bool | None] = _ensure_filo_audience_flags_disabled(page)
     for flag_name, setter, desired in (
         ("made_by_me", _ensure_filo_original_ownership_flag_enabled, True),
         ("comments", _ensure_filo_comments_enabled, True),
+        ("downloads", _ensure_filo_downloads_enabled, True),
+        ("can_republish", _ensure_filo_republish_revenue_enabled, True),
     ):
         try:
             setter(page)
@@ -588,6 +620,8 @@ def _apply_filo_form_flags_best_effort(page) -> dict[str, bool | None]:
         f"under18={'unchecked' if results.get('under18') is False else 'unverified'} "
         f"made_by_me={'checked' if results.get('made_by_me') is True else 'unverified'} "
         f"comments={'enabled' if results.get('comments') is True else 'unverified'} "
+        f"downloads={'enabled' if results.get('downloads') is True else 'unverified'} "
+        f"republish_revenue={'enabled' if results.get('can_republish') is True else 'unverified'} "
         "publish_will_continue=true"
     )
     return results
@@ -1160,9 +1194,10 @@ def upload_filo_video(
             if not re.search(r"\bselected\b", tile.get_attribute("class") or ""):
                 raise FiloUploadError("filo_thumbnail_not_selected")
 
-            # Strict gate: all requested ownership and audience flags must be verified
-            # before the publish boundary. Never submit an incorrectly marked video.
-            _apply_filo_form_flags_strict(page)
+            # Apply each requested checkbox independently. A missing or ambiguous
+            # optional control is logged, but must not hold the independent publishing
+            # queue; every identifiable checkbox is set and verified before submit.
+            _apply_filo_form_flags_best_effort(page)
 
             publish_button = _find_publish_button(page)
             if publish_button is None:
