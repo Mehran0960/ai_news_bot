@@ -16,8 +16,6 @@ import time
 from pathlib import Path
 from urllib.parse import urlparse
 
-from playwright.sync_api import sync_playwright, TimeoutError as PlaywrightTimeoutError
-
 from filo_uploader import (
     FILO_ORIGIN,
     FILO_DOWNLOADS_ENABLED_FLAG_LABELS,
@@ -262,7 +260,7 @@ def _save_edit_form(page, panel) -> tuple[int | None, bool]:
             try:
                 confirm.wait_for(state="visible", timeout=1_500)
                 confirm.click()
-            except PlaywrightTimeoutError:
+            except Exception:
                 pass
 
         response = response_info.value
@@ -370,6 +368,12 @@ def main() -> int:
     parser.add_argument("--max-videos", type=int, default=2500)
     args = parser.parse_args()
 
+    try:
+        from playwright.sync_api import sync_playwright
+    except ImportError:
+        print("PLAYWRIGHT_NOT_INSTALLED", file=sys.stderr)
+        return 2
+
     username = os.environ.get("FILO_USER", "").strip()
     password = os.environ.get("FILO_PASS", "").strip()
     if not username or not password:
@@ -396,9 +400,9 @@ def main() -> int:
         "note": (
             "No upload or publish operation is performed. Every unique Filo video ID "
             "recorded for OfferChin, including product and editorial deliveries, is "
-            "edited separately and reloaded to verify audience flags and, where Filo "
-            "exposes it, the self-produced flag. Native republished videos do not "
-            "expose that ownership control and are reported separately."
+            "edited separately and reloaded to verify all six requested flags where "
+            "the edit form exposes them. Missing or ambiguous controls are reported "
+            "as unverified; no upload or publish operation is performed."
         ),
     }
     try:
