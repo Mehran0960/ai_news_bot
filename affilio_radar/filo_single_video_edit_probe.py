@@ -205,7 +205,7 @@ def inspect_card_tab_read_only(page):
     )
 
     # Inspect the modal's nested "Add card" action under the same network write guard.
-    nested_add=page.locator("button").filter(has_text=re.compile(r"^\\s*اضافه کردن کارت\\s*$"))
+    nested_add=page.locator("button").filter(has_text=re.compile(r"^\s*اضافه کردن کارت\s*$"))
     nested_add_count=nested_add.count()
     nested_add_clicked=False
     nested_add_error=None
