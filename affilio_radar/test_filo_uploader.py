@@ -8,6 +8,8 @@ from filo_uploader import (
     _find_publish_button,
     _ensure_filo_audience_flags_disabled,
     _ensure_filo_comments_enabled,
+    _ensure_filo_downloads_enabled,
+    _ensure_filo_republish_revenue_enabled,
     _ensure_filo_original_ownership_flag_enabled,
     _apply_filo_form_flags_best_effort,
     _apply_filo_form_flags_strict,
@@ -484,6 +486,28 @@ class FiloUploaderUnitTests(unittest.TestCase):
         self.assertTrue(_read_filo_original_ownership_flag(page))
 
 
+    def test_offerchin_download_and_republish_flags_are_enabled(self):
+        page = Mock()
+        with patch("filo_uploader._set_filo_checkbox_state", return_value=True) as setter:
+            self.assertTrue(_ensure_filo_downloads_enabled(page))
+            setter.assert_called_once_with(
+                page, "downloads",
+                ("اجازه بارگیری ویدیو", "اجازه‌ی بارگیری ویدیو", "اجازه بارگیری ویدئو",
+                 "اجازه دانلود ویدیو", "اجازه دانلود ویدئو"),
+                desired_checked=True,
+            )
+            setter.reset_mock()
+            self.assertTrue(_ensure_filo_republish_revenue_enabled(page))
+            setter.assert_called_once_with(
+                page, "can_republish",
+                ("این ویدیو می‌تونه توسط بقیه مجدد منتشر بشه",
+                 "این ویدئو می‌تواند توسط دیگران بازنشر شود",
+                 "بازنشر توسط دیگران",
+                 "بخشی از درآمد حاصل از ویدیوی جدید برای من"),
+                desired_checked=True,
+            )
+
+
     def test_offerchin_comments_flag_is_checked_and_verified(self):
         page = Mock()
         locator = Mock()
@@ -552,7 +576,13 @@ class FiloUploaderUnitTests(unittest.TestCase):
         ), patch(
             "filo_uploader._ensure_filo_comments_enabled",
             side_effect=FiloUploadError("filo_flag_comments_not_unique"),
-        ) as comments_setter:
+        ) as comments_setter, patch(
+            "filo_uploader._ensure_filo_downloads_enabled",
+            side_effect=FiloUploadError("filo_flag_downloads_not_unique"),
+        ), patch(
+            "filo_uploader._ensure_filo_republish_revenue_enabled",
+            side_effect=FiloUploadError("filo_flag_can_republish_not_unique"),
+        ):
             result = _apply_filo_form_flags_best_effort(Mock())
 
         self.assertEqual(result, {
@@ -560,6 +590,8 @@ class FiloUploaderUnitTests(unittest.TestCase):
             "under18": False,
             "made_by_me": None,
             "comments": None,
+            "downloads": None,
+            "can_republish": None,
         })
         comments_setter.assert_called_once()
 
