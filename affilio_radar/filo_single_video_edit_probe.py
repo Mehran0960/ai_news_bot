@@ -7,6 +7,7 @@ import os
 import re
 import sys
 from pathlib import Path
+from urllib.parse import urljoin, urlparse
 
 ROOT=Path(__file__).resolve().parent
 PROJECT_ROOT=ROOT.parent
@@ -16,6 +17,11 @@ from filo_uploader import FILO_ORIGIN,FILO_UPLOAD_PATH,_login  # noqa: E402
 VIDEO_CODE_RE=re.compile(r"^[A-Za-z0-9_-]{5,40}$")
 CARD_TAB_PATTERN=re.compile(r"^(?:(?:اضافه|افزودن)\s+کردن\s+کارت|افزودن\s+کارت)$",re.I)
 CARD_TERMS=re.compile(r"کارت|پیشنهاد|دنبال|follow|suggest",re.I)
+CARD_ASSET_PATTERN=re.compile(
+    r"(?:(?:پیشنهاد|دنبال).{0,100}کارت|کارت.{0,100}(?:پیشنهاد|دنبال)|"
+    r"(?:video|end|follow|suggest)[\\w$-]{0,30}card|card[\\w$-]{0,30}(?:video|follow|suggest))",
+    re.I,
+)
 
 
 def controls(page):
@@ -42,6 +48,49 @@ def fields(page):
         })"""
     )
 
+
+
+def inspect_card_asset_scripts_read_only(page):
+    """Read same-origin JavaScript assets and return only card-related code snippets."""
+    sources = page.locator("script[src]").evaluate_all(
+        "nodes => nodes.map(node => node.src).filter(Boolean).slice(0, 30)"
+    )
+    snippets = []
+    matched_assets = []
+    checked = 0
+    for raw_url in sources:
+        url = urljoin(page.url, raw_url)
+        if urlparse(url).hostname not in {"ifilo.net", "www.ifilo.net"}:
+            continue
+        checked += 1
+        try:
+            response = page.request.get(url, timeout=8_000)
+            if not response.ok:
+                continue
+            source = response.text()
+        except Exception:
+            continue
+        matches = list(CARD_ASSET_PATTERN.finditer(source))
+        if not matches:
+            continue
+        matched_assets.append(url.split("?", 1)[0])
+        for match in matches[:5]:
+            start = max(0, match.start() - 140)
+            end = min(len(source), match.end() + 180)
+            snippet = re.sub(r"\\s+", " ", source[start:end]).strip()
+            if snippet and snippet not in snippets:
+                snippets.append(snippet)
+            if len(snippets) >= 30:
+                break
+        if len(snippets) >= 30:
+            break
+    return {
+        "script_sources_seen": len(sources),
+        "same_origin_scripts_checked": checked,
+        "matched_assets": matched_assets[:20],
+        "card_code_snippets": snippets[:30],
+        "read_only": True,
+    }
 
 def inspect_card_tab_read_only(page):
     """Open only the explicit 'Add card' tab and inspect it; never add or save a card."""
@@ -147,6 +196,8 @@ def main():
                          ]))
                      ][:60]}
         print("FILO_UPLOAD_FORM_PROBE "+json.dumps(upload_form,ensure_ascii=False))
+        upload_asset_probe=inspect_card_asset_scripts_read_only(page)
+        print("FILO_UPLOAD_ASSET_PROBE "+json.dumps(upload_asset_probe,ensure_ascii=False))
         upload_card_probe=inspect_card_tab_read_only(page)
         print("FILO_UPLOAD_CARD_TAB_PROBE "+json.dumps(upload_card_probe,ensure_ascii=False))
 
