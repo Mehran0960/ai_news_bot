@@ -193,15 +193,41 @@ def inspect_card_tab_read_only(page):
 
     after_click_body=page.locator("body").inner_text(timeout=5000)
     after_click_lines=[line.strip() for line in after_click_body.splitlines() if line.strip()]
-    dialog_probe=page.locator(
+    first_dialog_probe=page.locator(
         '[role="dialog"],[role="menu"],[class*="modal"],[class*="Modal"],[class*="dialog"],[class*="Dialog"]'
     ).evaluate_all(
         """nodes => nodes.map(el => {
           const r=el.getBoundingClientRect(),s=getComputedStyle(el);
-          return {tag:el.tagName.toLowerCase(),text:String(el.innerText||'').trim().replace(/\\s+/g,' ').slice(0,500),
+          return {tag:el.tagName.toLowerCase(),text:String(el.innerText||'').trim().replace(/\\s+/g,' ').slice(0,700),
             visible:Boolean(r.width&&r.height)&&s.visibility!=='hidden'&&s.display!=='none',
             className:String(el.className||'').slice(0,160)}
         }).filter(x=>x.visible).slice(0,20)"""
+    )
+
+    # Inspect the modal's nested "Add card" action under the same network write guard.
+    nested_add=page.locator("button").filter(has_text=re.compile(r"^\\s*اضافه کردن کارت\\s*$"))
+    nested_add_count=nested_add.count()
+    nested_add_clicked=False
+    nested_add_error=None
+    if nested_add_count==1 and nested_add.first.is_visible() and nested_add.first.is_enabled():
+        try:
+            nested_add.first.click(timeout=5000)
+            nested_add_clicked=True
+            page.wait_for_timeout(700)
+        except Exception as error:
+            nested_add_error=type(error).__name__
+
+    after_nested_body=page.locator("body").inner_text(timeout=5000)
+    after_nested_lines=[line.strip() for line in after_nested_body.splitlines() if line.strip()]
+    nested_dialog_probe=page.locator(
+        '[role="dialog"],[role="menu"],[class*="modal"],[class*="Modal"],[class*="dialog"],[class*="Dialog"]'
+    ).evaluate_all(
+        """nodes => nodes.map(el => {
+          const r=el.getBoundingClientRect(),s=getComputedStyle(el);
+          return {tag:el.tagName.toLowerCase(),text:String(el.innerText||'').trim().replace(/\\s+/g,' ').slice(0,900),
+            visible:Boolean(r.width&&r.height)&&s.visibility!=='hidden'&&s.display!=='none',
+            className:String(el.className||'').slice(0,160)}
+        }).filter(x=>x.visible).slice(0,25)"""
     )
     return {
         "detected": True,
@@ -222,7 +248,13 @@ def inspect_card_tab_read_only(page):
         "add_button_count": add_button_count,
         "after_click_visible_text": after_click_lines[-100:],
         "after_click_visible_controls": controls(page)[:160],
-        "dialogs": dialog_probe,
+        "dialogs": first_dialog_probe,
+        "nested_add_button_count": nested_add_count,
+        "nested_add_button_clicked": nested_add_clicked,
+        "nested_add_button_error": nested_add_error,
+        "after_nested_add_visible_text": after_nested_lines[-120:],
+        "after_nested_add_visible_controls": controls(page)[:180],
+        "nested_dialogs": nested_dialog_probe,
         "blocked_write_requests": blocked_requests[:40],
         "card_fields": [
             item for item in fields(page)
