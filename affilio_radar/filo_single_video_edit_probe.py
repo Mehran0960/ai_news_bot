@@ -175,7 +175,8 @@ def inspect_card_tab_read_only(page):
         request_path=urlparse(request.url).path
         suspicious_get=(method=="GET" and "/api/" in request_path and
                         re.search(r"(?:add|create|save|update|edit|delete|remove|store)",request_path,re.I))
-        if method not in {"GET","HEAD","OPTIONS"} or suspicious_get:
+        read_only_post = method == "POST" and request_path == "/api/v1/my/videos"
+        if (method not in {"GET","HEAD","OPTIONS"} and not read_only_post) or suspicious_get:
             blocked_requests.append({"method":method,"path":request_path})
             route.abort()
         else:
@@ -339,36 +340,55 @@ def inspect_card_tab_read_only(page):
             "path":parsed.path,"resource_type":request.resource_type,
             "status":response.status,"content_type":content_type[:120]
         }
-        if request.method.upper()=="GET" and "json" in content_type.lower():
+        if "json" in content_type.lower() and (
+            request.method.upper()=="GET" or parsed.path=="/api/v1/my/videos"
+        ):
             try:
                 payload=json.loads(response.text())
                 if isinstance(payload,dict):
                     event["json_keys"]=list(payload.keys())[:30]
-                    data=payload.get("data",payload.get("d",payload.get("items")))
+                    data=payload.get("data",payload.get("d",payload))
                     if isinstance(data,list):
-                        event["item_count"]=len(data)
-                        first=data[0] if data else None
+                        items=data
                     elif isinstance(data,dict):
                         event["data_keys"]=list(data.keys())[:30]
-                        nested=next((v for v in data.values() if isinstance(v,list)),None)
-                        event["item_count"]=len(nested) if isinstance(nested,list) else None
-                        first=nested[0] if isinstance(nested,list) and nested else None
+                        items=data.get("items")
+                        if not isinstance(items,list):
+                            items=next((v for v in data.values() if isinstance(v,list)),[])
                     else:
-                        first=None
-                    if isinstance(first,dict):
-                        event["first_item_keys"]=list(first.keys())[:30]
-                        event["first_item_preview"]={
-                            key:str(value)[:100] for key,value in first.items()
-                            if re.search(r"id|code|title|name|video",str(key),re.I)
+                        items=payload.get("items",[])
+                    if not isinstance(items,list):
+                        items=[]
+                    event["item_count"]=len(items)
+                    event["items_preview"]=[
+                        {
+                            "video_code":str(item.get("video_code") or item.get("videoCode") or "")[:60],
+                            "title":str(item.get("title") or "")[:180],
+                            "status_id":item.get("status_id"),
+                            "duration":item.get("duration"),
+                            "play_count":item.get("play_count"),
+                            "visit_count":item.get("visit_count"),
+                            "create_date":str(item.get("create_date") or item.get("create_time") or "")[:60],
                         }
+                        for item in items[:24] if isinstance(item,dict)
+                    ]
+                    event["has_more"]=data.get("has_more_load") if isinstance(data,dict) else payload.get("has_more_load")
+                    if items and isinstance(items[0],dict):
+                        event["first_item_keys"]=list(items[0].keys())[:30]
                 elif isinstance(payload,list):
                     event["item_count"]=len(payload)
-                    if payload and isinstance(payload[0],dict):
-                        event["first_item_keys"]=list(payload[0].keys())[:30]
-                        event["first_item_preview"]={
-                            key:str(value)[:100] for key,value in payload[0].items()
-                            if re.search(r"id|code|title|name|video",str(key),re.I)
+                    event["items_preview"]=[
+                        {
+                            "video_code":str(item.get("video_code") or item.get("videoCode") or "")[:60],
+                            "title":str(item.get("title") or "")[:180],
+                            "status_id":item.get("status_id"),
+                            "duration":item.get("duration"),
+                            "play_count":item.get("play_count"),
+                            "visit_count":item.get("visit_count"),
+                            "create_date":str(item.get("create_date") or item.get("create_time") or "")[:60],
                         }
+                        for item in payload[:24] if isinstance(item,dict)
+                    ]
             except Exception:
                 event["json_parse"]="failed"
         picker_network_events.append(event)
@@ -376,15 +396,39 @@ def inspect_card_tab_read_only(page):
     page.on("request",_record_picker_request)
     page.on("response",_record_picker_response)
 
-    if video_picker_visible and video_picker.is_enabled():
+    video_panel=page.locator(".add-video-box").first
+    video_panel_visible_before_toggle=video_panel.is_visible()
+    video_panel_toggle_clicked=False
+    if not video_panel_visible_before_toggle and video_picker_visible and video_picker.is_enabled():
         try:
             video_picker.click(timeout=5000)
             video_picker_clicked=True
-            page.wait_for_timeout(650)
+            video_panel_toggle_clicked=True
+            page.wait_for_timeout(400)
+        except Exception as error:
+            video_picker_error=type(error).__name__
+    video_panel_visible_after_toggle=video_panel.is_visible()
+    video_chooser=page.locator(".add-video-box:visible .chose-video:visible").first
+    video_chooser_count=video_chooser.count()
+    video_chooser_clicked=False
+    if video_chooser_count==1:
+        try:
+            video_chooser.click(timeout=5000)
+            video_chooser_clicked=True
+            page.wait_for_timeout(1100)
         except Exception as error:
             video_picker_error=type(error).__name__
     after_video_picker_body=page.locator("body").inner_text(timeout=5000)
     after_video_picker_lines=[line.strip() for line in after_video_picker_body.splitlines() if line.strip()]
+    video_selector_count=page.locator(".video-modal").count()
+    video_selector_visible=video_selector_count>0 and page.locator(".video-modal").first.is_visible()
+    video_selector_controls=page.locator(".video-modal button:visible, .video-modal input:visible, .video-modal [role='button']:visible").evaluate_all(
+        """nodes => nodes.slice(0,60).map(el=>({
+          tag:el.tagName.toLowerCase(),type:String(el.type||''),
+          text:String(el.innerText||el.value||'').replace(/\\s+/g,' ').trim().slice(0,140),
+          placeholder:String(el.placeholder||'').slice(0,100)
+        }))"""
+    )
     modal_fields_after_video_picker=_card_modal_fields()
     video_picker_sections=page.locator(".add-card-modal").evaluate_all(
         """roots => roots.slice(0,2).flatMap(root =>
@@ -464,6 +508,14 @@ def inspect_card_tab_read_only(page):
         "video_picker_visible": video_picker_visible,
         "video_picker_clicked": video_picker_clicked,
         "video_picker_error": video_picker_error,
+        "video_panel_visible_before_toggle": video_panel_visible_before_toggle,
+        "video_panel_toggle_clicked": video_panel_toggle_clicked,
+        "video_panel_visible_after_toggle": video_panel_visible_after_toggle,
+        "video_chooser_count": video_chooser_count,
+        "video_chooser_clicked": video_chooser_clicked,
+        "video_selector_count": video_selector_count,
+        "video_selector_visible": video_selector_visible,
+        "video_selector_controls": video_selector_controls,
         "after_video_picker_visible_text": after_video_picker_lines[-140:],
         "modal_fields_after_video_picker": modal_fields_after_video_picker,
         "video_picker_dom": video_picker_dom,
