@@ -4428,3 +4428,20 @@ affilio_radar/editorial_publisher.py، affilio_radar/test_editorial_publisher.py
 **ریسک/بازگشت:** ورودی‌ها به مخزن، ویدئو و زمان ثابت محدودند؛ backup رمزگذاری‌شده ۷ روز نگهداری می‌شود؛ rollback مدل کامل در صورت شکست verification تلاش می‌شود. publisher، cadence، صف و state انتشار تغییر نمی‌کنند.
 
 **وضعیت:** پایلوت محدود آمادهٔ اعتبارسنجی CI است؛ اجرای واقعی در انتظار ادغام و تکمیل آزمون‌هاست.
+
+
+## ۲۰۲۶-۱۲-۱۳ — افزودن تشخیص سلامت و خطای امن Vault برای پایلوت OfferChin
+
+**هدف:** تشخیص تفاوت خطای دسترسی به Worker با خطای اعتبارسنجی OIDC، بدون عبور از شرط backup پیش از ذخیره کارت.
+
+**تغییر/اقدام:** درخواست‌های Python به Vault اکنون User-Agent و Accept صریح دارند؛ پیش از تراکنش endpoint سلامت بررسی می‌شود؛ خطاهای HTTP فقط status، content type یا کد خطای allowlist شده را گزارش می‌کنند. در صورت شکست health یا backup، هیچ PUT انجام نمی‌شود.
+
+**فایل‌ها/سامانه‌ها:** affilio_radar/filo_card_apply_pilot.py؛ docs/OFFERCHIN_PROJECT_HANDBOOK_FA.md؛ docs/CHANGELOG_FA.md.
+
+**آزمون و نتیجه:** اجرای نخست OfferChin در run #49158153703 هنگام POST نسخه پشتیبان HTTP 403 گرفت و پیش از هر PUT متوقف شد؛ بنابراین ویدئو و کارت تغییر نکردند. آزمون مجدد پس از افزودن header و health check هنوز انجام نشده است.
+
+**شواهد/شناسه:** commit de0677de38f024709c301eb4c9def79a1aadd783؛ workflow run 49158153703؛ ویدئوی ثابت پایلوت QO6tdMI.
+
+**ریسک/بازگشت:** خطای backup باعث توقف امن می‌شود؛ هیچ fallback بدون backup وجود ندارد؛ rollback و تغییرات انتشار دست‌نخورده می‌مانند.
+
+**وضعیت:** در انتظار اعتبارسنجی مجدد ارتباط Vault.
