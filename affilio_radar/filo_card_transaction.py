@@ -8,12 +8,12 @@ import re
 import sys
 from pathlib import Path
 from urllib.parse import urlencode
-import requests
 
 ROOT = Path(__file__).resolve().parent
 PROJECT_ROOT = ROOT.parent
 sys.path.insert(0, str(ROOT))
-from filo_uploader import FILO_ORIGIN, FILO_UPLOAD_PATH, _login  # noqa: E402
+FILO_ORIGIN = "https://ifilo.net"
+FILO_UPLOAD_PATH = "/upload"
 
 VAULT_BASE = "https://filo-card-rollback-vault.m-hoseyni-6966.workers.dev"
 REPOSITORY = "Mehran0960/ai_news_bot"
@@ -114,6 +114,7 @@ def normalize_edit_response(payload, expected_code):
 
 
 def get_oidc_token():
+    import requests
     request_url = os.environ.get("ACTIONS_ID_TOKEN_REQUEST_URL", "")
     request_token = os.environ.get("ACTIONS_ID_TOKEN_REQUEST_TOKEN", "")
     if not request_url or not request_token:
@@ -133,6 +134,7 @@ def get_oidc_token():
 
 
 def backup_and_verify(snapshot, video_code):
+    import requests
     token = get_oidc_token()
     transaction_id = "pilot-" + video_code
     headers = {"Authorization": "Bearer " + token, "Content-Type": "application/json"}
@@ -168,6 +170,10 @@ def backup_and_verify(snapshot, video_code):
 
 
 def main():
+    from filo_uploader import FILO_ORIGIN as origin, FILO_UPLOAD_PATH as upload_path, _login  # noqa: E402
+    global FILO_ORIGIN, FILO_UPLOAD_PATH
+    FILO_ORIGIN = origin
+    FILO_UPLOAD_PATH = upload_path
     repository = os.environ.get("GITHUB_REPOSITORY", "")
     if repository != REPOSITORY:
         raise RuntimeError("repository_not_allowlisted")
