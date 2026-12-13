@@ -95,7 +95,12 @@ def normalize_metadata(model: dict) -> dict:
 
 def _http_json(url: str, method: str = "GET", headers: dict | None = None, payload: dict | None = None):
     data = json.dumps(payload, ensure_ascii=False).encode("utf-8") if payload is not None else None
-    request = urllib.request.Request(url, data=data, headers=headers or {}, method=method)
+    request_headers = {
+        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+        "Accept": "application/json",
+    }
+    request_headers.update(headers or {})
+    request = urllib.request.Request(url, data=data, headers=request_headers, method=method)
     try:
         with urllib.request.urlopen(request, timeout=25) as response:
             raw = response.read().decode("utf-8")
