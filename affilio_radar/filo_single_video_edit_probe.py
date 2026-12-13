@@ -19,7 +19,7 @@ CARD_TAB_PATTERN=re.compile(r"^(?:(?:اضافه|افزودن)\s+کردن\s+کا�
 CARD_TERMS=re.compile(r"کارت|پیشنهاد|دنبال|follow|suggest",re.I)
 CARD_ASSET_PATTERN=re.compile(
     r"(?:(?:پیشنهاد|دنبال).{0,100}کارت|کارت.{0,100}(?:پیشنهاد|دنبال)|"
-    r"(?:video|end|follow|suggest)[\\w$-]{0,30}card|card[\\w$-]{0,30}(?:video|follow|suggest))",
+    r"(?:video|end|follow|suggest)[\w$-]{0,30}card|card[\w$-]{0,30}(?:video|follow|suggest))",
     re.I,
 )
 
