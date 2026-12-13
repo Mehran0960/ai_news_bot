@@ -19,7 +19,8 @@ CARD_TAB_PATTERN=re.compile(r"^(?:(?:اضافه|افزودن)\s+کردن\s+کا�
 CARD_TERMS=re.compile(r"کارت|پیشنهاد|دنبال|follow|suggest",re.I)
 CARD_ASSET_PATTERN=re.compile(
     r"(?:(?:پیشنهاد|دنبال).{0,100}کارت|کارت.{0,100}(?:پیشنهاد|دنبال)|"
-    r"(?:video|end|follow|suggest)[\w$-]{0,30}card|card[\w$-]{0,30}(?:video|follow|suggest))",
+    r"(?:video|end|follow|suggest)[\w$-]{0,30}card|card[\w$-]{0,30}(?:video|follow|suggest)|"
+    r"add-video-box|openAddSuggestVideo|chose-video|suggest-set-card|setTimesuggestVido|deletCardRow)",
     re.I,
 )
 
@@ -60,7 +61,8 @@ def inspect_card_asset_scripts_read_only(page):
     checked = 0
     for raw_url in sources:
         url = urljoin(page.url, raw_url)
-        if urlparse(url).hostname not in {"ifilo.net", "www.ifilo.net"}:
+        host = urlparse(url).hostname or ""
+        if host not in {"ifilo.net", "www.ifilo.net"} and not host.endswith(".ifilo.net"):
             continue
         checked += 1
         try:
@@ -86,7 +88,8 @@ def inspect_card_asset_scripts_read_only(page):
             break
     return {
         "script_sources_seen": len(sources),
-        "same_origin_scripts_checked": checked,
+        "script_hosts": sorted({urlparse(urljoin(page.url, raw)).hostname or "" for raw in sources}),
+        "filo_subdomain_scripts_checked": checked,
         "matched_assets": matched_assets[:20],
         "card_code_snippets": snippets[:30],
         "read_only": True,
