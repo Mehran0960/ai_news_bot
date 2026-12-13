@@ -152,6 +152,17 @@ def inspect_card_tab_read_only(page):
     body=page.locator("body").inner_text(timeout=5000)
     card_lines=[line.strip() for line in body.splitlines()
                 if line.strip() and CARD_TERMS.search(line)]
+    button_details=page.locator("button").evaluate_all(
+        """nodes => nodes.filter(el =>
+            String(el.innerText||'').trim().replace(/\\s+/g,' ') === 'اضافه کردن کارت/پیشنهاد دنبال کردن'
+        ).map(el => ({
+            text:String(el.innerText||'').trim().replace(/\\s+/g,' '),
+            outerHTML:el.outerHTML.slice(0,2500),
+            attributes:Array.from(el.attributes||[]).map(a=>({name:a.name,value:a.value})),
+            parentHTML:String(el.parentElement&&el.parentElement.outerHTML||'').slice(0,4500)
+        })).slice(0,3)"""
+    )
+    asset_probe=inspect_card_asset_scripts_read_only(page)
     return {
         "detected": True,
         "opened": True,
@@ -164,6 +175,8 @@ def inspect_card_tab_read_only(page):
                 str(item.get("title") or "")
             ]))
         ][:80],
+        "card_button_details": button_details,
+        "card_editor_assets": asset_probe,
         "card_fields": [
             item for item in fields(page)
             if item.get("type") in {"checkbox","radio"} or item.get("tag")=="select"
@@ -171,6 +184,7 @@ def inspect_card_tab_read_only(page):
         "read_only": True,
         "card_saved": False,
         "publish_clicked": False,
+        "add_card_button_clicked": False,
     }
 
 def first_state_video_url():
