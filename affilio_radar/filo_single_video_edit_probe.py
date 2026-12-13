@@ -51,14 +51,93 @@ def fields(page):
 
 
 
+
+def extract_card_schema_hits(source, tokens, max_hits=14):
+    """Return bounded source windows around card construction, selection and save handlers."""
+    hits=[]
+    for token in tokens:
+        offset=0
+        while len(hits)<max_hits:
+            offset=source.find(token,offset)
+            if offset<0:
+                break
+            left=max(0,offset-1100)
+            right=min(len(source),offset+len(token)+2400)
+            hits.append({
+                "token":token,
+                "snippet":re.sub(r"\\s+"," ",source[left:right]).strip()[:3600],
+            })
+            offset+=len(token)
+        if len(hits)>=max_hits:
+            break
+    return hits
+
+
+def summarize_video_card_model(video):
+    """Expose only allowlisted card/model fields; never emit the full edit payload."""
+    if not isinstance(video,dict):
+        return None
+    cards=video.get("cards") if isinstance(video.get("cards"),list) else []
+    card_rows=[]
+    for card in cards[:5]:
+        if not isinstance(card,dict):
+            card_rows.append({"invalid_card_type":type(card).__name__})
+            continue
+        value=card.get("data")
+        data_summary=value
+        if isinstance(value,dict):
+            data_summary={
+                "keys":list(value.keys())[:40],
+                "video_code":str(value.get("video_code") or value.get("videoCode") or "")[:60],
+                "title":str(value.get("title") or "")[:180],
+            }
+        elif isinstance(value,str):
+            data_summary=value[:100]
+        else:
+            data_summary=None if value is None else type(value).__name__
+        card_rows.append({
+            "keys":list(card.keys())[:20],
+            "type":str(card.get("type") or ""),
+            "start_time":card.get("startTime") if isinstance(card.get("startTime"),list) else None,
+            "position":card.get("position"),
+            "data_type":"dict" if isinstance(value,dict) else type(value).__name__,
+            "data":data_summary,
+        })
+    return {
+        "video_keys":list(video.keys())[:80],
+        "video_code":str(video.get("video_code") or video.get("videoCode") or "")[:60],
+        "title":str(video.get("title") or "")[:180],
+        "duration":video.get("duration"),
+        "status_id":video.get("status_id"),
+        "card_count":len(cards) if isinstance(video.get("cards"),list) else None,
+        "cards":card_rows,
+        "jost_save_cards":video.get("jost_save_cards"),
+    }
+
+
 def inspect_card_asset_scripts_read_only(page):
     """Read same-origin JavaScript assets and return only card-related code snippets."""
-    sources = page.locator("script[src]").evaluate_all(
-        "nodes => nodes.map(node => node.src).filter(Boolean).slice(0, 30)"
+    sources = page.evaluate(
+        """() => Array.from(new Set(
+            performance.getEntriesByType('resource').map(entry => String(entry.name || ''))
+              .filter(url => {
+                try {
+                  const parsed = new URL(url);
+                  return parsed.hostname === 'ifilo.net' &&
+                    /\\.js(?:$|\\?)/i.test(parsed.pathname);
+                } catch { return false; }
+              })
+        )).slice(0, 60)"""
     )
     snippets = []
     matched_assets = []
+    schema_assets = []
     checked = 0
+    schema_patterns = [
+        "function Rt", "function Ht", "function Wt", "cards.push",
+        "startTime:[", "jost_save_cards", "axios({method:", 
+        "selectedVideo", "/api/v1/my/videos",
+    ]
     for raw_url in sources:
         url = urljoin(page.url, raw_url)
         host = urlparse(url).hostname or ""
@@ -73,7 +152,13 @@ def inspect_card_asset_scripts_read_only(page):
         except Exception:
             continue
         matches = list(CARD_ASSET_PATTERN.finditer(source))
-        if not matches:
+        pathname = urlparse(url).path
+        schema_hits = []
+        if re.search(r"(?:EditVideo-|VideoSelector-)", pathname, re.I):
+            schema_hits = extract_card_schema_hits(source, schema_patterns, max_hits=14)
+            if schema_hits:
+                schema_assets.append({"url": pathname, "schema_hits": schema_hits})
+        if not matches and not schema_hits:
             continue
         matched_assets.append(url.split("?", 1)[0])
         for match in matches[:5]:
@@ -84,14 +169,13 @@ def inspect_card_asset_scripts_read_only(page):
                 snippets.append(snippet)
             if len(snippets) >= 30:
                 break
-        if len(snippets) >= 30:
-            break
     return {
         "script_sources_seen": len(sources),
         "script_hosts": sorted({urlparse(urljoin(page.url, raw)).hostname or "" for raw in sources}),
         "filo_subdomain_scripts_checked": checked,
         "matched_assets": matched_assets[:20],
         "card_code_snippets": snippets[:30],
+        "schema_assets": schema_assets[:8],
         "read_only": True,
     }
 
@@ -656,7 +740,9 @@ def main():
                     data=payload.get("data",payload.get("d",payload))
                     if isinstance(data,dict):
                         event["data_keys"]=list(data.keys())[:40]
-                        event["has_title"]=bool(str(data.get("title") or "").strip())
+                        video=data.get("video") if isinstance(data.get("video"),dict) else payload.get("video")
+                        event["video_model"]=summarize_video_card_model(video)
+                        event["has_title"]=bool(str((video or {}).get("title") or data.get("title") or "").strip())
             except Exception:
                 event["json_readable"]=False
             edit_api_events.append(event)
