@@ -3943,7 +3943,7 @@ probe دیگر به اولین URL قدیمی ثبت‌شده در فایل وض
 
 برای جلوگیری از تغییر ناخواسته عنوان، توضیحات، تیک‌های انتشار یا سایر metadata، پیش از هر تراکنش کارت باید مدل کامل فرم ویرایش ویدئو در یک مخزن پشتیبان خصوصی و رمزگذاری‌شده ذخیره و قابلیت بازیابی آن تأیید شود.
 
-یک Worker مستقل Cloudflare با KV اختصاصی برای این کار ساخته شده است. رمزنگاری AES-GCM با کلید Worker Secret انجام می‌شود و دسترسی با GitHub OIDC کوتاه‌عمر محدود به مخازن مجاز، شاخه main، actor سرویس GitHub Actions، رویداد workflow_dispatch و workflow ثابت filo-card-transaction.yml است. رکوردهای پشتیبان پس از ۷ روز منقضی می‌شوند.
+یک Worker مستقل Cloudflare با D1 اختصاصی در ناحیهٔ EU برای این کار ساخته شده است. رمزنگاری AES-GCM با کلید Worker Secret انجام می‌شود و دسترسی با GitHub OIDC کوتاه‌عمر محدود به مخازن مجاز، شاخه main، actor سرویس GitHub Actions، رویداد workflow_dispatch و workflow ثابت filo-card-transaction.yml است. رکوردهای پشتیبان پس از ۷ روز منقضی می‌شوند.
 
 Workflow مستقل filo-card-transaction.yml در وضعیت فعلی فقط preflight مصنوعی را انجام می‌دهد: بررسی سلامت Worker، دریافت توکن OIDC، نوشتن/خواندن/حذف یک رکورد ساختگی و بررسی برابری کامل داده. هیچ credential فیلو خوانده نمی‌شود و هیچ ویدئو، کارت یا metadata تغییر نمی‌کند. این workflow کاملاً جدا از publisher و cadence است.
 
