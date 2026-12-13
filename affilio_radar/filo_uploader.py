@@ -639,6 +639,8 @@ def _apply_filo_form_flags_strict(page) -> dict[str, bool]:
     for flag_name, setter, desired in (
         ("made_by_me", _ensure_filo_original_ownership_flag_enabled, True),
         ("comments", _ensure_filo_comments_enabled, True),
+        ("downloads", _ensure_filo_downloads_enabled, True),
+        ("can_republish", _ensure_filo_republish_revenue_enabled, True),
     ):
         try:
             setter(page)
@@ -658,6 +660,10 @@ def _apply_filo_form_flags_strict(page) -> dict[str, bool]:
         errors.append("made_by_me:unverified")
     if results.get("comments") is not True:
         errors.append("comments:unverified")
+    if results.get("downloads") is not True:
+        errors.append("downloads:unverified")
+    if results.get("can_republish") is not True:
+        errors.append("can_republish:unverified")
 
     print(
         "FILO_FORM_FLAGS_STRICT_SUMMARY "
@@ -665,11 +671,16 @@ def _apply_filo_form_flags_strict(page) -> dict[str, bool]:
         f"under18={'unchecked' if results.get('under18') is False else 'unverified'} "
         f"made_by_me={'checked' if results.get('made_by_me') is True else 'unverified'} "
         f"comments={'enabled' if results.get('comments') is True else 'unverified'} "
+        f"downloads={'enabled' if results.get('downloads') is True else 'unverified'} "
+        f"republish_revenue={'enabled' if results.get('can_republish') is True else 'unverified'} "
         f"publish_blocked={str(bool(errors)).lower()}"
     )
     if errors:
         raise FiloUploadError("filo_form_flags_unverified:" + ",".join(errors)[:180])
-    return {"kids": False, "under18": False, "made_by_me": True, "comments": True}
+    return {
+        "kids": False, "under18": False, "made_by_me": True,
+        "comments": True, "downloads": True, "can_republish": True,
+    }
 
 def _login(page, username: str, password: str) -> None:
     from playwright.sync_api import TimeoutError as PlaywrightTimeoutError
