@@ -251,18 +251,21 @@ def inspect_card_tab_read_only(page):
         )
 
     modal_fields_before_type_change=_card_modal_fields()
-    follow_type_change={"attempted":False,"changed":False,"error":None}
-    type_select=page.locator(".add-card-modal select").filter(
-        has=page.locator("option",has_text=re.compile(r"دنبال کردن"))
-    )
-    if type_select.count()==1:
-        follow_type_change["attempted"]=True
-        try:
-            type_select.select_option(label=re.compile(r"دنبال کردن"),timeout=5000)
-            follow_type_change["changed"]=True
-            page.wait_for_timeout(450)
-        except Exception as error:
-            follow_type_change["error"]=type(error).__name__
+    follow_type_change={"attempted":False,"changed":False,"error":None,"select_index":None}
+    select_count=page.locator(".add-card-modal select").count()
+    for select_index in range(select_count):
+        candidate_select=page.locator(".add-card-modal select").nth(select_index)
+        option_texts=candidate_select.locator("option").all_text_contents()
+        if any("دنبال کردن" in str(label) for label in option_texts):
+            follow_type_change["attempted"]=True
+            follow_type_change["select_index"]=select_index
+            try:
+                candidate_select.select_option(label="دنبال کردن",timeout=5000)
+                follow_type_change["changed"]=True
+                page.wait_for_timeout(450)
+            except Exception as error:
+                follow_type_change["error"]=type(error).__name__
+            break
     modal_fields_follow_type=_card_modal_fields()
     return {
         "detected": True,
