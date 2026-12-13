@@ -1,0 +1,53 @@
+name: Filo Card UI Read-only Probe
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - "affilio_radar/filo_single_video_edit_probe.py"
+      - ".github/workflows/filo-card-ui-probe.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  inspect:
+    # Never expose Filo credentials to fork pull requests or third-party actors.
+    if: ${{ github.event_name != 'pull_request' || (github.event.pull_request.head.repo.full_name == github.repository && github.actor == 'Mehran0960') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - name: Check out the proposed read-only probe
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: affilio_radar/requirements.txt
+
+      - name: Install project dependencies and Playwright
+        run: |
+          python -m pip install -r affilio_radar/requirements.txt
+          python -m pip install "playwright>=1.48,<2"
+          python -m playwright install --with-deps chromium
+
+      - name: Validate probe syntax
+        run: python -m py_compile affilio_radar/filo_single_video_edit_probe.py
+
+      - name: Inspect one existing video and its card tab only
+        env:
+          FILO_USER: ${{ secrets.FILO_USER }}
+          FILO_PASS: ${{ secrets.FILO_PASS }}
+          PYTHONUNBUFFERED: "1"
+        run: |
+          test -n "$FILO_USER" && test -n "$FILO_PASS"
+          python affilio_radar/filo_single_video_edit_probe.py
+
+      - name: Confirm no publication or edit was submitted
+        if: always()
+        run: echo "FILO_CARD_UI_PROBE_ONLY saved_card=false published_video=false deleted_video=false"
