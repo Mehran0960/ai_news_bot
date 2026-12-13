@@ -301,6 +301,25 @@ def inspect_card_tab_read_only(page):
             video_picker_error=type(error).__name__
     after_video_picker_body=page.locator("body").inner_text(timeout=5000)
     after_video_picker_lines=[line.strip() for line in after_video_picker_body.splitlines() if line.strip()]
+    modal_fields_after_video_picker=_card_modal_fields()
+    video_picker_dom=page.locator(".add-card-modal").evaluate_all(
+        """roots => roots.slice(0,2).map(root => ({
+          innerHTMLLength:String(root.innerHTML||'').length,
+          classNames:Array.from(new Set(Array.from(root.querySelectorAll('*')).map(el=>String(el.className||'')).filter(Boolean))).slice(0,120),
+          ids:Array.from(root.querySelectorAll('[id]')).map(el=>({id:String(el.id),tag:el.tagName.toLowerCase(),text:String(el.innerText||'').trim().replace(/\\s+/g,' ').slice(0,180)})).slice(0,80),
+          textNodes:Array.from(root.querySelectorAll('div,span,p,li,label')).map(el=>{
+            const r=el.getBoundingClientRect(),s=getComputedStyle(el);
+            return {tag:el.tagName.toLowerCase(),className:String(el.className||'').slice(0,140),
+              text:String(el.innerText||'').trim().replace(/\\s+/g,' ').slice(0,260),
+              visible:Boolean(r.width&&r.height)&&s.visibility!=='hidden'&&s.display!=='none'}
+          }).filter(x=>x.visible && x.text).slice(-100),
+          pickerButton:(()=>{const el=root.querySelector('#openAddSuggestVideo');return el?{
+            html:el.outerHTML.slice(0,1500),
+            parent:el.parentElement?el.parentElement.outerHTML.slice(0,5000):'',
+            grandparent:el.parentElement&&el.parentElement.parentElement?el.parentElement.parentElement.outerHTML.slice(0,7000):''
+          }:null})()
+        }))"""
+    )
     video_picker_dialogs=page.locator(
         '[role="dialog"],[role="menu"],[class*="modal"],[class*="Modal"],[class*="dialog"],[class*="Dialog"],[class*="dropdown"],[class*="Dropdown"]'
     ).evaluate_all(
@@ -347,6 +366,8 @@ def inspect_card_tab_read_only(page):
         "video_picker_clicked": video_picker_clicked,
         "video_picker_error": video_picker_error,
         "after_video_picker_visible_text": after_video_picker_lines[-140:],
+        "modal_fields_after_video_picker": modal_fields_after_video_picker,
+        "video_picker_dom": video_picker_dom,
         "video_picker_dialogs": video_picker_dialogs,
         "blocked_write_requests": blocked_requests[:40],
         "card_fields": [
