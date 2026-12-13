@@ -4394,3 +4394,20 @@ affilio_radar/editorial_publisher.py، affilio_radar/test_editorial_publisher.py
 **ریسک/بازگشت:** فقط دادهٔ allowlist شده در گزارش می‌آید؛ payload کامل، کوکی و اطلاعات محرمانه ذخیره یا چاپ نمی‌شوند. workflow و کد انتشار، cadence، صف و state تغییر نکرده‌اند. بازگشت با revert همین تغییرات تشخیصی/مستنداتی ممکن است.
 
 **وضعیت:** ساختار سمت‌کاربر روشن‌تر شده است؛ ذخیرهٔ واقعی کارت هنوز غیرفعال است تا رفتار سمت‌سرور و روش بازگردانی بدون ریسک تأیید شود.
+
+
+## ۲۰۲۶-۱۲-۱۳ — افزودن preflight امن برای پشتیبان کارت‌های فیلو
+
+**هدف:** ایجاد مرحلهٔ مستقل برای آزمودن احراز هویت و round-trip رمزگذاری‌شده پیش از هر ذخیرهٔ کارت.
+
+**تغییر/اقدام:** Worker و KV خصوصی و مستقل Cloudflare برای پشتیبان‌های مدل کامل ویدئو افزوده شد. توکن کوتاه‌عمر OIDC با allowlist مخزن/workflow بررسی می‌شود؛ داده با AES-GCM و کلید Worker Secret رمزگذاری می‌شود و TTL هفت‌روزه دارد. Workflow مستقل فقط رکورد مصنوعی می‌نویسد، بازیابی می‌کند، با ورودی مقایسه می‌کند و حذف می‌کند.
+
+**فایل‌ها/سامانه‌ها:** .github/workflows/filo-card-transaction.yml؛ .github/workflows/chatgpt-dispatch-bridge.yml؛ docs/OFFERCHIN_PROJECT_HANDBOOK_FA.md؛ docs/CHANGELOG_FA.md؛ Cloudflare Worker filo-card-rollback-vault و KV namespace اختصاصی.
+
+**آزمون و نتیجه:** بررسی syntax و تست‌های PR اجرا می‌شوند. اجرای preflight پس از ادغام، health، احراز هویت OIDC و ذخیره/بازیابی/حذف رکورد ساختگی را کنترل می‌کند. در این workflow هیچ درخواست فیلو و هیچ تغییر ویدئو انجام نمی‌شود.
+
+**شواهد/شناسه:** PR #306؛ شاخهٔ feature/offerchin-card-vault-preflight-20261213؛ Worker مستقل با secret و KV binding.
+
+**ریسک/بازگشت:** فقط دادهٔ مصنوعی در آزمون استفاده می‌شود؛ توکن OIDC در log یا artifact چاپ نمی‌شود. publisher، صف، cadence، state و تنظیمات انتشار دست‌نخورده هستند. بازگشت با revert کردن workflow/bridge و حذف Worker/KV اختصاصی ممکن است.
+
+**وضعیت:** در انتظار تکمیل validation و preflight واقعی OIDC؛ ذخیره کارت واقعی همچنان غیرفعال است تا backup و restore عملی تأیید شوند.
