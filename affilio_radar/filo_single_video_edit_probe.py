@@ -11,7 +11,7 @@ from pathlib import Path
 ROOT=Path(__file__).resolve().parent
 PROJECT_ROOT=ROOT.parent
 sys.path.insert(0,str(ROOT))
-from filo_uploader import FILO_ORIGIN,_login  # noqa: E402
+from filo_uploader import FILO_ORIGIN,FILO_UPLOAD_PATH,_login  # noqa: E402
 
 VIDEO_CODE_RE=re.compile(r"^[A-Za-z0-9_-]{5,40}$")
 CARD_TAB_PATTERN=re.compile(r"^(?:(?:اضافه|افزودن)\s+کردن\s+کارت|افزودن\s+کارت)$",re.I)
@@ -134,6 +134,21 @@ def main():
         page=context.new_page()
         page.set_default_timeout(12000)
         _login(page,username,password)
+
+        # Inspect the normal upload page before selecting or uploading any media.
+        page.goto(FILO_ORIGIN+FILO_UPLOAD_PATH,wait_until="domcontentloaded",timeout=25000)
+        page.wait_for_timeout(700)
+        upload_form={"url":page.url.split("?")[0],"title":page.title()[:160],
+                     "card_related_controls":[
+                         item for item in controls(page)
+                         if CARD_TERMS.search(" ".join([
+                             str(item.get("text") or ""),str(item.get("aria") or ""),
+                             str(item.get("title") or "")
+                         ]))
+                     ][:60]}
+        print("FILO_UPLOAD_FORM_PROBE "+json.dumps(upload_form,ensure_ascii=False))
+        upload_card_probe=inspect_card_tab_read_only(page)
+        print("FILO_UPLOAD_CARD_TAB_PROBE "+json.dumps(upload_card_probe,ensure_ascii=False))
 
         # Use the known Filo edit route directly; the public watch page may not
         # expose an edit control even when the account can edit the video.
