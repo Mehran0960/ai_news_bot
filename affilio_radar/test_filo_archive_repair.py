@@ -22,6 +22,8 @@ class OfferChinHistoricalFiloRepairTests(unittest.TestCase):
                 "madeForKids": False,
                 "over18": False,
                 "isMadeByMe": True,
+                "allowDownloads": True,
+                "canRepublish": True,
             },
         )
 
