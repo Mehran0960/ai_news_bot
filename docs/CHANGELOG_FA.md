@@ -4445,3 +4445,20 @@ affilio_radar/editorial_publisher.py، affilio_radar/test_editorial_publisher.py
 **ریسک/بازگشت:** خطای backup باعث توقف امن می‌شود؛ هیچ fallback بدون backup وجود ندارد؛ rollback و تغییرات انتشار دست‌نخورده می‌مانند.
 
 **وضعیت:** در انتظار اعتبارسنجی مجدد ارتباط Vault.
+
+
+## ۲۰۲۶-۱۲-۱۳ — موفقیت پایلوت واقعی کارت دنبال‌کردن OfferChin
+
+**هدف:** تأیید ذخیره واقعی کارت native فیلو با حفظ کامل مدل ویدئو و امکان بازگردانی.
+
+**تغییر/اقدام:** روی ویدئوی عمومی QO6tdMI یک کارت دنبال‌کردن نوع f در ثانیهٔ ۵ ذخیره شد. پیش از PUT، مدل کامل فرم در Cloudflare Vault رمزگذاری و round-trip آن تأیید شد. پس از ذخیره، فرم مجدداً خوانده شد و کارت و metadata مقایسه شدند.
+
+**فایل‌ها/سامانه‌ها:** affilio_radar/filo_card_apply_pilot.py؛ .github/workflows/filo-card-transaction.yml؛ .github/workflows/chatgpt-dispatch-bridge.yml؛ Cloudflare Worker filo-card-rollback-vault؛ docs/OFFERCHIN_PROJECT_HANDBOOK_FA.md؛ docs/FILO-CARD-AUTOMATION-PLAN.md؛ docs/CHANGELOG_FA.md.
+
+**آزمون و نتیجه:** run 49158788953 با نتیجه saved_and_verified موفق شد؛ cardCount=1، metadataPreserved=true، encryptedBackupRetained=true، published=false و deleted=false. اجرای نخست run 49158153703 با HTTP 403 در مرحلهٔ backup متوقف شد و هیچ PUT انجام نداد. پس از اصلاح header/health check، اجرای دوم موفق شد. انتشارهای عادی Filo و Aparat نیز با موفقیت تکمیل شدند.
+
+**شواهد/شناسه:** PR #313؛ PR #315؛ issue #316؛ transaction ID offerchin-follow-49158788953-1؛ video code QO6tdMI.
+
+**ریسک/بازگشت:** backup رمزگذاری‌شده هفت روز نگه‌داری می‌شود. در صورت شکست verification، مدل کامل اولیه بازگردانی می‌شود. این پایلوت هیچ upload، publish، delete، queue یا cadence را تغییر نداد.
+
+**وضعیت:** پایلوت follow-card برای یک ویدئوی OfferChin موفق است؛ rollout عمومی و کارت‌های ویدئویی هنوز نیازمند مرحلهٔ مستقل هستند.
