@@ -43,13 +43,12 @@ def fields(page):
     )
 
 
-
 def inspect_card_tab_read_only(page):
     """Open only the explicit 'Add card' tab and inspect it; never add or save a card."""
     visible = controls(page)
     candidates = [
         item for item in visible
-        if CARD_TAB_PATTERN.fullmatch(re.sub(r"\\s+", " ", str(item.get("text") or "")).strip())
+        if CARD_TAB_PATTERN.fullmatch(re.sub(r"\s+", " ", str(item.get("text") or "")).strip())
     ]
     if len(candidates) != 1:
         return {
@@ -108,6 +107,7 @@ def inspect_card_tab_read_only(page):
         "card_saved": False,
         "publish_clicked": False,
     }
+
 
 def first_state_video_url():
     state_path=PROJECT_ROOT/"affilio_radar"/"state.json"
