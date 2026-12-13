@@ -233,8 +233,8 @@ def _read_edit_flags(page, code: str) -> dict[str, object]:
         "over18": _read_active_flag(panel, "over18"),
         "isMadeByMe": _read_active_flag(panel, "isMadeByMe") if ownership_available else None,
         "ownership_available": ownership_available,
-        "allowDownloads": _read_named_flag(panel, "downloads", FILO_DOWNLOADS_ENABLED_FLAG_LABELS),
-        "canRepublish": _read_named_flag(panel, "can_republish", FILO_REPUBLISH_REVENUE_ENABLED_FLAG_LABELS),
+        "allowDownloads": _read_named_flag(page, "downloads", FILO_DOWNLOADS_ENABLED_FLAG_LABELS),
+        "canRepublish": _read_named_flag(page, "can_republish", FILO_REPUBLISH_REVENUE_ENABLED_FLAG_LABELS),
     }
 
 
@@ -309,9 +309,9 @@ def repair_one_video(page, item: dict[str, str]) -> dict[str, object]:
     panel = _active_details_panel(page)
     for checkbox_id, expected in editable_targets.items():
         if checkbox_id == "allowDownloads":
-            _set_named_flag(panel, "downloads", FILO_DOWNLOADS_ENABLED_FLAG_LABELS, expected)
+            _set_named_flag(page, "downloads", FILO_DOWNLOADS_ENABLED_FLAG_LABELS, expected)
         elif checkbox_id == "canRepublish":
-            _set_named_flag(panel, "can_republish", FILO_REPUBLISH_REVENUE_ENABLED_FLAG_LABELS, expected)
+            _set_named_flag(page, "can_republish", FILO_REPUBLISH_REVENUE_ENABLED_FLAG_LABELS, expected)
         else:
             _set_active_flag(panel, checkbox_id, expected)
 
