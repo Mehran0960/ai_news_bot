@@ -4072,3 +4072,20 @@ affilio_radar/editorial_publisher.py، affilio_radar/test_editorial_publisher.py
 
 **وضعیت:** در انتظار اجرای CI.
 
+
+## ۲۰۲۶-۱۲-۱۳ — جداکردن وابستگی Playwright از import تست‌های تعمیر تاریخی
+
+**هدف:** امکان اجرای تست‌های واحد تعمیر آرشیو در CI سبک، بدون نصب مرورگر یا Playwright، در حالی که workflow واقعی تعمیر همچنان Playwright را نصب می‌کند.
+
+**تغییر/اقدام:** import مربوط به Playwright به نقطهٔ اجرای `main()` منتقل شد؛ ماژول تعمیر اکنون برای تست‌های pure قابل import است و در اجرای واقعی، نبود Playwright با پیام روشن و exit code غیرصفر گزارش می‌شود. توضیح artifact نیز به هر شش گزینهٔ هدف به‌روزرسانی شد.
+
+**فایل‌ها/سامانه‌ها:** `affilio_radar/repair_filo_past_video_flags.py`.
+
+**آزمون و نتیجه:** تست‌های CI پس از این commit دوباره اجرا می‌شوند؛ نتیجه در انتظار است.
+
+**شواهد/شناسه:** [PR #294](https://github.com/Mehran0960/ai_news_bot/pull/294).
+
+**ریسک/بازگشت:** مسیر اجرای workflow تعمیر همچنان Playwright را پیش از اجرای اسکریپت نصب می‌کند؛ فقط import زمان بارگذاری ماژول به تعویق افتاده است. بازگشت با revert همین commit ممکن است.
+
+**وضعیت:** اصلاح در شاخهٔ PR؛ در انتظار CI.
+
