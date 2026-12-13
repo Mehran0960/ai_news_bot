@@ -553,12 +553,53 @@ def first_state_video_url():
     raise RuntimeError("no_historical_filo_video_url_in_state")
 
 
+
+def account_video_rows(payload):
+    """Extract the account's own video rows from the Filo my/videos response."""
+    if isinstance(payload, list):
+        return [item for item in payload if isinstance(item, dict)]
+    if not isinstance(payload, dict):
+        return []
+    for key in ("data", "items", "videos", "rows", "list", "result"):
+        value = payload.get(key)
+        if isinstance(value, list):
+            rows = [item for item in value if isinstance(item, dict)]
+            if rows:
+                return rows
+        if isinstance(value, dict):
+            rows = account_video_rows(value)
+            if rows:
+                return rows
+    for value in payload.values():
+        if isinstance(value, list) and value and isinstance(value[0], dict):
+            return value
+    return []
+
+
+def select_account_video(page):
+    """Select an existing public video from the authenticated account, not stale local state."""
+    response = page.request.post(
+        FILO_ORIGIN + "/api/v1/my/videos",
+        data=json.dumps({"status": 1, "page": 1, "rowCount": 24, "title": ""}),
+        headers={"Accept": "application/json", "Content-Type": "application/json"},
+        timeout=20_000,
+    )
+    if response.status >= 400:
+        raise RuntimeError(f"account_video_list_http_{response.status}")
+    payload = response.json()
+    rows = account_video_rows(payload)
+    for row in rows:
+        code = str(row.get("video_code") or row.get("videoCode") or "").strip()
+        title = str(row.get("title") or "").strip()
+        if VIDEO_CODE_RE.fullmatch(code) and title:
+            return code, title, len(rows)
+    raise RuntimeError("no_public_account_video_in_my_videos_response")
+
 def main():
     username=os.environ.get("FILO_USER","").strip()
     password=os.environ.get("FILO_PASS","").strip()
     if not username or not password:
         raise SystemExit("FILO_CREDENTIALS_MISSING")
-    product_id,video_url=first_state_video_url()
     from playwright.sync_api import sync_playwright
     with sync_playwright() as p:
         browser=p.chromium.launch(headless=True)
@@ -566,6 +607,11 @@ def main():
         page=context.new_page()
         page.set_default_timeout(12000)
         _login(page,username,password)
+        video_code,video_title,account_video_count=select_account_video(page)
+        print("FILO_ACCOUNT_VIDEO_SELECTED "+json.dumps({
+            "video_code":video_code,"title":video_title[:160],
+            "account_video_count":account_video_count,"source":"authenticated_my_videos"
+        },ensure_ascii=False))
 
         # Inspect the normal upload page before selecting or uploading any media.
         page.goto(FILO_ORIGIN+FILO_UPLOAD_PATH,wait_until="domcontentloaded",timeout=25000)
@@ -584,11 +630,7 @@ def main():
         upload_card_probe=inspect_card_tab_read_only(page)
         print("FILO_UPLOAD_CARD_TAB_PROBE "+json.dumps(upload_card_probe,ensure_ascii=False))
 
-        # Use the known Filo edit route directly; the public watch page may not
-        # expose an edit control even when the account can edit the video.
-        video_code=video_url.rstrip("/").rsplit("/",1)[-1].split("?",1)[0]
-        if not VIDEO_CODE_RE.fullmatch(video_code):
-            raise RuntimeError("historical_video_code_invalid")
+        # Use a code returned by the authenticated account's own public-video list.
         edit_url=f"{FILO_ORIGIN}/video/edit?c={video_code}"
         page.goto(edit_url,wait_until="domcontentloaded",timeout=25000)
         page.wait_for_timeout(700)
