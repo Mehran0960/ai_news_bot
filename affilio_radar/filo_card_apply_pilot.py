@@ -111,7 +111,11 @@ def _http_json(url: str, method: str = "GET", headers: dict | None = None, paylo
             body = json.loads(raw)
         except Exception:
             body = {}
-        raise RuntimeError(f"http_{exc.code}") from None
+        worker_error = body.get("error") if isinstance(body, dict) else None
+        if isinstance(worker_error, str) and re.fullmatch(r"[a-zA-Z0-9_-]{1,80}", worker_error):
+            raise RuntimeError(f"http_{exc.code}_{worker_error}") from None
+        content_type = exc.headers.get_content_type() if exc.headers else "unknown"
+        raise RuntimeError(f"http_{exc.code}_{content_type}") from None
     except (URLError, TimeoutError):
         raise RuntimeError("network_request_failed") from None
 
@@ -204,6 +208,10 @@ def main() -> None:
     password = os.environ.get("FILO_PASS", "").strip()
     if not username or not password:
         raise RuntimeError("filo_credentials_missing")
+
+    health_status, health_body = _http_json(VAULT + "/health")
+    if health_status != 200 or health_body.get("ok") is not True:
+        raise RuntimeError("vault_health_unavailable")
 
     with sync_playwright() as playwright:
         browser = playwright.chromium.launch(headless=True)
