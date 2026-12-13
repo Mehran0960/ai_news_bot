@@ -87,7 +87,7 @@ def summarize_video_card_model(video):
         data_summary=value
         if isinstance(value,dict):
             data_summary={
-                "keys":list(value.keys())[:40],
+                "keys":[key for key in ("video_code","videoCode","title","duration","status_id","image_path") if key in value],
                 "video_code":str(value.get("video_code") or value.get("videoCode") or "")[:60],
                 "title":str(value.get("title") or "")[:180],
             }
@@ -96,7 +96,7 @@ def summarize_video_card_model(video):
         else:
             data_summary=None if value is None else type(value).__name__
         card_rows.append({
-            "keys":list(card.keys())[:20],
+            "keys":[key for key in ("type","startTime","data","position") if key in card],
             "type":str(card.get("type") or ""),
             "start_time":card.get("startTime") if isinstance(card.get("startTime"),list) else None,
             "position":card.get("position"),
@@ -104,7 +104,7 @@ def summarize_video_card_model(video):
             "data":data_summary,
         })
     return {
-        "video_keys":list(video.keys())[:80],
+        "video_keys":[key for key in ("video_code","videoCode","title","duration","status_id","cards","jost_save_cards") if key in video],
         "video_code":str(video.get("video_code") or video.get("videoCode") or "")[:60],
         "title":str(video.get("title") or "")[:180],
         "duration":video.get("duration"),
