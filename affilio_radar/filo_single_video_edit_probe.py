@@ -92,71 +92,86 @@ def inspect_card_asset_scripts_read_only(page):
         "read_only": True,
     }
 
-def inspect_card_tab_read_only(page):
-    """Open only the explicit 'Add card' tab and inspect it; never add or save a card."""
-    visible = controls(page)
-    candidates = [
-        item for item in visible
-        if CARD_TAB_PATTERN.fullmatch(re.sub(r"\s+", " ", str(item.get("text") or "")).strip())
-    ]
-    if len(candidates) != 1:
-        return {
-            "detected": bool(candidates),
-            "opened": False,
-            "reason": "card_tab_not_unique",
-            "candidate_count": len(candidates),
-            "card_related_controls": [
-                item for item in visible
-                if CARD_TERMS.search(" ".join([
-                    str(item.get("text") or ""), str(item.get("aria") or ""),
-                    str(item.get("title") or "")
-                ]))
-            ][:40],
-            "read_only": True,
-            "card_saved": False,
-        }
 
-    candidate = candidates[0]
-    selector = "a,button,[role='tab'],[role='button'],input[type='button'],input[type='submit']"
-    locator = page.locator(selector).nth(candidate["index"])
-    if not locator.is_visible() or not locator.is_enabled():
+def visible_exact_text_targets(page, labels):
+    """Find visible leaf-ish elements whose own rendered text exactly matches a label."""
+    return page.locator("body *").evaluate_all(
+        """(nodes, labels) => nodes.map((el,index) => {
+          const r=el.getBoundingClientRect(),s=getComputedStyle(el);
+          const visible=Boolean(r.width&&r.height)&&s.visibility!=='hidden'&&s.display!=='none';
+          const text=String(el.innerText||'').trim().replace(/\\s+/g,' ');
+          const childMatches=Array.from(el.children||[]).some(child =>
+            String(child.innerText||'').trim().replace(/\\s+/g,' ')===text);
+          return {index,tag:el.tagName.toLowerCase(),text,visible,childMatches,
+            role:String(el.getAttribute('role')||''),className:String(el.className||'').slice(0,120)};
+        }).filter(x=>x.visible && labels.includes(x.text) && !x.childMatches)""",
+        labels
+    )
+
+
+def inspect_card_tab_read_only(page):
+    """Navigate only the explicit details/card tabs and inspect; never save or publish."""
+    details_targets=visible_exact_text_targets(page, ["اطلاعات تکمیلی"])
+    if len(details_targets)==1:
+        target=details_targets[0]
+        page.locator("body *").nth(target["index"]).click()
+        page.wait_for_timeout(350)
+    elif len(details_targets)>1:
         return {
-            "detected": True, "opened": False,
-            "reason": "card_tab_not_interactable",
+            "detected": False, "opened": False,
+            "reason": "details_tab_not_unique",
+            "details_candidate_count": len(details_targets),
             "read_only": True, "card_saved": False,
         }
 
-    locator.click()
+    card_targets=visible_exact_text_targets(page, [
+        "اضافه کردن کارت", "افزودن کارت", "اضافه کردن کارت/پیشنهاد دنبال کردن"
+    ])
+    if len(card_targets)!=1:
+        body=page.locator("body").inner_text(timeout=5000)
+        related=[line.strip() for line in body.splitlines()
+                 if line.strip() and CARD_TERMS.search(line)]
+        return {
+            "detected": bool(card_targets),
+            "opened": False,
+            "reason": "card_tab_not_unique",
+            "candidate_count": len(card_targets),
+            "card_related_visible_text": related[:80],
+            "visible_tab_targets": visible_exact_text_targets(page, [
+                "ویرایش ویدیو", "ویرایش ویدئو", "اطلاعات تکمیلی",
+                "اضافه کردن کارت", "افزودن کارت"
+            ])[:40],
+            "read_only": True,
+            "card_saved": False,
+            "publish_clicked": False,
+        }
+
+    candidate=card_targets[0]
+    page.locator("body *").nth(candidate["index"]).click()
     page.wait_for_timeout(500)
-    body = page.locator("body").inner_text(timeout=5000)
-    card_lines = [
-        line.strip() for line in body.splitlines()
-        if line.strip() and CARD_TERMS.search(line)
-    ]
-    card_controls = [
-        item for item in controls(page)
-        if CARD_TERMS.search(" ".join([
-            str(item.get("text") or ""), str(item.get("aria") or ""),
-            str(item.get("title") or "")
-        ]))
-    ]
-    card_fields = [
-        item for item in fields(page)
-        if item.get("type") in {"checkbox", "radio"} or
-           item.get("tag") == "select"
-    ]
+    body=page.locator("body").inner_text(timeout=5000)
+    card_lines=[line.strip() for line in body.splitlines()
+                if line.strip() and CARD_TERMS.search(line)]
     return {
         "detected": True,
         "opened": True,
         "tab": candidate,
         "card_related_text": card_lines[:80],
-        "card_related_controls": card_controls[:80],
-        "card_fields": card_fields[:40],
+        "card_related_controls": [
+            item for item in controls(page)
+            if CARD_TERMS.search(" ".join([
+                str(item.get("text") or ""),str(item.get("aria") or ""),
+                str(item.get("title") or "")
+            ]))
+        ][:80],
+        "card_fields": [
+            item for item in fields(page)
+            if item.get("type") in {"checkbox","radio"} or item.get("tag")=="select"
+        ][:40],
         "read_only": True,
         "card_saved": False,
         "publish_clicked": False,
     }
-
 
 def first_state_video_url():
     state_path=PROJECT_ROOT/"affilio_radar"/"state.json"
