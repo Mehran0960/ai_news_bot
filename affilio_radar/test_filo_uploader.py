@@ -606,6 +606,12 @@ class FiloUploaderUnitTests(unittest.TestCase):
         ), patch(
             "filo_uploader._ensure_filo_comments_enabled",
             return_value=True,
+        ), patch(
+            "filo_uploader._ensure_filo_downloads_enabled",
+            return_value=True,
+        ), patch(
+            "filo_uploader._ensure_filo_republish_revenue_enabled",
+            return_value=True,
         ):
             result = _apply_filo_form_flags_strict(Mock())
 
@@ -614,6 +620,8 @@ class FiloUploaderUnitTests(unittest.TestCase):
             "under18": False,
             "made_by_me": True,
             "comments": True,
+            "downloads": True,
+            "can_republish": True,
         })
 
     def test_strict_flag_gate_blocks_submit_when_any_flag_is_unverified(self):
@@ -625,6 +633,12 @@ class FiloUploaderUnitTests(unittest.TestCase):
             return_value=True,
         ), patch(
             "filo_uploader._ensure_filo_comments_enabled",
+            return_value=True,
+        ), patch(
+            "filo_uploader._ensure_filo_downloads_enabled",
+            return_value=True,
+        ), patch(
+            "filo_uploader._ensure_filo_republish_revenue_enabled",
             return_value=True,
         ):
             with self.assertRaises(FiloUploadError) as caught:
