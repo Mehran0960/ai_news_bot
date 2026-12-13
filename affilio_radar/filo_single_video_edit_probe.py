@@ -291,14 +291,14 @@ def inspect_card_tab_read_only(page):
             break
 
     modal_fields_video_type=_card_modal_fields()
-    # A zero time can keep the Filo video chooser closed. Try a valid local start
-    # time (00:00:05) only in this temporary unsaved form.
+    # Use the smallest positive offset so short existing videos remain eligible.
+    # This is only a temporary unsaved form value in the read-only diagnostic.
     time_inputs=page.locator(".add-card-modal .time-box input")
     local_time_probe={"input_count":time_inputs.count(),"attempted":False,"values_before":[],"values_after":[],"error":None}
     if local_time_probe["input_count"]==3:
         local_time_probe["values_before"]=[time_inputs.nth(i).input_value() for i in range(3)]
         try:
-            for index,value in enumerate(["0","0","5"]):
+            for index,value in enumerate(["0","0","1"]):
                 time_inputs.nth(index).fill(value)
             local_time_probe["attempted"]=True
             local_time_probe["values_after"]=[time_inputs.nth(i).input_value() for i in range(3)]
@@ -507,6 +507,14 @@ def inspect_card_tab_read_only(page):
         "video_picker_count": video_picker_count,
         "video_picker_visible": video_picker_visible,
         "video_picker_clicked": video_picker_clicked,
+        "video_panel_visible_before_toggle": video_panel_visible_before_toggle,
+        "video_panel_toggle_clicked": video_panel_toggle_clicked,
+        "video_panel_visible_after_toggle": video_panel_visible_after_toggle,
+        "video_chooser_count": video_chooser_count,
+        "video_chooser_clicked": video_chooser_clicked,
+        "video_selector_count": video_selector_count,
+        "video_selector_visible": video_selector_visible,
+        "video_selector_controls": video_selector_controls,
         "video_picker_error": video_picker_error,
         "video_panel_visible_before_toggle": video_panel_visible_before_toggle,
         "video_panel_toggle_clicked": video_panel_toggle_clicked,
