@@ -4411,3 +4411,20 @@ affilio_radar/editorial_publisher.py، affilio_radar/test_editorial_publisher.py
 **ریسک/بازگشت:** فقط دادهٔ مصنوعی در آزمون استفاده می‌شود؛ توکن OIDC در log یا artifact چاپ نمی‌شود. publisher، صف، cadence، state و تنظیمات انتشار دست‌نخورده هستند. بازگشت با revert کردن workflow/bridge و حذف Worker/KV اختصاصی ممکن است.
 
 **وضعیت:** در انتظار تکمیل validation و preflight واقعی OIDC؛ ذخیره کارت واقعی همچنان غیرفعال است تا backup و restore عملی تأیید شوند.
+
+
+## ۲۰۲۶-۱۲-۱۳ — مهاجرت storage پشتیبان از KV به D1
+
+**هدف:** جایگزینی KV پس از مشاهدهٔ مصرف‌شدن سقف روزانهٔ نوشتن در حساب Cloudflare.
+
+**تغییر/اقدام:** Worker همان endpoint، OIDC و رمزنگاری AES-GCM را حفظ می‌کند اما storage را به D1 اختصاصی با jurisdiction=EU منتقل می‌کند. جدول فقط شناسه، ciphertext و زمان ایجاد/انقضا را نگه می‌دارد؛ کلید در Worker Secret باقی می‌ماند. رکورد پس از ۷ روز منقضی می‌شود.
+
+**فایل‌ها/سامانه‌ها:** Cloudflare Worker filo-card-rollback-vault؛ D1 database filo-card-rollback-vault؛ workflow مستقل filo-card-transaction.yml؛ handbook.
+
+**آزمون و نتیجه:** preflight synthetic در هر دو مخزن پس از انتقال به D1 موفق شد: سلامت Worker، OIDC، ذخیره، بازیابی، مقایسهٔ دقیق و پاک‌سازی دادهٔ مصنوعی.
+
+**شواهد/شناسه:** Goushibaaz run #49150018361؛ OfferChin run #49150015870؛ D1 jurisdiction EU.
+
+**ریسک/بازگشت:** داده‌ها قبل از ذخیره با AES-GCM رمز می‌شوند و دسترسی فقط به workflow مشخص دو مخزن محدود است. هیچ‌یک از پایگاه‌های معاملاتی، publisher، صف، cadence یا state تغییر نکرده است.
+
+**وضعیت:** D1 فعال و preflight سبز؛ پشتیبان واقعی هنوز در انتظار اجرای backup-only است.
