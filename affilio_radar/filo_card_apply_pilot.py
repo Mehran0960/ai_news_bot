@@ -202,6 +202,7 @@ def put_edit_model(page, payload: dict) -> None:
             "success_flag": body.get("s"),
             "error_code": body.get("code") or body.get("error_code"),
             "message": str(body.get("message") or body.get("msg") or body.get("error") or "")[:240],
+            "reason": str(body.get("r") or "")[:240],
             "response_keys": sorted(str(key) for key in body.keys())[:30],
         }
         raise RuntimeError("filo_edit_write_rejected:" + json.dumps(diagnostic, ensure_ascii=False))
