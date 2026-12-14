@@ -1,6 +1,7 @@
 {
-  "aparat_next_upload_at": null,
-  "editorial_channel_queue": [],
+  "emergency_continuity_expires_at": null,
+  "emergency_continuity_snapshot_sha256": null,
+  "product_publication_plan_cycle_id": "2026-12-14T13:21:22.408340+00:00",
   "editorial_video_queue": [
     {
       "content_id": "editorial:measure-room-size",
@@ -85,23 +86,25 @@
       "status": "partial"
     }
   ],
-  "emergency_continuity_active": false,
-  "emergency_continuity_baseline_completed_at": null,
-  "emergency_continuity_expires_at": null,
-  "emergency_continuity_snapshot_sha256": null,
-  "filo_login_verification_status": "verified",
-  "filo_login_verified_at": "2026-12-14T15:06:17.278368+00:00",
-  "filo_next_upload_at": null,
   "filo_upload_interval_policy_version": 3,
-  "generated_at": "2026-12-14T15:07:23.625728+00:00",
+  "emergency_continuity_active": false,
+  "youtube_uploads_paused_until": null,
+  "youtube_upload_pause_reason": null,
+  "aparat_next_upload_at": null,
+  "filo_next_upload_at": null,
+  "filo_login_verified_at": "2026-12-14T15:08:08.485609+00:00",
+  "youtube_next_upload_at": null,
+  "product_publication_interval_seconds": 2820.0,
+  "generated_at": "2026-12-14T15:08:10.942960+00:00",
   "last_channel_published_at": "2026-12-14T14:55:42.034260+00:00",
   "last_product_channel_published_at": "2026-12-14T14:55:42.034260+00:00",
-  "next_channel_content_due_at": "2026-12-14T15:36:42.034260+00:00",
-  "next_editorial_planning_at": "2026-11-18T03:07:19.173867+00:00",
+  "editorial_channel_queue": [],
+  "filo_login_verification_status": "verified",
   "pending_product_queue_count": 5,
   "product_publication_cadence_cycle_id": "2026-12-14T13:21:22.408340+00:00",
-  "product_publication_interval_seconds": 2820.0,
-  "product_publication_plan_cycle_id": "2026-12-14T13:21:22.408340+00:00",
+  "next_channel_content_due_at": "2026-12-14T15:36:42.034260+00:00",
+  "next_editorial_planning_at": "2026-11-18T03:07:19.173867+00:00",
+  "emergency_continuity_baseline_completed_at": null,
   "published": {
     "dkp-1132800": {
       "aparat_upload_status": "uploaded",
@@ -738,7 +741,5 @@
     }
   },
   "schema_version": 2,
-  "youtube_next_upload_at": null,
-  "youtube_upload_pause_reason": null,
-  "youtube_uploads_paused_until": null
+  "editorial_delivery_queue": {}
 }
