@@ -16,7 +16,8 @@ jobs:
       (
         github.event.issue.title == 'chatgpt-dispatch:filo-card-ui-probe' ||
         github.event.issue.title == 'chatgpt-dispatch:filo-card-vault-preflight' ||
-        github.event.issue.title == 'chatgpt-dispatch:filo-card-apply-follow'
+        github.event.issue.title == 'chatgpt-dispatch:filo-card-apply-follow' ||
+        github.event.issue.title == 'chatgpt-dispatch:filo-card-apply-auto'
       )
     runs-on: ubuntu-latest
     timeout-minutes: 3
