@@ -175,12 +175,12 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           if PYTHONPATH=affilio_radar python affilio_radar/filo_card_auto_apply.py --check-due; then
-            http_code="$(curl --silent --show-error --output /tmp/filo-card-dispatch.json --write-out '%{http_code}' \\
-              --request POST \\
-              --header "Authorization: Bearer $GH_TOKEN" \\
-              --header "Accept: application/vnd.github+json" \\
-              --header "X-GitHub-Api-Version: 2022-11-28" \\
-              "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/workflows/filo-card-transaction.yml/dispatches" \\
+            http_code="$(curl --silent --show-error --output /tmp/filo-card-dispatch.json --write-out '%{http_code}' \
+              --request POST \
+              --header "Authorization: Bearer $GH_TOKEN" \
+              --header "Accept: application/vnd.github+json" \
+              --header "X-GitHub-Api-Version: 2022-11-28" \
+              "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/workflows/filo-card-transaction.yml/dispatches" \
               --data '{"ref":"main","inputs":{"mode":"auto_apply"}}')"
             if [[ "$http_code" == "204" ]]; then
               echo "OFFERCHIN_POST_PUBLICATION_CARD_WORKFLOW_DISPATCHED"
