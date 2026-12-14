@@ -55,6 +55,8 @@ def normalize_text(value: Any) -> str:
     text = text.replace("ي", "ی").replace("ى", "ی").replace("ك", "ک")
     text = "".join(ch for ch in unicodedata.normalize("NFD", text)
                    if unicodedata.category(ch) != "Mn")
+    # NFD decomposes Persian "ئ" to Arabic yeh + hamza; normalize it again.
+    text = text.replace("ي", "ی").replace("ى", "ی").replace("ك", "ک")
     return re.sub(r"[^\w]+", " ", text, flags=re.UNICODE).strip()
 
 def tokens(value: Any) -> set[str]:
