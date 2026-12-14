@@ -3,8 +3,6 @@ name: ChatGPT Workflow Dispatch Bridge
 on:
   issues:
     types: [opened]
-  schedule:
-    - cron: "22,52 * * * *"
 
 permissions:
   actions: write
@@ -18,7 +16,8 @@ jobs:
       (
         github.event.issue.title == 'chatgpt-dispatch:filo-card-ui-probe' ||
         github.event.issue.title == 'chatgpt-dispatch:filo-card-vault-preflight' ||
-        github.event.issue.title == 'chatgpt-dispatch:filo-card-apply-follow'
+        github.event.issue.title == 'chatgpt-dispatch:filo-card-apply-follow' ||
+        github.event.issue.title == 'chatgpt-dispatch:filo-card-apply-auto'
       )
     runs-on: ubuntu-latest
     timeout-minutes: 3
@@ -42,6 +41,14 @@ jobs:
               WORKFLOW="filo-card-transaction.yml"
               MESSAGE="Accepted and dispatched the encrypted vault preflight. It uses synthetic data only and does not access or modify any Filo video."
               ;;
+            "chatgpt-dispatch:filo-card-apply-auto:filo-card-apply-auto")
+              WORKFLOW="filo-card-transaction.yml"
+              gh workflow run "$WORKFLOW" --repo "$GH_REPO" --ref main -f mode=apply_auto
+              MESSAGE="Accepted and dispatched one guarded automatic Filo card transaction. It selects one eligible OfferChin video, backs up metadata, verifies saved cards, and does not publish or delete videos."
+              gh issue comment "$ISSUE_NUMBER" --repo "$GH_REPO" --body "$MESSAGE"
+              gh issue close "$ISSUE_NUMBER" --repo "$GH_REPO"
+              exit 0
+              ;;
             "chatgpt-dispatch:filo-card-apply-follow:filo-card-apply-follow:QO6tdMI:5")
               WORKFLOW="filo-card-transaction.yml"
               gh workflow run "$WORKFLOW" --repo "$GH_REPO" --ref main -f mode=apply_follow -f video_code=QO6tdMI -f start_seconds=5
@@ -60,17 +67,3 @@ jobs:
           gh issue comment "$ISSUE_NUMBER" --repo "$GH_REPO" --body "$MESSAGE"
           gh issue close "$ISSUE_NUMBER" --repo "$GH_REPO"
 
-
-  scheduled-card-automation:
-    if: ${{ github.event_name == 'schedule' }}
-    runs-on: ubuntu-latest
-    timeout-minutes: 3
-    steps:
-      - name: Dispatch the isolated card transaction workflow
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          GH_REPO: ${{ github.repository }}
-        run: |
-          set -euo pipefail
-          gh workflow run filo-card-transaction.yml --repo "$GH_REPO" --ref main -f mode=apply_auto
-          echo "FILO_CARD_AUTO_WORKFLOW_DISPATCHED repository=$GH_REPO"
