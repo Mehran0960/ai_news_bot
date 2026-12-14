@@ -389,17 +389,27 @@ def run_auto_apply() -> None:
                     related_video = select_related_video(video, read_my_videos(page))
                     additions = build_auto_cards(snapshot, video, related_video)
                     if not additions:
+                        current_cards = snapshot.get("cards") or []
+                        has_follow = any(isinstance(card, dict) and card.get("type") == "f" for card in current_cards)
+                        has_video = any(isinstance(card, dict) and card.get("type") == "v" for card in current_cards)
+                        if has_follow and not has_video and related_video is None and int(video.get("duration") or 0) >= 24 and len(current_cards) < 5:
+                            card_state["deferred"][code] = {
+                                "checked_at": datetime.now(timezone.utc).isoformat(),
+                                "reason": "no_relevant_public_related_video_yet",
+                            }
+                            deferred_count += 1
+                            continue
                         card_state["processed"][code] = {
                             "status": "no_change_needed",
                             "processed_at": datetime.now(timezone.utc).isoformat(),
                             "product_id": target["product_id"],
-                            "reason": "follow_already_present_or_no_safe_card_available",
+                            "reason": "card_limit_or_all_available_cards_already_present",
                         }
                         card_state["deferred"].pop(code, None)
                         write_card_state(card_state)
                         print(json.dumps({
                             "result": "no_change_needed", "repository": REPOSITORY,
-                            "videoCode": code, "cardCount": len(snapshot.get("cards") or []),
+                            "videoCode": code, "cardCount": len(current_cards),
                         }))
                         return
 
