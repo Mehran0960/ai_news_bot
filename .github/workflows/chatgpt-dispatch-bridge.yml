@@ -62,14 +62,14 @@ jobs:
 
 
   scheduled-card-automation:
-    if: \${{ github.event_name == 'schedule' }}
+    if: ${{ github.event_name == 'schedule' }}
     runs-on: ubuntu-latest
     timeout-minutes: 3
     steps:
       - name: Dispatch the isolated card transaction workflow
         env:
-          GH_TOKEN: \${{ secrets.GITHUB_TOKEN }}
-          GH_REPO: \${{ github.repository }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
         run: |
           set -euo pipefail
           gh workflow run filo-card-transaction.yml --repo "$GH_REPO" --ref main -f mode=apply_auto
