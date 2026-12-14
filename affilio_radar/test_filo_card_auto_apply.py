@@ -3,7 +3,7 @@ import unittest
 from pathlib import Path
 
 from affilio_radar.filo_card_auto_apply import (
-    normalize_text, tokens, relevance, load_targets, choose_card_times,
+    normalize_text, tokens, relevance, load_targets, select_target_window, choose_card_times,
     to_start_time, free_position,
 )
 
@@ -24,6 +24,18 @@ class AutoCardTests(unittest.TestCase):
     def test_positions(self):
         self.assertEqual(free_position([{"position": 1}], 1), 0)
         self.assertEqual(free_position([{"position": i} for i in range(5)], 0), -1)
+
+    def test_target_window_rotates_archive_and_keeps_recent_hot(self):
+        records = [{"code": str(index), "at": 250 - index} for index in range(250)]
+        window_one = select_target_window(records, 1)
+        window_two = select_target_window(records, 2)
+        self.assertEqual(len(window_one), 120)
+        self.assertEqual([x["code"] for x in window_one[:24]], [str(i) for i in range(24)])
+        self.assertEqual([x["code"] for x in window_two[:24]], [str(i) for i in range(24)])
+        self.assertNotEqual(
+            [x["code"] for x in window_one[24:]],
+            [x["code"] for x in window_two[24:]],
+        )
 
     def test_load_targets_only_approved_status_and_codes(self):
         payload = {
