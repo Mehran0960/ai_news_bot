@@ -1,6 +1,15 @@
 name: OfferChin Filo Card Transaction with Encrypted Rollback
 
 on:
+  pull_request:
+    paths:
+      - "affilio_radar/filo_card_auto_apply.py"
+      - "affilio_radar/test_filo_card_auto_apply.py"
+      - ".github/workflows/filo-card-transaction.yml"
+      - ".github/workflows/filo-video-upload.yml"
+      - "docs/FILO-CARD-AUTOMATION-PLAN.md"
+      - "docs/CHANGELOG_FA.md"
+      - "docs/OFFERCHIN_PROJECT_HANDBOOK_FA.md"
   workflow_dispatch:
     inputs:
       mode:
@@ -25,6 +34,28 @@ permissions:
   id-token: write
 
 jobs:
+  validate-auto-apply:
+    if: github.event_name == 'pull_request'
+    permissions:
+      contents: read
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - name: Check out pull request
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install project dependencies
+        run: |
+          python -m pip install -r affilio_radar/requirements.txt
+          python -m pip install "playwright>=1.48,<2"
+      - name: Validate automatic card logic
+        run: |
+          python -m py_compile affilio_radar/filo_card_auto_apply.py
+          PYTHONPATH=affilio_radar python -m unittest -v test_filo_card_auto_apply
+
   vault-preflight:
     if: ${{ inputs.mode == 'preflight' }}
     runs-on: ubuntu-latest
