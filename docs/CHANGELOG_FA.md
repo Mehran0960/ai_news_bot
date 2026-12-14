@@ -4465,6 +4465,8 @@ affilio_radar/editorial_publisher.py، affilio_radar/test_editorial_publisher.py
 
 ## ۲۰۲۶-۱۲-۱۴ — آماده‌سازی درج خودکار و ایمن کارت‌های فیلو پس از انتشار در آفرچین
 
+**هدف:** افزودن کارت‌های پیشنهاد دنبال‌کردن و ویدئوی مرتبط به ویدئوهای محصول پس از تأیید عمومی‌شدن در فیلو، بدون ایجاد وابستگی در مسیر آپلود یا اختلال در زمان‌بندی انتشار.
+
 **تغییر/اقدام:** اسکریپت مستقل affilio_radar/filo_card_auto_apply.py و چهار آزمون واحد برای فیلتر وضعیت/تاریخ، تطبیق موضوعی، ترتیب کارت و تأیید دادهٔ ذخیره‌شده اضافه شدند. Workflow آپلود فیلو پس از موفقیت پردازش صف محصول و ذخیرهٔ state.json، workflow مستقل filo-card-transaction.yml را با حالت auto_apply فراخوانی می‌کند. dispatch غیرمسدودکننده است و شکست کارت نتیجهٔ آپلود را تغییر نمی‌دهد.
 
 **فایل‌ها/سامانه‌ها:** affilio_radar/filo_card_auto_apply.py؛ affilio_radar/test_filo_card_auto_apply.py؛ .github/workflows/filo-video-upload.yml؛ .github/workflows/filo-card-transaction.yml؛ affilio_radar/filo_card_automation_state.json؛ docs/FILO-CARD-AUTOMATION-PLAN.md؛ docs/OFFERCHIN_PROJECT_HANDBOOK_FA.md؛ docs/CHANGELOG_FA.md؛ Cloudflare Worker filo-card-rollback-vault.
