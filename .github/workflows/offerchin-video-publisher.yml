@@ -6,6 +6,7 @@ on:
   workflow_dispatch:
 
 permissions:
+  actions: write
   contents: write
 
 concurrency:
@@ -122,6 +123,7 @@ jobs:
           APARAT_CATEGORY_ID: ${{ vars.APARAT_CATEGORY_ID || '5' }}
           FILO_USER: ${{ secrets.FILO_USER }}
           FILO_PASS: ${{ secrets.FILO_PASS }}
+          GITHUB_TOKEN: ${{ github.token }}
           OFFERCHIN_EDITORIAL_MAX_ATTEMPTS: "3"
           OFFERCHIN_EDITORIAL_PUBLISH_ENABLED: "true"
           PYTHONUNBUFFERED: "1"
@@ -149,6 +151,7 @@ jobs:
           APARAT_CATEGORY_ID: ${{ vars.APARAT_CATEGORY_ID || '5' }}
           FILO_USER: ${{ secrets.FILO_USER }}
           FILO_PASS: ${{ secrets.FILO_PASS }}
+          GITHUB_TOKEN: ${{ github.token }}
           # Product and editorial YouTube uploads share this global 8h15m scheduler.
           AFFILIO_YOUTUBE_UPLOAD_INTERVAL_HOURS: "8.25"
           AFFILIO_APARAT_UPLOAD_INTERVAL_HOURS: "0"
