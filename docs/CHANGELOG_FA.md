@@ -4496,3 +4496,19 @@ affilio_radar/editorial_publisher.py، affilio_radar/test_editorial_publisher.py
 **ریسک/بازگشت:** فقط پنجرهٔ اسکن تغییر کرده است؛ فیلترهای public/editable، تطبیق موضوعی، Vault backup، verification و rollback بدون تغییر باقی می‌مانند. بازگشت با revert همین تغییر ممکن است.
 
 **وضعیت:** تغییر در PR باز و در انتظار CI.
+
+## ۲۰۲۶-۱۲-۱۴ — پوشش رسیدهای Filo تحریریه در rollout کارت‌های آفرچین
+
+**هدف:** اطمینان از اینکه ویدئوهای تحریریهٔ OfferChin نیز در آینده مشمول کارت‌های پیشنهاد دنبال‌کردن و ویدئوی مرتبط شوند، بدون اشتباه‌گرفتن وضعیت pending یا بررسی دستی با انتشار عمومی.
+
+**تغییر/اقدام:** اسکریپت کارت‌گذاری اکنون علاوه بر رکوردهای محصول در published، تاریخچهٔ editorial_delivery_history را نیز می‌خواند؛ اما فقط زمانی که رسید مقصد Filo وضعیت دقیق sent و شناسهٔ معتبر ویدئو داشته باشد. رکوردهای manual_review، pending، retry، نتیجهٔ نامعلوم و لینک بدون receipt تأییدشده رد می‌شوند. هدف پس از انتخاب، همچنان از خود فیلو از نظر کد، عنوان، عمومی‌بودن و بازبودن فرم ویرایش دوباره بررسی می‌شود.
+
+**فایل‌ها/سامانه‌ها:** affilio_radar/filo_card_auto_apply.py؛ affilio_radar/test_filo_card_auto_apply.py؛ docs/FILO-CARD-AUTOMATION-PLAN.md؛ docs/OFFERCHIN_PROJECT_HANDBOOK_FA.md؛ docs/CHANGELOG_FA.md؛ affilio_radar/editorial_publisher.py؛ affilio_radar/editorial_content.py.
+
+**آزمون و نتیجه:** آزمون واحد جدید شامل رسید editorial با وضعیت sent و دو حالت manual_review و pending است؛ فقط کد ویدئوی sent باید پذیرفته شود. نتیجهٔ CI پس از ایجاد PR ثبت خواهد شد. در snapshot فعلی editorial_delivery_history هیچ رسید Filo با وضعیت sent وجود نداشت؛ بنابراین این گسترش برای انتشارهای تحریریهٔ بعدی آماده شده و ویدئویی را در این تغییر ویرایش نکرده است.
+
+**شواهد/شناسه:** PR #318 در main زمان‌بندی کارت‌ها را فعال کرده است؛ ساختار receipt از تابع record_editorial_delivery در editorial_content.py و مسیر ارسال Filo در editorial_publisher.py گرفته شده است.
+
+**ریسک/بازگشت:** تنها رسیدهای صریحاً تأییدشدهٔ sent وارد هدف می‌شوند؛ manual_review و pending هرگز ویرایش نمی‌شوند. هیچ مسیر آپلود/انتشار، صف تحریریه، FIFO، cadence یا metadata ویدئو تغییر نمی‌کند. بازگشت با revert همین PR ممکن است.
+
+**وضعیت:** توسعه روی شاخهٔ مستقل انجام شده و پیش از ادغام، آزمون CI و Documentation Gate باید سبز شوند.

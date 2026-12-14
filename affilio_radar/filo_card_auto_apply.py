@@ -114,13 +114,15 @@ def select_target_window(
     start = bucket * chunk_size
     return [*hot, *older[start:start + chunk_size]]
 
-def load_targets(path: Path = STATE_PATH) -> list[dict[str, Any]]:
+def load_project_records(path: Path = STATE_PATH) -> list[dict[str, Any]]:
+    """Load project-owned product and confirmed editorial Filo video receipts."""
     try:
         state = json.loads(path.read_text(encoding="utf-8"))
     except (OSError, ValueError):
         return []
+
+    records: list[dict[str, Any]] = []
     published = state.get("published") if isinstance(state, dict) else {}
-    records = []
     if isinstance(published, dict):
         for record in published.values():
             if not isinstance(record, dict):
@@ -133,20 +135,51 @@ def load_targets(path: Path = STATE_PATH) -> list[dict[str, Any]]:
                 "code": code,
                 "title": str(record.get("title") or ""),
                 "at": parse_timestamp(record.get("filo_submitted_at") or record.get("filo_uploaded_at")),
+                "source": "product",
             })
+
+    # Editorial Filo delivery receipts are stored separately from product offers.
+    # Only a "sent" receipt means the uploader verified a public Filo result.
+    # manual_review, pending, retry, and unknown outcomes are never edit targets.
+    editorial_history = state.get("editorial_delivery_history") if isinstance(state, dict) else []
+    if isinstance(editorial_history, list):
+        for event in editorial_history:
+            if not isinstance(event, dict):
+                continue
+            destinations = event.get("destinations")
+            filo_receipt = destinations.get("filo") if isinstance(destinations, dict) else None
+            if not isinstance(filo_receipt, dict) or str(filo_receipt.get("status") or "").strip() != "sent":
+                continue
+            code = str(
+                filo_receipt.get("message_id") or extract_code(filo_receipt.get("url"))
+            ).strip()
+            if not re.fullmatch(r"[A-Za-z0-9_-]{5,40}", code):
+                continue
+            records.append({
+                "code": code,
+                "title": str(event.get("title") or ""),
+                "at": parse_timestamp(event.get("published_at")),
+                "source": "editorial",
+            })
+
     records.sort(key=lambda item: item["at"], reverse=True)
     seen: set[str] = set()
-    result = []
+    result: list[dict[str, Any]] = []
     for item in records:
         if item["code"] in seen:
             continue
         seen.add(item["code"])
         result.append(item)
+    return result
+
+
+def load_targets(path: Path = STATE_PATH) -> list[dict[str, Any]]:
+    records = load_project_records(path)
     try:
         run_number = int(os.environ.get("GITHUB_RUN_NUMBER", "1"))
     except ValueError:
         run_number = 1
-    return select_target_window(result, run_number)
+    return select_target_window(records, run_number)
 
 def choose_card_times(duration: Any) -> dict[str, int | None] | None:
     try:

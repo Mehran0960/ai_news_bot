@@ -45,12 +45,37 @@ class AutoCardTests(unittest.TestCase):
                 "b": {"filo_video_code": "", "filo_upload_status": "submitted_unconfirmed"},
                 "c": {"filo_video_code": "bad code", "filo_upload_status": "published"},
                 "d": {"filo_video_code": "Fghij34", "filo_upload_status": "skipped_stale_after_freshness_window"},
-            }
+            },
+            "editorial_delivery_history": [
+                {
+                    "title": "Editorial public Filo video",
+                    "published_at": "2026-12-13T11:00:00+00:00",
+                    "destinations": {"filo": {"status": "sent", "message_id": "Edt12345",
+                                               "url": "https://ifilo.net/v/Edt12345"}},
+                },
+                {
+                    "title": "Editorial pending review",
+                    "published_at": "2026-12-13T12:00:00+00:00",
+                    "destinations": {"filo": {"status": "manual_review", "message_id": "Pend12345",
+                                               "url": "https://ifilo.net/v/Pend12345"}},
+                },
+                {
+                    "title": "Editorial unknown outcome",
+                    "published_at": "2026-12-13T13:00:00+00:00",
+                    "destinations": {"filo": {"status": "pending", "url": "https://ifilo.net/v/Pend67890"}},
+                },
+            ],
         }
         with tempfile.TemporaryDirectory() as tmp:
             path = Path(tmp) / "state.json"
             path.write_text(__import__("json").dumps(payload), encoding="utf-8")
-            self.assertEqual([x["code"] for x in load_targets(path)], ["Abcde12"])
+            targets = load_targets(path)
+            codes = {x["code"] for x in targets}
+            self.assertEqual(codes, {"Abcde12", "Edt12345"})
+            editorial = next(x for x in targets if x["code"] == "Edt12345")
+            self.assertEqual(editorial["source"], "editorial")
+            self.assertNotIn("Pend12345", codes)
+            self.assertNotIn("Pend67890", codes)
 
 if __name__ == "__main__":
     unittest.main()
