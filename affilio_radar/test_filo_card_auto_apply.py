@@ -1,9 +1,15 @@
 import unittest
 
-from filo_card_auto_apply import (
+try:
+    from .filo_card_auto_apply import (
     title_tokens, related_video_score, select_related_video,
     card_times, build_form_model, normalize_metadata, build_cards_to_add,
 )
+except ImportError:  # Running the suite from the affilio_radar directory.
+    from filo_card_auto_apply import (
+        title_tokens, related_video_score, select_related_video,
+        card_times, build_form_model, normalize_metadata, build_cards_to_add,
+    )
 
 
 class AutomaticCardTests(unittest.TestCase):
