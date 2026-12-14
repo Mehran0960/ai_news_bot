@@ -98,6 +98,21 @@ def parse_timestamp(value: Any) -> float:
     except (TypeError, ValueError, OverflowError):
         return 0.0
 
+def select_target_window(
+    records: list[dict[str, Any]],
+    run_number: int = 1,
+    hot_limit: int = 24,
+    chunk_size: int = 96,
+) -> list[dict[str, Any]]:
+    hot = records[:hot_limit]
+    older = records[hot_limit:]
+    if not older:
+        return hot
+    chunk_count = (len(older) + chunk_size - 1) // chunk_size
+    bucket = (max(1, int(run_number)) - 1) % chunk_count
+    start = bucket * chunk_size
+    return [*hot, *older[start:start + chunk_size]]
+
 def load_targets(path: Path = STATE_PATH) -> list[dict[str, Any]]:
     try:
         state = json.loads(path.read_text(encoding="utf-8"))
@@ -126,9 +141,11 @@ def load_targets(path: Path = STATE_PATH) -> list[dict[str, Any]]:
             continue
         seen.add(item["code"])
         result.append(item)
-        if len(result) >= 120:
-            break
-    return result
+    try:
+        run_number = int(os.environ.get("GITHUB_RUN_NUMBER", "1"))
+    except ValueError:
+        run_number = 1
+    return select_target_window(result, run_number)
 
 def choose_card_times(duration: Any) -> dict[str, int | None] | None:
     try:
