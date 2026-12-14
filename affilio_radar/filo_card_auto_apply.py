@@ -186,10 +186,13 @@ def choose_card_times(duration: Any) -> dict[str, int | None] | None:
         seconds = int(float(duration))
     except (TypeError, ValueError, OverflowError):
         return None
-    if seconds < 10:
+    # Filo rejects cards placed too close to the end of short videos.
+    # Keep a conservative 10-second tail; skip videos too short for that margin.
+    if seconds < 15:
         return None
-    follow = max(5, min(30, int(seconds * 0.25)))
-    related = min(90, seconds - 3, max(follow + 2, int(seconds * 0.75)))
+    latest = seconds - 10
+    follow = max(5, min(30, int(seconds * 0.25), latest))
+    related = min(90, latest, max(follow + 2, int(seconds * 0.65)))
     return {"follow": follow, "video": related if related > follow else None}
 
 def to_start_time(seconds: int) -> list[int]:
