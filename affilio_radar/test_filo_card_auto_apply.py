@@ -28,6 +28,7 @@ class AutoCardTests(unittest.TestCase):
             "id": 202, "title": "معمای عددی و تست هوش",
             "image_path": "/media/other.jpg", "duration": 30,
         }
+        # Even a stronger title match is excluded unless its receipt belongs to OfferChin.
         candidate, match = _find_candidate(
             target, [unrelated_account_video, offerchin_video],
             {"Target1", "Offer01"},
