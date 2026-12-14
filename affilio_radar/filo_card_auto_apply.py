@@ -9,7 +9,12 @@ import unicodedata
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
+import sys
 from urllib.parse import urlencode
+
+ROOT = Path(__file__).resolve().parent
+PROJECT_ROOT = ROOT.parent
+sys.path.insert(0, str(ROOT))
 
 from playwright.sync_api import sync_playwright
 
@@ -24,7 +29,7 @@ from filo_card_apply_pilot import (
     put_edit_model,
 )
 
-STATE_PATH = Path("affilio_radar/state.json")
+STATE_PATH = ROOT / "state.json"
 VALID_STATUSES = {
     "published", "submitted_pending_approval", "submitted_unconfirmed",
     "submit_result_unconfirmed", "public_verified",
