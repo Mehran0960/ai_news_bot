@@ -13,7 +13,10 @@ import urllib.parse
 import urllib.request
 from typing import Any
 
-from filo_uploader import FILO_ORIGIN, _login
+try:
+    from .filo_uploader import FILO_ORIGIN, _login
+except ImportError:  # Running the file directly from the workflow.
+    from filo_uploader import FILO_ORIGIN, _login
 
 VAULT = "https://filo-card-rollback-vault.m-hoseyni-6966.workers.dev"
 PILOT_REPOSITORY = "Mehran0960/ai_news_bot"
