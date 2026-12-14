@@ -15,6 +15,7 @@ on:
         default: upload
 
 permissions:
+  actions: write
   contents: write
 
 concurrency:
@@ -104,6 +105,7 @@ jobs:
         env:
           FILO_USER: ${{ secrets.FILO_USER }}
           FILO_PASS: ${{ secrets.FILO_PASS }}
+          GITHUB_TOKEN: ${{ github.token }}
           OFFERCHIN_EDITORIAL_VIDEO_DESTINATION: "filo"
           PYTHONUNBUFFERED: "1"
         run: python affilio_radar/editorial_publisher.py --videos-only --publish
@@ -113,6 +115,7 @@ jobs:
         env:
           FILO_USER: ${{ secrets.FILO_USER }}
           FILO_PASS: ${{ secrets.FILO_PASS }}
+          GITHUB_TOKEN: ${{ github.token }}
           # Filo cadence is local to Filo; it is never aligned to or blocked by channel publication.
           AFFILIO_FILO_UPLOAD_INTERVAL_HOURS: "0.45"
           AFFILIO_VIDEO_UPLOAD_CANDIDATE_LIMIT: "250"
