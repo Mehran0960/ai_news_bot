@@ -251,22 +251,31 @@ def _has_video(cards: list[dict]) -> bool:
     return any(isinstance(card, dict) and card.get("type") == "v" for card in cards)
 
 def _find_candidate(target: dict, rows: list[dict], project_codes: set[str]) -> tuple[dict | None, dict | None]:
+    """Choose a public OfferChin video; topic match is preferred, not mandatory.
+
+    Both target and recommendation must belong to this project's own Filo
+    publication receipts. Relevance only ranks eligible project videos, so a
+    topic mismatch never expands the pool to unrelated projects or account videos.
+    """
     target_code = str(target.get("video_code") or target.get("videoCode") or "")
     ranked = []
-    for item in rows:
+    for index, item in enumerate(rows):
         code = str(item.get("video_code") or item.get("videoCode") or "")
         if not code or code == target_code or code not in project_codes or int(item.get("status_id") or 0) != 1:
             continue
         if target.get("user_id") is not None and item.get("user_id") is not None:
             if str(target["user_id"]) != str(item["user_id"]):
                 continue
+        if not item.get("id") or not item.get("title") or not item.get("image_path") or not item.get("duration"):
+            continue
         match = relevance(target.get("title"), item.get("title"))
-        if match["acceptable"] and item.get("id") and item.get("title") and item.get("image_path") and item.get("duration"):
-            ranked.append((match["score"], item, match))
-    ranked.sort(key=lambda row: row[0], reverse=True)
+        # Keep relevant videos first. If none match, fall back to the first
+        # complete, public video from OfferChin rather than returning no card.
+        ranked.append((bool(match["acceptable"]), float(match["score"]), -index, item, match))
+    ranked.sort(key=lambda row: (row[0], row[1], row[2]), reverse=True)
     if not ranked:
         return None, None
-    return ranked[0][1], ranked[0][2]
+    return ranked[0][3], ranked[0][4]
 
 def _vault_backup(token: str, video_code: str, transaction_id: str, snapshot: dict) -> None:
     headers = {"Authorization": "Bearer " + token, "Content-Type": "application/json"}
@@ -399,6 +408,7 @@ def _apply_one(page, target_code: str, project_rows: list[dict], project_codes: 
                 "score": round(float(match["score"]), 3),
                 "shared_terms": int(match["shared"]),
                 "same_topic_family": bool(match["same_family"]),
+                "topic_match_acceptable": bool(match["acceptable"]),
             } if match else None,
             "transaction_id": transaction_id,
             "card_count": len(verified["cards"]),
