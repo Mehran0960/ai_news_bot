@@ -8,6 +8,10 @@ on:
       - "affilio_radar/test_filo_card_schema_probe.py"
       - "affilio_radar/filo_card_apply_pilot.py"
       - "affilio_radar/test_filo_card_apply_pilot.py"
+      - "affilio_radar/filo_card_auto_apply.py"
+      - "affilio_radar/test_filo_card_auto_apply.py"
+      - "affilio_radar/filo_uploader.py"
+      - "affilio_radar/test_filo_uploader.py"
       - ".github/workflows/filo-card-transaction.yml"
       - ".github/workflows/chatgpt-dispatch-bridge.yml"
       - ".github/workflows/filo-card-ui-probe.yml"
@@ -44,7 +48,8 @@ jobs:
       - name: Validate probe syntax and test safe summaries
         run: |
           python -m py_compile affilio_radar/filo_single_video_edit_probe.py affilio_radar/test_filo_card_schema_probe.py affilio_radar/filo_card_apply_pilot.py affilio_radar/test_filo_card_apply_pilot.py
-          python -m unittest affilio_radar.test_filo_card_schema_probe affilio_radar.test_filo_card_apply_pilot
+          python -m py_compile affilio_radar/filo_card_auto_apply.py affilio_radar/test_filo_card_auto_apply.py affilio_radar/filo_uploader.py
+          python -m unittest affilio_radar.test_filo_card_schema_probe affilio_radar.test_filo_card_apply_pilot affilio_radar.test_filo_card_auto_apply
 
       - name: Inspect one existing video and its card tab only
         env:
