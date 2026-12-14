@@ -16,6 +16,7 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   # This workflow shares state.json with the other isolated video uploaders.
@@ -74,6 +75,8 @@ jobs:
 
       - name: Validate Filo adapter and isolated queue logic
         run: |
+          python -m py_compile affilio_radar/filo_card_auto_apply.py
+          PYTHONPATH=affilio_radar python -m unittest -v test_filo_card_auto_apply
           python -m py_compile \
             affilio_radar/affilio_radar.py \
             affilio_radar/filo_uploader.py \
@@ -109,6 +112,7 @@ jobs:
         run: python affilio_radar/editorial_publisher.py --videos-only --publish
 
       - name: Process only the OfferChin Filo video queue
+        id: offerchin_filo_upload
         if: ${{ github.event_name == 'workflow_dispatch' && inputs.mode != 'verify-login' }}
         env:
           FILO_USER: ${{ secrets.FILO_USER }}
@@ -137,6 +141,7 @@ jobs:
           retention-days: 3
 
       - name: Persist Filo upload statuses and independent next slot
+        id: persist_filo_state
         if: always()
         run: |
           git config user.name "github-actions[bot]"
@@ -160,4 +165,29 @@ jobs:
             exit 1
           else
             echo "No Filo state changes to persist."
+          fi
+
+
+      - name: Dispatch non-blocking post-publication Filo card automation
+        if: always() && github.event_name == 'workflow_dispatch' && inputs.mode == 'upload' && steps.offerchin_filo_upload.outcome == 'success' && steps.persist_filo_state.outcome == 'success'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if PYTHONPATH=affilio_radar python affilio_radar/filo_card_auto_apply.py --check-due; then
+            http_code="$(curl --silent --show-error --output /tmp/filo-card-dispatch.json --write-out '%{http_code}' \\
+              --request POST \\
+              --header "Authorization: Bearer $GH_TOKEN" \\
+              --header "Accept: application/vnd.github+json" \\
+              --header "X-GitHub-Api-Version: 2022-11-28" \\
+              "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/workflows/filo-card-transaction.yml/dispatches" \\
+              --data '{"ref":"main","inputs":{"mode":"auto_apply"}}')"
+            if [[ "$http_code" == "204" ]]; then
+              echo "OFFERCHIN_POST_PUBLICATION_CARD_WORKFLOW_DISPATCHED"
+            else
+              echo "OFFERCHIN_POST_PUBLICATION_CARD_DISPATCH_WARNING http=$http_code"
+              cat /tmp/filo-card-dispatch.json
+            fi
+          else
+            echo "OFFERCHIN_POST_PUBLICATION_CARD_AUTOMATION_NO_DUE_TARGET"
           fi
