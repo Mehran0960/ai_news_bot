@@ -7,7 +7,7 @@ on:
         description: Transaction mode
         required: true
         type: choice
-        options: [preflight, apply_follow]
+        options: [preflight, apply_follow, apply_auto]
         default: preflight
       video_code:
         description: Allowlisted pilot video code
@@ -173,3 +173,47 @@ jobs:
           test -n "$FILO_USER" && test -n "$FILO_PASS"
           test -n "$ACTIONS_ID_TOKEN_REQUEST_URL" && test -n "$ACTIONS_ID_TOKEN_REQUEST_TOKEN"
           python affilio_radar/filo_card_apply_pilot.py
+
+
+  apply-auto:
+    if: \${{ inputs.mode == 'apply_auto' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - name: Check out the automatic post-publication card transaction
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install project dependencies and Playwright
+        run: |
+          python -m pip install -r affilio_radar/requirements.txt
+          python -m pip install "playwright>=1.48,<2"
+          python -m playwright install --with-deps chromium
+
+      - name: Validate dynamic card target and selection logic
+        env:
+          VIDEO_CODE: \${{ inputs.video_code }}
+          GITHUB_REPOSITORY: \${{ github.repository }}
+        run: |
+          test "$GITHUB_REPOSITORY" = "Mehran0960/ai_news_bot"
+          [[ "$VIDEO_CODE" =~ ^[A-Za-z0-9_-]{5,40}$ ]]
+          python -m py_compile affilio_radar/filo_card_auto_apply.py
+          python -m unittest affilio_radar.test_filo_card_auto_apply
+
+      - name: Apply relevant follow/video cards with encrypted rollback
+        env:
+          FILO_USER: \${{ secrets.FILO_USER }}
+          FILO_PASS: \${{ secrets.FILO_PASS }}
+          VIDEO_CODE: \${{ inputs.video_code }}
+          GITHUB_REPOSITORY: \${{ github.repository }}
+          GITHUB_REF: \${{ github.ref }}
+        run: |
+          test -n "$FILO_USER" && test -n "$FILO_PASS"
+          test -n "$ACTIONS_ID_TOKEN_REQUEST_URL" && test -n "$ACTIONS_ID_TOKEN_REQUEST_TOKEN"
+          python affilio_radar/filo_card_auto_apply.py
