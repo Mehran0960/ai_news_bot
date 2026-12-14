@@ -15,6 +15,8 @@ import subprocess
 import tempfile
 import time
 import unicodedata
+import urllib.error
+import urllib.request
 from offerchin_copy import normalize_brand_display_name
 from pathlib import Path
 from typing import Mapping
@@ -51,6 +53,58 @@ def filo_credentials_available(env: Mapping[str, str] | None = None) -> bool:
         and str(source.get("FILO_PASS", "")).strip()
     )
 
+
+
+
+def dispatch_filo_card_workflow(
+    video_code: str,
+    *,
+    env: Mapping[str, str] | None = None,
+    opener=None,
+) -> dict:
+    """Dispatch a separate card transaction only after confirmed public publication."""
+    source = env if env is not None else os.environ
+    repository = str(source.get("GITHUB_REPOSITORY", "")).strip()
+    token = str(source.get("GITHUB_TOKEN", "")).strip()
+    code = str(video_code or "").strip()
+    if repository != "Mehran0960/ai_news_bot":
+        return {"status": "skipped", "reason": "repository_not_allowlisted"}
+    if not re.fullmatch(r"[A-Za-z0-9_-]{5,40}", code):
+        return {"status": "skipped", "reason": "video_code_invalid"}
+    if not token:
+        return {"status": "skipped", "reason": "github_token_missing"}
+
+    url = (
+        "https://api.github.com/repos/Mehran0960/ai_news_bot/"
+        "actions/workflows/filo-card-transaction.yml/dispatches"
+    )
+    body = json.dumps({
+        "ref": "main",
+        "inputs": {"mode": "apply_auto", "video_code": code},
+    }).encode("utf-8")
+    request = urllib.request.Request(
+        url, data=body,
+        headers={
+            "Accept": "application/vnd.github+json",
+            "Authorization": "Bearer " + token,
+            "X-GitHub-Api-Version": "2022-11-28",
+            "Content-Type": "application/json",
+        },
+        method="POST",
+    )
+    send = opener or urllib.request.urlopen
+    try:
+        with send(request, timeout=10) as response:
+            status = getattr(response, "status", None)
+            if status is None:
+                status = response.getcode()
+        if not 200 <= int(status) < 300:
+            return {"status": "dispatch_failed", "http_status": int(status), "video_code": code}
+        return {"status": "dispatched", "http_status": int(status), "video_code": code}
+    except urllib.error.HTTPError as error:
+        return {"status": "dispatch_failed", "http_status": int(error.code), "video_code": code}
+    except Exception as error:
+        return {"status": "dispatch_failed", "reason": type(error).__name__, "video_code": code}
 
 def _success_flag(value: object) -> bool:
     return value is True or value == 1 or str(value).strip().lower() in {"1", "true", "yes", "success", "ok"}
@@ -1300,7 +1354,7 @@ def upload_filo_video(
             pending = any(marker in card_text for marker in FILO_PENDING_MARKERS)
             active = bool(re.search(r"(?:^|\s)فعال(?:\s|$)", card_text)) and not pending
             public_url = fresh_link["href"]
-            return {
+            result = {
                 "status": "published" if active else "submitted_pending_approval",
                 "error_code": "",
                 "http_status": publish_response.status,
@@ -1309,6 +1363,12 @@ def upload_filo_video(
                 "video_code": urlparse(public_url).path.rsplit("/", 1)[-1],
                 "visibility": "public" if active else "pending_review",
             }
+            if active:
+                # A card workflow failure must never turn a public upload into a
+                # failed upload, trigger a duplicate retry, or hold the FIFO.
+                result["card_automation"] = dispatch_filo_card_workflow(result["video_code"])
+                print("FILO_POST_PUBLIC_CARD_DISPATCH " + json.dumps(result["card_automation"], ensure_ascii=False))
+            return result
     except FiloUploadError:
         raise
     except Exception as exc:
