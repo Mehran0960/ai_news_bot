@@ -1,4 +1,5 @@
 import unittest
+import json
 from pathlib import Path
 from unittest.mock import Mock, patch
 
@@ -21,6 +22,7 @@ from filo_uploader import (
     _title_matches,
     filo_credentials_available,
     upload_filo_video,
+    dispatch_filo_card_workflow,
     verify_filo_login,
 )
 
@@ -645,6 +647,50 @@ class FiloUploaderUnitTests(unittest.TestCase):
                 _apply_filo_form_flags_strict(Mock())
 
         self.assertTrue(caught.exception.code.startswith("filo_form_flags_unverified"))
+
+
+    def test_card_dispatch_is_separate_and_allowlisted(self):
+        class FakeResponse:
+            status = 204
+            def __enter__(self):
+                return self
+            def __exit__(self, *args):
+                return False
+
+        calls = []
+        def opener(request, timeout):
+            calls.append((request, timeout))
+            return FakeResponse()
+
+        result = dispatch_filo_card_workflow(
+            "Abc_123",
+            env={"GITHUB_REPOSITORY": "Mehran0960/ai_news_bot", "GITHUB_TOKEN": "token"},
+            opener=opener,
+        )
+        self.assertEqual(result["status"], "dispatched")
+        self.assertEqual(result["http_status"], 204)
+        self.assertEqual(len(calls), 1)
+        request, timeout = calls[0]
+        self.assertEqual(request.method, "POST")
+        self.assertEqual(request.get_header("Authorization"), "Bearer token")
+        payload = json.loads(request.data.decode("utf-8"))
+        self.assertEqual(payload["ref"], "main")
+        self.assertEqual(payload["inputs"]["mode"], "apply_auto")
+        self.assertEqual(payload["inputs"]["video_code"], "Abc_123")
+
+        invalid = dispatch_filo_card_workflow(
+            "Abc_123",
+            env={"GITHUB_REPOSITORY": "Mehran0960/other", "GITHUB_TOKEN": "token"},
+            opener=lambda *_args, **_kwargs: self.fail("must not dispatch"),
+        )
+        self.assertEqual(invalid["reason"], "repository_not_allowlisted")
+        no_token = dispatch_filo_card_workflow(
+            "Abc_123",
+            env={"GITHUB_REPOSITORY": "Mehran0960/ai_news_bot"},
+            opener=lambda *_args, **_kwargs: self.fail("must not dispatch"),
+        )
+        self.assertEqual(no_token["reason"], "github_token_missing")
+
 
 if __name__ == "__main__":
     unittest.main()
