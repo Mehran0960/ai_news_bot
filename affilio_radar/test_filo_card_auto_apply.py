@@ -4,7 +4,7 @@ from pathlib import Path
 
 from affilio_radar.filo_card_auto_apply import (
     normalize_text, tokens, relevance, load_targets, select_target_window, choose_card_times,
-    to_start_time, free_position,
+    to_start_time, free_position, _find_candidate,
 )
 
 class AutoCardTests(unittest.TestCase):
@@ -15,6 +15,41 @@ class AutoCardTests(unittest.TestCase):
     def test_relevance_is_conservative(self):
         self.assertTrue(relevance("اسپری خوشبوکننده خودرو", "بوگیر خودرو و ماشین")["acceptable"])
         self.assertFalse(relevance("معمای عددی", "اسپری خوشبوکننده خودرو")["acceptable"])
+
+    def test_candidate_falls_back_to_any_public_offerchin_video_when_topics_differ(self):
+        target = {"video_code": "Target1", "title": "معمای عددی", "user_id": 7}
+        offerchin_video = {
+            "video_code": "Offer01", "status_id": 1, "user_id": 7,
+            "id": 101, "title": "اسپری خوشبوکننده خودرو",
+            "image_path": "/media/offerchin.jpg", "duration": 30,
+        }
+        unrelated_account_video = {
+            "video_code": "Other01", "status_id": 1, "user_id": 7,
+            "id": 202, "title": "معمای عددی و تست هوش",
+            "image_path": "/media/other.jpg", "duration": 30,
+        }
+        candidate, match = _find_candidate(
+            target, [unrelated_account_video, offerchin_video],
+            {"Target1", "Offer01"},
+        )
+        self.assertEqual(candidate["video_code"], "Offer01")
+        self.assertFalse(match["acceptable"])
+
+    def test_candidate_still_prefers_topic_match_within_offerchin(self):
+        target = {"video_code": "Target1", "title": "اسپری خوشبوکننده خودرو"}
+        unrelated = {
+            "video_code": "Offer02", "status_id": 1, "id": 102,
+            "title": "معمای عددی", "image_path": "/media/a.jpg", "duration": 25,
+        }
+        relevant = {
+            "video_code": "Offer03", "status_id": 1, "id": 103,
+            "title": "بوگیر خودرو و ماشین", "image_path": "/media/b.jpg", "duration": 25,
+        }
+        candidate, match = _find_candidate(
+            target, [unrelated, relevant], {"Target1", "Offer02", "Offer03"},
+        )
+        self.assertEqual(candidate["video_code"], "Offer03")
+        self.assertTrue(match["acceptable"])
 
     def test_card_times(self):
         self.assertIsNone(choose_card_times(12))
