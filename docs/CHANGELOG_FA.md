@@ -4462,3 +4462,37 @@ affilio_radar/editorial_publisher.py، affilio_radar/test_editorial_publisher.py
 **ریسک/بازگشت:** backup رمزگذاری‌شده هفت روز نگه‌داری می‌شود. در صورت شکست verification، مدل کامل اولیه بازگردانی می‌شود. این پایلوت هیچ upload، publish، delete، queue یا cadence را تغییر نداد.
 
 **وضعیت:** پایلوت follow-card برای یک ویدئوی OfferChin موفق است؛ rollout عمومی و کارت‌های ویدئویی هنوز نیازمند مرحلهٔ مستقل هستند.
+
+
+## ۲۰۲۶-۱۲-۱۴ — پیاده‌سازی rollout خودکار و ایمن کارت‌های فیلو برای OfferChin
+
+**هدف:** افزودن تدریجی کارت دنبال‌کردن و ویدئوی مرتبط به ویدئوهای خود OfferChin، بدون وابستگی به صف انتشار و بدون ایجاد اختلال در cadence کانال‌ها.
+
+**تغییر/اقدام:** اسکریپت مستقل affilio_radar/filo_card_auto_apply.py و تست آن اضافه شد. هدف‌ها فقط از رکوردهای Filo در state.json همین مخزن خوانده می‌شوند؛ اسکریپت وضعیت عمومی، قفل نبودن، هویت و عنوان ویدئو را از خود فیلو دوباره بررسی می‌کند. کارت follow فقط در نبود کارت قبلی افزوده می‌شود. کارت ویدئویی تنها در صورت وجود ویدئوی عمومی دیگر از همین حساب با تطبیق موضوعی محافظه‌کارانه ساخته می‌شود. در هر اجرا حداکثر یک ویدئو تغییر می‌کند؛ مدل کامل قبل از PUT در Vault رمزگذاری و round-trip می‌شود؛ پس از PUT فرم مجدداً خوانده و metadata و کارت‌های قبلی مقایسه می‌شوند؛ در صورت شکست verification مدل کامل اولیه بازگردانی می‌شود. زمان‌بندی از dispatch bridge به workflow تراکنش موجود و از نوع workflow_dispatch فراخوانی می‌شود تا allowlist فعلی OIDC/Vault دست‌نخورده بماند.
+
+**فایل‌ها/سامانه‌ها:** affilio_radar/filo_card_auto_apply.py؛ affilio_radar/test_filo_card_auto_apply.py؛ affilio_radar/filo_card_apply_pilot.py؛ .github/workflows/filo-card-transaction.yml؛ .github/workflows/chatgpt-dispatch-bridge.yml؛ docs/FILO-CARD-AUTOMATION-PLAN.md؛ docs/CHANGELOG_FA.md؛ Cloudflare Worker filo-card-rollback-vault.
+
+**آزمون و نتیجه:** تست‌های syntax و unit در PR اجرا می‌شوند؛ نتیجهٔ CI پس از ایجاد PR ثبت خواهد شد. زمان‌بندی نیم‌ساعته در دقیقه‌هایی جدا از مخزن Goushibaaz تنظیم شده است؛ هر اجرای تراکنش فقط یک ویدئو را پردازش می‌کند. ویدئوهای در انتظار بررسی فیلو تا زمانی که عمومی و قابل ویرایش شوند، رد می‌شوند و در اجراهای بعدی دوباره ارزیابی خواهند شد.
+
+**شواهد/شناسه:** شاخهٔ feat/offerchin-filo-card-auto-rollout؛ commitهای اسکریپت و workflow در همین شاخه؛ PR و run نهایی پس از اعتبارسنجی ثبت می‌شوند.
+
+**ریسک/بازگشت:** خطای درج کارت از ناشر، صف FIFO و cadence مستقل Filo جداست و نمی‌تواند انتشار اصلی را متوقف یا تکرار کند. فقط کدهای ثبت‌شده در state همین مخزن واجد شرایط هستند. ویدئوی مرتبط تصادفی انتخاب نمی‌شود. rollback بر پایهٔ snapshot رمزگذاری‌شدهٔ هفت‌روزه است؛ بازگشت کد با revert PR ممکن است.
+
+**وضعیت:** پیاده‌سازی روی شاخهٔ مستقل انجام شده؛ زمان‌بندی تا سبز شدن CI و ادغام PR فعال نمی‌شود.
+
+
+## ۲۰۲۶-۱۲-۱۴ — پوشش چرخشی آرشیو OfferChin در rollout کارت‌های فیلو
+
+**هدف:** بررسی تدریجی ویدئوهای قدیمی‌تر، بدون آنکه backlog فقط به ۲۴ ویدئوی جدید محدود بماند.
+
+**تغییر/اقدام:** انتخاب هدف در هر اجرا به ۲۴ ویدئوی جدیدتر و یک بخش چرخشی حداکثر ۹۶تایی از آرشیو قدیمی‌تر تقسیم شد. بخش قدیمی با شمارهٔ اجرای workflow انتخاب می‌شود؛ هر تراکنش همچنان حداکثر یک ویدئو را تغییر می‌دهد.
+
+**فایل‌ها/سامانه‌ها:** affilio_radar/filo_card_auto_apply.py؛ affilio_radar/test_filo_card_auto_apply.py؛ docs/FILO-CARD-AUTOMATION-PLAN.md؛ docs/OFFERCHIN_PROJECT_HANDBOOK_FA.md؛ docs/CHANGELOG_FA.md.
+
+**آزمون و نتیجه:** آزمون واحد برای نگه‌داشتن ۲۴ هدف جدیدتر و چرخش بخش آرشیو اضافه شد؛ اجرای CI پس از commit جدید در انتظار نتیجه است.
+
+**شواهد/شناسه:** شاخهٔ feat/offerchin-filo-card-auto-rollout؛ commitهای اسکریپت و تست در همین شاخه.
+
+**ریسک/بازگشت:** فقط پنجرهٔ اسکن تغییر کرده است؛ فیلترهای public/editable، تطبیق موضوعی، Vault backup، verification و rollback بدون تغییر باقی می‌مانند. بازگشت با revert همین تغییر ممکن است.
+
+**وضعیت:** تغییر در PR باز و در انتظار CI.
