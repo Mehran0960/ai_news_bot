@@ -186,7 +186,7 @@ jobs:
 
 
   validate-card-auto-apply:
-    if: \${{ github.event_name == 'pull_request' }}
+    if: ${{ github.event_name == 'pull_request' }}
     runs-on: ubuntu-latest
     timeout-minutes: 12
     steps:
@@ -207,7 +207,7 @@ jobs:
           python -m unittest -v affilio_radar.test_filo_card_auto_apply affilio_radar.test_filo_card_apply_pilot
 
   apply-auto:
-    if: \${{ github.event_name == 'workflow_dispatch' && inputs.mode == 'apply_auto' }}
+    if: ${{ github.event_name == 'workflow_dispatch' && inputs.mode == 'apply_auto' }}
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
@@ -232,9 +232,9 @@ jobs:
           python -m unittest -v affilio_radar.test_filo_card_auto_apply affilio_radar.test_filo_card_apply_pilot
       - name: Apply at most one safe card transaction
         env:
-          FILO_USER: \${{ secrets.FILO_USER }}
-          FILO_PASS: \${{ secrets.FILO_PASS }}
-          GITHUB_REPOSITORY: \${{ github.repository }}
-          GITHUB_REF: \${{ github.ref }}
+          FILO_USER: ${{ secrets.FILO_USER }}
+          FILO_PASS: ${{ secrets.FILO_PASS }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          GITHUB_REF: ${{ github.ref }}
           PYTHONUNBUFFERED: "1"
         run: python affilio_radar/filo_card_auto_apply.py
