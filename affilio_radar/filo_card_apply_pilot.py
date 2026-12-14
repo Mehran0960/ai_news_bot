@@ -188,13 +188,23 @@ def put_edit_model(page, payload: dict) -> None:
             headers: {'Content-Type': 'application/json', 'Accept': 'application/json'},
             body: JSON.stringify(payload)
           });
-          return {status: response.status, body: await response.json()};
+          let body = {};
+          try { body = await response.json(); } catch (_) {}
+          return {status: response.status, body};
         }""",
         {"payload": payload},
     )
     body = result.get("body") or {}
     if result.get("status") != 200 or body.get("s") not in (True, 1):
-        raise RuntimeError("filo_edit_write_rejected")
+        # Log only a compact, non-secret API diagnostic to make Filo rejections actionable.
+        diagnostic = {
+            "http_status": result.get("status"),
+            "success_flag": body.get("s"),
+            "error_code": body.get("code") or body.get("error_code"),
+            "message": str(body.get("message") or body.get("msg") or body.get("error") or "")[:240],
+            "response_keys": sorted(str(key) for key in body.keys())[:30],
+        }
+        raise RuntimeError("filo_edit_write_rejected:" + json.dumps(diagnostic, ensure_ascii=False))
 
 
 def main() -> None:
