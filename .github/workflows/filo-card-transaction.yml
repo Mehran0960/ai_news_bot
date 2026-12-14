@@ -1,13 +1,19 @@
 name: OfferChin Filo Card Transaction with Encrypted Rollback
 
 on:
+  pull_request:
+    paths:
+      - "affilio_radar/filo_card_auto_apply.py"
+      - "affilio_radar/test_filo_card_auto_apply.py"
+      - "affilio_radar/filo_card_apply_pilot.py"
+      - ".github/workflows/filo-card-transaction.yml"
   workflow_dispatch:
     inputs:
       mode:
         description: Transaction mode
         required: true
         type: choice
-        options: [preflight, apply_follow]
+        options: [preflight, apply_follow, apply_auto]
         default: preflight
       video_code:
         description: Allowlisted pilot video code
@@ -19,6 +25,10 @@ on:
         required: false
         type: number
         default: 5
+
+concurrency:
+  group: filo-card-${{ github.repository }}
+  cancel-in-progress: false
 
 permissions:
   contents: read
@@ -173,3 +183,58 @@ jobs:
           test -n "$FILO_USER" && test -n "$FILO_PASS"
           test -n "$ACTIONS_ID_TOKEN_REQUEST_URL" && test -n "$ACTIONS_ID_TOKEN_REQUEST_TOKEN"
           python affilio_radar/filo_card_apply_pilot.py
+
+
+  validate-card-auto-apply:
+    if: \${{ github.event_name == 'pull_request' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: affilio_radar/requirements.txt
+      - name: Install project and browser dependencies
+        run: |
+          python -m pip install -r affilio_radar/requirements.txt
+          python -m pip install "playwright>=1.48,<2"
+          python -m playwright install --with-deps chromium
+      - name: Compile and test isolated card automation
+        run: |
+          python -m py_compile affilio_radar/filo_card_auto_apply.py affilio_radar/filo_card_apply_pilot.py
+          python -m unittest -v affilio_radar.test_filo_card_auto_apply affilio_radar.test_filo_card_apply_pilot
+
+  apply-auto:
+    if: \${{ github.event_name == 'workflow_dispatch' && inputs.mode == 'apply_auto' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Check out the allowlisted transaction code
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: affilio_radar/requirements.txt
+      - name: Install project and browser dependencies
+        run: |
+          python -m pip install -r affilio_radar/requirements.txt
+          python -m pip install "playwright>=1.48,<2"
+          python -m playwright install --with-deps chromium
+      - name: Validate automation before contacting Filo
+        run: |
+          python -m py_compile affilio_radar/filo_card_auto_apply.py affilio_radar/filo_card_apply_pilot.py
+          python -m unittest -v affilio_radar.test_filo_card_auto_apply affilio_radar.test_filo_card_apply_pilot
+      - name: Apply at most one safe card transaction
+        env:
+          FILO_USER: \${{ secrets.FILO_USER }}
+          FILO_PASS: \${{ secrets.FILO_PASS }}
+          GITHUB_REPOSITORY: \${{ github.repository }}
+          GITHUB_REF: \${{ github.ref }}
+          PYTHONUNBUFFERED: "1"
+        run: python affilio_radar/filo_card_auto_apply.py
