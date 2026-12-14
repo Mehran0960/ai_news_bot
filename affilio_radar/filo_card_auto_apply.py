@@ -426,26 +426,40 @@ def run_auto_apply() -> None:
                         if normalize_metadata(verified) != normalize_metadata(snapshot):
                             raise AssertionError("metadata_changed")
                         assert_persisted_auto_cards(verified["cards"], additions)
-                        card_state["processed"][code] = {
-                            "status": "saved_and_verified",
-                            "processed_at": datetime.now(timezone.utc).isoformat(),
-                            "product_id": target["product_id"],
-                            "added_types": [card["type"] for card in additions],
-                            "related_video_code": next(
-                                (str(card["data"].get("video_code") or "") for card in additions
-                                 if card.get("type") == "v" and isinstance(card.get("data"), dict)),
-                                None,
-                            ),
-                            "transaction_id": transaction_id,
-                        }
-                        card_state["deferred"].pop(code, None)
+                        awaiting_related = (
+                            int(video.get("duration") or 0) >= 24
+                            and not any(isinstance(card, dict) and card.get("type") == "v" for card in verified["cards"])
+                            and len(verified["cards"]) < 5
+                        )
+                        related_code = next(
+                            (str(card["data"].get("video_code") or "") for card in additions
+                             if card.get("type") == "v" and isinstance(card.get("data"), dict)),
+                            None,
+                        )
+                        if awaiting_related:
+                            card_state["processed"].pop(code, None)
+                            card_state["deferred"][code] = {
+                                "checked_at": datetime.now(timezone.utc).isoformat(),
+                                "reason": "follow_saved_waiting_for_relevant_related_video",
+                            }
+                        else:
+                            card_state["processed"][code] = {
+                                "status": "saved_and_verified",
+                                "processed_at": datetime.now(timezone.utc).isoformat(),
+                                "product_id": target["product_id"],
+                                "added_types": [card["type"] for card in additions],
+                                "related_video_code": related_code,
+                                "transaction_id": transaction_id,
+                            }
+                            card_state["deferred"].pop(code, None)
                         write_card_state(card_state)
                         print(json.dumps({
                             "result": "saved_and_verified",
                             "repository": REPOSITORY,
                             "videoCode": code,
                             "addedTypes": [card["type"] for card in additions],
-                            "relatedVideoCode": card_state["processed"][code]["related_video_code"],
+                            "relatedVideoCode": related_code,
+                            "awaitingRelatedVideo": awaiting_related,
                             "cardCount": len(verified["cards"]),
                             "backupRetained": True,
                             "metadataPreserved": True,
