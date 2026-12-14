@@ -7,7 +7,7 @@ on:
         description: Transaction mode
         required: true
         type: choice
-        options: [preflight, apply_follow]
+        options: [preflight, apply_follow, auto_apply]
         default: preflight
       video_code:
         description: Allowlisted pilot video code
@@ -21,7 +21,7 @@ on:
         default: 5
 
 permissions:
-  contents: read
+  contents: write
   id-token: write
 
 jobs:
@@ -173,3 +173,71 @@ jobs:
           test -n "$FILO_USER" && test -n "$FILO_PASS"
           test -n "$ACTIONS_ID_TOKEN_REQUEST_URL" && test -n "$ACTIONS_ID_TOKEN_REQUEST_TOKEN"
           python affilio_radar/filo_card_apply_pilot.py
+
+
+  auto-apply:
+    if: ${{ inputs.mode == 'auto_apply' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    concurrency:
+      group: offerchin-filo-card-auto-apply
+      cancel-in-progress: false
+    steps:
+      - name: Check out the allowlisted transaction code
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 100
+          persist-credentials: true
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install project dependencies and Playwright
+        run: |
+          python -m pip install -r affilio_radar/requirements.txt
+          python -m pip install "playwright>=1.48,<2"
+          python -m playwright install --with-deps chromium
+
+      - name: Validate automatic card logic
+        run: |
+          python -m py_compile affilio_radar/filo_card_auto_apply.py
+          PYTHONPATH=affilio_radar python -m unittest -v test_filo_card_auto_apply
+
+      - name: Apply one safe post-publication card transaction
+        env:
+          FILO_USER: ${{ secrets.FILO_USER }}
+          FILO_PASS: ${{ secrets.FILO_PASS }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          GITHUB_REF: ${{ github.ref }}
+          PYTHONUNBUFFERED: "1"
+        run: |
+          test -n "$FILO_USER" && test -n "$FILO_PASS"
+          test -n "$ACTIONS_ID_TOKEN_REQUEST_URL" && test -n "$ACTIONS_ID_TOKEN_REQUEST_TOKEN"
+          python affilio_radar/filo_card_auto_apply.py
+
+      - name: Persist automatic card idempotency state
+        if: always()
+        run: |
+          state_file="affilio_radar/filo_card_automation_state.json"
+          if [[ ! -f "$state_file" ]] || [[ -z "$(git status --porcelain -- "$state_file")" ]]; then
+            echo "OFFERCHIN_FILO_CARD_STATE_NO_CHANGE"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$state_file"
+          git commit -m "chore: persist OfferChin Filo card automation state [skip ci]"
+          for attempt in 1 2 3 4 5 6 7 8 9 10; do
+            if git pull --rebase origin main && git push; then
+              echo "OFFERCHIN_FILO_CARD_STATE_PERSISTED attempt=$attempt"
+              exit 0
+            fi
+            git rebase --abort 2>/dev/null || true
+            echo "OfferChin card state persistence attempt $attempt failed; retrying."
+            sleep $((attempt * 3))
+          done
+          echo "OFFERCHIN_FILO_CARD_STATE_PERSIST_FAILED"
+          exit 1
