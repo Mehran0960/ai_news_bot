@@ -17,7 +17,9 @@ class AutoCardTests(unittest.TestCase):
         self.assertFalse(relevance("معمای عددی", "اسپری خوشبوکننده خودرو")["acceptable"])
 
     def test_card_times(self):
-        self.assertEqual(choose_card_times(12), {"follow": 5, "video": 9})
+        self.assertIsNone(choose_card_times(12))
+        self.assertEqual(choose_card_times(20), {"follow": 5, "video": 10})
+        self.assertEqual(choose_card_times(30), {"follow": 7, "video": 19})
         self.assertIsNone(choose_card_times(8))
         self.assertEqual(to_start_time(3723), [1, 2, 3])
 
