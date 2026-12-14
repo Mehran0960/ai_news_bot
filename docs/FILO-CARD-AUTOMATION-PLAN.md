@@ -1,36 +1,27 @@
-# Filo post-publication cards: implementation contract
+# OfferChin Filo post-publication cards: implementation contract
 
-## Current evidence
-- Filo's native card editor is available from the video edit page, not the initial upload form.
-- The editor supports two card types: `f` (follow) and `v` (video).
-- Each card has `type`, `startTime` ([hours, minutes, seconds]), `data`, and `position`.
-- The editor caps a video at five cards and exposes a save operation through the video edit API.
-- Read-only probes confirmed the editor tab, card modal, and video selector. Controlled follow-card pilots in both Goushibaaz and OfferChin were saved and re-read successfully with metadata preserved and encrypted rollback snapshots retained. Both remain limited to their respective fixed pilot videos; broad rollout and video-card type v are still pending.
+## Verified behavior
+- Filo's video editor supports follow cards (type f) and related-video cards (type v), each with a type, timestamp, data object, and position. The editor allows no more than five cards per video.
+- The controlled OfferChin follow-card pilot on public video QO6tdMI was saved and re-read successfully at 00:00:05. The complete edit model was backed up through the encrypted Cloudflare Vault and unrelated metadata was preserved.
+- The pilot proves the native follow-card write path for one video only; it does not prove broad rollout or related-video selection.
 
-## Required execution order
-1. Confirm a unique video code and verify that the video is public and active.
-2. Open that exact video's edit form and verify its title and status.
-3. Read the current video metadata and existing cards.
-4. Store the complete edit-form model in the encrypted rollback vault and verify the backup round-trip before any write.
-5. Add a follow card only if an equivalent one does not already exist.
-6. Add a video card only when a relevant, public video from the same account has been positively identified.
-7. Keep the card count at or below five; use non-overlapping, sensible timestamps before the final seconds of the video.
-8. Save once, then reload the edit form and verify the persisted card list and all pre-existing metadata.
-9. If verification fails, restore the original complete model from the verified backup and confirm restoration.
-10. Record a per-video idempotency result so retries cannot create duplicates.
+## Automatic product-video flow (this change)
+1. After a successful OfferChin Filo product-queue upload, the uploader first persists affilio_radar/state.json.
+2. Only then does it non-blockingly dispatch the existing filo-card-transaction.yml workflow. Card failures cannot change the upload result, retry an upload, or stop the next Filo slot.
+3. The card job reads only recent Filo records from the published ledger with a valid Filo video code and a submission time on or after 2026-12-14T00:00:00Z.
+4. Each candidate is opened in the authenticated Filo account and independently checked. A write is permitted only when the exact video code matches, status_id == 1, the edit form is unlocked, and the title/form evidence matches. Submitted or pending-review state alone is never treated as public confirmation.
+5. A follow card is added if none exists. For clips at least 24 seconds long, a related-video card is added only when a distinct public video from the same authenticated account passes the conservative topic match (two meaningful title tokens, or matching category plus at least one shared token). Ambiguous ties and weak matches are rejected. A follow-only save remains eligible for a later related-video retry.
+6. Existing cards and metadata are preserved, no more than five cards are allowed, and a per-video idempotency ledger prevents duplicate attempts.
+7. The full edit model is saved and retrieved through the encrypted Cloudflare Vault before any write. After the write, the form is re-read and verified. Failed verification attempts a full restore from the original backup.
 
-## Non-negotiable safety rules
-- This is a post-publication enhancement, never a prerequisite for upload or publication.
-- Any card-editor error is isolated and must not change a successful publication result, retry an upload, or block the next scheduled publication.
-- Never edit a pending, unconfirmed, locked, or ambiguously identified video.
-- Preserve title, description, category, playlist, visibility/status, comments, audience flags, download/republication settings, thumbnail, and all unrelated metadata exactly.
-- Never submit a guessed or partial edit payload. The current edit API uses a full video model; read the complete model first and compare before/after.
-- Broad writes remain disabled. Any write must be a narrowly allowlisted pilot with a verified encrypted backup, one explicit card change, reload verification, and rollback on verification failure.
-- If the video-card selector cannot be opened or a relevant same-account video cannot be verified, omit the video card; do not choose randomly.
+## Scope and safeguards
+- Initial automation covers the OfferChin product Filo queue recorded in affilio_radar/state.json. It does not yet include the separate editorial-video queue handled by editorial_publisher.py; those records need their own confirmed video-code ledger before they can safely be targeted.
+- The initial rollout fence intentionally excludes submissions before 2026-12-14 00:00 UTC. Older videos are not mass-edited.
+- Pending-review, locked, unknown, or ambiguous targets are deferred without a PUT. The worker retries deferred public checks no more often than every six hours when a later upload cycle dispatches card processing.
+- Encrypted rollback backups remain in the Cloudflare Vault for seven days. The Vault enforces GitHub OIDC claims for this repository, the main branch, and this exact filo-card-transaction.yml workflow.
+- No video upload, publication, deletion, product selection, Filo cadence, cross-channel schedule, audience flags, download settings, or other metadata is changed by the card workflow.
 
-## Acceptance criteria
-- Unit tests cover card construction, timestamp bounds, five-card limit, duplicate detection, and missing related-video behavior.
-- Integration test demonstrates one follow card saved and reloaded without changing any unrelated metadata.
-- A second run is idempotent.
-- Injected login, selector, API, timeout, and verification failures leave publication status unchanged and do not trigger another upload.
-- The production publisher's existing schedule, cadence, queue, and account-level limits remain unchanged.
+## Validation
+- affilio_radar/test_filo_card_auto_apply.py covers the cutoff/status filter, conservative related-video matching, card order, and persisted-card verification.
+- The auto-apply workflow runs the unit tests before touching Filo. A passing unit test is not a claim that the live workflow has already run.
+- Existing publisher scheduling and the Filo-specific upload interval remain unchanged.
