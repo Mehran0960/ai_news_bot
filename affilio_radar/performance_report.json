@@ -1,7 +1,7 @@
 {
   "approved_commission": null,
   "caption_experiment_assignment_active": true,
-  "caption_experiment_assignment_coverage_percent": 49.12,
+  "caption_experiment_assignment_coverage_percent": 49.15,
   "caption_experiment_attribution_active": false,
   "caption_experiment_attribution_supported_by_worker": true,
   "caption_experiment_measurement_status": "blocked_live_cta_bypasses_click_tracker",
@@ -12,7 +12,7 @@
       "clicks_per_published_post": null,
       "ctr": null,
       "orders": null,
-      "published_posts": 436,
+      "published_posts": 437,
       "sales_amount": null,
       "tracked_clicks_30d": null
     },
@@ -34,7 +34,7 @@
       "clicks_per_published_post": null,
       "ctr": null,
       "orders": null,
-      "published_posts": 512,
+      "published_posts": 513,
       "sales_amount": null,
       "tracked_clicks_30d": null
     },
@@ -50,13 +50,13 @@
   },
   "ctr": null,
   "experiment_assignment_active": true,
-  "experiment_assignment_coverage_percent": 54.18,
+  "experiment_assignment_coverage_percent": 54.21,
   "experiment_attribution_active": false,
   "experiment_attribution_available": true,
   "experiment_attribution_supported_by_worker": true,
   "experiment_measurement_status": "blocked_live_cta_bypasses_click_tracker",
   "experiment_publication_status": "partially_assigned",
-  "generated_at": "2026-12-15T14:07:56.193237+00:00",
+  "generated_at": "2026-12-15T15:56:07.640220+00:00",
   "impressions": null,
   "interpretation": "Tracked clicks and clicks per published post are descriptive signals, not CTR or causal lift. Live purchase buttons intentionally use direct Affilio URLs and bypass the Cloudflare click tracker; Worker capability and historical tagged events do not establish attribution for current live CTAs. Official Affilio SubID support or an order/report export is required for verified source attribution. Impressions, orders, sales and commission are not inferred from clicks.",
   "live_purchase_attribution_blocker": "requires_official_affilio_subid_or_report_export",
@@ -64,17 +64,17 @@
   "live_purchase_link_mode": "direct_affilio_link",
   "live_purchase_source_attribution_available": false,
   "orders": null,
-  "published_caption_experiment_posts": 922,
-  "published_experiment_posts": 1017,
+  "published_caption_experiment_posts": 923,
+  "published_experiment_posts": 1018,
   "published_posts_by_caption_variant": {
-    "offerchin-caption-v1:A": 436,
+    "offerchin-caption-v1:A": 437,
     "offerchin-caption-v1:B": 486
   },
   "published_posts_by_platform": {
     "aparat": 41,
-    "bale": 1868,
+    "bale": 1869,
     "rubika": 972,
-    "telegram": 1875,
+    "telegram": 1876,
     "youtube": 259
   },
   "published_posts_by_product": {
@@ -11524,6 +11524,27 @@
       },
       "demand_evidence_scope": "legacy_unknown",
       "discount_percent": 45,
+      "selection_demand_evidence": "digikala_native_bestseller_rank",
+      "selection_demand_quality": "direct_relative_sales_rank_not_units_sold"
+    },
+    "dkp-20701717": {
+      "bestseller_category_count": 1,
+      "bestseller_rank": 5,
+      "caption_experiment_id": "offerchin-caption-v1",
+      "caption_variant": "A",
+      "creative_experiment_id": "offerchin-creative-v1",
+      "creative_variant": "A",
+      "delivery_status": {
+        "aparat": "pending",
+        "bale": "sent",
+        "eitaa": "not_connected",
+        "filo": "pending",
+        "rubika": "failed",
+        "telegram": "sent",
+        "youtube": "pending"
+      },
+      "demand_evidence_scope": "legacy_unknown",
+      "discount_percent": 49,
       "selection_demand_evidence": "digikala_native_bestseller_rank",
       "selection_demand_quality": "direct_relative_sales_rank_not_units_sold"
     },
@@ -33475,10 +33496,10 @@
     }
   },
   "published_posts_by_variant": {
-    "offerchin-creative-v1:A": 512,
+    "offerchin-creative-v1:A": 513,
     "offerchin-creative-v1:B": 505
   },
-  "published_product_count": 1877,
+  "published_product_count": 1878,
   "sales_amount": null,
   "sales_data_status": "unavailable_until_official_Affilio_report_or_export_is_connected",
   "source_attribution_available": false,
