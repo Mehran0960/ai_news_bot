@@ -18,6 +18,43 @@
 - `master_video.py`: ساخت master افقی و کلیپ‌های عمودی از سناریو و WAVها.
 - `render_shorts.py`: رندر کلیپ‌ها از ویدئوی مادر و حذف برش‌های تکراری/هم‌پوشان.
 
+## کشف خودکار سوژه و ساخت بستهٔ شواهد
+
+منبع‌یاب از دو RSS که در سیاست تحریریهٔ OfferChin مجاز شده‌اند فقط metadata دریافت می‌کند: عنوان، URL canonical، تاریخ انتشار و category. توضیحات، بدنهٔ مقاله، تصویر، فایل صوتی و ویدئو خوانده یا ذخیره نمی‌شوند. سپس Gemini با ابزار واقعی Google Search جست‌وجو می‌کند و بستهٔ شواهد را می‌سازد. URLهای خروجی فقط وقتی پذیرفته می‌شوند که در grounding metadata خود پاسخ Google Search حضور داشته باشند؛ حداقل دو منبع لازم است.
+
+برای انتخاب خودکار بالاترین نامزد RSS:
+
+```bash
+export AI_VIDEO_GEMINI_API_KEY="..."
+python affilio_radar/ai_video_factory/source_scout.py \
+  --topic auto \
+  --output video_artifacts/ai_video_factory/source_pack.json \
+  --report video_artifacts/ai_video_factory/research_report.json
+```
+
+یا موضوع مشخص بده:
+
+```bash
+python affilio_radar/ai_video_factory/source_scout.py \
+  --topic "روش‌های بررسی سلامت باتری گوشی" \
+  --output video_artifacts/ai_video_factory/source_pack.json
+```
+
+سپس سناریو و ویدئو را بساز:
+
+```bash
+python affilio_radar/ai_video_factory/generate_script.py \
+  --source-pack video_artifacts/ai_video_factory/source_pack.json \
+  --output video_artifacts/ai_video_factory/script.json
+
+python affilio_radar/ai_video_factory/master_video.py \
+  --spec video_artifacts/ai_video_factory/script.json \
+  --output-dir video_artifacts/ai_video_factory \
+  --voice parisa
+```
+
+منبع‌یاب فقط به یک موضوع ورودی نیاز ندارد: با `--topic auto` خودش از RSSهای مجاز یک سوژه انتخاب می‌کند. با این حال، کیفیت factها و ارتباطشان با نیاز واقعی مخاطب همچنان باید در پایلوت با نمونه‌های واقعی ارزیابی شود؛ وجود URL در grounding metadata به‌تنهایی تضمین صددرصدی صحت هر ادعا نیست. هیچ Cron یا انتشار عمومی از این دستورها فعال نشده است.
+
 ## مجوز صدا و گرافیک
 
 مدل tiny-ava v2 در Hugging Face با مجوز CC BY 4.0 منتشر شده و برای استفادهٔ تجاری، انتساب لازم دارد. این انتساب در صفحهٔ پایانی و فایل توضیحات ویدئو ثبت می‌شود:
