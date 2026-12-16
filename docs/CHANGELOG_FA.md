@@ -4613,3 +4613,122 @@ affilio_radar/editorial_publisher.py، affilio_radar/test_editorial_publisher.py
 **ریسک/بازگشت:** فقط آزمون رگرسیون و مستندات تغییر می‌کنند؛ هیچ تنظیم فیلو یا ویدئوی واقعی تغییر داده نمی‌شود. با بستن PR بدون ادغام قابل بازگشت است.
 
 **وضعیت:** در انتظار CI.
+
+
+## ۲۰۲۶-۱۲-۱۶ — ثبت طرح کارخانهٔ مستقل ویدئوی AI و استخراج کلیپ
+
+**هدف:** ایجاد مسیر مستقل برای تولید ویدئوهای اصیل فارسی، استخراج چند کلیپ کوتاه از ویدئوی مادر و سنجش درآمد/جذب مخاطب، بدون تداخل با صف‌ها و زمان‌بندی‌های فعال OfferChin و Filo.
+
+**تغییر/اقدام:** فقط نقشه‌راه و قرارداد معماری در `docs/AI_VIDEO_FACTORY_ROADMAP_FA.md` ثبت و از README پیوند داده شد. ممیزی مخزن نشان می‌دهد renderer فعلی محصول، ویدئوهای عمودی ۱۲ثانیه‌ای تولید می‌کند و هنوز موتور عمومی ویدئوی بلند و استخراج معنایی کلیپ ندارد؛ uploader آپارات به endpointهای غیرمستند وب متکی است و مسیر Shorts-only در کد فعلی اثبات نشده است.
+
+**فایل‌ها/سامانه‌ها:** `docs/AI_VIDEO_FACTORY_ROADMAP_FA.md`، `README.md`؛ هیچ workflow، Worker، صف انتشار یا فایل state عملیاتی تغییر نکرده است.
+
+**آزمون و نتیجه:** بررسی خواندنی فایل‌های renderer، ناشر آپارات، workflowهای ویدئویی و سیاست‌های موجود انجام شد. تست تولید/آپلود اجرا نشده؛ در این مرحله کد اجرایی اضافه نشده است.
+
+**شواهد/شناسه:** شاخهٔ `feature/ai-video-factory-blueprint-20261216`؛ commit اولیهٔ نقشه‌راه `866510618f410bc9b23ff4bd5244b561a2b33318`. PR پس از ثبت سایر مستندات باز می‌شود.
+
+**ریسک/بازگشت:** این تغییر هیچ اثر runtime ندارد. حذف commit یا بستن PR کل تغییر را برمی‌گرداند. پیش از هر انتشار عمومی باید حقوق محتوا، صلاحیت درآمدزایی AI در آپارات، و مسیر Shorts/آپلود غیرعمومی جداگانه تأیید شوند.
+
+**وضعیت:** طرح معماری ثبت‌شده؛ توسعهٔ مرحلهٔ A و آزمون‌های مستقل در انتظار.
+
+
+## ۲۰۲۶-۱۲-۱۶ — prototype رندر مستقل کلیپ‌های کوتاه (مرحلهٔ A)
+
+**هدف:** تبدیل نقشه‌راه کارخانهٔ ویدئویی به یک نمونهٔ فنی کم‌خطر که از ویدئوی متعلق به پروژه/دارای مجوز، کلیپ مستقل بسازد و هیچ صف یا ناشر فعال را لمس نکند.
+
+**تغییر/اقدام:** پکیج مستقل `affilio_radar/ai_video_factory/` افزوده شد. `render_shorts.py` manifest حقوق و زمان‌کدهای منتخب را اعتبارسنجی می‌کند، امتیاز ترکیبی hook/استقلال/کامل‌بودن/وضوح را می‌سازد، تکرار و هم‌پوشانی را حذف می‌کند و با FFmpeg خروجی عمودی ۱۰۸۰×۱۹۲۰ تولید می‌کند. خروجی به‌صورت صریح منتشرنشده علامت می‌خورد. تست unit و تست رندر مصنوعی FFmpeg و workflow اختصاصی PR/manual نیز افزوده شدند. پس از اولین اجرای CI، نبود FFmpeg روی runner آشکار شد و workflow اصلاح شد تا آن را نصب کند؛ نتیجهٔ اجرای اصلاح‌شده هنوز در انتظار است.
+
+**فایل‌ها/سامانه‌ها:** `affilio_radar/ai_video_factory/__init__.py`، `render_shorts.py`، `README_FA.md`، `affilio_radar/test_ai_video_factory_render_shorts.py`، `.github/workflows/ai-video-factory-tests.yml`، `docs/AI_VIDEO_FACTORY_ROADMAP_FA.md`، `docs/OFFERCHIN_PROJECT_HANDBOOK_FA.md` و `README.md`. صف‌ها، stateها، ناشران محصول، Workerها و تنظیمات Filo تغییر نکرده‌اند.
+
+**آزمون و نتیجه:** در محیط محلی prototype با ویدئوی مصنوعی ۴ثانیه‌ای آزموده شد: خروجی ۱۰۸۰×۱۹۲۰ با صدا و وضعیت `not_published` ساخته شد. در CI اولیه مرحلهٔ نصب/بررسی FFmpeg شکست خورد چون FFmpeg روی runner نبود؛ workflow برای نصب بستهٔ سیستم‌عامل اصلاح شده و منتظر اجرای مجدد است. تست‌های خودکار هنوز green اعلام نمی‌شوند.
+
+**شواهد/شناسه:** شاخهٔ `feature/ai-video-factory-blueprint-20261216`؛ آخرین commit ثبت‌شدهٔ workflow: `d1fa872c820ec3de49b5b77beb0188914fd86f29`؛ PR #330.
+
+**ریسک/بازگشت:** خروجی فعلی فقط prototype برش/رندر است و زمان‌کد/امتیازهای معنایی را از manifest می‌گیرد؛ هنوز سیستم end-to-end تولید AI نیست. هیچ Cron، upload یا انتشار عمومی وجود ندارد. بستن PR بدون merge تمام تغییرات را کنار می‌گذارد.
+
+**وضعیت:** prototype مرحلهٔ A افزوده شد؛ CI اصلاح‌شده در انتظار؛ تولید master، تحلیل transcript، TTS، زیرنویس، upload غیرعمومی و analytics هنوز انجام نشده‌اند.
+
+
+## ۲۰۲۶-۱۲-۱۶ — تأیید CI برای prototype رندر کلیپ
+
+**هدف:** تأیید مستقل عملکرد ماژول جدید پیش از هرگونه اتصال به مقصدهای انتشار.
+
+**تغییر/اقدام:** workflow اختصاصی `AI Video Factory Render Tests` پس از افزودن نصب FFmpeg روی runner با موفقیت اجرا شد. ۱۲ آزمون شامل گیت حقوق تجاری، اعتبارسنجی manifest، امتیازدهی و تنوع موضوعی، حذف برش‌های تکراری/هم‌پوشان، کنترل بازهٔ زمانی و رندر MP4 واقعی با خروجی ۱۰۸۰×۱۹۲۰ موفق شدند. تست به‌صراحت بررسی می‌کند خروجی در وضعیت `not_published` بماند.
+
+**فایل‌ها/سامانه‌ها:** `.github/workflows/ai-video-factory-tests.yml`، `affilio_radar/ai_video_factory/render_shorts.py`، `affilio_radar/test_ai_video_factory_render_shorts.py` و اسناد وضعیت مرحلهٔ A. هیچ workflow انتشار، Cron یا Worker تغییر نکرده است.
+
+**آزمون و نتیجه:** GitHub Actions run `49871384802` با نتیجهٔ `success`؛ job `render-tests` موفق؛ ۱۲ تست در ۸٫۷۱۳ ثانیه اجرا شد. workflowهای Documentation Gate و Unified Video Fan-out Validation روی همان commit نیز موفق شدند.
+
+**شواهد/شناسه:** commit آزموده‌شدهٔ `d1fa872c820ec3de49b5b77beb0188914fd86f29`؛ run: https://github.com/Mehran0960/ai_news_bot/actions/runs/49871384802؛ شاخهٔ `feature/ai-video-factory-blueprint-20261216`؛ PR #330.
+
+**ریسک/بازگشت:** این تست با ویدئوی مصنوعی است و کیفیت محتوایی/فارسی، تحلیل خودکار transcript، صدای مصنوعی، حق نشر موسیقی، upload واقعی آپارات/یوتیوب یا درآمدزایی را اثبات نمی‌کند. هیچ اثری روی production ندارد.
+
+**وضعیت:** CI مرحلهٔ A موفق؛ ماژول هنوز آزمایشی و بدون اتصال به انتشار عمومی یا زمان‌بندی است.
+
+
+## ۲۰۲۶-۱۲-۱۶ — تولید ویدئوی مادر اختصاصی، TTS فارسی و سناریوی متصل به شواهد
+
+**هدف:** حذف وابستگی prototype برش کلیپ به فایل ویدئویی تأمین‌شده از بیرون و ایجاد مسیر مستقل برای تولید خود ویدئوی مادر.
+
+**تغییر/اقدام:** `generate_script.py` از source pack دارای دو یا چند منبع HTTPS و facts بررسی‌شده، سناریوی فارسی تولید می‌کند؛ هر scene به evidence ID مشخص متصل است. `tiny_ava_tts.py` فایل‌های TTS مدل tiny-ava v2 را از commit پین‌شده دریافت و با Chromium محلی WAV فارسی می‌سازد؛ مجوز CC BY 4.0 و attribution اجباری ثبت می‌شوند. `master_video.py` با Pillow گرافیک‌های اصیل می‌سازد، صدا و صحنه‌ها را با FFmpeg به master افقی ۱۶:۹ تبدیل می‌کند و از همان master manifest زمان‌کدها و کلیپ‌های ۹:۱۶ را می‌سازد. template source pack، نمونهٔ script، تست‌های master و دو workflow تست (unit/render و TTS smoke غیرعمومی) افزوده شدند.
+
+**منبع ویدئوی مادر:** ترکیب سناریوی اصیل متکی به source pack، صدای فارسی تولیدشده با tiny-ava و گرافیک/دیاگرام‌های تولیدشده توسط خود پروژه. هیچ ویدئوی دیگران دانلود یا بازنشر نمی‌شود. جمع‌آوری خودکار source pack و fact-checker مستقل هنوز در برنامهٔ بعدی است.
+
+**فایل‌ها/سامانه‌ها:** `affilio_radar/ai_video_factory/generate_script.py`، `tiny_ava_tts.py`، `master_video.py`، `source_pack_template.json`، `sample_master_script.json`، `README_FA.md`، `affilio_radar/test_ai_video_factory_master.py`، `.github/workflows/ai-video-factory-tests.yml`، `.github/workflows/ai-video-factory-tts-smoke.yml`، نقشه‌راه، handbook و README.
+
+**آزمون و نتیجه:** تست‌های unit و رندر master در workflow PR اجرا می‌شوند. smoke test واقعی tiny-ava در workflow جداگانه اجرا می‌شود و ممکن است به دانلود ~۴۶ مگابایت مدل/G2P و دسترسی CDN نیاز داشته باشد؛ نتیجهٔ این اجرا پس از پایان Actions ثبت خواهد شد. هیچ upload یا publication در workflow smoke وجود ندارد.
+
+**شواهد/شناسه:** شاخهٔ `feature/ai-video-factory-blueprint-20261216`؛ PR #330؛ tiny-ava upstream commit `188fd27c7df8a3672f06ccc172885916256b87e6`؛ model card: https://huggingface.co/mehdi-hf/tiny-ava.
+
+**ریسک/بازگشت:** رایگان بودن Gemini API برای همهٔ حساب‌ها تضمین‌شده نیست؛ در نبود کلید/سهمیه سیستم به سرویس پولی fallback نمی‌کند. صحت source pack باید قبل از سناریوسازی کنترل شود. آپارات هنوز در مرحلهٔ upload خصوصی و تأیید درآمدزایی AI نیست. هیچ Cron، Worker، صف اصلی محصول، ناشر زنده یا تنظیمات فیلو تغییر نکرده است.
+
+**وضعیت:** کد تولید master، TTS، سناریو و تست‌ها ثبت شده‌اند؛ اعتبارسنجی CI/Smoke و توسعهٔ منبع‌یاب خودکار در جریان/انتظار؛ بدون انتشار عمومی.
+
+
+## ۲۰۲۶-۱۲-۱۶ — منبع‌یاب RSS و Google Search Grounding برای ویدئوی مادر
+
+**هدف:** حذف ورود دستی source pack و افزودن ردیابی منابع برای ویدئوی مادر اختصاصی.
+
+**تغییر/اقدام:** `source_scout.py` افزوده شد. دو RSS allowlist‌شدهٔ دیجی‌کالا مگ و زومیت صرفاً برای کشف metadata استفاده می‌شوند؛ description/body/media نادیده گرفته می‌شوند. نامزدها بر اساس ارتباط موضوع با خرید/فناوری و تازگی مرتب می‌شوند. Gemini GenerateContent با ابزار Google Search Grounding، facts/claims و منابع را تولید می‌کند. هر URL خروجی باید در grounding chunks همان پاسخ موجود باشد و source pack حداقل دو منبع grounded داشته باشد. `--topic auto` انتخاب خودکار نامزد RSS را فعال می‌کند. تست‌های unit برای parse metadata، حذف محتوای مقاله، allowlist، source grounding و حذف URLهای ساخته‌شده اضافه شده‌اند.
+
+**فایل‌ها/سامانه‌ها:** `affilio_radar/ai_video_factory/source_scout.py`، `affilio_radar/test_ai_video_factory_source_scout.py`، `.github/workflows/ai-video-factory-tests.yml` و guide/roadmap/handbook.
+
+**آزمون و نتیجه:** تست‌های منبع‌یاب به workflow PR اضافه شده‌اند؛ نتیجهٔ CI پس از اجرای workflow ثبت می‌شود. تست‌ها شبکهٔ واقعی یا Gemini API key را نیاز ندارند و grounding response را با fixture آزمایش می‌کنند.
+
+**شواهد/شناسه:** مستندات رسمی Gemini GenerateContent Google Search tools: https://ai.google.dev/gemini-api/docs/google-search ؛ منبع RSS مجاز در policy داخلی OfferChin. شاخهٔ `feature/ai-video-factory-blueprint-20261216`، PR #330.
+
+**ریسک/بازگشت:** URL موجود در grounding metadata فقط provenance را ثابت می‌کند، نه صحت قطعی محتوای fact. مدل می‌تواند منبع را اشتباه تفسیر کند؛ نمونهٔ واقعی نیازمند بررسی factual در پایلوت است. سیستم در نبود دو منبع grounded متوقف می‌شود. هیچ انتشار عمومی، Cron یا ناشر/صف زنده تغییر نکرده است.
+
+**وضعیت:** کد منبع‌یاب و تست‌ها ثبت شده‌اند؛ CI در انتظار اجرا؛ pipeline هنوز برای انتشار عمومی فعال نیست.
+
+
+## ۲۰۲۶-۱۲-۱۶ — تبدیل TTS smoke به اجرای دستی برای کنترل هزینهٔ CI
+
+**هدف:** جلوگیری از دانلود تکراری وزن‌های tiny-ava و اجرای چندبارهٔ Playwright/FFmpeg برای هر commit در pull request.
+
+**تغییر/اقدام:** trigger مربوط به pull_request از `.github/workflows/ai-video-factory-tts-smoke.yml` حذف شد و workflow به اجرای دستی `workflow_dispatch` محدود شد. workflow سبک `ai-video-factory-tests.yml` همچنان آزمون‌های unit و رندر را در PR اجرا می‌کند.
+
+**فایل‌ها/سامانه‌ها:** `.github/workflows/ai-video-factory-tts-smoke.yml`، `docs/OFFERCHIN_PROJECT_HANDBOOK_FA.md` و `docs/CHANGELOG_FA.md`. صف‌ها، Cron، Worker و ناشرهای زنده تغییر نکردند.
+
+**آزمون و نتیجه:** بررسی YAML و اجرای PR CI بعد از commit؛ نتیجهٔ GitHub Actions در انتظار. workflow TTS قبلی که پیش از تغییر شروع شده بود جداگانه ادامه می‌یابد.
+
+**شواهد/شناسه:** شاخهٔ `feature/ai-video-factory-blueprint-20261216`، PR #330.
+
+**ریسک/بازگشت:** آزمون کامل TTS خودکار در هر PR اجرا نمی‌شود و باید هنگام تغییر مدل یا TTS به‌صورت دستی آغاز شود. بازگشت با افزودن مجدد trigger محدودشدهٔ PR ممکن است، ولی مصرف Actions را افزایش می‌دهد.
+
+**وضعیت:** workflow به اجرای دستی محدود شد؛ CI جدید در انتظار.
+
+
+## ۲۰۲۶-۱۲-۱۶ — اتصال پژوهش خودکار به ساخت ویدئوی مادر (اجرای دستی)
+
+**هدف:** فراهم کردن یک مسیر end-to-end برای تولید master اختصاصی بدون دانلود و بازنشر ویدئوهای دیگران، در عین کنترل هزینه و جلوگیری از انتشار ناخواسته.
+
+**تغییر/اقدام:** workflow دستی `.github/workflows/ai-video-factory-build.yml` افزوده شد. ورودی پیش‌فرض `auto` است؛ source_scout metadata دو RSS مجاز دیجی‌کالا مگ و زومیت را می‌خواند و از Gemini Google Search grounding برای ساخت source pack استفاده می‌کند؛ generate_script سناریوی فارسی را می‌سازد؛ tiny-ava v2 گویندگی را به‌صورت محلی تولید می‌کند؛ master_video گرافیک‌های اختصاصی را با FFmpeg تدوین و کلیپ‌های کوتاه را استخراج می‌کند. مدل پیش‌فرض `gemini-3.5-flash-lite` است. خروجی‌ها artifact خصوصی ۷روزه هستند.
+
+**فایل‌ها/سامانه‌ها:** `.github/workflows/ai-video-factory-build.yml`، `affilio_radar/ai_video_factory/README_FA.md`، `docs/AI_VIDEO_FACTORY_ROADMAP_FA.md`، `docs/OFFERCHIN_PROJECT_HANDBOOK_FA.md` و `docs/CHANGELOG_FA.md`. workflow مستندات نیز از `fetch-depth: 50` به `fetch-depth: 0` تغییر کرد تا merge-base شاخه‌های بلندمدت در gate قابل محاسبه باشد.
+
+**آزمون و نتیجه:** TTS/master smoke قبلی با موفقیت master افقی ۱۷۳٫۰۱۵ ثانیه‌ای و دو کلیپ عمودی ساخت؛ آزمون‌های unit/render در آخرین commit قبلی سبز بودند. workflow پژوهش تا master تازه اضافه شده و باید پس از push روی شاخه به‌صورت دستی با Secret اجرا شود. Documentation Gate در commit قبلی به علت نبود merge-base در checkout پنجاه commit شکست خورد؛ اصلاح fetch-depth ثبت شد و اجرای مجدد آن هنوز لازم است.
+
+**ریسک/بازگشت:** کلید Gemini ممکن است سهمیه/هزینه داشته باشد و باید به‌صورت GitHub Secret تعریف شود. grounding provenance را کنترل می‌کند، نه صحت مستقل factها. workflow جدید فقط دستی است، هیچ upload یا انتشار عمومی ندارد و صف‌های زندهٔ OfferChin/Filo و زمان‌بندی‌های موجود را تغییر نمی‌دهد.
+
+**وضعیت:** مسیر پژوهش تا master به‌صورت manual-only اضافه شد؛ اجرای live با Secret و بازبینی کیفیت هنوز انجام نشده است.

@@ -16,6 +16,8 @@
 - [سیاست زمان‌بندی آپلود یوتیوب در پنجرهٔ شناور ۲۴ساعته](docs/YOUTUBE_UPLOAD_CADENCE_FA.md)
 - [پکیج بهینه‌سازی OfferChin — سیاست و وضعیت اجرایی](docs/OFFERCHIN_OPTIMIZATION_PACKAGE_FA.md)\n- [سیاست رتبه‌بندی چهارعاملی — تقاضا، استطاعت، عمومیت و تخفیف](docs/OFFERCHIN_FOUR_FACTOR_RANKING_FA.md)
 - [قرارداد انتخاب مشترک و انتشار چندرسانه‌ای](docs/OFFERCHIN_SHARED_SELECTION_MEDIA_ROUTING_FA.md) — یک مسیر واحد انتخاب محصول برای کانال‌ها و مقصدهای ویدئویی، با صف‌های انتشار مستقل
+- [نقشه‌راه کارخانهٔ خودکار ویدئوی اختصاصی و استخراج کلیپ](docs/AI_VIDEO_FACTORY_ROADMAP_FA.md) — ماژول مستقل تولید ویدئوی بلند و استخراج کلیپ؛ prototype رندر در شاخهٔ آزمایشی، بدون زمان‌بندی یا انتشار عمومی.
+- [ماژول AI Video Factory](affilio_radar/ai_video_factory/README_FA.md) — منبع ویدئوی مادر، تولید فارسی با tiny-ava، دیاگرام‌های اختصاصی، master افقی و استخراج خودکار کلیپ‌ها؛ هنوز بدون انتشار عمومی.
 - [طرح یک آفر ممتاز روزانه برای دیوار در OfferChin](docs/OFFERCHIN_DAILY_FEATURED_OFFER_FA.md) — یک انتخاب استثنایی یا اعلام نبود گزینهٔ واجد شرایط
 
 ## شکارچی فرصت‌های درآمدی (مستقل)
