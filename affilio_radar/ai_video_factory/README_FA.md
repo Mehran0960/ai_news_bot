@@ -1,72 +1,85 @@
-# رندرر مستقل استخراج کلیپ (مرحلهٔ A)
+# کارخانهٔ ویدئوی اختصاصی فارسی — AI Video Factory
 
-این ماژول فقط از یک فایل ویدئویی متعلق به پروژه یا دارای مجوز قابل‌استفادهٔ تجاری، کلیپ‌های مستقل ۹:۱۶ می‌سازد. **هیچ جست‌وجو، دانلود ویدئوی دیگران، تولید سناریو، TTS یا انتشار خودکار انجام نمی‌دهد.** انتخاب معنایی لحظه‌ها در این مرحله باید در manifest ورودی و با امتیازهای صریح ثبت شود.
+این ماژول، ویدئوی مادر را خودش تولید می‌کند. **منبع ویدئوی مادر، ویدئوی دانلودی دیگران نیست.** مسیر پایه چنین است:
 
-## قالب manifest
+1. یک بستهٔ شواهد `source_pack.json` از حداقل دو منبع معتبر و HTTPS؛
+2. تولید سناریوی اصیل فارسی با `generate_script.py` و Gemini API؛
+3. گویندگی فارسی محلی با `tiny_ava_tts.py` و مدل tiny-ava v2؛
+4. تولید صحنه‌ها، تیترها و دیاگرام‌های اصیل با Pillow؛
+5. تدوین master افقی ۱۶:۹ با FFmpeg؛
+6. ساخت manifest زمان‌کدها و استخراج کلیپ‌های مستقل عمودی ۹:۱۶.
 
-نمونهٔ حداقلی:
+در نسخهٔ پایه، هیچ ویدئو یا تصویر stock لازم نیست. منابع وب برای صحت اطلاعات استفاده می‌شوند، نه برای برداشتن footage. اگر در نسخه‌ای بعدی stock اضافه شود، آن فایل باید مجوز تجاری و حق تغییر جداگانه داشته باشد و با URL/مجوز در manifest ثبت شود.
 
-~~~json
-{
-  "source_id": "owned-master-001",
-  "source_duration_seconds": 420,
-  "rights": {
-    "basis": "owned",
-    "commercial_use": true,
-    "derivatives_allowed": true,
-    "audio_cleared": true,
-    "evidence_ref": "generation-record-001"
-  },
-  "segments": [
-    {
-      "id": "clip-01",
-      "start_seconds": 42.0,
-      "end_seconds": 78.0,
-      "title": "عنوان مستقل کلیپ",
-      "hook": "جملهٔ شروع جذاب و دقیق",
-      "topic_key": "battery-life",
-      "scores": {
-        "hook": 0.92,
-        "standalone": 0.94,
-        "completeness": 0.90,
-        "clarity": 0.96
-      }
-    }
-  ]
-}
-~~~
+## فایل‌ها
 
-امتیازهای ورودی بین صفر و یک هستند. امتیاز ترکیبی از چهار معیار hook، مستقل‌بودن، کامل‌بودن پیام و وضوح محاسبه می‌شود. در حالت پیش‌فرض امتیاز کمتر از ۰٫۷۲، مدت کمتر از ۲۰ ثانیه یا بیشتر از ۶۰ ثانیه، بازهٔ خارج از ویدئوی مادر، شناسهٔ تکراری، برش هم‌پوشان و مدرک حقوق ناقص رد می‌شود. تنوع موضوعی در انتخاب اولویت دارد.
+- `generate_script.py`: تولید سناریو از روی source pack. مدل پیش‌فرض `gemini-3.5-flash-lite` و کلید از `AI_VIDEO_GEMINI_API_KEY` یا `GEMINI_API_KEY` خوانده می‌شود. در نبود کلید یا quota، هیچ سرویس پولی جایگزین نمی‌شود.
+- `tiny_ava_tts.py`: دریافت فایل‌های runtime از commit پین‌شده و تولید WAV فارسی با Playwright/Chromium. فایل مدل تقریباً ۳۴٫۴ مگابایت است و بستهٔ G2P/lexicon هم دانلود می‌شود؛ همه در cache محلی قرار می‌گیرند.
+- `master_video.py`: ساخت master افقی و کلیپ‌های عمودی از سناریو و WAVها.
+- `render_shorts.py`: رندر کلیپ‌ها از ویدئوی مادر و حذف برش‌های تکراری/هم‌پوشان.
 
-فیلدهای rights اجباری‌اند. بدون مشخص بودن مبنای مالکیت/مجوز، استفادهٔ تجاری، حق ساخت اثر مشتق و پاک بودن حقوق صدای داخل ویدئو، رندر آغاز نمی‌شود. مقدار evidence_ref باید به رکورد واقعی ساخت/مجوز اشاره کند؛ یک عبارت ساختگی مجوز ایجاد نمی‌کند.
+## مجوز صدا و گرافیک
 
-## اجرا
+مدل tiny-ava v2 در Hugging Face با مجوز CC BY 4.0 منتشر شده و برای استفادهٔ تجاری، انتساب لازم دارد. این انتساب در صفحهٔ پایانی و فایل توضیحات ویدئو ثبت می‌شود:
 
-از ریشهٔ مخزن:
+**Powered by tiny-ava (Mehdi Allahyari / OncillaAI)** — https://huggingface.co/mehdi-hf/tiny-ava
 
-~~~bash
-python affilio_radar/ai_video_factory/render_shorts.py \
-  --source /path/to/owned-master.mp4 \
-  --manifest /path/to/clip-candidates.json \
-  --output-dir video_artifacts/ai_video_factory
-~~~
+مدل از commit زیر pin شده و در repository کپی نشده است:
 
-برای انتخاب و اعتبارسنجی بدون رندر:
+`188fd27c7df8a3672f06ccc172885916256b87e6`
 
-~~~bash
-python affilio_radar/ai_video_factory/render_shorts.py \
-  --source /path/to/owned-master.mp4 \
-  --manifest /path/to/clip-candidates.json \
-  --dry-run
-~~~
+فونت‌های داخلی پروژه تحت SIL Open Font License 1.1 هستند. گرافیک‌ها با کد و اشکال اختصاصی ساخته می‌شوند.
 
-نیازمندی اجرایی: ffmpeg و ffprobe در PATH. ویدئو باید هم stream تصویر و هم صدا داشته باشد. خروجی با حفظ کل فریم اصلی روی پس‌زمینهٔ مات‌شده، ۱۰۸۰×۱۹۲۰، H.264/AAC و صدای نرمال‌شده ساخته می‌شود. کپشن‌گذاری سوخته‌شده، سناریوسازی، تحلیل transcript و adapterهای انتشار هنوز در مرحله‌های بعدی‌اند؛ هیچ انتشار پنهانی انجام نمی‌شود.
+## آماده‌سازی منبع حقیقت
+
+ابتدا یک source pack بر اساس template بساز:
+
+```bash
+cp affilio_radar/ai_video_factory/source_pack_template.json source_pack.json
+```
+
+هر منبع باید شناسهٔ یکتا، عنوان، URL معتبر HTTPS و حداقل یک `verified_facts` داشته باشد. facts باید از منبع واقعاً بررسی شده باشند؛ پر کردن آن با حدس یا متن نامطمئن مجاز نیست.
+
+## ساخت سناریو و ویدئو
+
+کلید Gemini را فقط به‌صورت GitHub Secret یا environment امن تعریف کن؛ هرگز در repository، فایل JSON یا log ننویس:
+
+```bash
+export AI_VIDEO_GEMINI_API_KEY="..."
+python affilio_radar/ai_video_factory/generate_script.py \
+  --source-pack source_pack.json \
+  --output script.json
+
+python affilio_radar/ai_video_factory/master_video.py \
+  --spec script.json \
+  --output-dir video_artifacts/ai_video_factory \
+  --voice parisa
+```
+
+پیش‌نیاز اجرای کامل: Python 3.12، FFmpeg، Playwright، Chromium و اتصال اینترنت برای دریافت مدل پین‌شده و ONNX Runtime Web. بعد از دریافت مدل، سنتز صدا در Chromium محلی و بدون API TTS انجام می‌شود.
+
+## خروجی‌ها
+
+- `master_16x9.mp4`: ویدئوی مادر اختصاصی افقی؛
+- `shorts/*.mp4`: کلیپ‌های عمودی ۱۰۸۰×۱۹۲۰، در صورت وجود برش ۲۰ تا ۶۰ ثانیه‌ای واجدشرایط؛
+- `master_manifest.json`: منبع‌ها، صحنه‌ها، زمان‌کدها، مجوز و نتیجهٔ انتخاب؛
+- `clip_candidates.json`: مدرک حقوق و نامزدهای برش؛
+- `video_description.txt`: منابع و attribution قابل استفاده در توضیحات مقصد.
 
 ## آزمون
 
-~~~bash
+```bash
 cd affilio_radar
-python -m unittest -v test_ai_video_factory_render_shorts.py
-~~~
+python -m unittest -v \
+  test_ai_video_factory_render_shorts.py \
+  test_ai_video_factory_master.py
+```
 
-وضعیت این ماژول در این مرحله: prototype رندر و انتخاب مبتنی بر manifest؛ بدون workflow زمان‌بندی‌شده، بدون اتصال به صف محصول و بدون انتشار عمومی.
+برای smoke test واقعی TTS و master از workflow دستی یا PR استفاده می‌شود. تست در هیچ مرحله‌ای آپلود یا انتشار عمومی انجام نمی‌دهد.
+
+## مرز فعلی
+
+- source-pack collector و fact-checker خودکار هنوز باید ساخته شوند؛ در حال حاضر سناریو به source pack معتبر نیاز دارد.
+- تولید متن نیازمند Gemini API key و دسترسی/سهمیهٔ همان پروژه است؛ رایگان بودن برای همهٔ حساب‌ها تضمین نمی‌شود.
+- master و کلیپ‌ها ساخته می‌شوند اما هیچ ناشر یا زمان‌بندی فعال به این ماژول وصل نیست.
+- صف‌های زندهٔ OfferChin و Filo و تنظیمات تبدیل مفید تغییر نمی‌کنند.
