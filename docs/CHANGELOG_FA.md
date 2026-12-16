@@ -4683,3 +4683,20 @@ affilio_radar/editorial_publisher.py، affilio_radar/test_editorial_publisher.py
 **ریسک/بازگشت:** رایگان بودن Gemini API برای همهٔ حساب‌ها تضمین‌شده نیست؛ در نبود کلید/سهمیه سیستم به سرویس پولی fallback نمی‌کند. صحت source pack باید قبل از سناریوسازی کنترل شود. آپارات هنوز در مرحلهٔ upload خصوصی و تأیید درآمدزایی AI نیست. هیچ Cron، Worker، صف اصلی محصول، ناشر زنده یا تنظیمات فیلو تغییر نکرده است.
 
 **وضعیت:** کد تولید master، TTS، سناریو و تست‌ها ثبت شده‌اند؛ اعتبارسنجی CI/Smoke و توسعهٔ منبع‌یاب خودکار در جریان/انتظار؛ بدون انتشار عمومی.
+
+
+## ۲۰۲۶-۱۲-۱۶ — منبع‌یاب RSS و Google Search Grounding برای ویدئوی مادر
+
+**هدف:** حذف ورود دستی source pack و افزودن ردیابی منابع برای ویدئوی مادر اختصاصی.
+
+**تغییر/اقدام:** `source_scout.py` افزوده شد. دو RSS allowlist‌شدهٔ دیجی‌کالا مگ و زومیت صرفاً برای کشف metadata استفاده می‌شوند؛ description/body/media نادیده گرفته می‌شوند. نامزدها بر اساس ارتباط موضوع با خرید/فناوری و تازگی مرتب می‌شوند. Gemini GenerateContent با ابزار Google Search Grounding، facts/claims و منابع را تولید می‌کند. هر URL خروجی باید در grounding chunks همان پاسخ موجود باشد و source pack حداقل دو منبع grounded داشته باشد. `--topic auto` انتخاب خودکار نامزد RSS را فعال می‌کند. تست‌های unit برای parse metadata، حذف محتوای مقاله، allowlist، source grounding و حذف URLهای ساخته‌شده اضافه شده‌اند.
+
+**فایل‌ها/سامانه‌ها:** `affilio_radar/ai_video_factory/source_scout.py`، `affilio_radar/test_ai_video_factory_source_scout.py`، `.github/workflows/ai-video-factory-tests.yml` و guide/roadmap/handbook.
+
+**آزمون و نتیجه:** تست‌های منبع‌یاب به workflow PR اضافه شده‌اند؛ نتیجهٔ CI پس از اجرای workflow ثبت می‌شود. تست‌ها شبکهٔ واقعی یا Gemini API key را نیاز ندارند و grounding response را با fixture آزمایش می‌کنند.
+
+**شواهد/شناسه:** مستندات رسمی Gemini GenerateContent Google Search tools: https://ai.google.dev/gemini-api/docs/google-search ؛ منبع RSS مجاز در policy داخلی OfferChin. شاخهٔ `feature/ai-video-factory-blueprint-20261216`، PR #330.
+
+**ریسک/بازگشت:** URL موجود در grounding metadata فقط provenance را ثابت می‌کند، نه صحت قطعی محتوای fact. مدل می‌تواند منبع را اشتباه تفسیر کند؛ نمونهٔ واقعی نیازمند بررسی factual در پایلوت است. سیستم در نبود دو منبع grounded متوقف می‌شود. هیچ انتشار عمومی، Cron یا ناشر/صف زنده تغییر نکرده است.
+
+**وضعیت:** کد منبع‌یاب و تست‌ها ثبت شده‌اند؛ CI در انتظار اجرا؛ pipeline هنوز برای انتشار عمومی فعال نیست.
