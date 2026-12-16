@@ -9,12 +9,12 @@ import unittest
 import wave
 from pathlib import Path
 
-from master_video import (
+from ai_video_factory.master_video import (
     MasterVideoError, _candidate_segments, build_master_from_audio,
     validate_script,
 )
-from generate_script import ScriptGenerationError, load_source_pack
-from tiny_ava_tts import TinyAvaError, synthesize_segments
+from ai_video_factory.generate_script import ScriptGenerationError, load_source_pack
+from ai_video_factory.tiny_ava_tts import synthesize_segments
 
 
 def source_pack():
