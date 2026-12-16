@@ -7,6 +7,10 @@ class AparatShortcutCapabilityProbeTests(unittest.TestCase):
         self.assertEqual({item["name"] for item in cookies}, {"AuthV1", "theme"})
         self.assertTrue(all(item["domain"] == ".aparat.com" for item in cookies))
 
+    def test_cookie_parser_ignores_cookie_attributes(self):
+        cookies = parse_aparat_cookies("AuthV1=header.payload.signature; Path=/; Secure; HttpOnly; theme=dark")
+        self.assertEqual({item["name"] for item in cookies}, {"AuthV1", "theme"})
+
     def test_cookie_parser_rejects_missing_authv1(self):
         with self.assertRaises(ValueError):
             parse_aparat_cookies("theme=dark")
