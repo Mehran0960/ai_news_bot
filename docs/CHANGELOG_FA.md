@@ -4717,3 +4717,18 @@ affilio_radar/editorial_publisher.py، affilio_radar/test_editorial_publisher.py
 **ریسک/بازگشت:** آزمون کامل TTS خودکار در هر PR اجرا نمی‌شود و باید هنگام تغییر مدل یا TTS به‌صورت دستی آغاز شود. بازگشت با افزودن مجدد trigger محدودشدهٔ PR ممکن است، ولی مصرف Actions را افزایش می‌دهد.
 
 **وضعیت:** workflow به اجرای دستی محدود شد؛ CI جدید در انتظار.
+
+
+## ۲۰۲۶-۱۲-۱۶ — اتصال پژوهش خودکار به ساخت ویدئوی مادر (اجرای دستی)
+
+**هدف:** فراهم کردن یک مسیر end-to-end برای تولید master اختصاصی بدون دانلود و بازنشر ویدئوهای دیگران، در عین کنترل هزینه و جلوگیری از انتشار ناخواسته.
+
+**تغییر/اقدام:** workflow دستی `.github/workflows/ai-video-factory-build.yml` افزوده شد. ورودی پیش‌فرض `auto` است؛ source_scout metadata دو RSS مجاز دیجی‌کالا مگ و زومیت را می‌خواند و از Gemini Google Search grounding برای ساخت source pack استفاده می‌کند؛ generate_script سناریوی فارسی را می‌سازد؛ tiny-ava v2 گویندگی را به‌صورت محلی تولید می‌کند؛ master_video گرافیک‌های اختصاصی را با FFmpeg تدوین و کلیپ‌های کوتاه را استخراج می‌کند. مدل پیش‌فرض `gemini-3.5-flash-lite` است. خروجی‌ها artifact خصوصی ۷روزه هستند.
+
+**فایل‌ها/سامانه‌ها:** `.github/workflows/ai-video-factory-build.yml`، `affilio_radar/ai_video_factory/README_FA.md`، `docs/AI_VIDEO_FACTORY_ROADMAP_FA.md`، `docs/OFFERCHIN_PROJECT_HANDBOOK_FA.md` و `docs/CHANGELOG_FA.md`. workflow مستندات نیز از `fetch-depth: 50` به `fetch-depth: 0` تغییر کرد تا merge-base شاخه‌های بلندمدت در gate قابل محاسبه باشد.
+
+**آزمون و نتیجه:** TTS/master smoke قبلی با موفقیت master افقی ۱۷۳٫۰۱۵ ثانیه‌ای و دو کلیپ عمودی ساخت؛ آزمون‌های unit/render در آخرین commit قبلی سبز بودند. workflow پژوهش تا master تازه اضافه شده و باید پس از push روی شاخه به‌صورت دستی با Secret اجرا شود. Documentation Gate در commit قبلی به علت نبود merge-base در checkout پنجاه commit شکست خورد؛ اصلاح fetch-depth ثبت شد و اجرای مجدد آن هنوز لازم است.
+
+**ریسک/بازگشت:** کلید Gemini ممکن است سهمیه/هزینه داشته باشد و باید به‌صورت GitHub Secret تعریف شود. grounding provenance را کنترل می‌کند، نه صحت مستقل factها. workflow جدید فقط دستی است، هیچ upload یا انتشار عمومی ندارد و صف‌های زندهٔ OfferChin/Filo و زمان‌بندی‌های موجود را تغییر نمی‌دهد.
+
+**وضعیت:** مسیر پژوهش تا master به‌صورت manual-only اضافه شد؛ اجرای live با Secret و بازبینی کیفیت هنوز انجام نشده است.
