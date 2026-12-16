@@ -23,7 +23,10 @@ from urllib.parse import urlparse
 
 from PIL import Image, ImageDraw, ImageFont, features
 
-from render_shorts import render_manifest
+try:
+    from .render_shorts import render_manifest
+except ImportError:  # direct script execution
+    from render_shorts import render_manifest
 
 WIDTH, HEIGHT, FPS = 1920, 1080, 25
 VOICE_MODEL = "mehdi-hf/tiny-ava"
@@ -555,7 +558,10 @@ def create_master(
     ffmpeg: str | None = None,
     max_shorts: int = 5,
 ) -> dict:
-    from tiny_ava_tts import synthesize_segments
+    try:
+        from .tiny_ava_tts import synthesize_segments
+    except ImportError:  # direct script execution
+        from tiny_ava_tts import synthesize_segments
     spec_file = Path(spec_path)
     try:
         spec = json.loads(spec_file.read_text(encoding="utf-8"))
