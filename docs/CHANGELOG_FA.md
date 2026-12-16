@@ -4664,3 +4664,22 @@ affilio_radar/editorial_publisher.py، affilio_radar/test_editorial_publisher.py
 **ریسک/بازگشت:** این تست با ویدئوی مصنوعی است و کیفیت محتوایی/فارسی، تحلیل خودکار transcript، صدای مصنوعی، حق نشر موسیقی، upload واقعی آپارات/یوتیوب یا درآمدزایی را اثبات نمی‌کند. هیچ اثری روی production ندارد.
 
 **وضعیت:** CI مرحلهٔ A موفق؛ ماژول هنوز آزمایشی و بدون اتصال به انتشار عمومی یا زمان‌بندی است.
+
+
+## ۲۰۲۶-۱۲-۱۶ — تولید ویدئوی مادر اختصاصی، TTS فارسی و سناریوی متصل به شواهد
+
+**هدف:** حذف وابستگی prototype برش کلیپ به فایل ویدئویی تأمین‌شده از بیرون و ایجاد مسیر مستقل برای تولید خود ویدئوی مادر.
+
+**تغییر/اقدام:** `generate_script.py` از source pack دارای دو یا چند منبع HTTPS و facts بررسی‌شده، سناریوی فارسی تولید می‌کند؛ هر scene به evidence ID مشخص متصل است. `tiny_ava_tts.py` فایل‌های TTS مدل tiny-ava v2 را از commit پین‌شده دریافت و با Chromium محلی WAV فارسی می‌سازد؛ مجوز CC BY 4.0 و attribution اجباری ثبت می‌شوند. `master_video.py` با Pillow گرافیک‌های اصیل می‌سازد، صدا و صحنه‌ها را با FFmpeg به master افقی ۱۶:۹ تبدیل می‌کند و از همان master manifest زمان‌کدها و کلیپ‌های ۹:۱۶ را می‌سازد. template source pack، نمونهٔ script، تست‌های master و دو workflow تست (unit/render و TTS smoke غیرعمومی) افزوده شدند.
+
+**منبع ویدئوی مادر:** ترکیب سناریوی اصیل متکی به source pack، صدای فارسی تولیدشده با tiny-ava و گرافیک/دیاگرام‌های تولیدشده توسط خود پروژه. هیچ ویدئوی دیگران دانلود یا بازنشر نمی‌شود. جمع‌آوری خودکار source pack و fact-checker مستقل هنوز در برنامهٔ بعدی است.
+
+**فایل‌ها/سامانه‌ها:** `affilio_radar/ai_video_factory/generate_script.py`، `tiny_ava_tts.py`، `master_video.py`، `source_pack_template.json`، `sample_master_script.json`، `README_FA.md`، `affilio_radar/test_ai_video_factory_master.py`، `.github/workflows/ai-video-factory-tests.yml`، `.github/workflows/ai-video-factory-tts-smoke.yml`، نقشه‌راه، handbook و README.
+
+**آزمون و نتیجه:** تست‌های unit و رندر master در workflow PR اجرا می‌شوند. smoke test واقعی tiny-ava در workflow جداگانه اجرا می‌شود و ممکن است به دانلود ~۴۶ مگابایت مدل/G2P و دسترسی CDN نیاز داشته باشد؛ نتیجهٔ این اجرا پس از پایان Actions ثبت خواهد شد. هیچ upload یا publication در workflow smoke وجود ندارد.
+
+**شواهد/شناسه:** شاخهٔ `feature/ai-video-factory-blueprint-20261216`؛ PR #330؛ tiny-ava upstream commit `188fd27c7df8a3672f06ccc172885916256b87e6`؛ model card: https://huggingface.co/mehdi-hf/tiny-ava.
+
+**ریسک/بازگشت:** رایگان بودن Gemini API برای همهٔ حساب‌ها تضمین‌شده نیست؛ در نبود کلید/سهمیه سیستم به سرویس پولی fallback نمی‌کند. صحت source pack باید قبل از سناریوسازی کنترل شود. آپارات هنوز در مرحلهٔ upload خصوصی و تأیید درآمدزایی AI نیست. هیچ Cron، Worker، صف اصلی محصول، ناشر زنده یا تنظیمات فیلو تغییر نکرده است.
+
+**وضعیت:** کد تولید master، TTS، سناریو و تست‌ها ثبت شده‌اند؛ اعتبارسنجی CI/Smoke و توسعهٔ منبع‌یاب خودکار در جریان/انتظار؛ بدون انتشار عمومی.
