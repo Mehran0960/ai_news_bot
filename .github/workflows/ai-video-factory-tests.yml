@@ -1,10 +1,10 @@
-name: AI Video Factory Render Tests
+name: AI Video Factory Unit and Render Tests
 
 on:
   pull_request:
     paths:
       - "affilio_radar/ai_video_factory/**"
-      - "affilio_radar/test_ai_video_factory_render_shorts.py"
+      - "affilio_radar/test_ai_video_factory_*.py"
       - ".github/workflows/ai-video-factory-tests.yml"
   workflow_dispatch:
 
@@ -14,7 +14,7 @@ permissions:
 jobs:
   render-tests:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
       - name: Check out source
         uses: actions/checkout@v4
@@ -28,15 +28,26 @@ jobs:
         run: |
           sudo apt-get update
           sudo apt-get install -y --no-install-recommends ffmpeg
-      - name: Verify FFmpeg tools
+      - name: Install Python dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install Pillow requests arabic-reshaper python-bidi
+      - name: Verify media tools
         run: |
           ffmpeg -version
           ffprobe -version
-      - name: Compile isolated renderer
+      - name: Compile isolated video factory modules
         run: |
           python -m py_compile \
             affilio_radar/ai_video_factory/render_shorts.py \
-            affilio_radar/test_ai_video_factory_render_shorts.py
-      - name: Run selector, rights and render integration tests
+            affilio_radar/ai_video_factory/tiny_ava_tts.py \
+            affilio_radar/ai_video_factory/master_video.py \
+            affilio_radar/ai_video_factory/generate_script.py \
+            affilio_radar/test_ai_video_factory_render_shorts.py \
+            affilio_radar/test_ai_video_factory_master.py
+      - name: Run selector, evidence, TTS guards and master-render tests
         working-directory: affilio_radar
-        run: python -m unittest -v test_ai_video_factory_render_shorts.py
+        run: |
+          python -m unittest -v \
+            test_ai_video_factory_render_shorts.py \
+            test_ai_video_factory_master.py
