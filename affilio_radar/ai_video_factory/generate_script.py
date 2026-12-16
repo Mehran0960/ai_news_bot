@@ -179,7 +179,10 @@ def generate_script(
     draft["target_audience"] = source_pack["audience"]
     if not isinstance(draft.get("scenes"), list):
         raise ScriptGenerationError("generated_scenes_missing")
-    from master_video import validate_script
+    try:
+        from .master_video import validate_script
+    except ImportError:  # direct script execution
+        from master_video import validate_script
     return validate_script(draft)
 
 
