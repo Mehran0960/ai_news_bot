@@ -373,10 +373,14 @@ def build_source_pack(
 ) -> tuple[dict, dict]:
     candidates, feed_status = fetch_rss_candidates(session=session)
     selected_candidates = candidates[:max(2, min(30, int(max_candidates)))]
+    chosen_topic = str(topic or "").strip()
+    if not chosen_topic or chosen_topic.casefold() == "auto":
+        chosen_topic = selected_candidates[0]["title"]
     report = research_with_gemini(
-        topic, purpose, audience, selected_candidates,
+        chosen_topic, purpose, audience, selected_candidates,
         api_key=api_key, model=model, session=session
     )
+    report["discovery_mode"] = "rss_auto" if str(topic or "").strip().casefold() == "auto" else "user_topic"
     source_pack = {
         "topic": report["topic"], "purpose": report["purpose"],
         "audience": report["audience"], "sources": report["sources"],
@@ -392,7 +396,7 @@ def build_source_pack(
 
 def main(argv: Sequence[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Discover a topic and build a grounded Persian source pack.")
-    parser.add_argument("--topic", required=True, help="Narrow initial topic; e.g. phone battery health")
+    parser.add_argument("--topic", default="auto", help="Use auto for highest-ranked recent RSS topic, or pass a specific topic")
     parser.add_argument("--purpose", default="راهنمای کاربردی و مستقل برای تصمیم‌گیری آگاهانه مخاطب")
     parser.add_argument("--audience", default="مخاطب فارسی‌زبان علاقه‌مند به فناوری و خرید")
     parser.add_argument("--output", default="video_artifacts/ai_video_factory/source_pack.json")
