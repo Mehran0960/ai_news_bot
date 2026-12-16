@@ -4055,3 +4055,10 @@ workflow موجود ChatGPT dispatch bridge در دقیقه‌های ۲۲ و ۵�
 
 **محدودیت:** source-pack collector و fact-checker مستقل هنوز پیاده‌سازی نشده‌اند؛ تولید ویدئو فقط پس از تهیهٔ source pack معتبر ممکن است. هیچ ویدئوی عمومی منتشر، هیچ schedule فعال و هیچ صف/ناشر زنده تغییر داده نشده است. Filo در فاز نخست مقصد نیست.
 
+
+
+## ۲۰۲۶-۱۲-۱۶ — منبع‌یاب خودکار و بستهٔ شواهد grounded
+
+`affilio_radar/ai_video_factory/source_scout.py` دو RSS مجاز در سیاست تحریریهٔ OfferChin (دیجی‌کالا مگ و زومیت) را فقط برای عنوان، URL canonical، تاریخ و category می‌خواند؛ description، متن مقاله، تصویر، صدا و video نادیده گرفته می‌شوند. نامزدهای تازه و مرتبط به Gemini GenerateContent با ابزار Google Search فرستاده می‌شوند تا source pack شامل facts، claims و publisher references ایجاد شود. اعتبارسنجی فقط URLهایی را می‌پذیرد که در grounding metadata همان پاسخ وجود دارند و حداقل دو منبع می‌خواهد. `--topic auto` موضوع را از بالاترین نامزد RSS انتخاب می‌کند.
+
+**مرز دقت:** این گیت provenance را کنترل می‌کند، نه صحت قطعی هر fact را. خروجی مدل نیازمند ارزیابی factual در پایلوت است؛ هیچ ادعای تضمین خطای صفر مطرح نمی‌شود. این ماژول هیچ صف محصول، ناشر زنده یا زمان‌بندی را لمس نمی‌کند.
