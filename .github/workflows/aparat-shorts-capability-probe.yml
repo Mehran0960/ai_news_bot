@@ -58,6 +58,7 @@ jobs:
           APARAT_COOKIE_HEADER: \${{ secrets.APARAT_COOKIE_HEADER }}
           PYTHONUNBUFFERED: "1"
         run: |
+          set -o pipefail
           python affilio_radar/aparat_shorts_capability_probe.py --json-out "$RUNNER_TEMP/aparat-shorts-probe.json" | tee "$RUNNER_TEMP/probe-output.json"
           {
             echo "## Aparat Shorts capability probe"

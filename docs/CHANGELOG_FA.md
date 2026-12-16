@@ -4630,3 +4630,20 @@ affilio_radar/editorial_publisher.py، affilio_radar/test_editorial_publisher.py
 **ریسک/بازگشت:** probe فقط صفحه را می‌خواند و هیچ اقدام انتشاری ندارد؛ هیچ workflow تولیدی یا صف موجود تغییر نمی‌کند. با بستن PR بدون ادغام، تمام تغییرات این مرحله کنار گذاشته می‌شوند.
 
 **وضعیت:** پیاده‌سازی در شاخهٔ مستقل؛ در انتظار CI سبز و نتیجهٔ تشخیص دسترسی حساب.
+
+
+## ۲۰۲۶-۱۲-۱۶ — سخت‌سازی parser کوکی در probe آپارات شورتس
+
+**هدف:** رفع توقف probe پیش از ورود به داشبورد و تفکیک خطای قالب نشست از نبود دسترسی Shortcut.
+
+**تغییر/اقدام:** parser کوکی از SimpleCookie به استخراج محافظه‌کارانهٔ جفت‌های Cookie تغییر کرد؛ پیشوند اختیاری Cookie و attributeهای Path/Secure/HttpOnly نادیده گرفته می‌شوند. گزارش خطا مرحله‌محور شد و workflow با pipefail از پنهان‌شدن شکست در tee جلوگیری می‌کند.
+
+**فایل‌ها/سامانه‌ها:** `affilio_radar/aparat_shorts_capability_probe.py`؛ `affilio_radar/test_aparat_shorts_capability_probe.py`؛ `.github/workflows/aparat-shorts-capability-probe.yml`؛ `docs/OFFERCHIN_PROJECT_HANDBOOK_FA.md`؛ `docs/CHANGELOG_FA.md`.
+
+**آزمون و نتیجه:** آزمون‌های واحد برای کوکی ساده، پیشوند Cookie، attributeهای Set-Cookie، نبود AuthV1 و تشخیص میزبان غیرآپارات اضافه شدند. اجرای probe قبلی با ValueError در مرحلهٔ cookie_parse متوقف شد؛ اجرای مجدد پس از ادغام این اصلاح لازم است.
+
+**شواهد/شناسه:** اجرای تشخیصی `49886763477`؛ خروجی امن: `failure_stage=cookie_parse`، بدون تلاش برای آپلود/انتشار.
+
+**ریسک/بازگشت:** تغییر فقط روی parser تشخیصی و رفتار fail-fast workflow اثر دارد؛ هیچ صف، تنظیم کانال یا مسیر انتشار تولیدی تغییر نمی‌کند. با revert همین سه فایل اجرایی و دو سند قابل بازگشت است.
+
+**وضعیت:** اصلاح در شاخهٔ مستقل؛ منتظر CI و اجرای مجدد probe روی حساب واقعی.
