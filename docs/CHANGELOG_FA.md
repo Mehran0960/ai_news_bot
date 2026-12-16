@@ -4647,3 +4647,20 @@ affilio_radar/editorial_publisher.py، affilio_radar/test_editorial_publisher.py
 **ریسک/بازگشت:** تغییر فقط روی parser تشخیصی و رفتار fail-fast workflow اثر دارد؛ هیچ صف، تنظیم کانال یا مسیر انتشار تولیدی تغییر نمی‌کند. با revert همین سه فایل اجرایی و دو سند قابل بازگشت است.
 
 **وضعیت:** اصلاح در شاخهٔ مستقل؛ منتظر CI و اجرای مجدد probe روی حساب واقعی.
+
+
+## ۲۰۲۶-۱۲-۱۶ — اصلاح expressionهای workflow تشخیصی آپارات
+
+**هدف:** حذف escape ناخواسته از expressionهای GitHub Actions تا secret نشست و مسیر artifact به‌درستی resolve شوند.
+
+**تغییر/اقدام:** ارجاع `secrets.APARAT_COOKIE_HEADER` و `runner.temp` در workflow به expression استاندارد GitHub Actions تبدیل شد؛ هیچ مقدار secret در فایل یا log قرار نمی‌گیرد.
+
+**فایل‌ها/سامانه‌ها:** `.github/workflows/aparat-shorts-capability-probe.yml`؛ `docs/OFFERCHIN_PROJECT_HANDBOOK_FA.md`؛ `docs/CHANGELOG_FA.md`.
+
+**آزمون و نتیجه:** آزمون واحد parser در PR قبلی موفق بود و probe زنده به داشبورد وارد شد؛ این اصلاح برای بارگذاری artifact و تزریق دقیق secret است. اجرای مجدد پس از ادغام لازم است.
+
+**شواهد/شناسه:** اجرای probe `49887366654`؛ داشبورد احراز هویت شد اما Shortcut در نمای بررسی‌شده پیدا نشد؛ هیچ درخواست/آپلود/انتشاری انجام نشد.
+
+**ریسک/بازگشت:** فقط دو expression در workflow تشخیصی اصلاح می‌شوند؛ مسیرهای انتشار OfferChin و Filo دست‌نخورده‌اند. با revert workflow قابل بازگشت است.
+
+**وضعیت:** در شاخهٔ مستقل؛ منتظر CI و اجرای مجدد.
