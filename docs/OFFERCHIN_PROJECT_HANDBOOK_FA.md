@@ -4067,3 +4067,14 @@ workflow موجود ChatGPT dispatch bridge در دقیقه‌های ۲۲ و ۵�
 ## ۲۰۲۶-۱۲-۱۶ — تفکیک CI سبک از آزمون پرهزینهٔ TTS
 
 Workflow آزمون‌های unit و رندر FFmpeg در pull request اجرا می‌شود. دانلود مدل tiny-ava، نصب Playwright/Chromium و تولید واقعی صدای فارسی و master در `.github/workflows/ai-video-factory-tts-smoke.yml` فقط `workflow_dispatch` دارد تا هر commit به‌طور تکراری مدل را دانلود و دقیقه‌های Actions را مصرف نکند. هیچ انتشار یا زمان‌بندی تولیدی به این workflow وصل نیست.
+
+
+## ۲۰۲۶-۱۲-۱۶ — workflow دستی پژوهش تا تولید ویدئوی مادر
+
+برای اجرای یک پایلوت end-to-end، workflow جدید `.github/workflows/ai-video-factory-build.yml` اضافه شد. این workflow فقط با `workflow_dispatch` اجرا می‌شود و به‌صورت پیش‌فرض `--topic auto` دارد: سوژه از metadata دو RSS مجاز دیجی‌کالا مگ و زومیت انتخاب می‌شود؛ Gemini با Google Search grounding حداقل دو منبع را در source pack ثبت می‌کند؛ سپس سناریوی اصیل فارسی، صدای tiny-ava v2، گرافیک‌های اختصاصی و master افقی ۱۶:۹ و کلیپ‌های عمودی ساخته می‌شوند.
+
+**Credential:** باید یکی از Secrets با نام `AI_VIDEO_GEMINI_API_KEY` یا `GEMINI_API_KEY` موجود باشد. مدل پیش‌فرض `gemini-3.5-flash-lite` است. در نبود کلید/سهمیه، workflow شکست می‌خورد و هیچ fallback پولی ندارد.
+
+**خروجی و ایمنی:** source pack، research report، script، master، کلیپ‌ها و manifest به‌صورت artifact خصوصی GitHub Actions با ماندگاری ۷ روز نگهداری می‌شوند. workflow هیچ upload، انتشار عمومی، Cron یا Worker ندارد. تولید واقعی با سناریوی sample قبلاً در workflow TTS smoke آزموده شده و master ۱۷۳٫۰۱۵ ثانیه‌ای و دو کلیپ عمودی ساخته است؛ build مبتنی بر پژوهش زنده هنوز باید با Secret اجرا شود.
+
+**محدودیت factual:** URLهای source pack باید در grounding metadata گوگل دیده شده باشند؛ این کنترل فقط منشأ لینک را تأیید می‌کند، نه صحت قطعی fact. تا پیش از ارزیابی پایلوت، انتشار عمومی ممنوع است.
