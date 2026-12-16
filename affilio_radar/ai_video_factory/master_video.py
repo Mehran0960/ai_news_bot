@@ -412,8 +412,9 @@ def build_master_from_audio(
     *,
     ffmpeg: str | None = None,
     max_shorts: int = 5,
+    render_short_clips: bool = True,
 ) -> dict:
-    """Build the master, credit card and Shorts using already synthesized WAV files."""
+    """Build the master, credit card and optionally Shorts using synthesized WAV files."""
     data = validate_script(spec)
     if len(narration_files) != len(data["scenes"]) + 1:
         raise MasterVideoError("one_wav_per_scene_plus_closing_required")
@@ -495,7 +496,7 @@ def build_master_from_audio(
     (output / "video_description.txt").write_text(_description(data), encoding="utf-8")
 
     short_report = {"selection": {"selected": 0}, "clips": [], "publish_status": "not_published"}
-    if candidate_rows:
+    if candidate_rows and render_short_clips:
         try:
             short_report = render_manifest(
                 master_path, output / "clip_candidates.json", output / "shorts",
@@ -510,6 +511,14 @@ def build_master_from_audio(
                 "publish_status": "not_published",
                 "shorts_error": f"{type(exc).__name__}:{str(exc)[:300]}",
             }
+    elif candidate_rows and not render_short_clips:
+        short_report = {
+            "selection": {"selected": 0},
+            "candidate_count": len(candidate_rows),
+            "clips": [],
+            "publish_status": "not_published",
+            "render_skipped": True,
+        }
 
     report = {
         "source_id": source_id,
