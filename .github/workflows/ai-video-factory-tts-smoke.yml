@@ -1,0 +1,74 @@
+name: AI Video Factory Persian TTS End-to-End Smoke
+
+on:
+  pull_request:
+    paths:
+      - "affilio_radar/ai_video_factory/tiny_ava_tts.py"
+      - "affilio_radar/ai_video_factory/master_video.py"
+      - "affilio_radar/ai_video_factory/sample_master_script.json"
+      - ".github/workflows/ai-video-factory-tts-smoke.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  tts-master-smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.ref || github.ref }}
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Cache pinned tiny-ava v2 model assets
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/offerchin-ai-video/tiny-ava-188fd27c7df8a3672f06ccc172885916256b87e6
+          key: tiny-ava-v2-${{ runner.os }}-188fd27c7df8a3672f06ccc172885916256b87e6
+      - name: Install FFmpeg and browser system packages
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends ffmpeg
+      - name: Install Python dependencies and Playwright
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install Pillow requests arabic-reshaper python-bidi playwright
+          python -m playwright install --with-deps chromium
+      - name: Generate original Persian master and Shorts locally
+        env:
+          AI_VIDEO_TTS_CACHE: ~/.cache/offerchin-ai-video/tiny-ava-188fd27c7df8a3672f06ccc172885916256b87e6
+        run: |
+          python affilio_radar/ai_video_factory/master_video.py \
+            --spec affilio_radar/ai_video_factory/sample_master_script.json \
+            --output-dir video_artifacts/ai_video_factory_smoke \
+            --voice parisa --speed 1.0 --max-shorts 5
+      - name: Verify private build artifacts only
+        run: |
+          test -s video_artifacts/ai_video_factory_smoke/master_16x9.mp4
+          test -s video_artifacts/ai_video_factory_smoke/master_manifest.json
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          p = Path("video_artifacts/ai_video_factory_smoke/master_manifest.json")
+          report = json.loads(p.read_text(encoding="utf-8"))
+          assert report["publish_status"] == "not_published"
+          assert report["master_dimensions"] == {"width": 1920, "height": 1080}
+          assert report["voice_model"]["license"] == "CC-BY-4.0"
+          assert report["visual_source"] == "original_project_generated_vector_graphics"
+          print("AI_VIDEO_FACTORY_TTS_MASTER_SMOKE_PASSED")
+          print("MASTER_DURATION_SECONDS=" + str(report["master_duration_seconds"]))
+          print("SHORT_COUNT=" + str(report["shorts"].get("selection", {}).get("selected", 0)))
+          PY
+      - name: Preserve non-public test artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ai-video-factory-persian-tts-smoke-${{ github.run_id }}
+          path: video_artifacts/ai_video_factory_smoke/
+          if-no-files-found: ignore
+          retention-days: 3
