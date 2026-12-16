@@ -43,11 +43,14 @@ jobs:
             affilio_radar/ai_video_factory/tiny_ava_tts.py \
             affilio_radar/ai_video_factory/master_video.py \
             affilio_radar/ai_video_factory/generate_script.py \
+            affilio_radar/ai_video_factory/source_scout.py \
             affilio_radar/test_ai_video_factory_render_shorts.py \
-            affilio_radar/test_ai_video_factory_master.py
+            affilio_radar/test_ai_video_factory_master.py \
+            affilio_radar/test_ai_video_factory_source_scout.py
       - name: Run selector, evidence, TTS guards and master-render tests
         working-directory: affilio_radar
         run: |
           python -m unittest -v \
             test_ai_video_factory_render_shorts.py \
-            test_ai_video_factory_master.py
+            test_ai_video_factory_master.py \
+            test_ai_video_factory_source_scout.py
