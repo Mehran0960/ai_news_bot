@@ -4700,3 +4700,20 @@ affilio_radar/editorial_publisher.py، affilio_radar/test_editorial_publisher.py
 **ریسک/بازگشت:** URL موجود در grounding metadata فقط provenance را ثابت می‌کند، نه صحت قطعی محتوای fact. مدل می‌تواند منبع را اشتباه تفسیر کند؛ نمونهٔ واقعی نیازمند بررسی factual در پایلوت است. سیستم در نبود دو منبع grounded متوقف می‌شود. هیچ انتشار عمومی، Cron یا ناشر/صف زنده تغییر نکرده است.
 
 **وضعیت:** کد منبع‌یاب و تست‌ها ثبت شده‌اند؛ CI در انتظار اجرا؛ pipeline هنوز برای انتشار عمومی فعال نیست.
+
+
+## ۲۰۲۶-۱۲-۱۶ — تبدیل TTS smoke به اجرای دستی برای کنترل هزینهٔ CI
+
+**هدف:** جلوگیری از دانلود تکراری وزن‌های tiny-ava و اجرای چندبارهٔ Playwright/FFmpeg برای هر commit در pull request.
+
+**تغییر/اقدام:** trigger مربوط به pull_request از `.github/workflows/ai-video-factory-tts-smoke.yml` حذف شد و workflow به اجرای دستی `workflow_dispatch` محدود شد. workflow سبک `ai-video-factory-tests.yml` همچنان آزمون‌های unit و رندر را در PR اجرا می‌کند.
+
+**فایل‌ها/سامانه‌ها:** `.github/workflows/ai-video-factory-tts-smoke.yml`، `docs/OFFERCHIN_PROJECT_HANDBOOK_FA.md` و `docs/CHANGELOG_FA.md`. صف‌ها، Cron، Worker و ناشرهای زنده تغییر نکردند.
+
+**آزمون و نتیجه:** بررسی YAML و اجرای PR CI بعد از commit؛ نتیجهٔ GitHub Actions در انتظار. workflow TTS قبلی که پیش از تغییر شروع شده بود جداگانه ادامه می‌یابد.
+
+**شواهد/شناسه:** شاخهٔ `feature/ai-video-factory-blueprint-20261216`، PR #330.
+
+**ریسک/بازگشت:** آزمون کامل TTS خودکار در هر PR اجرا نمی‌شود و باید هنگام تغییر مدل یا TTS به‌صورت دستی آغاز شود. بازگشت با افزودن مجدد trigger محدودشدهٔ PR ممکن است، ولی مصرف Actions را افزایش می‌دهد.
+
+**وضعیت:** workflow به اجرای دستی محدود شد؛ CI جدید در انتظار.
