@@ -2,12 +2,13 @@ from __future__ import annotations
 
 import json
 import shutil
+import subprocess
 import tempfile
 import unittest
 from pathlib import Path
 
 from ai_video_factory.render_shorts import (
-    VideoFactoryError, load_manifest, probe_video, select_candidates
+    VideoFactoryError, load_manifest, probe_video, render_manifest, select_candidates
 )
 
 
@@ -127,6 +128,35 @@ class ProbeTests(unittest.TestCase):
     def test_rejects_missing_file(self):
         with self.assertRaisesRegex(VideoFactoryError, "source_video_missing_or_empty"):
             probe_video("/no/such/video.mp4")
+
+    @unittest.skipUnless(shutil.which("ffmpeg") and shutil.which("ffprobe"), "FFmpeg tools are unavailable")
+    def test_renders_vertical_clip_and_never_marks_it_published(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            source = root / "master.mp4"
+            manifest_path = root / "manifest.json"
+            output = root / "out"
+            subprocess.run([
+                shutil.which("ffmpeg"), "-hide_banner", "-loglevel", "error", "-y",
+                "-f", "lavfi", "-i", "testsrc=size=320x240:rate=25",
+                "-f", "lavfi", "-i", "sine=frequency=880:sample_rate=44100:duration=4",
+                "-t", "4", "-c:v", "libx264", "-pix_fmt", "yuv420p",
+                "-c:a", "aac", str(source)
+            ], check=True, capture_output=True, timeout=60)
+            manifest_path.write_text(json.dumps({
+                "source_id": "synthetic-owned-test",
+                "source_duration_seconds": 4,
+                "rights": rights(),
+                "segments": [candidate("clip-01", 0.2, 3.8)]
+            }), encoding="utf-8")
+            report = render_manifest(
+                source, manifest_path, output,
+                min_duration=3, max_duration=4, min_score=0.7
+            )
+            rendered = probe_video(output / "clip-01.mp4")
+            self.assertEqual((rendered["width"], rendered["height"]), (1080, 1920))
+            self.assertEqual(report["publish_status"], "not_published")
+            self.assertEqual(report["clips"][0]["status"], "rendered")
 
 
 if __name__ == "__main__":
