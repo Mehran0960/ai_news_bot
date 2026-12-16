@@ -76,8 +76,16 @@ def run_probe(cookie_header: str) -> dict:
             "(nodes) => nodes.map((node) => ({text:(node.innerText || '').trim(), href:node.href}))"
         )
         initial = inspect_shortcut_surface(page.url, body, links, _visible_button_labels(page))
-        shortcut_link = next((item.get("href") for item in links if SHORTCUT_RE.search(
-            str(item.get("text", "")) + " " + str(item.get("href", ""))), None)
+        shortcut_link = next(
+            (
+                item.get("href")
+                for item in links
+                if SHORTCUT_RE.search(
+                    str(item.get("text", "")) + " " + str(item.get("href", ""))
+                )
+            ),
+            None,
+        )
         shortcut = initial
         if shortcut_link:
             target = urljoin(page.url, str(shortcut_link))
