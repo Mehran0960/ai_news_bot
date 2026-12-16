@@ -4062,3 +4062,8 @@ workflow موجود ChatGPT dispatch bridge در دقیقه‌های ۲۲ و ۵�
 `affilio_radar/ai_video_factory/source_scout.py` دو RSS مجاز در سیاست تحریریهٔ OfferChin (دیجی‌کالا مگ و زومیت) را فقط برای عنوان، URL canonical، تاریخ و category می‌خواند؛ description، متن مقاله، تصویر، صدا و video نادیده گرفته می‌شوند. نامزدهای تازه و مرتبط به Gemini GenerateContent با ابزار Google Search فرستاده می‌شوند تا source pack شامل facts، claims و publisher references ایجاد شود. اعتبارسنجی فقط URLهایی را می‌پذیرد که در grounding metadata همان پاسخ وجود دارند و حداقل دو منبع می‌خواهد. `--topic auto` موضوع را از بالاترین نامزد RSS انتخاب می‌کند.
 
 **مرز دقت:** این گیت provenance را کنترل می‌کند، نه صحت قطعی هر fact را. خروجی مدل نیازمند ارزیابی factual در پایلوت است؛ هیچ ادعای تضمین خطای صفر مطرح نمی‌شود. این ماژول هیچ صف محصول، ناشر زنده یا زمان‌بندی را لمس نمی‌کند.
+
+
+## ۲۰۲۶-۱۲-۱۶ — تفکیک CI سبک از آزمون پرهزینهٔ TTS
+
+Workflow آزمون‌های unit و رندر FFmpeg در pull request اجرا می‌شود. دانلود مدل tiny-ava، نصب Playwright/Chromium و تولید واقعی صدای فارسی و master در `.github/workflows/ai-video-factory-tts-smoke.yml` فقط `workflow_dispatch` دارد تا هر commit به‌طور تکراری مدل را دانلود و دقیقه‌های Actions را مصرف نکند. هیچ انتشار یا زمان‌بندی تولیدی به این workflow وصل نیست.
