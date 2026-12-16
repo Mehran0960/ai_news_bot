@@ -6,7 +6,7 @@
 
 نمونهٔ حداقلی:
 
-\`\`\`json
+~~~json
 {
   "source_id": "owned-master-001",
   "source_duration_seconds": 420,
@@ -34,7 +34,7 @@
     }
   ]
 }
-\`\`\`
+~~~
 
 امتیازهای ورودی بین صفر و یک هستند. امتیاز ترکیبی از چهار معیار hook، مستقل‌بودن، کامل‌بودن پیام و وضوح محاسبه می‌شود. در حالت پیش‌فرض امتیاز کمتر از ۰٫۷۲، مدت کمتر از ۲۰ ثانیه یا بیشتر از ۶۰ ثانیه، بازهٔ خارج از ویدئوی مادر، شناسهٔ تکراری، برش هم‌پوشان و مدرک حقوق ناقص رد می‌شود. تنوع موضوعی در انتخاب اولویت دارد.
 
@@ -44,29 +44,29 @@
 
 از ریشهٔ مخزن:
 
-\`\`\`bash
+~~~bash
 python affilio_radar/ai_video_factory/render_shorts.py \
   --source /path/to/owned-master.mp4 \
   --manifest /path/to/clip-candidates.json \
   --output-dir video_artifacts/ai_video_factory
-\`\`\`
+~~~
 
 برای انتخاب و اعتبارسنجی بدون رندر:
 
-\`\`\`bash
+~~~bash
 python affilio_radar/ai_video_factory/render_shorts.py \
   --source /path/to/owned-master.mp4 \
   --manifest /path/to/clip-candidates.json \
   --dry-run
-\`\`\`
+~~~
 
 نیازمندی اجرایی: ffmpeg و ffprobe در PATH. ویدئو باید هم stream تصویر و هم صدا داشته باشد. خروجی با حفظ کل فریم اصلی روی پس‌زمینهٔ مات‌شده، ۱۰۸۰×۱۹۲۰، H.264/AAC و صدای نرمال‌شده ساخته می‌شود. کپشن‌گذاری سوخته‌شده، سناریوسازی، تحلیل transcript و adapterهای انتشار هنوز در مرحله‌های بعدی‌اند؛ هیچ انتشار پنهانی انجام نمی‌شود.
 
 ## آزمون
 
-\`\`\`bash
+~~~bash
 cd affilio_radar
 python -m unittest -v test_ai_video_factory_render_shorts.py
-\`\`\`
+~~~
 
 وضعیت این ماژول در این مرحله: prototype رندر و انتخاب مبتنی بر manifest؛ بدون workflow زمان‌بندی‌شده، بدون اتصال به صف محصول و بدون انتشار عمومی.
