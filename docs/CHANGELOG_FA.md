@@ -4630,3 +4630,20 @@ affilio_radar/editorial_publisher.py، affilio_radar/test_editorial_publisher.py
 **ریسک/بازگشت:** این تغییر هیچ اثر runtime ندارد. حذف commit یا بستن PR کل تغییر را برمی‌گرداند. پیش از هر انتشار عمومی باید حقوق محتوا، صلاحیت درآمدزایی AI در آپارات، و مسیر Shorts/آپلود غیرعمومی جداگانه تأیید شوند.
 
 **وضعیت:** طرح معماری ثبت‌شده؛ توسعهٔ مرحلهٔ A و آزمون‌های مستقل در انتظار.
+
+
+## ۲۰۲۶-۱۲-۱۶ — prototype رندر مستقل کلیپ‌های کوتاه (مرحلهٔ A)
+
+**هدف:** تبدیل نقشه‌راه کارخانهٔ ویدئویی به یک نمونهٔ فنی کم‌خطر که از ویدئوی متعلق به پروژه/دارای مجوز، کلیپ مستقل بسازد و هیچ صف یا ناشر فعال را لمس نکند.
+
+**تغییر/اقدام:** پکیج مستقل `affilio_radar/ai_video_factory/` افزوده شد. `render_shorts.py` manifest حقوق و زمان‌کدهای منتخب را اعتبارسنجی می‌کند، امتیاز ترکیبی hook/استقلال/کامل‌بودن/وضوح را می‌سازد، تکرار و هم‌پوشانی را حذف می‌کند و با FFmpeg خروجی عمودی ۱۰۸۰×۱۹۲۰ تولید می‌کند. خروجی به‌صورت صریح منتشرنشده علامت می‌خورد. تست unit و تست رندر مصنوعی FFmpeg و workflow اختصاصی PR/manual نیز افزوده شدند. پس از اولین اجرای CI، نبود FFmpeg روی runner آشکار شد و workflow اصلاح شد تا آن را نصب کند؛ نتیجهٔ اجرای اصلاح‌شده هنوز در انتظار است.
+
+**فایل‌ها/سامانه‌ها:** `affilio_radar/ai_video_factory/__init__.py`، `render_shorts.py`، `README_FA.md`، `affilio_radar/test_ai_video_factory_render_shorts.py`، `.github/workflows/ai-video-factory-tests.yml`، `docs/AI_VIDEO_FACTORY_ROADMAP_FA.md`، `docs/OFFERCHIN_PROJECT_HANDBOOK_FA.md` و `README.md`. صف‌ها، stateها، ناشران محصول، Workerها و تنظیمات Filo تغییر نکرده‌اند.
+
+**آزمون و نتیجه:** در محیط محلی prototype با ویدئوی مصنوعی ۴ثانیه‌ای آزموده شد: خروجی ۱۰۸۰×۱۹۲۰ با صدا و وضعیت `not_published` ساخته شد. در CI اولیه مرحلهٔ نصب/بررسی FFmpeg شکست خورد چون FFmpeg روی runner نبود؛ workflow برای نصب بستهٔ سیستم‌عامل اصلاح شده و منتظر اجرای مجدد است. تست‌های خودکار هنوز green اعلام نمی‌شوند.
+
+**شواهد/شناسه:** شاخهٔ `feature/ai-video-factory-blueprint-20261216`؛ آخرین commit ثبت‌شدهٔ workflow: `d1fa872c820ec3de49b5b77beb0188914fd86f29`؛ PR #330.
+
+**ریسک/بازگشت:** خروجی فعلی فقط prototype برش/رندر است و زمان‌کد/امتیازهای معنایی را از manifest می‌گیرد؛ هنوز سیستم end-to-end تولید AI نیست. هیچ Cron، upload یا انتشار عمومی وجود ندارد. بستن PR بدون merge تمام تغییرات را کنار می‌گذارد.
+
+**وضعیت:** prototype مرحلهٔ A افزوده شد؛ CI اصلاح‌شده در انتظار؛ تولید master، تحلیل transcript، TTS، زیرنویس، upload غیرعمومی و analytics هنوز انجام نشده‌اند.
