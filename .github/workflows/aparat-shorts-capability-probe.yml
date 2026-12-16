@@ -34,9 +34,8 @@ jobs:
       - name: Install project dependencies
         run: python -m pip install -r affilio_radar/requirements.txt
       - name: Run read-only probe tests
-        env:
-          PYTHONPATH: affilio_radar
-        run: python -m unittest -v affilio_radar.test_aparat_shorts_capability_probe
+        working-directory: affilio_radar
+        run: python -m unittest -v test_aparat_shorts_capability_probe
 
   inspect-shortcut:
     if: github.event_name != 'pull_request'
