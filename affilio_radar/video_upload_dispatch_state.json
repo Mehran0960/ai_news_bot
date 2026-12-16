@@ -1,22 +1,14 @@
 {
-  "next_editorial_planning_at": "2026-11-18T03:07:19.173867+00:00",
-  "filo_upload_interval_policy_version": 3,
+  "last_product_channel_published_at": "2026-12-16T17:59:50.370305+00:00",
+  "generated_at": "2026-12-16T18:04:46.093776+00:00",
   "last_channel_published_at": "2026-12-16T17:59:50.370305+00:00",
   "schema_version": 2,
+  "emergency_continuity_active": false,
   "emergency_continuity_snapshot_sha256": null,
-  "emergency_continuity_baseline_completed_at": null,
-  "youtube_uploads_paused_until": null,
-  "filo_next_upload_at": null,
-  "generated_at": "2026-12-16T18:03:36.468327+00:00",
-  "editorial_channel_queue": [],
-  "filo_login_verified_at": "2026-12-16T18:02:38.507141+00:00",
-  "filo_login_verification_status": "verified",
-  "emergency_continuity_expires_at": null,
-  "product_publication_cadence_cycle_id": "2026-12-16T14:21:19.330242+00:00",
+  "next_channel_content_due_at": "2026-12-16T18:40:50.370305+00:00",
   "aparat_next_upload_at": null,
-  "product_publication_interval_seconds": 2160.0,
-  "youtube_upload_pause_reason": null,
-  "last_product_channel_published_at": "2026-12-16T17:59:50.370305+00:00",
+  "filo_login_verification_status": "verified",
+  "youtube_next_upload_at": "2026-12-17T02:09:30.830589+00:00",
   "published": {
     "dkp-21589202": {
       "aparat_upload_status": "uploaded",
@@ -510,12 +502,11 @@
       "youtube_upload_status": "pending"
     }
   },
-  "editorial_delivery_queue": {},
-  "emergency_continuity_active": false,
-  "next_channel_content_due_at": "2026-12-16T18:40:50.370305+00:00",
-  "youtube_next_upload_at": "2026-12-17T02:09:30.830589+00:00",
-  "product_publication_plan_cycle_id": "2026-12-16T14:21:19.330242+00:00",
-  "pending_product_queue_count": 7,
+  "product_publication_interval_seconds": 2160.0,
+  "next_editorial_planning_at": "2026-11-18T03:07:19.173867+00:00",
+  "emergency_continuity_expires_at": null,
+  "filo_login_verified_at": "2026-12-16T18:02:38.507141+00:00",
+  "youtube_uploads_paused_until": null,
   "editorial_video_queue": [
     {
       "content_id": "editorial:measure-room-size",
@@ -576,5 +567,14 @@
       "sequence_number": 2442,
       "status": "partial"
     }
-  ]
+  ],
+  "editorial_channel_queue": [],
+  "filo_next_upload_at": null,
+  "product_publication_cadence_cycle_id": "2026-12-16T14:21:19.330242+00:00",
+  "emergency_continuity_baseline_completed_at": null,
+  "product_publication_plan_cycle_id": "2026-12-16T14:21:19.330242+00:00",
+  "filo_upload_interval_policy_version": 3,
+  "youtube_upload_pause_reason": null,
+  "pending_product_queue_count": 7,
+  "editorial_delivery_queue": {}
 }
