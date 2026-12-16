@@ -1,0 +1,38 @@
+name: AI Video Factory Render Tests
+
+on:
+  pull_request:
+    paths:
+      - "affilio_radar/ai_video_factory/**"
+      - "affilio_radar/test_ai_video_factory_render_shorts.py"
+      - ".github/workflows/ai-video-factory-tests.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  render-tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.ref || github.ref }}
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify FFmpeg tools
+        run: |
+          ffmpeg -version
+          ffprobe -version
+      - name: Compile isolated renderer
+        run: |
+          python -m py_compile \
+            affilio_radar/ai_video_factory/render_shorts.py \
+            affilio_radar/test_ai_video_factory_render_shorts.py
+      - name: Run selector, rights and render integration tests
+        working-directory: affilio_radar
+        run: python -m unittest -v test_ai_video_factory_render_shorts.py
