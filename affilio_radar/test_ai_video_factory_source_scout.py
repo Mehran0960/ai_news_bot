@@ -12,7 +12,7 @@ from ai_video_factory.source_scout import (
 
 class RssMetadataTests(unittest.TestCase):
     def test_reads_only_allowlisted_metadata_and_ignores_article_body(self):
-        xml = b"""<?xml version="1.0"?>
+        xml = """<?xml version="1.0"?>
         <rss><channel>
           <item>
             <title>راهنمای خرید گوشی و بررسی باتری</title>
@@ -25,7 +25,7 @@ class RssMetadataTests(unittest.TestCase):
               <p>متن کامل مقاله خارج از سیاست است.</p>
             </content:encoded>
           </item>
-        </channel></rss>"""
+        </channel></rss>""".encode("utf-8")
         rows = parse_rss_metadata(
             xml, source_id="digikala_mag",
             now=datetime(2026, 12, 16, tzinfo=timezone.utc)
@@ -37,10 +37,10 @@ class RssMetadataTests(unittest.TestCase):
         self.assertNotIn("متن مقاله", json.dumps(rows, ensure_ascii=False))
 
     def test_rejects_non_allowlisted_host_and_old_article(self):
-        xml = b"""<rss><channel>
+        xml = """<rss><channel>
         <item><title>گوشی جدید</title><link>https://bad.example/x</link>
         <pubDate>Mon, 01 Jan 2024 00:00:00 GMT</pubDate></item>
-        </channel></rss>"""
+        </channel></rss>""".encode("utf-8")
         rows = parse_rss_metadata(
             xml, source_id="digikala_mag",
             now=datetime(2026, 12, 16, tzinfo=timezone.utc)
