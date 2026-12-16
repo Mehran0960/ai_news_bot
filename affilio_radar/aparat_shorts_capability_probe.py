@@ -26,11 +26,12 @@ def parse_aparat_cookies(raw: str) -> list[dict]:
     parsed.load(normalized)
     if "AuthV1" not in parsed:
         raise ValueError("Aparat AuthV1 cookie could not be parsed")
+    ignored_attributes = {"path", "domain", "expires", "max-age", "secure", "httponly", "samesite"}
     return [{
         "name": name, "value": morsel.value, "domain": ".aparat.com",
         "path": "/", "secure": True, "httpOnly": name.lower() == "authv1",
         "sameSite": "Lax",
-    } for name, morsel in parsed.items()]
+    } for name, morsel in parsed.items() if name.lower() not in ignored_attributes]
 
 def inspect_shortcut_surface(url: str, body_text: str, links: list[dict], button_labels: list[str]) -> dict:
     parsed = urlsplit(url)
