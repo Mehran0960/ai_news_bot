@@ -4647,3 +4647,20 @@ affilio_radar/editorial_publisher.py، affilio_radar/test_editorial_publisher.py
 **ریسک/بازگشت:** خروجی فعلی فقط prototype برش/رندر است و زمان‌کد/امتیازهای معنایی را از manifest می‌گیرد؛ هنوز سیستم end-to-end تولید AI نیست. هیچ Cron، upload یا انتشار عمومی وجود ندارد. بستن PR بدون merge تمام تغییرات را کنار می‌گذارد.
 
 **وضعیت:** prototype مرحلهٔ A افزوده شد؛ CI اصلاح‌شده در انتظار؛ تولید master، تحلیل transcript، TTS، زیرنویس، upload غیرعمومی و analytics هنوز انجام نشده‌اند.
+
+
+## ۲۰۲۶-۱۲-۱۶ — تأیید CI برای prototype رندر کلیپ
+
+**هدف:** تأیید مستقل عملکرد ماژول جدید پیش از هرگونه اتصال به مقصدهای انتشار.
+
+**تغییر/اقدام:** workflow اختصاصی `AI Video Factory Render Tests` پس از افزودن نصب FFmpeg روی runner با موفقیت اجرا شد. ۱۲ آزمون شامل گیت حقوق تجاری، اعتبارسنجی manifest، امتیازدهی و تنوع موضوعی، حذف برش‌های تکراری/هم‌پوشان، کنترل بازهٔ زمانی و رندر MP4 واقعی با خروجی ۱۰۸۰×۱۹۲۰ موفق شدند. تست به‌صراحت بررسی می‌کند خروجی در وضعیت `not_published` بماند.
+
+**فایل‌ها/سامانه‌ها:** `.github/workflows/ai-video-factory-tests.yml`، `affilio_radar/ai_video_factory/render_shorts.py`، `affilio_radar/test_ai_video_factory_render_shorts.py` و اسناد وضعیت مرحلهٔ A. هیچ workflow انتشار، Cron یا Worker تغییر نکرده است.
+
+**آزمون و نتیجه:** GitHub Actions run `49871384802` با نتیجهٔ `success`؛ job `render-tests` موفق؛ ۱۲ تست در ۸٫۷۱۳ ثانیه اجرا شد. workflowهای Documentation Gate و Unified Video Fan-out Validation روی همان commit نیز موفق شدند.
+
+**شواهد/شناسه:** commit آزموده‌شدهٔ `d1fa872c820ec3de49b5b77beb0188914fd86f29`؛ run: https://github.com/Mehran0960/ai_news_bot/actions/runs/49871384802؛ شاخهٔ `feature/ai-video-factory-blueprint-20261216`؛ PR #330.
+
+**ریسک/بازگشت:** این تست با ویدئوی مصنوعی است و کیفیت محتوایی/فارسی، تحلیل خودکار transcript، صدای مصنوعی، حق نشر موسیقی، upload واقعی آپارات/یوتیوب یا درآمدزایی را اثبات نمی‌کند. هیچ اثری روی production ندارد.
+
+**وضعیت:** CI مرحلهٔ A موفق؛ ماژول هنوز آزمایشی و بدون اتصال به انتشار عمومی یا زمان‌بندی است.
