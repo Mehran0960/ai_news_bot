@@ -4042,4 +4042,6 @@ workflow موجود ChatGPT dispatch bridge در دقیقه‌های ۲۲ و ۵�
 
 **وضعیت مرحلهٔ A:** پکیج `affilio_radar/ai_video_factory/` شامل `render_shorts.py` و راهنمای فارسی است. ورودی فقط MP4 مالکیتی/دارای مجوز به‌همراه manifest است؛ گیت حقوق، امتیازدهی چهارمعیاره، عدم تکرار/هم‌پوشانی، بررسی FFprobe و رندر FFmpeg در آن پیاده شده‌اند. آزمون‌های واحد و رندر مصنوعی نیز در `test_ai_video_factory_render_shorts.py` قرار دارند. خروجی صراحتاً `publish_status=not_published` دارد.
 
-**گام بعدی:** اجرای موفق CI روی شاخه، سپس افزودن transcript analysis، تولید master و زیرنویس. ادغام به main و فعال‌سازی مقصد/زمان‌بندی تصمیم‌های جداگانه‌اند.
+**نتیجهٔ اعتبارسنجی:** workflow اختصاصی CI روی شاخه با نصب FFmpeg موفق شد؛ ۱۲ آزمون unit/integration از جمله رندر مصنوعی ۱۰۸۰×۱۹۲۰ و وضعیت `not_published` سبز شدند. این موفقیت فقط renderer مرحلهٔ A را تأیید می‌کند.
+
+**گام بعدی:** افزودن transcript analysis، تولید master، TTS و زیرنویس؛ سپس آزمون upload غیرعمومی مقصدها. ادغام به main و فعال‌سازی مقصد/زمان‌بندی تصمیم‌های جداگانه‌اند.
