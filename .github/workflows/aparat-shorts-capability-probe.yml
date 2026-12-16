@@ -1,0 +1,59 @@
+name: Aparat Shorts Capability Probe
+
+on:
+  # Run once after introduction; the probe only reads the authenticated dashboard.
+  push:
+    branches: [main]
+    paths:
+      - "affilio_radar/aparat_shorts_capability_probe.py"
+      - "affilio_radar/test_aparat_shorts_capability_probe.py"
+      - ".github/workflows/aparat-shorts-capability-probe.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: aparat-shorts-capability-probe
+  cancel-in-progress: false
+
+jobs:
+  inspect-shortcut:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install read-only browser probe dependency
+        run: |
+          python -m pip install "requests>=2.31,<3" "playwright>=1.48,<2"
+          python -m playwright install --with-deps chromium
+      - name: Run unit tests
+        env:
+          PYTHONPATH: affilio_radar
+        run: python -m unittest -v affilio_radar.test_aparat_shorts_capability_probe
+      - name: Inspect Shortcut UI without publishing
+        env:
+          APARAT_COOKIE_HEADER: \${{ secrets.APARAT_COOKIE_HEADER }}
+          PYTHONUNBUFFERED: "1"
+        run: |
+          python affilio_radar/aparat_shorts_capability_probe.py --json-out "$RUNNER_TEMP/aparat-shorts-probe.json" | tee "$RUNNER_TEMP/probe-output.json"
+          {
+            echo "## Aparat Shorts capability probe"
+            echo
+            echo "Read-only dashboard inspection. No request, upload, publish, or settings change was performed."
+            echo
+            cat "$RUNNER_TEMP/probe-output.json"
+          } >> "$GITHUB_STEP_SUMMARY"
+      - name: Preserve minimal diagnostic result
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: aparat-shorts-capability-probe
+          path: \${{ runner.temp }}/aparat-shorts-probe.json
+          if-no-files-found: ignore
+          retention-days: 3
