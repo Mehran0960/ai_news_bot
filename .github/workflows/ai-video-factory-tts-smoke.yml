@@ -1,12 +1,7 @@
 name: AI Video Factory Persian TTS End-to-End Smoke
 
 on:
-  pull_request:
-    paths:
-      - "affilio_radar/ai_video_factory/tiny_ava_tts.py"
-      - "affilio_radar/ai_video_factory/master_video.py"
-      - "affilio_radar/ai_video_factory/sample_master_script.json"
-      - ".github/workflows/ai-video-factory-tts-smoke.yml"
+  # Expensive model/browser smoke runs are manual only. Unit and render tests stay in PR CI.
   workflow_dispatch:
 
 permissions:
