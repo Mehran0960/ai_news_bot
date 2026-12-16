@@ -24,7 +24,7 @@ jobs:
     env:
       AI_VIDEO_GEMINI_API_KEY: ${{ secrets.AI_VIDEO_GEMINI_API_KEY || secrets.GEMINI_API_KEY }}
       AI_VIDEO_GEMINI_MODEL: gemini-3.5-flash-lite
-      AI_VIDEO_TTS_CACHE: ${{ runner.temp }}/tiny-ava-v2-188fd27c7df8a3672f06ccc172885916256b87e6
+      AI_VIDEO_TTS_CACHE: /home/runner/.cache/offerchin-ai-video/tiny-ava-188fd27c7df8a3672f06ccc172885916256b87e6
       VIDEO_TOPIC: ${{ inputs.topic || 'auto' }}
       VIDEO_OUT: video_artifacts/ai_video_factory_live
     steps:
@@ -37,7 +37,7 @@ jobs:
       - name: Cache pinned tiny-ava v2 model assets
         uses: actions/cache@v4
         with:
-          path: ${{ runner.temp }}/tiny-ava-v2-188fd27c7df8a3672f06ccc172885916256b87e6
+          path: ~/.cache/offerchin-ai-video/tiny-ava-188fd27c7df8a3672f06ccc172885916256b87e6
           key: tiny-ava-v2-${{ runner.os }}-188fd27c7df8a3672f06ccc172885916256b87e6
       - name: Verify Gemini credential is configured
         shell: bash
