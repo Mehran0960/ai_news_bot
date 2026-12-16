@@ -4619,12 +4619,14 @@ affilio_radar/editorial_publisher.py، affilio_radar/test_editorial_publisher.py
 
 **هدف:** روشن‌کردن دسترسی واقعی حساب به Shortcut و جلوگیری از اشتباه‌گرفتن آپلود ویدئوی عمودی عادی با انتشار در Shorts.
 
-**یافتهٔ کد:** آپلودر فعلی \`aparat_uploader.py\` از endpointهای وبِ مستندنشده استفاده می‌کند و تضمین Shorts ندارد؛ \`APARAT_SHORTS_ONLY\` عمداً مسیر عادی را متوقف می‌کند. ماژول \`aparat_shorts_migration.py\` نیز همین محدودیت را صریح ثبت کرده است.
+**تغییر/اقدام:** یک probe مستقل و فقط‌خواندنی برای تشخیص ورود حساب، نمایش Shortcut، کنترل درخواست جدید و کنترل انتشار مستقیم افزوده شد. Workflow پس از ادغام روی main اجرا می‌شود و از secret موجود استفاده می‌کند؛ هیچ درخواست پردازشی، آپلود، انتشار یا تغییر تنظیمی انجام نمی‌دهد. گزارش فقط شامل پرچم‌های غیرحساس است.
 
-**تغییر:** یک probe مستقل و فقط‌خواندنی برای تشخیص ورود حساب، نمایش Shortcut، کنترل درخواست جدید و کنترل انتشار مستقیم افزوده شد. Workflow فقط پس از تغییر همین فایل‌ها روی main اجرا می‌شود و از secret موجود استفاده می‌کند؛ هیچ درخواست پردازشی، آپلود، انتشار یا تغییر تنظیمی انجام نمی‌دهد. گزارش فقط شامل پرچم‌های غیرحساس است.
+**فایل‌ها/سامانه‌ها:** `affilio_radar/aparat_shorts_capability_probe.py`؛ `affilio_radar/test_aparat_shorts_capability_probe.py`؛ `.github/workflows/aparat-shorts-capability-probe.yml`؛ `docs/APARAT_SHORTS_AUTOMATION_PLAN_FA.md`؛ `docs/OFFERCHIN_PROJECT_HANDBOOK_FA.md`.
 
-**فایل‌ها:** \`affilio_radar/aparat_shorts_capability_probe.py\`؛ \`affilio_radar/test_aparat_shorts_capability_probe.py\`؛ \`.github/workflows/aparat-shorts-capability-probe.yml\`؛ \`docs/APARAT_SHORTS_AUTOMATION_PLAN_FA.md\`؛ \`docs/OFFERCHIN_PROJECT_HANDBOOK_FA.md\`.
+**آزمون و نتیجه:** آزمون‌های واحد برای تجزیهٔ کوکی، رد صفحهٔ ورود، تشخیص Shortcut و کنترل انتشار مستقیم اضافه شده‌اند. CI رگرسیون ناشر و گیت مستندات در حال اجرا/اصلاح است؛ probe حساب واقعی هنوز اجرا نشده است.
 
-**گیت بعدی:** اجرای probe روی حساب واقعی و سپس طراحی مسیر انتشار مستقل؛ تا تأیید صفحهٔ عمومی Shorts هیچ ادعای انتشار خودکار یا تغییر workflow تولیدی مجاز نیست.
+**شواهد/شناسه:** شاخهٔ `feat/aparat-shorts-readonly-probe-20261216`؛ PR شمارهٔ ۳۳۱؛ commit فعلی شاخه پس از اصلاحات CI.
 
-**وضعیت:** probe و تست‌ها در شاخهٔ مستقل؛ منتظر CI و نتیجهٔ خواندن داشبورد واقعی.
+**ریسک/بازگشت:** probe فقط صفحه را می‌خواند و هیچ اقدام انتشاری ندارد؛ هیچ workflow تولیدی یا صف موجود تغییر نمی‌کند. با بستن PR بدون ادغام، تمام تغییرات این مرحله کنار گذاشته می‌شوند.
+
+**وضعیت:** پیاده‌سازی در شاخهٔ مستقل؛ در انتظار CI سبز و نتیجهٔ تشخیص دسترسی حساب.
