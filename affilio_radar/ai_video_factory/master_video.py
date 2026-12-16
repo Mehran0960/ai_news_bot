@@ -62,10 +62,16 @@ def _safe_slug(value: str) -> str:
 def _source_is_valid(source: Any) -> bool:
     if not isinstance(source, dict):
         return False
+    source_id = str(source.get("id") or "").strip()
     title = str(source.get("title") or "").strip()
     url = str(source.get("url") or "").strip()
+    facts = source.get("verified_facts")
     parsed = urlparse(url)
-    return bool(title and parsed.scheme == "https" and parsed.netloc)
+    return bool(
+        source_id and title and parsed.scheme == "https" and parsed.netloc
+        and isinstance(facts, list) and facts
+        and all(isinstance(item, str) and item.strip() for item in facts)
+    )
 
 
 def validate_script(spec: Any) -> dict:
@@ -84,6 +90,7 @@ def validate_script(spec: Any) -> dict:
     scenes = spec.get("scenes")
     if not isinstance(scenes, list) or len(scenes) < 3 or len(scenes) > 20:
         raise MasterVideoError("scene_count_must_be_3_to_20")
+    valid_source_ids = {str(item["id"]) for item in sources}
     validated: list[dict] = []
     for index, scene in enumerate(scenes, start=1):
         if not isinstance(scene, dict):
@@ -98,6 +105,12 @@ def validate_script(spec: Any) -> dict:
         bullet_texts = [str(x).strip() for x in bullets]
         if any(not x or len(x) > 90 for x in bullet_texts):
             raise MasterVideoError(f"scene_{index}_bullet_invalid")
+        evidence_ids = scene.get("evidence_ids")
+        if (
+            not isinstance(evidence_ids, list) or not evidence_ids
+            or any(str(value) not in valid_source_ids for value in evidence_ids)
+        ):
+            raise MasterVideoError(f"scene_{index}_evidence_ids_invalid")
         scores = scene.get("scores")
         if not isinstance(scores, dict):
             raise MasterVideoError(f"scene_{index}_scores_required")
@@ -114,6 +127,7 @@ def validate_script(spec: Any) -> dict:
             "on_screen_points": bullet_texts,
             "scores": clean_scores,
             "topic_key": _safe_slug(str(scene.get("topic_key") or heading)).casefold(),
+            "evidence_ids": [str(value) for value in evidence_ids],
             "visual_type": str(scene.get("visual_type") or "steps").strip().lower(),
             "hook": str(scene.get("hook") or narration[:160]).strip(),
         })
