@@ -116,7 +116,8 @@ python -m unittest -v \
 
 ## مرز فعلی
 
-- source-pack collector و fact-checker خودکار هنوز باید ساخته شوند؛ در حال حاضر سناریو به source pack معتبر نیاز دارد.
-- تولید متن نیازمند Gemini API key و دسترسی/سهمیهٔ همان پروژه است؛ رایگان بودن برای همهٔ حساب‌ها تضمین نمی‌شود.
-- master و کلیپ‌ها ساخته می‌شوند اما هیچ ناشر یا زمان‌بندی فعال به این ماژول وصل نیست.
-- صف‌های زندهٔ OfferChin و Filo و تنظیمات تبدیل مفید تغییر نمی‌کنند.
+- `source_scout.py` ساخته شده است: metadata دو RSS مجاز (دیجی‌کالا مگ و زومیت) را برای کشف سوژه می‌خواند و با Google Search grounding در Gemini حداقل دو منبع و facts مرتبط را به source pack تبدیل می‌کند. این کنترل، وجود URL در grounding را می‌سنجد و **fact-check مستقل یا تضمین صحت قطعی ادعاها نیست**.
+- workflow دستی `.github/workflows/ai-video-factory-build.yml` مسیر کامل source scout → سناریوی اصیل → TTS فارسی → master و Shorts را اجرا می‌کند. برای آن باید Secret با نام `AI_VIDEO_GEMINI_API_KEY` یا `GEMINI_API_KEY` تعریف شده باشد.
+- مدل پیش‌فرض `gemini-3.5-flash-lite` است؛ دسترسی و هزینه/سهمیه به وضعیت پروژهٔ Google وابسته است و رایگان بودن دائمی تضمین نمی‌شود. fallback پولی خودکار وجود ندارد.
+- workflow فقط دستی است؛ schedule، آپلود و انتشار عمومی ندارد. خروجی به‌صورت artifact خصوصی GitHub Actions نگهداری می‌شود.
+- هر ادعای حساس/متغیر باید پیش از انتشار بازبینی شود؛ صف‌های زندهٔ OfferChin و Filo و تنظیمات تبدیل مفید تغییر نمی‌کنند.
