@@ -195,3 +195,6 @@ Public Verification + Analytics + Revenue Attribution
 - workflow تست اختصاصی فقط با pull request یا اجرای دستی فعال می‌شود؛ هیچ Cron، Worker یا انتشار عمومی جدید فعال نشده است.
 - هیچ کدی در ناشر محصول، صف ویدئوی فعلی، Worker یا تنظیمات فیلو تغییر نکرده است.
 - گام بعدی تکمیل تحلیل transcript و کیفیت‌سنجی/زیرنویس است؛ ادغام به main و فعال‌سازی مقصد/زمان‌بندی تصمیم‌های جداگانه‌اند.
+
+
+**نتیجهٔ CI مرحلهٔ A (۱۶ دسامبر ۲۰۲۶):** workflow اختصاصی `AI Video Factory Render Tests` پس از نصب FFmpeg روی runner با موفقیت پایان یافت؛ ۱۲ آزمون unit و integration شامل رندر MP4 مصنوعی، بررسی ابعاد ۱۰۸۰×۱۹۲۰ و `publish_status=not_published` موفق شدند. این نتیجه فقط renderer را پوشش می‌دهد، نه تولید خودکار ویدئوی مادر یا انتشار مقصد.
