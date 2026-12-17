@@ -24,8 +24,10 @@ STATE_FILE = ROOT / "state.json"
 OVERRIDES_FILE = CONFIG / "post_overrides.json"
 
 SOURCE_CHANNEL = "Dayan_video"
-TARGET_CHANNEL = "@Iran_gajet"
-CHANNEL_FOLLOW_HTML = '<a href="https://t.me/Iran_gajet">📣 ایران گجت | @Iran_gajet</a>'
+TARGET_CHANNEL = os.getenv("DAYAN_TARGET_CHANNEL", "@Iran_gajet").strip() or "@Iran_gajet"
+if not re.fullmatch(r"@[A-Za-z0-9_]{5,32}", TARGET_CHANNEL):
+    raise RuntimeError("DAYAN_TARGET_CHANNEL must be a public Telegram channel username.")
+CHANNEL_FOLLOW_HTML = f'<a href="https://t.me/{TARGET_CHANNEL[1:]}">📣 مشاهده کانال | {TARGET_CHANNEL}</a>'
 SOURCE_URL = f"https://t.me/s/{SOURCE_CHANNEL}"
 TIMEZONE = ZoneInfo("Asia/Tehran")
 PUBLISH_SLOTS = [f"{hour:02d}:{minute:02d}" for hour in range(24) for minute in (0, 30)]
