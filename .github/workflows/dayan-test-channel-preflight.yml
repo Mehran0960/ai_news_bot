@@ -1,0 +1,72 @@
+name: Dayan Test Channel Preflight
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/dayan-test-channel-preflight.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  preflight:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Verify the existing bot can access the private test destination
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TEST_CHANNEL: "@testeentesharedayan"
+        run: |
+          python - <<'PY'
+          import json
+          import os
+          import sys
+          import urllib.parse
+          import urllib.request
+
+          token = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
+          channel = os.environ["TEST_CHANNEL"]
+          if not token:
+              print("TELEGRAM_BOT_TOKEN: MISSING")
+              sys.exit(2)
+
+          def call(method, **params):
+              url = f"https://api.telegram.org/bot{token}/{method}"
+              body = urllib.parse.urlencode(params).encode()
+              request = urllib.request.Request(url, data=body)
+              try:
+                  with urllib.request.urlopen(request, timeout=20) as response:
+                      return json.loads(response.read().decode())
+              except Exception as exc:
+                  print(f"{method}: REQUEST_FAILED ({type(exc).__name__})")
+                  sys.exit(3)
+
+          me = call("getMe")
+          if not me.get("ok"):
+              print("TELEGRAM_BOT_TOKEN: INVALID")
+              sys.exit(4)
+          bot = me["result"]
+          print(f"BOT_TOKEN: OK (@{bot.get('username', 'unknown')})")
+
+          chat = call("getChat", chat_id=channel)
+          if not chat.get("ok"):
+              print("TEST_CHANNEL: BOT_CANNOT_ACCESS")
+              sys.exit(5)
+          details = chat["result"]
+          print(f"TEST_CHANNEL: OK (title={details.get('title', 'unknown')}, type={details.get('type', 'unknown')})")
+
+          member = call("getChatMember", chat_id=channel, user_id=bot["id"])
+          if not member.get("ok"):
+              print("BOT_ROLE: UNVERIFIED")
+              sys.exit(6)
+          result = member["result"]
+          role = result.get("status", "unknown")
+          can_post = result.get("can_post_messages")
+          print(f"BOT_ROLE: {role}; CAN_POST={can_post}")
+          if role not in ("administrator", "creator") or can_post is False:
+              print("RESULT: NOT_READY — no message was sent.")
+              sys.exit(7)
+          print("RESULT: READY — no message was sent.")
+          PY
