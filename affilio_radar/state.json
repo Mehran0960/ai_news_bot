@@ -44763,12 +44763,12 @@
       "status": "partial"
     },
     "dkp-22240930": {
-      "attempt_count": 61,
+      "attempt_count": 62,
       "content_id": "dkp-22240930",
       "content_type": "product",
-      "last_attempt_at": "2026-12-17T01:25:16.328958+00:00",
+      "last_attempt_at": "2026-12-17T02:47:18.705263+00:00",
       "last_detail": "optional_unresolved=rubika",
-      "next_attempt_at": "2026-12-17T02:25:37.370499+00:00",
+      "next_attempt_at": "2026-12-17T03:47:39.030451+00:00",
       "payload": {
         "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-22240930%2F",
         "availability": "in_stock",
@@ -44912,17 +44912,17 @@
           "attempts": 0,
           "last_error": "credentials_not_configured",
           "status": "not_connected",
-          "updated_at": "2026-12-17T01:25:16.328958+00:00"
+          "updated_at": "2026-12-17T02:47:18.705263+00:00"
         },
         "filo": {
           "attempts": 0,
           "status": "pending"
         },
         "rubika": {
-          "attempt_started_at": "2026-12-17T01:25:16.328958+00:00",
-          "attempts": 122,
+          "attempt_started_at": "2026-12-17T02:47:18.705263+00:00",
+          "attempts": 124,
           "last_error": "RuntimeError: Rubika image upload: network failure",
-          "next_attempt_at": "2026-12-17T02:25:37.370499+00:00",
+          "next_attempt_at": "2026-12-17T03:47:39.030451+00:00",
           "status": "failed"
         },
         "telegram": {
@@ -111140,7 +111140,7 @@
   "last_content_selection_at": "2026-12-16T23:27:25.356238+00:00",
   "last_editorial_attempt_at": "2026-12-13T17:07:33.802814+00:00",
   "last_editorial_confirmed_at": "2026-12-12T23:01:30.529523+00:00",
-  "last_editorial_empty_bank_check_at": "2026-12-17T02:03:53.984375+00:00",
+  "last_editorial_empty_bank_check_at": "2026-12-17T02:47:40.234519+00:00",
   "last_product_channel_published_at": "2026-12-17T02:03:53.103978+00:00",
   "last_published_at": "2026-12-17T02:03:53.103978+00:00",
   "market_price_api_checks": {
@@ -387214,11 +387214,11 @@
         "bale": 1,
         "eitaa": 0,
         "filo": 0,
-        "rubika": 122,
+        "rubika": 124,
         "telegram": 1,
         "youtube": 0
       },
-      "delivery_last_attempt_at": "2026-12-17T01:25:37.370531+00:00",
+      "delivery_last_attempt_at": "2026-12-17T02:47:39.030483+00:00",
       "delivery_status": {
         "aparat": "pending",
         "bale": "sent",
