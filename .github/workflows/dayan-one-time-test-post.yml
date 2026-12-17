@@ -36,6 +36,7 @@ jobs:
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           DAYAN_STORE_HOST: ${{ secrets.DAYAN_STORE_HOST }}
+          DAYAN_TARGET_CHANNEL: "@testeentesharedayan"
           PYTHONUNBUFFERED: "1"
         run: |
           set -euo pipefail
