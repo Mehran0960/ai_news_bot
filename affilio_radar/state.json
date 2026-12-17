@@ -95543,11 +95543,11 @@
     "updated": 0
   },
   "filo_audience_flag_retry_migration_version": 2,
-  "filo_last_upload_attempt_at": "2026-12-17T12:36:12.769812+00:00",
-  "filo_last_upload_success_at": "2026-12-17T12:36:49.280159+00:00",
-  "filo_login_verification_attempted_at": "2026-12-17T14:02:25.010602+00:00",
+  "filo_last_upload_attempt_at": "2026-12-17T14:06:49.872116+00:00",
+  "filo_last_upload_success_at": "2026-12-17T14:07:24.256744+00:00",
+  "filo_login_verification_attempted_at": "2026-12-17T14:06:40.384202+00:00",
   "filo_login_verification_status": "verified",
-  "filo_login_verified_at": "2026-12-17T14:02:25.010602+00:00",
+  "filo_login_verified_at": "2026-12-17T14:06:40.384202+00:00",
   "filo_upload_interval_policy_version": 3,
   "growth_tracking": {
     "daily_member_counts": {
@@ -463977,7 +463977,14 @@
       "expiry_deadline_verified_from_site_card": false,
       "expiry_estimated": false,
       "expiry_source": "unavailable",
-      "filo_upload_status": "pending",
+      "filo_last_error": "",
+      "filo_review_required": false,
+      "filo_submitted_at": "2026-12-17T14:07:24.256744+00:00",
+      "filo_upload_started_at": "2026-12-17T14:06:49.872116+00:00",
+      "filo_upload_status": "submitted_pending_approval",
+      "filo_video_code": "AmSpr0A",
+      "filo_video_url": "https://ifilo.net/v/AmSpr0A",
+      "filo_visibility": "pending_review",
       "historical_deal_eligible": true,
       "history_checked_at": "2026-12-17T11:30:05.498415+00:00",
       "history_days": 30,
@@ -464034,9 +464041,10 @@
       "ts": 1797516089.836798,
       "video_file_name": "offerchin-dkp-7314841.mp4",
       "video_file_names": {
-        "aparat": "offerchin-dkp-7314841.mp4"
+        "aparat": "offerchin-dkp-7314841.mp4",
+        "filo": "offerchin-dkp-7314841.mp4"
       },
-      "video_generated_at": "2026-12-17T14:03:34.729978+00:00",
+      "video_generated_at": "2026-12-17T14:06:43.031754+00:00",
       "video_generation_status": "generated",
       "video_style_version": 7,
       "youtube_last_error": "",
