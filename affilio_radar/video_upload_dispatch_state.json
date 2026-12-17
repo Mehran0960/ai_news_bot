@@ -1,13 +1,4 @@
 {
-  "next_editorial_planning_at": "2026-11-18T03:07:19.173867+00:00",
-  "product_publication_interval_seconds": 2160.0,
-  "editorial_channel_queue": [],
-  "next_channel_content_due_at": "2026-12-17T13:14:50.293945+00:00",
-  "generated_at": "2026-12-17T13:45:43.758085+00:00",
-  "last_product_channel_published_at": "2026-12-17T12:33:50.293945+00:00",
-  "last_channel_published_at": "2026-12-17T12:33:50.293945+00:00",
-  "emergency_continuity_snapshot_sha256": null,
-  "product_publication_plan_cycle_id": "2026-12-17T09:01:24.398940+00:00",
   "published": {
     "dkp-17942813": {
       "aparat_upload_status": "uploaded",
@@ -414,15 +405,12 @@
       "youtube_upload_status": "pending"
     }
   },
-  "filo_next_upload_at": null,
-  "emergency_continuity_expires_at": null,
-  "pending_product_queue_count": 6,
-  "filo_login_verification_status": "verified",
+  "schema_version": 2,
+  "editorial_channel_queue": [],
   "youtube_upload_pause_reason": null,
+  "last_channel_published_at": "2026-12-17T12:33:50.293945+00:00",
   "youtube_next_upload_at": "2026-12-17T19:02:34.111705+00:00",
-  "emergency_continuity_baseline_completed_at": null,
   "product_publication_cadence_cycle_id": "2026-12-17T09:01:24.398940+00:00",
-  "youtube_uploads_paused_until": null,
   "editorial_video_queue": [
     {
       "content_id": "editorial:measure-room-size",
@@ -484,10 +472,22 @@
       "status": "partial"
     }
   ],
-  "schema_version": 2,
+  "youtube_uploads_paused_until": null,
+  "product_publication_plan_cycle_id": "2026-12-17T09:01:24.398940+00:00",
   "emergency_continuity_active": false,
-  "filo_login_verified_at": "2026-12-17T13:44:08.459030+00:00",
+  "product_publication_interval_seconds": 2160.0,
+  "emergency_continuity_expires_at": null,
+  "next_channel_content_due_at": "2026-12-17T13:14:50.293945+00:00",
+  "emergency_continuity_baseline_completed_at": null,
+  "next_editorial_planning_at": "2026-11-18T03:07:19.173867+00:00",
+  "last_product_channel_published_at": "2026-12-17T12:33:50.293945+00:00",
+  "generated_at": "2026-12-17T13:46:17.171776+00:00",
   "aparat_next_upload_at": null,
+  "filo_login_verified_at": "2026-12-17T13:46:13.478204+00:00",
+  "filo_next_upload_at": null,
+  "filo_login_verification_status": "verified",
   "filo_upload_interval_policy_version": 3,
+  "emergency_continuity_snapshot_sha256": null,
+  "pending_product_queue_count": 6,
   "editorial_delivery_queue": {}
 }
