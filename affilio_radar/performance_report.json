@@ -1,7 +1,7 @@
 {
   "approved_commission": null,
   "caption_experiment_assignment_active": true,
-  "caption_experiment_assignment_coverage_percent": 50.13,
+  "caption_experiment_assignment_coverage_percent": 50.21,
   "caption_experiment_attribution_active": false,
   "caption_experiment_attribution_supported_by_worker": true,
   "caption_experiment_measurement_status": "blocked_live_cta_bypasses_click_tracker",
@@ -12,7 +12,7 @@
       "clicks_per_published_post": null,
       "ctr": null,
       "orders": null,
-      "published_posts": 454,
+      "published_posts": 455,
       "sales_amount": null,
       "tracked_clicks_30d": null
     },
@@ -21,7 +21,7 @@
       "clicks_per_published_post": null,
       "ctr": null,
       "orders": null,
-      "published_posts": 506,
+      "published_posts": 508,
       "sales_amount": null,
       "tracked_clicks_30d": null
     }
@@ -34,7 +34,7 @@
       "clicks_per_published_post": null,
       "ctr": null,
       "orders": null,
-      "published_posts": 531,
+      "published_posts": 533,
       "sales_amount": null,
       "tracked_clicks_30d": null
     },
@@ -43,20 +43,20 @@
       "clicks_per_published_post": null,
       "ctr": null,
       "orders": null,
-      "published_posts": 524,
+      "published_posts": 525,
       "sales_amount": null,
       "tracked_clicks_30d": null
     }
   },
   "ctr": null,
   "experiment_assignment_active": true,
-  "experiment_assignment_coverage_percent": 55.09,
+  "experiment_assignment_coverage_percent": 55.16,
   "experiment_attribution_active": false,
   "experiment_attribution_available": true,
   "experiment_attribution_supported_by_worker": true,
   "experiment_measurement_status": "blocked_live_cta_bypasses_click_tracker",
   "experiment_publication_status": "partially_assigned",
-  "generated_at": "2026-12-17T22:54:06.850741+00:00",
+  "generated_at": "2026-12-18T03:27:24.900537+00:00",
   "impressions": null,
   "interpretation": "Tracked clicks and clicks per published post are descriptive signals, not CTR or causal lift. Live purchase buttons intentionally use direct Affilio URLs and bypass the Cloudflare click tracker; Worker capability and historical tagged events do not establish attribution for current live CTAs. Official Affilio SubID support or an order/report export is required for verified source attribution. Impressions, orders, sales and commission are not inferred from clicks.",
   "live_purchase_attribution_blocker": "requires_official_affilio_subid_or_report_export",
@@ -64,17 +64,17 @@
   "live_purchase_link_mode": "direct_affilio_link",
   "live_purchase_source_attribution_available": false,
   "orders": null,
-  "published_caption_experiment_posts": 960,
-  "published_experiment_posts": 1055,
+  "published_caption_experiment_posts": 963,
+  "published_experiment_posts": 1058,
   "published_posts_by_caption_variant": {
-    "offerchin-caption-v1:A": 454,
-    "offerchin-caption-v1:B": 506
+    "offerchin-caption-v1:A": 455,
+    "offerchin-caption-v1:B": 508
   },
   "published_posts_by_platform": {
     "aparat": 41,
-    "bale": 1906,
+    "bale": 1909,
     "rubika": 972,
-    "telegram": 1913,
+    "telegram": 1916,
     "youtube": 266
   },
   "published_posts_by_product": {
@@ -25393,6 +25393,27 @@
       "selection_demand_evidence": null,
       "selection_demand_quality": null
     },
+    "dkp-22989113": {
+      "bestseller_category_count": 1,
+      "bestseller_rank": 1,
+      "caption_experiment_id": "offerchin-caption-v1",
+      "caption_variant": "A",
+      "creative_experiment_id": "offerchin-creative-v1",
+      "creative_variant": "A",
+      "delivery_status": {
+        "aparat": "pending",
+        "bale": "sent",
+        "eitaa": "not_connected",
+        "filo": "pending",
+        "rubika": "failed",
+        "telegram": "sent",
+        "youtube": "pending"
+      },
+      "demand_evidence_scope": "legacy_unknown",
+      "discount_percent": 46,
+      "selection_demand_evidence": "digikala_native_bestseller_rank",
+      "selection_demand_quality": "direct_relative_sales_rank_not_units_sold"
+    },
     "dkp-22989197": {
       "bestseller_category_count": 1,
       "bestseller_rank": 2,
@@ -26954,6 +26975,27 @@
       },
       "demand_evidence_scope": "legacy_unknown",
       "discount_percent": 33,
+      "selection_demand_evidence": "digikala_native_bestseller_rank",
+      "selection_demand_quality": "direct_relative_sales_rank_not_units_sold"
+    },
+    "dkp-23254309": {
+      "bestseller_category_count": 1,
+      "bestseller_rank": 11,
+      "caption_experiment_id": "offerchin-caption-v1",
+      "caption_variant": "B",
+      "creative_experiment_id": "offerchin-creative-v1",
+      "creative_variant": "B",
+      "delivery_status": {
+        "aparat": "pending",
+        "bale": "sent",
+        "eitaa": "not_connected",
+        "filo": "pending",
+        "rubika": "failed",
+        "telegram": "sent",
+        "youtube": "pending"
+      },
+      "demand_evidence_scope": "legacy_unknown",
+      "discount_percent": 35,
       "selection_demand_evidence": "digikala_native_bestseller_rank",
       "selection_demand_quality": "direct_relative_sales_rank_not_units_sold"
     },
@@ -30658,6 +30700,27 @@
       "selection_demand_evidence": null,
       "selection_demand_quality": null
     },
+    "dkp-6254078": {
+      "bestseller_category_count": 1,
+      "bestseller_rank": 29,
+      "caption_experiment_id": "offerchin-caption-v1",
+      "caption_variant": "B",
+      "creative_experiment_id": "offerchin-creative-v1",
+      "creative_variant": "A",
+      "delivery_status": {
+        "aparat": "pending",
+        "bale": "sent",
+        "eitaa": "not_connected",
+        "filo": "pending",
+        "rubika": "failed",
+        "telegram": "sent",
+        "youtube": "pending"
+      },
+      "demand_evidence_scope": "legacy_unknown",
+      "discount_percent": 21,
+      "selection_demand_evidence": "digikala_native_bestseller_rank",
+      "selection_demand_quality": "direct_relative_sales_rank_not_units_sold"
+    },
     "dkp-6262614": {
       "bestseller_category_count": 0,
       "bestseller_rank": null,
@@ -34273,10 +34336,10 @@
     }
   },
   "published_posts_by_variant": {
-    "offerchin-creative-v1:A": 531,
-    "offerchin-creative-v1:B": 524
+    "offerchin-creative-v1:A": 533,
+    "offerchin-creative-v1:B": 525
   },
-  "published_product_count": 1915,
+  "published_product_count": 1918,
   "sales_amount": null,
   "sales_data_status": "unavailable_until_official_Affilio_report_or_export_is_connected",
   "source_attribution_available": false,
