@@ -1,13 +1,12 @@
 {
-  "youtube_upload_pause_reason": null,
-  "product_publication_plan_cycle_id": "2026-12-18T09:41:12.856785+00:00",
-  "last_channel_published_at": "2026-12-18T11:07:59.545489+00:00",
-  "emergency_continuity_expires_at": null,
+  "pending_product_queue_count": 9,
+  "emergency_continuity_baseline_completed_at": null,
+  "editorial_delivery_queue": {},
   "schema_version": 2,
+  "product_publication_interval_seconds": 2160.0,
+  "emergency_continuity_expires_at": null,
+  "last_product_channel_published_at": "2026-12-18T13:06:30.513577+00:00",
   "filo_next_upload_at": null,
-  "generated_at": "2026-12-18T13:06:29.484859+00:00",
-  "product_publication_cadence_cycle_id": "2026-12-18T09:41:12.856785+00:00",
-  "emergency_continuity_snapshot_sha256": null,
   "published": {
     "dkp-117471": {
       "aparat_upload_status": "uploaded",
@@ -123,6 +122,30 @@
       "ts": 1797577413.163132,
       "video_dispatch_eligible": true,
       "video_generation_status": "generated",
+      "youtube_upload_status": "pending"
+    },
+    "dkp-19929193": {
+      "aparat_upload_status": "pending",
+      "bale_message_id": 3464,
+      "content_id": "dkp-19929193",
+      "content_type": "product",
+      "delivery_status": {
+        "bale": "sent",
+        "eitaa": "not_connected",
+        "rubika": "failed",
+        "telegram": "sent"
+      },
+      "distribution_queue_id": "dkp-19929193:2026-12-18T11:30:30.194894+00:00",
+      "expiry_deadline_verified_directly": false,
+      "expiry_deadline_verified_from_site_card": false,
+      "expiry_estimated": false,
+      "expiry_source": "unavailable",
+      "filo_upload_status": "pending",
+      "sequence_number": 2553,
+      "telegram_message_id": 2497,
+      "ts": 1797599139.207157,
+      "video_dispatch_eligible": true,
+      "video_generation_status": "pending",
       "youtube_upload_status": "pending"
     },
     "dkp-20892743": {
@@ -474,20 +497,20 @@
       "youtube_upload_status": "pending"
     }
   },
+  "product_publication_plan_cycle_id": "2026-12-18T09:41:12.856785+00:00",
+  "generated_at": "2026-12-18T13:06:32.233662+00:00",
   "youtube_uploads_paused_until": null,
-  "filo_login_verified_at": "2026-12-18T13:06:26.859057+00:00",
-  "next_channel_content_due_at": "2026-12-18T11:48:59.545489+00:00",
-  "next_editorial_planning_at": "2026-11-18T03:07:19.173867+00:00",
-  "filo_login_verification_status": "verified",
+  "emergency_continuity_snapshot_sha256": null,
+  "last_channel_published_at": "2026-12-18T13:06:30.513577+00:00",
+  "product_publication_cadence_cycle_id": "2026-12-18T09:41:12.856785+00:00",
   "aparat_next_upload_at": null,
-  "youtube_next_upload_at": "2026-12-18T20:23:51.257559+00:00",
-  "last_product_channel_published_at": "2026-12-18T11:07:59.545489+00:00",
-  "emergency_continuity_active": false,
-  "emergency_continuity_baseline_completed_at": null,
   "editorial_channel_queue": [],
+  "filo_login_verified_at": "2026-12-18T13:06:26.859057+00:00",
+  "youtube_upload_pause_reason": null,
+  "next_editorial_planning_at": "2026-11-18T03:07:19.173867+00:00",
+  "next_channel_content_due_at": "2026-12-18T13:47:30.513577+00:00",
   "filo_upload_interval_policy_version": 3,
-  "pending_product_queue_count": 10,
-  "product_publication_interval_seconds": 2160.0,
+  "emergency_continuity_active": false,
   "editorial_video_queue": [
     {
       "content_id": "editorial:measure-room-size",
@@ -549,5 +572,6 @@
       "status": "partial"
     }
   ],
-  "editorial_delivery_queue": {}
+  "filo_login_verification_status": "verified",
+  "youtube_next_upload_at": "2026-12-18T20:23:51.257559+00:00"
 }
