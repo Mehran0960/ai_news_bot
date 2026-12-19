@@ -6,6 +6,7 @@ on:
       - main
     paths:
       - "cloudflare/affilio-minute-dispatcher.js"
+      - "cloudflare/affilio-minute-dispatcher.test.mjs"
       - "cloudflare/wrangler.toml"
       - ".github/workflows/deploy-affilio-minute-dispatcher.yml"
   pull_request:
@@ -62,16 +63,20 @@ jobs:
           ref: main
           fetch-depth: 1
 
-      - name: Verify Cloudflare credentials are configured
+      - name: Check Cloudflare deployment credential availability
+        id: cloudflare_auth
         shell: bash
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
         run: |
           set -euo pipefail
-          test -n "${CLOUDFLARE_API_TOKEN:-}" || {
-            echo "::error::Missing repository secret CLOUDFLARE_API_TOKEN. Use an account-owned API token with Workers Editor access scoped to affilio-minute-dispatcher (or account-level Workers Editor); a generic Scripts Write grant may not authorize Wrangler deploy."
-            exit 1
-          }
+          if [[ -n "${CLOUDFLARE_API_TOKEN:-}" ]]; then
+            echo "available=true" >> "$GITHUB_OUTPUT"
+            echo "Cloudflare deployment credential is configured."
+          else
+            echo "available=false" >> "$GITHUB_OUTPUT"
+            echo "::warning::CLOUDFLARE_API_TOKEN is missing. Tests and dry-run will run; live deploy is skipped. A Cloudflare Workers Editor token is required to restore CI deployment."
+          fi
 
       - name: Set up Node.js
         uses: actions/setup-node@v4
@@ -96,7 +101,11 @@ jobs:
         run: npx --yes wrangler@4 deploy --config cloudflare/wrangler.toml --dry-run
 
       - name: Deploy the scheduled dispatcher
+        if: steps.cloudflare_auth.outputs.available == 'true'
         uses: cloudflare/wrangler-action@v4
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           command: deploy --config cloudflare/wrangler.toml
+      - name: Report skipped live deployment
+        if: steps.cloudflare_auth.outputs.available != 'true'
+        run: echo "LIVE_DEPLOY_SKIPPED_MISSING_CLOUDFLARE_API_TOKEN"
