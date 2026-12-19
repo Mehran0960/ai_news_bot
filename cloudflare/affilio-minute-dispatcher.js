@@ -648,7 +648,7 @@ function editorialVideoRecordPending(record) {
     return false;
   }
   const platforms = record.platforms && typeof record.platforms === "object" ? record.platforms : {};
-  return ["youtube", "aparat", "filo"].some((platform) => {
+  return ["aparat", "filo"].some((platform) => {
     const target = platforms[platform];
     if (!target || typeof target !== "object") return false;
     const status = String(target.status || "").trim().toLowerCase();
@@ -658,12 +658,9 @@ function editorialVideoRecordPending(record) {
 }
 
 export function hasDueVideoRecord(state, platform, now = Date.now()) {
-  if (platform === "youtube") {
-    const pauseUntil = dateValue(state && state.youtube_uploads_paused_until);
-    if (pauseUntil !== null && pauseUntil > now) return false;
-    const nextUploadAt = dateValue(state && state.youtube_next_upload_at);
-    if (nextUploadAt !== null && nextUploadAt > now) return false;
-  }
+  // Dayan owns the shared OfferChin YouTube channel. This project must not dispatch
+  // YouTube product or editorial uploads while that arrangement is active.
+  if (platform === "youtube") return false;
   const published = state && state.published && typeof state.published === "object"
     ? state.published : {};
   // Product and editorial queues are independent; either may wake this destination.
@@ -704,7 +701,7 @@ export function hasPendingVideoQueue(state, now = Date.now()) {
     const expiry = dateValue(record.expires_at);
     if (expiry !== null && expiry <= timestamp + 10 * 60 * 1000) return false;
     const verifiedExpiry = hasVerifiedVideoExpiry(record);
-    return ["youtube", "aparat", "filo"].some((platform) => {
+    return ["aparat", "filo"].some((platform) => {
       const status = String(record[platform + "_upload_status"] || "").trim().toLowerCase();
       if (generation === "pending" || generation === "generated") {
         return VIDEO_PENDING_STATUSES.has(status);
@@ -714,7 +711,7 @@ export function hasPendingVideoQueue(state, now = Date.now()) {
           VIDEO_PENDING_STATUSES.has(status) || status === "skipped_expiring_soon"
         );
       }
-      return platform === "youtube" && (
+      return platform === "aparat" && (
         VIDEO_PENDING_STATUSES.has(status) || status === "skipped_unverified_deadline"
       );
     });
@@ -733,7 +730,6 @@ async function dispatchVideoUploadsWhenDue(env, tick, state) {
   if (!state || !env.GITHUB_TOKEN) return;
 
   const destinations = [
-    { name: "youtube", api: YOUTUBE_VIDEO_API, due: hasDueVideoRecord(state, "youtube", tick.getTime()), running: 24, queued: 8 },
     { name: "aparat", api: APARAT_VIDEO_API, due: hasDueVideoRecord(state, "aparat", tick.getTime()), running: 18, queued: 8 },
     { name: "filo", api: OFFERCHIN_FILO_VIDEO_API, due: hasDueVideoRecord(state, "filo", tick.getTime()), running: 24, queued: 8 },
   ];
