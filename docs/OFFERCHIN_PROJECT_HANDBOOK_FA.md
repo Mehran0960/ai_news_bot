@@ -4091,3 +4091,20 @@ workflow موجود ChatGPT dispatch bridge در دقیقه‌های ۲۲ و ۵�
 - در مخزن Dayan، dispatcher برای Aparat، Filo، YouTube، Telegram، Bale، Rubika و Eitaa آماده شده و تست‌های واحد پس از رفع خطای متغیر تصویر موفق‌اند.
 - آمادگی فنی adapter با انتشار عمومی واقعی یکسان نیست: آخرین مدرک تحویل موجود شامل YouTube عمومی، Filo در انتظار تأیید، Aparat بدون تأیید visibility، و Telegram/Bale با اعتبارنامهٔ مفقود در مخزن Dayan است. Rubika/Eitaa نیز هنوز با Secretهای Dayan و لینک عمومی زنده راستی‌آزمایی نشده‌اند.
 - استقرار Worker از `cloudflare/deploy-affilio-worker.mjs` استفاده می‌کند؛ از `wrangler deploy` برای این Worker خودداری شود، چون حساب رایگان به سقف پنج Cron رسیده و Wrangler هنگام انتشار می‌کوشد schedule را بازنویسی کند.
+
+
+## 2026-12-19 — اصلاح قرارداد تست workflow ویدئویی پس از توقف انتشار آفرچین
+
+**هدف:** هم‌راستا کردن تست رگرسیون workflow قدیمی ویدئویی با نام واقعی مرحلهٔ ارسال ویدئوی تحریریه و مقصدهای باقی‌مانده.
+
+**تغییر/اقدام:** در `affilio_radar/test_shared_selection_media_routing.py` نام مرحلهٔ «ارسال ویدئوی تحریریه» با متن واقعی workflow (`Publish the active editorial video to Aparat and Filo only`) هماهنگ شد. قرارداد fan-out نیز فقط آپارات و فیلو را برای صف ویدیوی قدیمی آفرچین می‌شناسد؛ اما job انتشار در خود workflow همچنان غیرفعال است.
+
+**فایل‌ها/سامانه‌ها:** `affilio_radar/test_shared_selection_media_routing.py`؛ `.github/workflows/offerchin-video-publisher.yml`؛ `docs/OFFERCHIN_PROJECT_HANDBOOK_FA.md`؛ `docs/CHANGELOG_FA.md`.
+
+**آزمون و نتیجه:** اجرای قبلی رادار به‌علت نبودن نام قدیمی مرحله در متن workflow شکست خورده بود؛ قرارداد اصلاح شد. اجرای مجدد مجموعهٔ ۶۳۱ آزمونی پس از این اصلاح در انتظار GitHub Actions است.
+
+**شواهد/شناسه:** commit اصلاح تست `ef87983be55c1fe56c002eda6e56b13216cf368d`؛ اجرای قبلی شکست‌خورده `50532669735`؛ استقرار موفق Worker `50533670718` با نسخهٔ ۷۸.
+
+**ریسک/بازگشت:** فقط متن مورد انتظار در تست تغییر کرده؛ هیچ انتشار عمومی یا تغییر تنظیم رسانه‌ای فعال نشده است. بازگشت با revert همین commit تست ممکن است، ولی قرارداد باید با workflow جاری هماهنگ بماند.
+
+**وضعیت:** اصلاح تست و مستندات روی main ثبت شده‌اند؛ اجرای مجدد آزمون و Documentation Gate برای تأیید نهایی لازم است.
