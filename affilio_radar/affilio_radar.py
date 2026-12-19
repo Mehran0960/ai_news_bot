@@ -12911,7 +12911,10 @@ def run(publish=False, selection_only=False):
 
 
 def run_youtube_uploads_only() -> int:
-    """Process the persisted video queue for YouTube only; never discover or publish channel posts."""
+    """YouTube uploads are paused here because Dayan now owns the OfferChin channel."""
+    if os.getenv("OFFERCHIN_YOUTUBE_UPLOAD_ENABLED", "false").strip().lower() not in {"1", "true", "yes", "on"}:
+        print("OFFERCHIN_YOUTUBE_UPLOAD_DISABLED reason=dayan_owns_offerchin_channel; no YouTube upload attempted.")
+        return 0
     state = load_state()
     processed = 0
     while processed < MAX_SHORT_VIDEOS_PER_RUN:
@@ -13106,8 +13109,11 @@ def run_filo_uploads_only() -> int:
 
 
 def run_all_video_uploads_only() -> int:
-    """Process one canonical product at a time across every video destination."""
-    destinations = {"youtube", "aparat", "filo"}
+    """Process the canonical FIFO on enabled video destinations only."""
+    youtube_enabled = os.getenv("OFFERCHIN_YOUTUBE_UPLOAD_ENABLED", "false").strip().lower() in {"1", "true", "yes", "on"}
+    destinations = {"aparat", "filo"}
+    if youtube_enabled:
+        destinations.add("youtube")
     state = load_state()
     processed_products = 0
     while processed_products < MAX_SHORT_VIDEOS_PER_RUN:
