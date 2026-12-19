@@ -15,6 +15,9 @@ concurrency:
 
 jobs:
   upload-youtube:
+    # Dayan now publishes to the shared OfferChin YouTube channel every ~40 minutes.
+    # Keep this workflow inert to prevent competing uploads from the OfferChin project.
+    if: false
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
