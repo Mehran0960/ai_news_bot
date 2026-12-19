@@ -109,12 +109,13 @@ jobs:
           PYTHONUNBUFFERED: "1"
         run: python affilio_radar/affilio_radar.py --filo-login-check-only
 
-      - name: Publish the active editorial video before newer product videos
+      - name: Publish the active editorial video to Aparat and Filo only
         if: steps.video_queue.outputs.has_video_records == 'true'
         env:
-          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
-          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
-          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+          OFFERCHIN_YOUTUBE_UPLOAD_ENABLED: "false"
+          YOUTUBE_CLIENT_ID: ""
+          YOUTUBE_CLIENT_SECRET: ""
+          YOUTUBE_REFRESH_TOKEN: ""
           YOUTUBE_PRIVACY_STATUS: "public"
           APARAT_COOKIE_HEADER: ${{ secrets.APARAT_COOKIE_HEADER }}
           AFFILIO_APARAT_UPLOAD_ENABLED: "true"
@@ -135,12 +136,13 @@ jobs:
           fi
 
 
-      - name: Fan out the same FIFO to YouTube, Aparat and Filo
+      - name: Fan out the same FIFO to Aparat and Filo only
         if: steps.video_queue.outputs.has_video_records == 'true'
         env:
-          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
-          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
-          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+          OFFERCHIN_YOUTUBE_UPLOAD_ENABLED: "false"
+          YOUTUBE_CLIENT_ID: ""
+          YOUTUBE_CLIENT_SECRET: ""
+          YOUTUBE_REFRESH_TOKEN: ""
           YOUTUBE_PRIVACY_STATUS: "public"
           APARAT_COOKIE_HEADER: ${{ secrets.APARAT_COOKIE_HEADER }}
           AFFILIO_APARAT_UPLOAD_ENABLED: "true"
@@ -149,7 +151,7 @@ jobs:
           APARAT_CATEGORY_ID: ${{ vars.APARAT_CATEGORY_ID || '5' }}
           FILO_USER: ${{ secrets.FILO_USER }}
           FILO_PASS: ${{ secrets.FILO_PASS }}
-          # Product and editorial YouTube uploads share this global 8h15m scheduler.
+          # YouTube is intentionally paused in OfferChin; Dayan owns the shared channel.
           AFFILIO_YOUTUBE_UPLOAD_INTERVAL_HOURS: "8.25"
           AFFILIO_APARAT_UPLOAD_INTERVAL_HOURS: "0"
           AFFILIO_FILO_UPLOAD_INTERVAL_HOURS: "0"
