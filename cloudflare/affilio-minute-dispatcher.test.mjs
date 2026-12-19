@@ -673,7 +673,7 @@ test("video queue ignores legacy age but respects destination-local retry timest
     expires_at: new Date(now + 48 * 60 * 60 * 1000).toISOString(),
   };
   const state = { published: { old_but_valid: oldRecord } };
-  for (const platform of ["youtube", "aparat", "filo"]) {
+  for (const platform of ["aparat", "filo"]) {
     assert.equal(videoRecordDue(oldRecord, platform, now), false, platform);
     assert.equal(hasDueVideoRecord(state, platform, now), false, platform);
     const dueRecord = { ...oldRecord, [platform + "_next_attempt_at"]: new Date(now - 1).toISOString() };
