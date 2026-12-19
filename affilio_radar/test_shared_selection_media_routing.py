@@ -43,7 +43,7 @@ class SharedSelectionMediaRoutingTests(unittest.TestCase):
             "Stage official DigiPay logo for matching video cards",
             "Validate the shared FIFO and video upload adapters",
             "Verify Filo login without publishing",
-            "Publish the active editorial video before newer product videos",
+            "Publish the active editorial video to Aparat and Filo only",
             "Fan out the same FIFO to Aparat and Filo only",
         )
         for name in gated_steps:
