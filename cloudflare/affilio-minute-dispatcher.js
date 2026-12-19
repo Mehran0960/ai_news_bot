@@ -36,6 +36,12 @@ export function isFiloDispatchCron(cron) {
   return String(cron || "") === FILO_DISPATCH_CRON;
 }
 
+// The public OfferChin publishing surface has been handed off to Dayan.
+// Discovery, catalog maintenance, audits and the isolated Goushibaaz cron remain active.
+export function isOfferChinPublishingEnabled(env = {}) {
+  return String(env && env.OFFERCHIN_PUBLISHING_ENABLED || "false").trim().toLowerCase() === "true";
+}
+
 function response(payload, status = 200) {
   return new Response(JSON.stringify(payload), {
     status,
@@ -900,6 +906,11 @@ async function runScheduledCheck(env, scheduledTime, scheduledCron) {
     } catch (error) {
       console.error("OFFERCHIN_INTEGRITY_AUDIT_DISPATCH_FAILED", String(error).slice(0, 900));
     }
+  }
+
+  if (!isOfferChinPublishingEnabled(env)) {
+    console.log("OFFERCHIN_MEDIA_PUBLICATION_PAUSED handoff=Dayan; catalog_and_integrity_maintenance_remain_enabled");
+    return;
   }
 
   let publisherProtected = false;
