@@ -16,6 +16,8 @@ concurrency:
 
 jobs:
   publish-videos:
+    # All public OfferChin video destinations have moved to Dayan.
+    if: false
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
