@@ -30,6 +30,7 @@ import {
   FILO_QUEUED_STALE_MINUTES,
   isWorkflowRunStale,
   isFiloDispatchCron,
+  isOfferChinPublishingEnabled,
 } from "./affilio-minute-dispatcher.mjs";
 
 const categoryIds = Array.from({ length: 4917 }, (_, index) => String(index + 1));
@@ -1092,4 +1093,11 @@ test("Filo keeps the existing cancellation guard for stale queued runs that alre
   assert.equal(calls.some(call => call.pathname.endsWith("/actions/runs/987654323/jobs")), true);
   assert.equal(calls.some(call => call.pathname.endsWith("/actions/runs/987654323/cancel")), true);
   assert.equal(calls.some(call => call.pathname.endsWith("/dispatches")), false);
+});
+
+test("OfferChin publishing is disabled unless explicitly enabled after the Dayan handoff", () => {
+  assert.equal(isOfferChinPublishingEnabled(), false);
+  assert.equal(isOfferChinPublishingEnabled({}), false);
+  assert.equal(isOfferChinPublishingEnabled({ OFFERCHIN_PUBLISHING_ENABLED: "false" }), false);
+  assert.equal(isOfferChinPublishingEnabled({ OFFERCHIN_PUBLISHING_ENABLED: "TRUE" }), true);
 });
