@@ -4045,3 +4045,20 @@ workflow موجود ChatGPT dispatch bridge در دقیقه‌های ۲۲ و ۵�
 ## اصلاح ارجاع‌های GitHub Actions در probe آپارات — ۲۰۲۶-۱۲-۱۶
 
 عبارت‌های expression مربوط به secret نشست آپارات و مسیر artifact در workflow باید بدون escape ذخیره شوند تا مقدار secret دقیقاً از GitHub Actions تزریق و فایل تشخیصی در مسیر runner بارگذاری شود. این اصلاح فقط پیکربندی workflow تشخیصی را تغییر می‌دهد؛ مقدار secret چاپ نمی‌شود و probe همچنان فقط‌خواندنی است.
+
+
+## ۲۰۲۶-۱۲-۱۹ — واگذاری مقصدهای انتشار عمومی و ویدیویی به پروژه دایان
+
+**هدف:** جلوگیری از انتشار موازی یا تکراری میان OfferChin و Dayan و واگذاری همهٔ مقصدهای رسانه‌ای عمومی OfferChin به چرخهٔ ویدیویی Dayan.
+
+**تغییر/اقدام:** گردش‌کارهای عمومی OfferChin برای انتشار محتوای اصلی، انتشار اضطراری، کمپین، بازیابی محتوای تحریریه و ارسال ویدئو در آپارات/فیلو/یوتیوب غیرفعال شدند. Worker کلودفلر نیز با متغیر صریح `OFFERCHIN_PUBLISHING_ENABLED=false` از dispatch انتشار عمومی OfferChin جلوگیری می‌کند. این قفل بعد از dispatchهای نگهداری کاتالوگ و ممیزی قرار گرفته و Cron مستقل پروژه Goushibaaz/Filo را متوقف نمی‌کند. workflow رادار فقط به کشف/اعتبارسنجی/صف‌بندی محدود شد و عملیات قدیمی تعمیر محتوای منتشرشده از آن حذف شد. در پروژه Dayan مقصدهای ویدیویی آپارات، فیلو، یوتیوب، تلگرام، بله، روبیکا و ایتا در dispatcher قرار گرفتند؛ آداپتورهای جدید روبیکا/ایتا هنوز نیازمند تست عملی با اعتبارنامه‌های همان حساب‌ها هستند.
+
+**فایل‌ها/سامانه‌ها:** `.github/workflows/offerchin-publisher.yml`، `.github/workflows/affilio-publisher.yml`، `.github/workflows/offerchin-campaign-publisher.yml`، `.github/workflows/offerchin-editorial-channel-upload.yml`، `.github/workflows/aparat-video-upload.yml`، `.github/workflows/filo-video-upload.yml`، `.github/workflows/offerchin-video-publisher.yml`، `.github/workflows/affilio-radar.yml`، `cloudflare/affilio-minute-dispatcher.js`، `cloudflare/affilio-minute-dispatcher.test.mjs`، `cloudflare/wrangler.toml` و مخزن `Mehran0960/Dayan`.
+
+**آزمون و نتیجه:** تست‌های قرارداد fan-out برای توقف مقصد یوتیوب در OfferChin به‌روزرسانی شدند؛ تست نهایی Cloudflare Worker و تست‌های پروژه Dayan پس از commitهای این مرحله در انتظار نتیجهٔ GitHub Actions هستند. انتشار عمومی واقعی روبیکا/ایتا و تأیید عمومی آپارات/فیلو هنوز اثبات نشده است.
+
+**شواهد/شناسه:** تغییرات Cloudflare: `4eedc231785398706262df43672473292f5c2167`؛ تنظیم Worker: `2113bf2f7a5e4c0e9fc877aac05642c8fb0d6604`؛ تست Worker: `2c52736f6233ab46296cbb072e4186384c6b8b3d`؛ توقف workflowهای اصلی: `2038d615e3e8f5f86727f877a5579fc9a8c0a902`، `4105e58413f6cbc08f8218a69738368b81ca74cf`، `7db2ecd8afd977ed05e70ceba679bd7d8c1acf31`، `dfab98fdfdce9fd57a67d01b60f733c9813bd6f6`، `6380f075dd4b1007d1a1f956cdc1679944d28d72`، `7ee6db3838c7371a58cfc129beab93f2330e5e57` و `83955acbbc4ef58951be3278ab08aaef4b3a6a85`؛ اصلاح رادار: `2165f384855acdfbd51c18906e851ec6a50670f8`؛ قرارداد fan-out: `24a39f3ad18022ff1f775d58064ee75c97562eed`.
+
+**ریسک/بازگشت:** انتقال عملی فقط زمانی کامل است که تمام اعتبارنامه‌ها و دسترسی ادمین هر مقصد در مخزن Dayan ثبت و هر انتشار با URL عمومی/رسید قابل‌راستی‌آزمایی شود. برای بازگشت موقت می‌توان متغیر Worker را به `true` برگرداند و شرط‌های workflowهای OfferChin را جداگانه بازفعال کرد؛ این کار ممکن است انتشار موازی ایجاد کند و نباید بدون توقف Dayan انجام شود.
+
+**وضعیت:** قفل انتشار عمومی OfferChin در کد اعمال شد؛ آزمون و استقرار Worker و نیز تکمیل اعتبارنامه‌ها و راستی‌آزمایی مقصدهای Dayan در انتظار.
