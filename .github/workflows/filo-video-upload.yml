@@ -24,6 +24,8 @@ concurrency:
 
 jobs:
   upload-filo:
+    # Public video publishing has moved to the Dayan project.
+    if: false
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
