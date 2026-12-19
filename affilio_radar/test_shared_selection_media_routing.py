@@ -44,7 +44,7 @@ class SharedSelectionMediaRoutingTests(unittest.TestCase):
             "Validate the shared FIFO and video upload adapters",
             "Verify Filo login without publishing",
             "Publish the active editorial video before newer product videos",
-            "Fan out the same FIFO to YouTube, Aparat and Filo",
+            "Fan out the same FIFO to Aparat and Filo only",
         )
         for name in gated_steps:
             start = workflow.index(f"- name: {name}")
@@ -353,7 +353,7 @@ class SharedSelectionMediaRoutingTests(unittest.TestCase):
             self.assertEqual(radar.run_all_video_uploads_only(), 0)
         self.assertEqual(len(calls), 2)
         for call in calls:
-            self.assertEqual(call["destinations"], {"youtube", "aparat", "filo"})
+            self.assertEqual(call["destinations"], {"aparat", "filo"})
             self.assertIsNone(call["max_age_hours"])
 
     def test_unified_runner_uses_a_bounded_fifo_batch(self):
