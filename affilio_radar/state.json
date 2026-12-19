@@ -3300,189 +3300,6 @@
   "content_delivery_history": [
     {
       "attempt_count": 1,
-      "content_id": "dkp-14115906",
-      "content_type": "product",
-      "last_attempt_at": "2026-12-08T04:07:05.638264+00:00",
-      "last_detail": "telegram=sent,bale=sent,rubika=sent,eitaa=not_connected",
-      "next_attempt_at": "2026-12-08T04:05:14.872494+00:00",
-      "payload": {
-        "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-14115906%2F",
-        "availability": "in_stock",
-        "availability_source": "digikala_api",
-        "caption_experiment_id": "offerchin-caption-v1",
-        "caption_variant": "B",
-        "catalog_best_selling_category_id": "10987",
-        "catalog_best_selling_category_name": "چاقو",
-        "catalog_best_selling_rank": 30,
-        "catalog_best_selling_ranks_by_category": {
-          "10987": {
-            "category_name": "چاقو",
-            "observed_at": "2026-12-07T16:42:14.478190+00:00",
-            "rank": 30,
-            "rank_history": [
-              {
-                "category_name": "چاقو",
-                "observed_at": "2026-12-07T16:42:14.478190+00:00",
-                "rank": 30
-              }
-            ]
-          }
-        },
-        "catalog_cycle_completed_at": "2026-12-07T23:00:54.030248+00:00",
-        "catalog_cycle_snapshot_rank": 386,
-        "catalog_rank_observed_at": "2026-12-07T16:42:14.478190+00:00",
-        "catalog_sort_mode": "best_selling",
-        "category": "home",
-        "checked_at": "2026-12-08T00:09:50.071564+00:00",
-        "click_count_30d": 0,
-        "content_id": "dkp-14115906",
-        "creative_experiment_id": "offerchin-creative-v1",
-        "creative_variant": "A",
-        "current_demand_verified": false,
-        "current_price": 540000,
-        "deal_expires_at": "",
-        "demand_observed_at": "",
-        "demand_signal_source": "",
-        "demand_window_hours": 7.7,
-        "discount_attractiveness_evidence": "live_retailer_markdown_only",
-        "discount_attractiveness_minimum_for_publication": 40.0,
-        "discount_attractiveness_score": 57.86,
-        "discount_percent": 40,
-        "discount_vs_30d_median_pct": 0,
-        "expiry_deadline_verified_directly": false,
-        "expiry_deadline_verified_from_site_card": false,
-        "expiry_estimated": false,
-        "expiry_source": "unavailable",
-        "has_affiliate_link": true,
-        "historical_deal_eligible": false,
-        "historical_discount_savings_toman": 0,
-        "history_checked_at": "2026-12-08T00:10:12.199435+00:00",
-        "history_days": 2,
-        "history_end_day": "2026-12-08",
-        "history_high_toman": 540000,
-        "history_low_toman": 540000,
-        "history_median_toman": 540000,
-        "history_source": "radar_daily_snapshots",
-        "history_stable_low_toman": 540000,
-        "history_start_day": "2026-12-07",
-        "history_status": "pending_history",
-        "image_url": "https://dkstatics-public.digikala.com/digikala-products/dd6d76d1496b6b75f061f55b0c020f4beb610e1e_1782136205.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90",
-        "market_price_advantage_pct": null,
-        "market_publish_blocked": false,
-        "market_status": "not_checked",
-        "market_value_status": "unknown",
-        "merchant": "دیجی‌کالا",
-        "offerchin_four_factor": {
-          "balanced_score": 73.56,
-          "dimensions": [
-            "live_demand",
-            "generality",
-            "discount_attractiveness"
-          ],
-          "discount_attractiveness": 57.86,
-          "discount_evidence": "live_retailer_markdown_only",
-          "generality": 92.0,
-          "generality_group": "kitchen_food",
-          "live_demand": 79.18,
-          "policy_version": "offerchin_three_factor_harmonic_v5",
-          "price_independent": true,
-          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
-          "scored_at": "2026-12-08T00:10:30.028489+00:00",
-          "weakest_factor_score": 57.86
-        },
-        "original_price": 900000,
-        "pct_above_stable_low": 0,
-        "product_id": "dkp-14115906",
-        "product_url": "https://www.digikala.com/product/dkp-14115906/",
-        "promo_score": 31,
-        "publication_policy": "offerchin_three_factor_harmonic_v5",
-        "qualifies_as_deal": true,
-        "rating": 3.6,
-        "recent_review_growth_7d": 0,
-        "recent_review_growth_window": 0,
-        "review_count": 70,
-        "savings_toman": 360000,
-        "selection_bestseller_category_count": 1,
-        "selection_bestseller_rank": 30,
-        "selection_bestseller_rank_improvement": 0,
-        "selection_demand_evidence": "digikala_native_bestseller_rank",
-        "selection_demand_quality": "direct_relative_sales_rank_not_units_sold",
-        "selection_demand_scope": "digikala_store_only",
-        "selection_discount_band": "1%+",
-        "selection_discount_floor": 1,
-        "selection_fallback_mode": "normal",
-        "selection_four_factor": {
-          "balanced_score": 73.56,
-          "dimensions": [
-            "live_demand",
-            "generality",
-            "discount_attractiveness"
-          ],
-          "discount_attractiveness": 57.86,
-          "discount_evidence": "live_retailer_markdown_only",
-          "generality": 92.0,
-          "generality_group": "kitchen_food",
-          "live_demand": 79.18,
-          "policy_version": "offerchin_three_factor_harmonic_v5",
-          "price_independent": true,
-          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
-          "scored_at": "2026-12-08T00:10:30.028489+00:00",
-          "weakest_factor_score": 57.86
-        },
-        "selection_review_growth_evidence": "none",
-        "selection_value_evidence": "retailer_listed_markdown_only",
-        "sequence_number": 2251,
-        "title": "چاقو آشپزخانه حیدری مدل اره ای کد 01",
-        "variant_label": "چند رنگ"
-      },
-      "platforms": {
-        "aparat": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "bale": {
-          "attempt_started_at": "2026-12-08T04:07:05.638264+00:00",
-          "attempts": 1,
-          "status": "sent",
-          "updated_at": "2026-12-08T04:07:13.313471+00:00"
-        },
-        "eitaa": {
-          "attempts": 0,
-          "last_error": "credentials_not_configured",
-          "status": "not_connected",
-          "updated_at": "2026-12-08T04:07:05.638264+00:00"
-        },
-        "filo": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "rubika": {
-          "attempt_started_at": "2026-12-08T04:07:05.638264+00:00",
-          "attempts": 1,
-          "status": "sent",
-          "updated_at": "2026-12-08T04:07:17.992904+00:00"
-        },
-        "telegram": {
-          "attempt_started_at": "2026-12-08T04:07:05.638264+00:00",
-          "attempts": 1,
-          "status": "sent",
-          "updated_at": "2026-12-08T04:07:12.724463+00:00"
-        },
-        "youtube": {
-          "attempts": 0,
-          "status": "pending"
-        }
-      },
-      "product_id": "dkp-14115906",
-      "product_plan_cycle_id": "2026-12-07T23:00:54.030248+00:00",
-      "scheduled_at": "2026-12-08T04:05:14.872494+00:00",
-      "selected_at": "2026-12-08T00:10:36.256087+00:00",
-      "sequence_number": 2251,
-      "status": "published",
-      "updated_at": "2026-12-08T04:07:18.415258+00:00"
-    },
-    {
-      "attempt_count": 1,
       "content_id": "dkp-12495700",
       "content_type": "product",
       "last_attempt_at": "2026-12-08T04:51:04.537203+00:00",
@@ -39809,6 +39626,193 @@
       "sequence_number": 2489,
       "status": "stale_selection",
       "updated_at": "2026-12-19T11:01:22.029966+00:00"
+    },
+    {
+      "attempt_count": 22,
+      "content_id": "dkp-23325840",
+      "content_type": "product",
+      "last_attempt_at": "2026-12-19T19:11:45.276953+00:00",
+      "last_detail": "selected_price_stale_selected=3585570_live=12364000",
+      "next_attempt_at": "2026-12-19T19:09:41.645598+00:00",
+      "payload": {
+        "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-23325840%2F",
+        "availability": "in_stock",
+        "availability_source": "digikala_api",
+        "caption_experiment_id": "offerchin-caption-v1",
+        "caption_variant": "B",
+        "catalog_best_selling_category_id": "8200",
+        "catalog_best_selling_category_name": "ابزار مراقبت از پوست",
+        "catalog_best_selling_rank": 9,
+        "catalog_best_selling_ranks_by_category": {
+          "8200": {
+            "category_name": "ابزار مراقبت از پوست",
+            "observed_at": "2026-12-13T19:21:22.951071+00:00",
+            "rank": 9,
+            "rank_history": [
+              {
+                "category_name": "ابزار مراقبت از پوست",
+                "observed_at": "2026-12-13T19:21:22.951071+00:00",
+                "rank": 9
+              }
+            ]
+          }
+        },
+        "catalog_cycle_completed_at": "2026-12-14T01:21:14.620564+00:00",
+        "catalog_cycle_snapshot_rank": 273,
+        "catalog_rank_observed_at": "2026-12-13T19:21:22.951071+00:00",
+        "catalog_sort_mode": "best_selling",
+        "category": "power_backup",
+        "checked_at": "2026-12-14T05:33:17.620105+00:00",
+        "click_count_30d": 0,
+        "content_id": "dkp-23325840",
+        "creative_experiment_id": "offerchin-creative-v1",
+        "creative_variant": "A",
+        "current_demand_verified": false,
+        "current_price": 3585570,
+        "deal_expires_at": "",
+        "demand_observed_at": "",
+        "demand_signal_source": "",
+        "demand_window_hours": 0.0,
+        "discount_attractiveness_evidence": "live_retailer_markdown_only",
+        "discount_attractiveness_minimum_for_publication": 40.0,
+        "discount_attractiveness_score": 73.02,
+        "discount_percent": 71,
+        "discount_vs_30d_median_pct": 0,
+        "expiry_deadline_verified_directly": false,
+        "expiry_deadline_verified_from_site_card": false,
+        "expiry_estimated": false,
+        "expiry_source": "unavailable",
+        "has_affiliate_link": true,
+        "historical_deal_eligible": false,
+        "historical_discount_savings_toman": 0,
+        "history_checked_at": "2026-12-14T05:33:55.140007+00:00",
+        "history_days": 1,
+        "history_end_day": "2026-12-14",
+        "history_high_toman": 3585570,
+        "history_low_toman": 3585570,
+        "history_median_toman": 3585570,
+        "history_source": "radar_daily_snapshots",
+        "history_stable_low_toman": null,
+        "history_start_day": "2026-12-14",
+        "history_status": "pending_history",
+        "image_url": "https://dkstatics-public.digikala.com/digikala-products/6428999bcd2fbd07c060ba98759f3e7604668124_1795199637.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90",
+        "market_check_cached": true,
+        "market_error": "RuntimeError",
+        "market_price_advantage_pct": null,
+        "market_publish_blocked": false,
+        "market_query": "میکرودرم سان فایر مدل SunFire وزن 0.15 کیلوگرم با قابلیت تنظیم سرعت مکش و باتری لیتیوم یونی",
+        "market_status": "unavailable",
+        "market_value_status": "unknown",
+        "merchant": "دیجی‌کالا",
+        "offerchin_four_factor": {
+          "balanced_score": 83.12,
+          "dimensions": [
+            "live_demand",
+            "generality",
+            "discount_attractiveness"
+          ],
+          "discount_attractiveness": 73.02,
+          "discount_evidence": "live_retailer_markdown_only",
+          "generality": 88.0,
+          "generality_group": "personal_care",
+          "live_demand": 90.64,
+          "policy_version": "offerchin_three_factor_harmonic_v5",
+          "price_independent": true,
+          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
+          "scored_at": "2026-12-14T05:34:06.409515+00:00",
+          "weakest_factor_score": 73.02
+        },
+        "original_price": 12364000,
+        "pct_above_stable_low": null,
+        "product_id": "dkp-23325840",
+        "product_url": "https://www.digikala.com/product/dkp-23325840/",
+        "promo_score": 59,
+        "publication_policy": "offerchin_three_factor_harmonic_v5",
+        "qualifies_as_deal": true,
+        "rating": 3.38,
+        "recent_review_growth_7d": 0,
+        "recent_review_growth_window": 0,
+        "review_count": 7,
+        "savings_toman": 8778430,
+        "selection_bestseller_category_count": 1,
+        "selection_bestseller_rank": 9,
+        "selection_bestseller_rank_improvement": 0,
+        "selection_demand_evidence": "digikala_native_bestseller_rank",
+        "selection_demand_quality": "direct_relative_sales_rank_not_units_sold",
+        "selection_demand_scope": "digikala_store_only",
+        "selection_discount_band": "1%+",
+        "selection_discount_floor": 1,
+        "selection_fallback_mode": "normal",
+        "selection_four_factor": {
+          "balanced_score": 83.12,
+          "dimensions": [
+            "live_demand",
+            "generality",
+            "discount_attractiveness"
+          ],
+          "discount_attractiveness": 73.02,
+          "discount_evidence": "live_retailer_markdown_only",
+          "generality": 88.0,
+          "generality_group": "personal_care",
+          "live_demand": 90.64,
+          "policy_version": "offerchin_three_factor_harmonic_v5",
+          "price_independent": true,
+          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
+          "scored_at": "2026-12-14T05:34:06.409515+00:00",
+          "weakest_factor_score": 73.02
+        },
+        "selection_review_growth_evidence": "none",
+        "selection_value_evidence": "retailer_listed_markdown_only",
+        "sequence_number": 2476,
+        "title": "میکرودرم سان فایر مدل SunFire وزن 0.15 کیلوگرم با قابلیت تنظیم سرعت مکش و باتری لیتیوم یونی، دارای ۵ سری مختلف و کیف مخصوص حمل و نگهداری",
+        "variant_label": "سفید"
+      },
+      "platforms": {
+        "aparat": {
+          "attempts": 0,
+          "status": "pending"
+        },
+        "bale": {
+          "attempt_started_at": "2026-12-14T07:59:17.746044+00:00",
+          "attempts": 1,
+          "status": "sent",
+          "updated_at": "2026-12-14T07:59:25.710244+00:00"
+        },
+        "eitaa": {
+          "attempts": 0,
+          "last_error": "credentials_not_configured",
+          "status": "not_connected",
+          "updated_at": "2026-12-19T18:09:20.677001+00:00"
+        },
+        "filo": {
+          "attempts": 0,
+          "status": "pending"
+        },
+        "rubika": {
+          "attempt_started_at": "2026-12-19T18:09:20.677001+00:00",
+          "attempts": 42,
+          "last_error": "RuntimeError: Rubika image upload: network failure",
+          "next_attempt_at": "2026-12-19T19:09:41.645598+00:00",
+          "status": "failed"
+        },
+        "telegram": {
+          "attempt_started_at": "2026-12-14T07:59:17.746044+00:00",
+          "attempts": 1,
+          "status": "sent",
+          "updated_at": "2026-12-14T07:59:25.225773+00:00"
+        },
+        "youtube": {
+          "attempts": 0,
+          "status": "pending"
+        }
+      },
+      "product_id": "dkp-23325840",
+      "product_plan_cycle_id": "2026-12-14T01:21:14.620564+00:00",
+      "scheduled_at": "2026-12-14T07:58:54.291191+00:00",
+      "selected_at": "2026-12-14T05:34:13.031150+00:00",
+      "sequence_number": 2476,
+      "status": "stale_selection",
+      "updated_at": "2026-12-19T19:11:45.276953+00:00"
     }
   ],
   "content_delivery_last_enqueue_summary": {
@@ -52540,192 +52544,6 @@
       "scheduled_at": "2026-12-13T17:46:33.118340+00:00",
       "selected_at": "2026-12-13T12:52:58.998221+00:00",
       "sequence_number": 2462,
-      "status": "partial"
-    },
-    "dkp-23325840": {
-      "attempt_count": 21,
-      "content_id": "dkp-23325840",
-      "content_type": "product",
-      "last_attempt_at": "2026-12-19T18:09:20.677001+00:00",
-      "last_detail": "optional_unresolved=rubika",
-      "next_attempt_at": "2026-12-19T19:09:41.645598+00:00",
-      "payload": {
-        "affiliate_url": "https://aflo.ir/QekEYTRg?p=https%3A%2F%2Fwww.digikala.com%2Fproduct%2Fdkp-23325840%2F",
-        "availability": "in_stock",
-        "availability_source": "digikala_api",
-        "caption_experiment_id": "offerchin-caption-v1",
-        "caption_variant": "B",
-        "catalog_best_selling_category_id": "8200",
-        "catalog_best_selling_category_name": "ابزار مراقبت از پوست",
-        "catalog_best_selling_rank": 9,
-        "catalog_best_selling_ranks_by_category": {
-          "8200": {
-            "category_name": "ابزار مراقبت از پوست",
-            "observed_at": "2026-12-13T19:21:22.951071+00:00",
-            "rank": 9,
-            "rank_history": [
-              {
-                "category_name": "ابزار مراقبت از پوست",
-                "observed_at": "2026-12-13T19:21:22.951071+00:00",
-                "rank": 9
-              }
-            ]
-          }
-        },
-        "catalog_cycle_completed_at": "2026-12-14T01:21:14.620564+00:00",
-        "catalog_cycle_snapshot_rank": 273,
-        "catalog_rank_observed_at": "2026-12-13T19:21:22.951071+00:00",
-        "catalog_sort_mode": "best_selling",
-        "category": "power_backup",
-        "checked_at": "2026-12-14T05:33:17.620105+00:00",
-        "click_count_30d": 0,
-        "content_id": "dkp-23325840",
-        "creative_experiment_id": "offerchin-creative-v1",
-        "creative_variant": "A",
-        "current_demand_verified": false,
-        "current_price": 3585570,
-        "deal_expires_at": "",
-        "demand_observed_at": "",
-        "demand_signal_source": "",
-        "demand_window_hours": 0.0,
-        "discount_attractiveness_evidence": "live_retailer_markdown_only",
-        "discount_attractiveness_minimum_for_publication": 40.0,
-        "discount_attractiveness_score": 73.02,
-        "discount_percent": 71,
-        "discount_vs_30d_median_pct": 0,
-        "expiry_deadline_verified_directly": false,
-        "expiry_deadline_verified_from_site_card": false,
-        "expiry_estimated": false,
-        "expiry_source": "unavailable",
-        "has_affiliate_link": true,
-        "historical_deal_eligible": false,
-        "historical_discount_savings_toman": 0,
-        "history_checked_at": "2026-12-14T05:33:55.140007+00:00",
-        "history_days": 1,
-        "history_end_day": "2026-12-14",
-        "history_high_toman": 3585570,
-        "history_low_toman": 3585570,
-        "history_median_toman": 3585570,
-        "history_source": "radar_daily_snapshots",
-        "history_stable_low_toman": null,
-        "history_start_day": "2026-12-14",
-        "history_status": "pending_history",
-        "image_url": "https://dkstatics-public.digikala.com/digikala-products/6428999bcd2fbd07c060ba98759f3e7604668124_1795199637.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90",
-        "market_check_cached": true,
-        "market_error": "RuntimeError",
-        "market_price_advantage_pct": null,
-        "market_publish_blocked": false,
-        "market_query": "میکرودرم سان فایر مدل SunFire وزن 0.15 کیلوگرم با قابلیت تنظیم سرعت مکش و باتری لیتیوم یونی",
-        "market_status": "unavailable",
-        "market_value_status": "unknown",
-        "merchant": "دیجی‌کالا",
-        "offerchin_four_factor": {
-          "balanced_score": 83.12,
-          "dimensions": [
-            "live_demand",
-            "generality",
-            "discount_attractiveness"
-          ],
-          "discount_attractiveness": 73.02,
-          "discount_evidence": "live_retailer_markdown_only",
-          "generality": 88.0,
-          "generality_group": "personal_care",
-          "live_demand": 90.64,
-          "policy_version": "offerchin_three_factor_harmonic_v5",
-          "price_independent": true,
-          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
-          "scored_at": "2026-12-14T05:34:06.409515+00:00",
-          "weakest_factor_score": 73.02
-        },
-        "original_price": 12364000,
-        "pct_above_stable_low": null,
-        "product_id": "dkp-23325840",
-        "product_url": "https://www.digikala.com/product/dkp-23325840/",
-        "promo_score": 59,
-        "publication_policy": "offerchin_three_factor_harmonic_v5",
-        "qualifies_as_deal": true,
-        "rating": 3.38,
-        "recent_review_growth_7d": 0,
-        "recent_review_growth_window": 0,
-        "review_count": 7,
-        "savings_toman": 8778430,
-        "selection_bestseller_category_count": 1,
-        "selection_bestseller_rank": 9,
-        "selection_bestseller_rank_improvement": 0,
-        "selection_demand_evidence": "digikala_native_bestseller_rank",
-        "selection_demand_quality": "direct_relative_sales_rank_not_units_sold",
-        "selection_demand_scope": "digikala_store_only",
-        "selection_discount_band": "1%+",
-        "selection_discount_floor": 1,
-        "selection_fallback_mode": "normal",
-        "selection_four_factor": {
-          "balanced_score": 83.12,
-          "dimensions": [
-            "live_demand",
-            "generality",
-            "discount_attractiveness"
-          ],
-          "discount_attractiveness": 73.02,
-          "discount_evidence": "live_retailer_markdown_only",
-          "generality": 88.0,
-          "generality_group": "personal_care",
-          "live_demand": 90.64,
-          "policy_version": "offerchin_three_factor_harmonic_v5",
-          "price_independent": true,
-          "score_interpretation": "three_factor_heuristic_priority_index_not_conversion_probability",
-          "scored_at": "2026-12-14T05:34:06.409515+00:00",
-          "weakest_factor_score": 73.02
-        },
-        "selection_review_growth_evidence": "none",
-        "selection_value_evidence": "retailer_listed_markdown_only",
-        "sequence_number": 2476,
-        "title": "میکرودرم سان فایر مدل SunFire وزن 0.15 کیلوگرم با قابلیت تنظیم سرعت مکش و باتری لیتیوم یونی، دارای ۵ سری مختلف و کیف مخصوص حمل و نگهداری",
-        "variant_label": "سفید"
-      },
-      "platforms": {
-        "aparat": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "bale": {
-          "attempt_started_at": "2026-12-14T07:59:17.746044+00:00",
-          "attempts": 1,
-          "status": "sent",
-          "updated_at": "2026-12-14T07:59:25.710244+00:00"
-        },
-        "eitaa": {
-          "attempts": 0,
-          "last_error": "credentials_not_configured",
-          "status": "not_connected",
-          "updated_at": "2026-12-19T18:09:20.677001+00:00"
-        },
-        "filo": {
-          "attempts": 0,
-          "status": "pending"
-        },
-        "rubika": {
-          "attempt_started_at": "2026-12-19T18:09:20.677001+00:00",
-          "attempts": 42,
-          "last_error": "RuntimeError: Rubika image upload: network failure",
-          "next_attempt_at": "2026-12-19T19:09:41.645598+00:00",
-          "status": "failed"
-        },
-        "telegram": {
-          "attempt_started_at": "2026-12-14T07:59:17.746044+00:00",
-          "attempts": 1,
-          "status": "sent",
-          "updated_at": "2026-12-14T07:59:25.225773+00:00"
-        },
-        "youtube": {
-          "attempts": 0,
-          "status": "pending"
-        }
-      },
-      "product_id": "dkp-23325840",
-      "product_plan_cycle_id": "2026-12-14T01:21:14.620564+00:00",
-      "scheduled_at": "2026-12-14T07:58:54.291191+00:00",
-      "selected_at": "2026-12-14T05:34:13.031150+00:00",
-      "sequence_number": 2476,
       "status": "partial"
     },
     "dkp-23362413": {
@@ -117049,7 +116867,7 @@
   "last_content_selection_at": "2026-12-18T17:18:34.981732+00:00",
   "last_editorial_attempt_at": "2026-12-13T17:07:33.802814+00:00",
   "last_editorial_confirmed_at": "2026-12-12T23:01:30.529523+00:00",
-  "last_editorial_empty_bank_check_at": "2026-12-19T19:09:27.470455+00:00",
+  "last_editorial_empty_bank_check_at": "2026-12-19T19:11:46.944938+00:00",
   "last_product_channel_published_at": "2026-12-19T02:11:43.561428+00:00",
   "last_published_at": "2026-12-19T02:11:43.561428+00:00",
   "market_price_api_checks": {
@@ -530933,6 +530751,13 @@
       "reason": "selected_price_stale_selected=3580000_live=10500000",
       "rejected_at": "2026-12-18T21:49:24.073182+00:00",
       "retry_after": "2026-12-18T22:09:24.073182+00:00"
+    },
+    "dkp-23325840": {
+      "current_price": 3585570,
+      "original_price": 12364000,
+      "reason": "selected_price_stale_selected=3585570_live=12364000",
+      "rejected_at": "2026-12-19T19:11:45.276953+00:00",
+      "retry_after": "2026-12-19T19:31:45.276953+00:00"
     },
     "dkp-2441830": {
       "current_price": 324500,
