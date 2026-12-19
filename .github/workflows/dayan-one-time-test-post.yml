@@ -14,6 +14,8 @@ concurrency:
 
 jobs:
   send-test:
+    # Legacy manual test-post publisher; use the Dayan-owned QA workflow instead.
+    if: false
     runs-on: ubuntu-latest
     timeout-minutes: 8
     steps:
