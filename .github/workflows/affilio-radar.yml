@@ -336,21 +336,12 @@ jobs:
           assert "channels" not in analytics and "productChannels" not in analytics, analytics
           print("CLICK_TRACKER_AGGREGATE_STATS_OK_PRODUCT_SOURCE_VISUAL_AND_CAPTION_EXPERIMENT_BREAKDOWN")
           PY
-      # [repair-all-captions] Repairs every surviving caption without timers and restores its verified purchase button.
-      # [repair-all-captions] Remove obsolete expiry labels from every tracked live caption in place.
-      # [scan-now] Runs a fresh direct-feed timer diagnostic and eligibility-checked publication pass.
+      # Product discovery and queueing continue; all customer-facing delivery is paused here.
       - name: Discover, verify and queue selected products (never publish from this workflow)
         # Normal code pushes run tests above, but must not consume a full product-discovery cycle.
-        if: ${{ github.event_name == 'schedule' || github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[publish-now]') || contains(github.event.head_commit.message, '[scan-now]') || contains(github.event.head_commit.message, '[repair-bale-caption]') || contains(github.event.head_commit.message, '[repair-all-captions]') || contains(github.event.head_commit.message, '[growth-tracking-only]') || contains(github.event.head_commit.message, '[repair-persian-video-text]') }}
+        if: ${{ github.event_name == 'schedule' || github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[scan-now]') || contains(github.event.head_commit.message, '[growth-tracking-only]') }}
         env:
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          AFFILIO_TELEGRAM_CHAT_ID: "@OfferChin"
-          BALE_BOT_TOKEN: ${{ secrets.BALE_BOT_TOKEN }}
-          BALE_CHANNEL_ID: ${{ secrets.BALE_CHANNEL_ID }}
-          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
-          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
-          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
-          APARAT_COOKIE_HEADER: ${{ secrets.APARAT_COOKIE_HEADER }}
+          # No social-channel credentials are injected into the discovery-only workflow.
           # Aparat uploads are handled by the independent Aparat-video-upload workflow.
           # This radar path remains responsible for YouTube and the public channels only.
           AFFILIO_APARAT_UPLOAD_ENABLED: "false"
@@ -405,10 +396,6 @@ jobs:
             rm -f affilio_radar/affiliate_link_repair_report.json
             python affilio_radar/expiration_monitor.py
             python affilio_radar/affilio_radar.py --repair-all-captions
-          elif [[ "${{ contains(github.event.head_commit.message, '[repair-persian-video-text]') }}" == "true" ]]; then
-            python affilio_radar/affilio_radar.py --repair-persian-video-text
-          elif [[ "${{ contains(github.event.head_commit.message, '[repair-bale-caption]') }}" == "true" ]]; then
-            python affilio_radar/affilio_radar.py --repair-bale-message-id 2
           elif [[ "${{ contains(github.event.head_commit.message, '[growth-tracking-only]') }}" == "true" ]]; then
             python affilio_radar/affilio_radar.py --setup-growth-invites
           else
