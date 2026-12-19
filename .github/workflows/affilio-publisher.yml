@@ -14,7 +14,8 @@ concurrency:
 
 jobs:
   publish:
-    if: ${{ github.event_name == 'workflow_dispatch' || (github.event.workflow_run.head_branch == 'main' && github.event.workflow_run.conclusion != 'cancelled' && (github.event.workflow_run.event == 'schedule' || github.event.workflow_run.event == 'workflow_dispatch' || (github.event.workflow_run.event == 'push' && (contains(github.event.workflow_run.head_commit.message, '[publish-now]') || contains(github.event.workflow_run.head_commit.message, '[scan-now]'))))) }}
+    # Public social publishing has moved to the Dayan project.
+    if: false
     runs-on: ubuntu-latest
     timeout-minutes: 25
     steps:
