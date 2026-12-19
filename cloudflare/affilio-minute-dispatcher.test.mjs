@@ -390,14 +390,16 @@ test("channel cadence clock recognizes every active publishing channel", () => {
   );
 });
 
-test("video dispatcher sees an older pending upload beyond the newest six records", () => {
+test("video dispatcher ignores old YouTube-only backlog while preserving Aparat and Filo", () => {
   const now = Date.now();
   const published = {};
   for (let index = 0; index < 6; index += 1) {
     published[`completed-${index}`] = {
       ts: (now - index * 60_000) / 1000,
       delivery_status: { telegram: "sent" },
-      youtube_upload_status: "uploaded",
+      youtube_upload_status: "pending",
+      aparat_upload_status: "uploaded",
+      filo_upload_status: "uploaded",
       video_generation_status: "generated",
     };
   }
@@ -405,12 +407,16 @@ test("video dispatcher sees an older pending upload beyond the newest six record
     ts: (now - 7 * 60_000) / 1000,
     delivery_status: { telegram: "sent" },
     youtube_upload_status: "pending",
+    aparat_upload_status: "pending",
+    filo_upload_status: "pending",
     video_generation_status: "generated",
   };
-  assert.equal(hasDueVideoRecord({ published }, "youtube", now), true);
-});
-
-test("video destinations accept the canonical selected product without waiting for a photo-channel success", () => {
+  const state = { published };
+  assert.equal(hasDueVideoRecord(state, "youtube", now), false);
+  assert.equal(hasDueVideoRecord(state, "aparat", now), true);
+  assert.equal(hasDueVideoRecord(state, "filo", now), true);
+  assert.equal(hasPendingVideoQueue(state, now), true);
+});test("video destinations accept canonical products on Aparat and Filo while YouTube is paused", () => {
   const now = Date.now();
   const record = {
     ts: (now - 60_000) / 1000,
@@ -426,18 +432,17 @@ test("video destinations accept the canonical selected product without waiting f
     expires_at: new Date(now + 4 * 60 * 60 * 1000).toISOString(),
   };
   const state = { published: { "dkp-selected": record } };
-  for (const platform of ["youtube", "aparat", "filo"]) {
+  for (const platform of ["aparat", "filo"]) {
     assert.equal(videoRecordDue(record, platform, now), true, platform);
     assert.equal(hasDueVideoRecord(state, platform, now), true, platform);
   }
+  assert.equal(hasDueVideoRecord(state, "youtube", now), false);
   assert.equal(videoRecordDue({
     ...record,
     video_dispatch_eligible: false,
     distribution_queue_id: "",
   }, "youtube", now), false);
-});
-
-test("Filo login must be explicitly verified and no older than seven days", () => {
+});test("Filo login must be explicitly verified and no older than seven days", () => {
   const now = Date.now();
   assert.equal(isFiloLoginVerified({}, now), false);
   assert.equal(isFiloLoginVerified({
@@ -454,7 +459,7 @@ test("Filo login must be explicitly verified and no older than seven days", () =
   }, now), false);
 });
 
-test("a successful channel post immediately makes the same product eligible for every video destination", () => {
+test("a successful channel post makes the product eligible for Aparat and Filo only", () => {
   const now = Date.now();
   const record = {
     ts: (now - 60_000) / 1000,
@@ -468,13 +473,12 @@ test("a successful channel post immediately makes the same product eligible for 
     expires_at: new Date(now + 4 * 60 * 60 * 1000).toISOString(),
   };
   const state = { published: { "dkp-channel-event": record } };
-  for (const platform of ["youtube", "aparat", "filo"]) {
+  for (const platform of ["aparat", "filo"]) {
     assert.equal(videoRecordDue(record, platform, now), true, platform);
     assert.equal(hasDueVideoRecord(state, platform, now), true, platform);
   }
-});
-
-test("previously skipped expiry records are redispatched only while the verified offer remains live", () => {
+  assert.equal(hasDueVideoRecord(state, "youtube", now), false);
+});test("previously skipped expiry records are redispatched only while the verified offer remains live", () => {
   const now = Date.now();
   const active = {
     ts: (now - 60_000) / 1000,
@@ -506,7 +510,7 @@ test("previously skipped expiry records are redispatched only while the verified
   assert.equal(videoRecordDue(unverified, "youtube", now), false);
 });
 
-test("the no-expiry correction requeues YouTube and Aparat independently, not Filo", () => {
+test("the no-expiry correction requeues Aparat only while YouTube is paused", () => {
   const now = Date.now();
   const record = {
     ts: (now - 60_000) / 1000,
@@ -520,10 +524,12 @@ test("the no-expiry correction requeues YouTube and Aparat independently, not Fi
   assert.equal(videoRecordDue(record, "youtube", now), true);
   assert.equal(videoRecordDue(record, "aparat", now), true);
   assert.equal(videoRecordDue(record, "filo", now), false);
-  assert.equal(hasPendingVideoQueue({ published: { record } }, now), true);
-});
-
-test("Filo accepts every confirmed channel delivery without requiring a retailer expiry timer", () => {
+  const state = { published: { record } };
+  assert.equal(hasDueVideoRecord(state, "youtube", now), false);
+  assert.equal(hasDueVideoRecord(state, "aparat", now), true);
+  assert.equal(hasDueVideoRecord(state, "filo", now), false);
+  assert.equal(hasPendingVideoQueue(state, now), true);
+});test("Filo accepts every confirmed channel delivery without requiring a retailer expiry timer", () => {
   const now = Date.now();
   const base = {
     ts: (now - 5 * 60_000) / 1000,
@@ -675,67 +681,61 @@ test("video queue ignores legacy age but respects destination-local retry timest
   }
 });
 
-test("YouTube daily quota pause defers only YouTube and automatically resumes", () => {
-  const now = Date.parse("2026-11-17T18:00:00Z");
-  const record = {
-    ts: now / 1000 - 60,
-    video_dispatch_eligible: true,
-    delivery_status: { telegram: "sent" },
-    video_generation_status: "generated",
-    youtube_upload_status: "retry",
-    youtube_next_attempt_at: new Date(now + 60 * 60_000).toISOString(),
-    aparat_upload_status: "pending",
-  };
-  const paused = {
-    published: { item: record },
+test("YouTube is excluded while OfferChin continues on Aparat and Filo", () => {
+  const now = Date.now();
+  const state = {
+    published: {
+      active: {
+        ts: (now - 60_000) / 1000,
+        video_dispatch_eligible: true,
+        delivery_status: { telegram: "sent" },
+        video_generation_status: "generated",
+        youtube_upload_status: "pending",
+        aparat_upload_status: "pending",
+        filo_upload_status: "pending",
+      },
+    },
     youtube_uploads_paused_until: new Date(now + 24 * 60 * 60_000).toISOString(),
   };
-  assert.equal(videoRecordDue(record, "youtube", now), false);
-  assert.equal(hasDueVideoRecord(paused, "youtube", now), false);
-  assert.equal(hasDueVideoRecord(paused, "aparat", now), true, "Aparat must not inherit YouTube's quota pause");
-  const globalOnlyRecord = { ...record };
-  delete globalOnlyRecord.youtube_next_attempt_at;
-  assert.equal(videoRecordDue(globalOnlyRecord, "youtube", now), true);
-  assert.equal(hasDueVideoRecord({
-    published: { item: globalOnlyRecord },
-    youtube_uploads_paused_until: new Date(now + 24 * 60 * 60_000).toISOString(),
-  }, "youtube", now), false, "the global quota pause blocks only YouTube");
-  const resumedRecord = { ...record, youtube_next_attempt_at: new Date(now - 1).toISOString() };
-  const resumed = { published: { item: resumedRecord }, youtube_uploads_paused_until: new Date(now - 1).toISOString() };
-  assert.equal(videoRecordDue(resumedRecord, "youtube", now), true);
-  assert.equal(hasDueVideoRecord(resumed, "youtube", now), true);
-  const legacyQuotaSkip = {
-    ...resumedRecord,
-    youtube_upload_status: "skipped_platform_limit",
-    youtube_skip_reason: "youtube_daily_quota_pause",
-  };
-  assert.equal(videoRecordDue(legacyQuotaSkip, "youtube", now), true);
-});
+  assert.equal(hasDueVideoRecord(state, "youtube", now), false);
+  assert.equal(hasDueVideoRecord(state, "aparat", now), true);
+  assert.equal(hasDueVideoRecord(state, "filo", now), true);
 
-test("YouTube global rolling cadence defers only YouTube until the saved upload slot", () => {
+  const youtubeOnly = {
+    published: {
+      item: {
+        ts: (now - 60_000) / 1000,
+        video_dispatch_eligible: true,
+        delivery_status: { telegram: "sent" },
+        video_generation_status: "generated",
+        youtube_upload_status: "pending",
+        aparat_upload_status: "uploaded",
+        filo_upload_status: "uploaded",
+      },
+    },
+  };
+  assert.equal(hasPendingVideoQueue(youtubeOnly, now), false);
+  assert.equal(videoQueueDispatchDeferReason(youtubeOnly), "video_queue_empty");
+});test("YouTube pending slots never wake the OfferChin minute dispatcher", () => {
   const now = Date.parse("2026-11-22T12:00:00Z");
-  const base = {
-    ts: now / 1000 - 60,
-    video_dispatch_eligible: true,
-    delivery_status: { telegram: "sent" },
-    video_generation_status: "generated",
-    youtube_upload_status: "pending",
-    aparat_upload_status: "pending",
-  };
-  const deferred = {
-    published: { item: base },
-    youtube_next_upload_at: new Date(now + 8 * 60 * 60_000 + 15 * 60_000).toISOString(),
-  };
-  assert.equal(hasDueVideoRecord(deferred, "youtube", now), false);
-  assert.equal(hasDueVideoRecord(deferred, "aparat", now), true);
-  const due = {
-    ...deferred,
+  const youtubeOnly = {
+    published: {
+      item: {
+        ts: now / 1000 - 60,
+        video_dispatch_eligible: true,
+        delivery_status: { telegram: "sent" },
+        video_generation_status: "generated",
+        youtube_upload_status: "pending",
+        aparat_upload_status: "uploaded",
+        filo_upload_status: "uploaded",
+      },
+    },
     youtube_next_upload_at: new Date(now - 1).toISOString(),
   };
-  assert.equal(hasDueVideoRecord(due, "youtube", now), true);
-});
-
-test("editorial photo channel recovery queue is due per destination", () => {
+  assert.equal(hasDueVideoRecord(youtubeOnly, "youtube", now), false);
+  assert.equal(hasPendingVideoQueue(youtubeOnly, now), false);
+  assert.equal(videoQueueDispatchDeferReason(youtubeOnly), "video_queue_empty");
+});test("editorial photo channel recovery queue is due per destination", () => {
   const now = Date.now();
   const state = {
     editorial_channel_queue: [{
@@ -808,7 +808,7 @@ test("editorial photo channel uncertain sends wait for the send watchdog", () =>
   assert.equal(hasDueEditorialChannelQueue(state, now), true);
 });
 
-test("editorial video queue dispatches each destination without product records", () => {
+test("editorial video queue dispatches Aparat and Filo but not YouTube", () => {
   const now = Date.now();
   const state = {
     editorial_video_queue: [{
@@ -824,12 +824,10 @@ test("editorial video queue dispatches each destination without product records"
     }],
   };
   assert.equal(hasPendingVideoQueue(state, now), true);
-  for (const platform of ["youtube", "aparat", "filo"]) {
-    assert.equal(hasDueVideoRecord(state, platform, now), true, platform);
-  }
-});
-
-test("editorial video retry timestamps are destination-local", () => {
+  assert.equal(hasDueVideoRecord(state, "youtube", now), false);
+  assert.equal(hasDueVideoRecord(state, "aparat", now), true);
+  assert.equal(hasDueVideoRecord(state, "filo", now), true);
+});test("editorial video retry timestamps are destination-local", () => {
   const now = Date.now();
   const state = {
     editorial_video_queue: [{
@@ -850,7 +848,7 @@ test("editorial video retry timestamps are destination-local", () => {
   assert.equal(hasDueVideoRecord(state, "filo", now), false);
 });
 
-test("editorial video sender rechecks an uncertain send only after the watchdog", () => {
+test("YouTube editorial retries stay disabled even after the sending watchdog", () => {
   const now = Date.now();
   const state = {
     editorial_video_queue: [{
@@ -859,16 +857,16 @@ test("editorial video sender rechecks an uncertain send only after the watchdog"
       scheduled_at: new Date(now - 60_000).toISOString(),
       platforms: {
         youtube: { status: "sending", attempt_started_at: new Date(now - 5 * 60_000).toISOString() },
+        aparat: { status: "pending" },
       },
     }],
   };
   assert.equal(hasDueVideoRecord(state, "youtube", now), false);
   state.editorial_video_queue[0].platforms.youtube.attempt_started_at =
     new Date(now - 31 * 60_000).toISOString();
-  assert.equal(hasDueVideoRecord(state, "youtube", now), true);
-});
-
-test("terminally skipped video destinations are not redispatched", () => {
+  assert.equal(hasDueVideoRecord(state, "youtube", now), false);
+  assert.equal(hasDueVideoRecord(state, "aparat", now), true);
+});test("terminally skipped video destinations are not redispatched", () => {
   const now = Date.now();
   const base = {
     ts: (now - 30 * 24 * 60 * 60 * 1000) / 1000,
