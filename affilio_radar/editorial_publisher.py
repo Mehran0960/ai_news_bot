@@ -205,12 +205,20 @@ def _selected_channel_destinations() -> tuple[str, ...]:
 
 
 def _selected_video_destinations() -> tuple[str, ...]:
-    """Select one video destination for isolated workers; default to all for legacy runs."""
+    """Select active video destinations; YouTube stays paused while Dayan owns that channel."""
+    youtube_enabled = os.getenv("OFFERCHIN_YOUTUBE_UPLOAD_ENABLED", "false").strip().lower() in {"1", "true", "yes", "on"}
+    available = tuple(
+        destination for destination in VIDEO_DESTINATIONS
+        if destination != "youtube" or youtube_enabled
+    )
     selected = str(os.getenv("OFFERCHIN_EDITORIAL_VIDEO_DESTINATION") or "").strip().lower()
     if not selected:
-        return VIDEO_DESTINATIONS
+        return available
     if selected not in VIDEO_DESTINATIONS:
         raise ValueError("unsupported_editorial_video_destination")
+    if selected == "youtube" and not youtube_enabled:
+        print("EDITORIAL_VIDEO_DESTINATION_DISABLED platform=youtube reason=dayan_owns_offerchin_channel")
+        return ()
     return (selected,)
 
 
