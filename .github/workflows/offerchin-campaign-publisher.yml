@@ -43,7 +43,7 @@ jobs:
           python affilio_radar/campaign_publisher.py --dry-run
 
       - name: Publish campaign independently to Telegram and Bale
-        if: ${{ github.event_name == 'workflow_dispatch' }}
+        if: false
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           AFFILIO_TELEGRAM_CHAT_ID: "@OfferChin"
