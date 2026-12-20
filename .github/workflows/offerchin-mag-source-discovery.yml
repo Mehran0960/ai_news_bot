@@ -2,8 +2,6 @@ name: OfferChin Multi-Source Editorial Discovery
 
 on:
   # Check approved public RSS feeds twice an hour; only metadata enters the review artifact.
-  schedule:
-    - cron: "0 */6 * * *"
   workflow_dispatch:
   push:
     branches:
