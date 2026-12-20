@@ -1,8 +1,6 @@
 name: OfferChin Filo Card Transaction with Encrypted Rollback
 
 on:
-  schedule:
-    - cron: "13,43 * * * *"
   pull_request:
     paths:
       - "affilio_radar/filo_card_auto_apply.py"
