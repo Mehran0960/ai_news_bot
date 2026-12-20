@@ -10,8 +10,6 @@ on:
       - "affilio_radar/test_affilio.py"
       - ".github/workflows/affilio-expiration-cleanup.yml"
   # Run retention cleanup on a separate clock, without occupying the publisher.
-  schedule:
-    - cron: "0 */6 * * *"
   # Explicit manual dispatch remains available for one-time cleanup/repair.
   workflow_dispatch:
 
