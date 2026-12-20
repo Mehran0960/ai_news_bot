@@ -1,14 +1,7 @@
 name: Filo Historical Ownership Flag Audit
 
 on:
-  push:
-    branches:
-      - main
-    paths:
-      - affilio_radar/filo_historical_video_flag_audit.py
-      - .github/workflows/filo-historical-ownership-flag-audit.yml
   workflow_dispatch:
-
 permissions:
   contents: read
 

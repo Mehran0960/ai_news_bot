@@ -1,26 +1,7 @@
 name: OfferChin Storefront (Cloudflare Pages)
 
 on:
-  push:
-    branches: [main]
-    paths:
-      - "offerchin-site/**"
-      - "affilio_radar/candidates.json"
-      - "affilio_radar/state.json"
-      - ".github/workflows/deploy-offerchin-site.yml"
-  pull_request:
-    branches: [main]
-    paths:
-      - "offerchin-site/**"
-      - ".github/workflows/deploy-offerchin-site.yml"
-  workflow_run:
-    workflows:
-      - "Affilio Product Radar"
-      - "Affilio Expired Offer Cleanup"
-    types: [completed]
-    branches: [main]
   workflow_dispatch:
-
 permissions:
   contents: read
 

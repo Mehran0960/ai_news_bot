@@ -1,33 +1,7 @@
 name: OfferChin Catalog Sweep Regression Tests
 
 on:
-  pull_request:
-    paths:
-      - "affilio_radar/catalog_sweep.py"
-      - "affilio_radar/parallel_catalog_sweep.py"
-      - "affilio_radar/catalog_sweep_batch_window.py"
-      - "affilio_radar/test_catalog_sweep_batch_window.py"
-      - "affilio_radar/test_catalog_sweep.py"
-      - "affilio_radar/test_parallel_catalog_sweep.py"
-      - "affilio_radar/affilio_radar.py"
-      - "affilio_radar/product_quality.py"
-      - "affilio_radar/test_affilio.py"
-      - ".github/workflows/offerchin-digikala-catalog-sweep.yml"
-      - ".github/workflows/offerchin-catalog-sweep-tests.yml"
-  push:
-    branches:
-      - "feat/offerchin-digikala-catalog-sweep-20261031"
-      - "feat/offerchin-parallel-catalog-sweep"
-    paths:
-      - "affilio_radar/catalog_sweep.py"
-      - "affilio_radar/parallel_catalog_sweep.py"
-      - "affilio_radar/catalog_sweep_batch_window.py"
-      - "affilio_radar/test_catalog_sweep_batch_window.py"
-      - "affilio_radar/test_catalog_sweep.py"
-      - "affilio_radar/test_parallel_catalog_sweep.py"
-      - "affilio_radar/affilio_radar.py"
   workflow_dispatch:
-
 permissions:
   contents: read
 

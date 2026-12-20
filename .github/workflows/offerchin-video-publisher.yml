@@ -1,10 +1,7 @@
 name: OfferChin Unified Video Publisher
 
 on:
-  # One event per selected canonical product queue. Cloudflare also dispatches
-  # this workflow as a recovery path while any video destination remains pending.
   workflow_dispatch:
-
 permissions:
   contents: write
 

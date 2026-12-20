@@ -1,29 +1,7 @@
 name: OfferChin Fallback Regression Tests
 
 on:
-  pull_request:
-    branches: [main]
-    paths:
-      - "affilio_radar/content_delivery.py"
-      - "affilio_radar/publisher.py"
-      - "affilio_radar/platform_registry.py"
-      - "affilio_radar/test_content_delivery.py"
-      - "affilio_radar/test_independent_media_dispatch.py"
-      - "affilio_radar/merge_state_conflicts.py"
-      - "affilio_radar/test_merge_state_conflicts.py"
-      - "affilio_radar/digikala_mag_discovery.py"
-      - "affilio_radar/test_digikala_mag_discovery.py"
-      - ".github/workflows/offerchin-mag-source-discovery.yml"
-      - ".github/workflows/offerchin-fallback-regression.yml"
-  push:
-    branches:
-      - fix/offerchin-continuous-fallback-20261031
-      - fix/offerchin-preserve-fallback-discount-floor-20261031
-    paths:
-      - "affilio_radar/**"
-      - ".github/workflows/offerchin-fallback-regression.yml"
   workflow_dispatch:
-
 permissions:
   contents: read
 

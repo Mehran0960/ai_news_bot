@@ -1,10 +1,7 @@
 name: OfferChin Aparat Video Upload
 
 on:
-  # The Cloudflare minute dispatcher starts this worker when Aparat's own saved slot is due.
-  # Manual dispatch remains available for controlled recovery.
   workflow_dispatch:
-
 permissions:
   contents: write
 

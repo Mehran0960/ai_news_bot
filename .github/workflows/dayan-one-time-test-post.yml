@@ -1,10 +1,7 @@
 name: Dayan One-time Test Post
 
 on:
-  push:
-    paths:
-      - ".github/dayan-test-request.txt"
-
+  workflow_dispatch:
 permissions:
   contents: write
 

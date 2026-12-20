@@ -1,9 +1,7 @@
 name: OfferChin Editorial Photo Channel Delivery
 
 on:
-  # Cloudflare dispatches this recovery workflow only when a photo destination is due.
   workflow_dispatch:
-
 permissions:
   contents: write
 

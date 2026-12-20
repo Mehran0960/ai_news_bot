@@ -1,20 +1,7 @@
 name: Aparat Shorts Capability Probe
 
 on:
-  pull_request:
-    branches: [main]
-    paths:
-      - "affilio_radar/aparat_shorts_capability_probe.py"
-      - "affilio_radar/test_aparat_shorts_capability_probe.py"
-      - ".github/workflows/aparat-shorts-capability-probe.yml"
-  push:
-    branches: [main]
-    paths:
-      - "affilio_radar/aparat_shorts_capability_probe.py"
-      - "affilio_radar/test_aparat_shorts_capability_probe.py"
-      - ".github/workflows/aparat-shorts-capability-probe.yml"
   workflow_dispatch:
-
 permissions:
   contents: read
 

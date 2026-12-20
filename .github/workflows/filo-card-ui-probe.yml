@@ -1,18 +1,7 @@
 name: Filo Card UI Read-only Probe
 
 on:
-  pull_request:
-    branches: [main]
-    paths:
-      - "affilio_radar/filo_single_video_edit_probe.py"
-      - "affilio_radar/test_filo_card_schema_probe.py"
-      - "affilio_radar/filo_card_apply_pilot.py"
-      - "affilio_radar/test_filo_card_apply_pilot.py"
-      - ".github/workflows/filo-card-transaction.yml"
-      - ".github/workflows/chatgpt-dispatch-bridge.yml"
-      - ".github/workflows/filo-card-ui-probe.yml"
   workflow_dispatch:
-
 permissions:
   contents: read
 

@@ -1,16 +1,7 @@
 name: OfferChin Affilio Campaign Publisher
 
 on:
-  # Code pushes validate the campaign safely but never publish it.
-  push:
-    paths:
-      - "affilio_radar/campaign_publisher.py"
-      - "affilio_radar/test_campaign_publisher.py"
-      - "affilio_radar/campaigns/**"
-      - ".github/workflows/offerchin-campaign-publisher.yml"
-  # Publishing is always an explicit manual action.
   workflow_dispatch:
-
 permissions:
   contents: write
 

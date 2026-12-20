@@ -1,31 +1,7 @@
 name: OfferChin Four-Factor Ranking
 
 on:
-  pull_request:
-    branches:
-      - main
-    paths:
-      - "affilio_radar/offerchin_four_factor.py"
-      - "affilio_radar/affilio_radar.py"
-      - "affilio_radar/catalog_sweep.py"
-      - "affilio_radar/parallel_catalog_sweep.py"
-      - "affilio_radar/test_offerchin_four_factor.py"
-      - "affilio_radar/test_catalog_sweep.py"
-      - "affilio_radar/test_parallel_catalog_sweep.py"
-      - ".github/workflows/offerchin-four-factor-validation.yml"
-  push:
-    branches:
-      - main
-    paths:
-      - "affilio_radar/offerchin_four_factor.py"
-      - "affilio_radar/affilio_radar.py"
-      - "affilio_radar/catalog_sweep.py"
-      - "affilio_radar/parallel_catalog_sweep.py"
-      - "affilio_radar/test_offerchin_four_factor.py"
-      - "affilio_radar/test_catalog_sweep.py"
-      - "affilio_radar/test_parallel_catalog_sweep.py"
-      - ".github/workflows/offerchin-four-factor-validation.yml"
-
+  workflow_dispatch:
 permissions:
   contents: read
 

@@ -1,9 +1,6 @@
 name: MeMarket Quality Diagnostic
 
 on:
-  push:
-    paths:
-      - ".github/workflows/memarket-quality-diagnostic.yml"
   workflow_dispatch:
 permissions:
   contents: read

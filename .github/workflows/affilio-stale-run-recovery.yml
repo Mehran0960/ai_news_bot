@@ -1,10 +1,7 @@
 name: Affilio Stale Run Recovery
 
 on:
-  push:
-    paths:
-      - ".github/workflows/affilio-stale-run-recovery.yml"
-
+  workflow_dispatch:
 permissions:
   actions: write
   contents: read

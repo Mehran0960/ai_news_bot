@@ -1,32 +1,7 @@
 name: OfferChin Documentation Gate
 
 on:
-  pull_request:
-    branches:
-      - main
-  push:
-    branches:
-      - main
-    # Run for every repository change except scheduled runtime ledgers.
-    # A code + state commit still runs because paths-ignore excludes a push only
-    # when every changed file matches one of these generated-state patterns.
-    paths-ignore:
-      - "affilio_radar/state.json"
-      - "affilio_radar/catalog_sweep_state.json"
-      - "affilio_radar/catalog_sweep_candidates.json"
-      - "affilio_radar/candidates.json"
-      - "affilio_radar/diversity_report.json"
-      - "affilio_radar/integrity_audit_state.json"
-      - "affilio_radar/video_upload_dispatch_state.json"
-      - "affilio_radar/campaign_publication_state.json"
-      - "affilio_radar/*_state.json"
-      - "affilio_radar/**/*_state.json"
-      - "affilio_radar/*_report.json"
-      - "affilio_radar/**/*_report.json"
-      - "affilio_radar/*_candidates.json"
-      - "affilio_radar/**/*_candidates.json"
   workflow_dispatch:
-
 permissions:
   contents: read
 

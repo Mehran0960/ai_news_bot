@@ -1,10 +1,7 @@
 name: OfferChin Recent Caption Repair
 
 on:
-  push:
-    paths:
-      - ".github/offerchin-caption-repair-request.json"
-
+  workflow_dispatch:
 permissions:
   contents: write
 

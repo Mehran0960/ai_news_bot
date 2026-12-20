@@ -1,9 +1,7 @@
 name: Affilio Platform Publisher
 
 on:
-  # Manual emergency fallback only. The scheduled OfferChin publisher owns routine delivery.
   workflow_dispatch:
-
 permissions:
   actions: write
   contents: write

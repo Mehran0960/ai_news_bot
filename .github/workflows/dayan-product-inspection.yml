@@ -1,10 +1,7 @@
 name: Dayan Product Page Inspection
 
 on:
-  push:
-    paths:
-      - ".github/dayan-product-inspect.txt"
-
+  workflow_dispatch:
 permissions:
   contents: read
 

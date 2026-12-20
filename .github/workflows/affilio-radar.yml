@@ -1,75 +1,7 @@
 name: Affilio Product Radar
 
 on:
-  push:
-    paths:
-      - "affilio_radar/affilio_radar.py"
-      - "affilio_radar/catalog_sweep.py"
-      - "affilio_radar/parallel_catalog_sweep.py"
-      - "affilio_radar/test_parallel_catalog_sweep.py"
-      - "affilio_radar/test_selection_evidence.py"
-      - "affilio_radar/test_catalog_sweep.py"
-      - "affilio_radar/product_quality.py"
-      - "affilio_radar/affiliate-deal-radar-worker.js"
-      - "cloudflare/affilio-minute-dispatcher.js"
-      - "affilio_radar/affiliate-deal-radar-worker.js"
-      - "affilio_radar/short_video.py"
-      - "affilio_radar/offerchin_visuals.py"
-      - "affilio_radar/assets/retailer-logos/**"
-      - "affilio_radar/assets/fonts/**"
-      - "affilio_radar/offerchin_audio.py"
-      - "affilio_radar/aparat_uploader.py"
-      - "affilio_radar/filo_uploader.py"
-      - ".github/workflows/filo-video-upload.yml"
-      - "affilio_radar/test_filo_uploader.py"
-      - "affilio_radar/test_filo_upload_schedule.py"
-      - "affilio_radar/aparat_shorts_migration.py"
-      - "affilio_radar/test_aparat_shorts_migration.py"
-      - "affilio_radar/state.json"
-      - "affilio_radar/test_affilio.py"
-      - "affilio_radar/test_expiration_monitor.py"
-      - "affilio_radar/test_independent_media_dispatch.py"
-      - "affilio_radar/test_affiliate_deal_radar_worker.mjs"
-      - "affilio_radar/test_short_video.py"
-      - "affilio_radar/test_aparat_uploader.py"
-      - "affilio_radar/expiration_monitor.py"
-      - "affilio_radar/content_delivery.py"
-      - "affilio_radar/publisher.py"
-      - "affilio_radar/platform_registry.py"
-      - "affilio_radar/test_content_delivery.py"
-      - "affilio_radar/test_shared_selection_media_routing.py"
-      - "affilio_radar/integrity_audit.py"
-      - "affilio_radar/integrity_audit_state.py"
-      - "affilio_radar/test_integrity_audit.py"
-      - ".github/workflows/offerchin-integrity-audit.yml"
-      - "affilio_radar/requirements.txt"
-      - "affilio_radar/config/products.json"
-      - "affilio_radar/README.md"
-      - ".github/workflows/affilio-radar.yml"
   workflow_dispatch:
-    inputs:
-      publish:
-        description: "Queue selected deals for the independent multi-platform publisher"
-        required: true
-        type: boolean
-        default: false
-      batch_count:
-        description: "Number of posts for a manual run (1–10)"
-        required: true
-        type: number
-        default: 1
-      clear_previous_posts:
-        description: "Try deleting older public-channel posts before publishing"
-        required: true
-        type: boolean
-        default: false
-      external_scheduler:
-        description: "Legacy compatibility input; routine discovery is now orchestrated by the publisher workflow"
-        required: false
-        type: boolean
-        default: false
-  # Routine discovery is orchestrated as a separate stage by offerchin-publisher.yml.
-
 permissions:
   contents: write
 

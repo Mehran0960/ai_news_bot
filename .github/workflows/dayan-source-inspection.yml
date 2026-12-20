@@ -1,10 +1,7 @@
 name: Dayan Source Message Inspection
 
 on:
-  push:
-    paths:
-      - ".github/dayan-source-inspect.txt"
-
+  workflow_dispatch:
 permissions:
   contents: read
 

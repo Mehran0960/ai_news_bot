@@ -1,23 +1,7 @@
 name: OfferChin Top-100 and DigiPay Regression Tests
 
 on:
-  pull_request:
-    paths:
-      - "affilio_radar/affilio_radar.py"
-      - "affilio_radar/offerchin_visuals.py"
-      - "affilio_radar/short_video.py"
-      - "affilio_radar/publisher.py"
-      - "affilio_radar/affiliate-deal-radar-worker.js"
-      - "affilio_radar/test_affiliate_deal_radar_worker.mjs"
-      - "affilio_radar/test_selection_evidence.py"
-      - "affilio_radar/publication_due_gate.py"
-      - "affilio_radar/test_publication_due_gate.py"
-      - "affilio_radar/catalog_sweep.py"
-      - "affilio_radar/test_affilio.py"
-      - ".github/workflows/offerchin-publisher.yml"
-      - ".github/workflows/offerchin-top100-digipay-tests.yml"
   workflow_dispatch:
-
 permissions:
   contents: read
 

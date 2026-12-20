@@ -1,10 +1,7 @@
 name: OfferChin YouTube Video Upload
 
 on:
-  # The Cloudflare minute dispatcher triggers this workflow only when the saved
-  # YouTube upload slot is due and an eligible published product is waiting.
   workflow_dispatch:
-
 permissions:
   contents: write
 

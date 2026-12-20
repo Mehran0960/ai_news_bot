@@ -1,14 +1,7 @@
 name: Filo Existing Video Edit Form Probe
 
 on:
-  push:
-    branches:
-      - main
-    paths:
-      - affilio_radar/filo_single_video_edit_probe.py
-      - .github/workflows/filo-single-video-edit-probe.yml
   workflow_dispatch:
-
 permissions:
   contents: read
 

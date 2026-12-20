@@ -1,12 +1,7 @@
 name: Sync Official OfferChin Platform Logos
 
 on:
-  push:
-    branches: [main]
-    paths:
-      - ".github/platform-brand-assets-sync.request"
   workflow_dispatch:
-
 permissions:
   contents: write
 

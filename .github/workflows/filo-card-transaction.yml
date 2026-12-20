@@ -1,31 +1,7 @@
 name: OfferChin Filo Card Transaction with Encrypted Rollback
 
 on:
-  pull_request:
-    paths:
-      - "affilio_radar/filo_card_auto_apply.py"
-      - "affilio_radar/test_filo_card_auto_apply.py"
-      - "affilio_radar/filo_card_apply_pilot.py"
-      - ".github/workflows/filo-card-transaction.yml"
   workflow_dispatch:
-    inputs:
-      mode:
-        description: Transaction mode
-        required: true
-        type: choice
-        options: [preflight, apply_follow, apply_auto]
-        default: preflight
-      video_code:
-        description: Allowlisted pilot video code
-        required: false
-        type: string
-        default: ''
-      start_seconds:
-        description: Allowlisted pilot card start time
-        required: false
-        type: number
-        default: 5
-
 concurrency:
   group: filo-card-${{ github.repository }}
   cancel-in-progress: false

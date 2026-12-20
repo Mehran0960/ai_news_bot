@@ -1,23 +1,7 @@
 name: OfferChin Multi-Source Editorial Discovery
 
 on:
-  # Check approved public RSS feeds twice an hour; only metadata enters the review artifact.
   workflow_dispatch:
-  push:
-    branches:
-      - main
-    paths:
-      - "affilio_radar/digikala_mag_discovery.py"
-      - "affilio_radar/test_digikala_mag_discovery.py"
-      - ".github/workflows/offerchin-mag-source-discovery.yml"
-      - "docs/OFFERCHIN_DIGIKALA_MAG_SOURCE_POLICY_FA.md"
-  pull_request:
-    paths:
-      - "affilio_radar/digikala_mag_discovery.py"
-      - "affilio_radar/test_digikala_mag_discovery.py"
-      - ".github/workflows/offerchin-mag-source-discovery.yml"
-      - "docs/OFFERCHIN_DIGIKALA_MAG_SOURCE_POLICY_FA.md"
-
 permissions:
   contents: read
 

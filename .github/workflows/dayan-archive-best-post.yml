@@ -1,10 +1,7 @@
 name: Dayan Archive Best Product Post
 
 on:
-  push:
-    paths:
-      - ".github/dayan-archive-best-request.txt"
-
+  workflow_dispatch:
 permissions:
   contents: write
 

@@ -1,19 +1,7 @@
 name: OfferChin Filo Video Upload
 
 on:
-  # The minute dispatcher starts Filo when its own saved upload slot is due.
-  # Manual dispatch also supports a credentials-only check with no public upload.
   workflow_dispatch:
-    inputs:
-      mode:
-        description: "upload videos or verify login without publishing"
-        required: true
-        type: choice
-        options:
-          - upload
-          - verify-login
-        default: upload
-
 permissions:
   contents: write
 

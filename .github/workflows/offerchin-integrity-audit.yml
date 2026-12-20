@@ -1,9 +1,7 @@
 name: OfferChin Independent Integrity Audit
 
 on:
-  # The minute dispatcher launches this workflow off-slot, separately from publishing.
   workflow_dispatch:
-
 permissions:
   contents: write
 

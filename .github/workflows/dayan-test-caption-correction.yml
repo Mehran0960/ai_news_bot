@@ -1,10 +1,7 @@
 name: Dayan Test Caption Correction
 
 on:
-  push:
-    paths:
-      - ".github/dayan-caption-edit.txt"
-
+  workflow_dispatch:
 permissions:
   contents: read
 

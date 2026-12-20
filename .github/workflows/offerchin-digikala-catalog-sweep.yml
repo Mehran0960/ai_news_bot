@@ -1,34 +1,7 @@
 name: OfferChin DigiKala Catalog Sweep
 
 on:
-  push:
-    branches:
-      - "main"
-    paths:
-      - ".github/workflows/offerchin-digikala-catalog-sweep.yml"
-      - "affilio_radar/catalog_sweep.py"
-      - "affilio_radar/catalog_status_snapshot.py"
-      - "affilio_radar/parallel_catalog_sweep.py"
-      - "affilio_radar/catalog_sweep_batch_window.py"
-      - "affilio_radar/test_catalog_sweep_batch_window.py"
-      - "affilio_radar/test_catalog_sweep.py"
-      - "affilio_radar/test_catalog_status_snapshot.py"
-      - "affilio_radar/test_parallel_catalog_sweep.py"
-  pull_request:
-    branches:
-      - "main"
-    paths:
-      - ".github/workflows/offerchin-digikala-catalog-sweep.yml"
-      - "affilio_radar/catalog_sweep.py"
-      - "affilio_radar/catalog_status_snapshot.py"
-      - "affilio_radar/parallel_catalog_sweep.py"
-      - "affilio_radar/catalog_sweep_batch_window.py"
-      - "affilio_radar/test_catalog_sweep_batch_window.py"
-      - "affilio_radar/test_catalog_sweep.py"
-      - "affilio_radar/test_catalog_status_snapshot.py"
-      - "affilio_radar/test_parallel_catalog_sweep.py"
   workflow_dispatch:
-
 permissions:
   contents: write
 

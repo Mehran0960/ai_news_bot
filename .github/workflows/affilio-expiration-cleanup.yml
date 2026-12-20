@@ -1,18 +1,7 @@
 name: Affilio Expired Offer Cleanup
 
 on:
-  push:
-    paths:
-      - "affilio_radar/expiration_monitor.py"
-      - "affilio_radar/product_quality.py"
-      - "affilio_radar/affilio_radar.py"
-      - "affilio_radar/test_expiration_monitor.py"
-      - "affilio_radar/test_affilio.py"
-      - ".github/workflows/affilio-expiration-cleanup.yml"
-  # Run retention cleanup on a separate clock, without occupying the publisher.
-  # Explicit manual dispatch remains available for one-time cleanup/repair.
   workflow_dispatch:
-
 permissions:
   contents: write
 
