@@ -7,12 +7,8 @@ no_bundle = true
 keep_vars = true
 
 [triggers]
-# OfferChin due-work dispatcher runs every two minutes and performs the 20-minute
-# catalog sweep at UTC minutes 00, 20 and 40 within that same trigger.
-# The Filo dispatch remains isolated on its own Cron and does not enter OfferChin logic.
-# The legacy 7,17,27,37,47,57 slot and the separate catalog offset slot are redundant.
+# Only the isolated native Filo publisher Cron is retained.
 crons = [
-  "*/2 * * * *",
   "3,13,23,33,43,53 * * * *",
 ]
 

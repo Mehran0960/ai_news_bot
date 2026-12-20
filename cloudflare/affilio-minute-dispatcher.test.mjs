@@ -1017,6 +1017,31 @@ test("Filo retries a stale queued publisher only when GitHub confirms it has zer
   ), true, "the isolated Filo Cron must not enter OfferChin dispatch paths");
 });
 
+test("non-Filo Cron triggers are inert after all other projects are paused", async () => {
+  const calls = [];
+  const originalFetch = globalThis.fetch;
+  globalThis.fetch = async input => {
+    calls.push(String(input));
+    throw new Error("No outbound request is allowed for a non-Filo Cron.");
+  };
+
+  try {
+    await worker.scheduled(
+      { scheduledTime: Date.now(), cron: "*/2 * * * *" },
+      {
+        GITHUB_TOKEN: "unused-legacy-token",
+        FILO_GITHUB_TOKEN: "test-token-not-a-real-secret",
+        OFFERCHIN_PUBLISHING_ENABLED: "false",
+      }
+    );
+  } finally {
+    globalThis.fetch = originalFetch;
+  }
+
+  assert.deepEqual(calls, []);
+});
+
+
 test("Filo never bypasses an active in-progress publisher to recover a queued record", async () => {
   const now = Date.now();
   const activeRun = {

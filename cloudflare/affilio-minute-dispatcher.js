@@ -36,8 +36,7 @@ export function isFiloDispatchCron(cron) {
   return String(cron || "") === FILO_DISPATCH_CRON;
 }
 
-// The public OfferChin publishing surface has been handed off to Dayan.
-// Discovery, catalog maintenance, audits and the isolated Goushibaaz cron remain active.
+// Only the isolated Goushibaaz Filo Cron remains active in this shared Worker.
 export function isOfferChinPublishingEnabled(env = {}) {
   return String(env && env.OFFERCHIN_PUBLISHING_ENABLED || "false").trim().toLowerCase() === "true";
 }
@@ -833,108 +832,36 @@ export function isIntegrityAuditDispatchMinute(minuteValue) {
 }
 
 async function runScheduledCheck(env, scheduledTime, scheduledCron) {
-  const tick = Number.isFinite(Number(scheduledTime)) ? new Date(Number(scheduledTime)) : new Date();
+  const tick = Number.isFinite(Number(scheduledTime))
+    ? new Date(Number(scheduledTime))
+    : new Date();
 
-  // This exact Cron is isolated: it dispatches only the native Goushibaaz Filo
-  // scan and returns before reading or dispatching any OfferChin state.
-  if (isFiloDispatchCron(scheduledCron)) {
-    if (!env.FILO_GITHUB_TOKEN) {
-      console.error("GOUSHIBAAZ_FILO_DISPATCH_BLOCKED: FILO_GITHUB_TOKEN is not configured.");
-      return;
-    }
-    try {
-      await dispatchWorkflowIfIdle(
-        FILO_API,
-        env.FILO_GITHUB_TOKEN,
-        FILO_WORKFLOW,
-        FILO_RUNNING_STALE_MINUTES,
-        FILO_QUEUED_STALE_MINUTES,
-        { ignoreOrphanedNoJobs: true }
-      );
-    } catch (error) {
-      console.error("GOUSHIBAAZ_FILO_DISPATCH_FAILED", String(error).slice(0, 900));
-    }
+  // Only the isolated Filo Cron is allowed to dispatch work from this shared Worker.
+  // All legacy OfferChin/Catalog/Audit triggers are intentionally inert after handoff.
+  if (!isFiloDispatchCron(scheduledCron)) {
+    console.log(
+      "NON_FILO_CRON_SKIPPED cron=" + String(scheduledCron || "unknown") +
+      " reason=only_filo_project_enabled"
+    );
     return;
   }
 
-  const hasOfferChinToken = Boolean(env.GITHUB_TOKEN);
-  if (!hasOfferChinToken) {
-    console.error("SCHEDULED_DISPATCH_BLOCKED: GITHUB_TOKEN is not configured for OfferChin.");
+  if (!env.FILO_GITHUB_TOKEN) {
+    console.error("GOUSHIBAAZ_FILO_DISPATCH_BLOCKED: FILO_GITHUB_TOKEN is not configured.");
     return;
   }
 
-  const state = await readOfferChinState(env.GITHUB_TOKEN);
-
-  if (isCatalogSweepDispatchMinute(tick.getUTCMinutes())) {
-    // Continue persisted catalog pages on the twenty-minute catalog slot. If category discovery is in
-    // backoff and no work remains, wait for its retry_after rather than launching a
-    // failing full workflow every minute. Catalog status is used only for catalog
-    // dispatch; video fan-out has an independent gate and never waits for this scan.
-    let catalogStatusForDispatch = null;
-    try {
-      catalogStatusForDispatch = await readCatalogSweepStatus(env.GITHUB_TOKEN);
-      const categoryRetryAt = Date.parse(String(
-        catalogStatusForDispatch && catalogStatusForDispatch.category_discovery_retry_after || ""
-      ));
-      const pendingPages = Math.max(0, Number(catalogStatusForDispatch && catalogStatusForDispatch.pending_page_count || 0));
-      if (Number.isFinite(categoryRetryAt) && categoryRetryAt > tick.getTime() && pendingPages === 0) {
-        console.log("OFFERCHIN_CATALOG_DISCOVERY_BACKOFF seconds_remaining=" +
-          Math.ceil((categoryRetryAt - tick.getTime()) / 1000));
-      } else {
-        await dispatchWorkflowIfIdle(
-          CATALOG_API,
-          env.GITHUB_TOKEN,
-          CATALOG_WORKFLOW,
-          18,
-          8,
-          { ignoreOrphanedNoJobs: true }
-        );
-      }
-    } catch (error) {
-      console.error("OFFERCHIN_CATALOG_SWEEP_DISPATCH_FAILED", String(error).slice(0, 900));
-    }
-  
-  } else {
-    console.log("OFFERCHIN_CATALOG_SWEEP_DEFERRED reason=resource_aware_cadence interval_minutes=" + CATALOG_SWEEP_INTERVAL_MINUTES);
-  }
-
-  // Run the integrity audit on its own five-minute slot; it must not be gated
-  // by the twenty-minute catalog-sweep boundary above.
-  if (isIntegrityAuditDispatchMinute(tick.getUTCMinutes())) {
-    try {
-      await dispatchWorkflowIfIdle(AUDIT_API, env.GITHUB_TOKEN, AUDIT_WORKFLOW, 8, 4);
-    } catch (error) {
-      console.error("OFFERCHIN_INTEGRITY_AUDIT_DISPATCH_FAILED", String(error).slice(0, 900));
-    }
-  }
-
-  if (!isOfferChinPublishingEnabled(env)) {
-    console.log("OFFERCHIN_MEDIA_PUBLICATION_PAUSED handoff=Dayan; catalog_and_integrity_maintenance_remain_enabled");
-    return;
-  }
-
-  let publisherProtected = false;
   try {
-    publisherProtected = await dispatchPublisherWhenDue(env, tick, state) === true;
+    await dispatchWorkflowIfIdle(
+      FILO_API,
+      env.FILO_GITHUB_TOKEN,
+      FILO_WORKFLOW,
+      FILO_RUNNING_STALE_MINUTES,
+      FILO_QUEUED_STALE_MINUTES,
+      { ignoreOrphanedNoJobs: true }
+    );
   } catch (error) {
-    // On an uncertain dispatch result, prefer waiting for the next poll over
-    // racing the primary publisher with a second sender.
-    publisherProtected = true;
-    console.error("OFFERCHIN_PUBLISHER_DISPATCH_FAILED", String(error).slice(0, 900));
-  }
-
-  // Every video destination has its own due check, workflow and failure boundary.
-  // No channel/editorial schedule or sibling media workflow can block it.
-  try {
-    await dispatchEditorialChannelUploadsWhenDue(env, tick, state, publisherProtected);
-  } catch (error) {
-    console.error("OFFERCHIN_EDITORIAL_CHANNEL_DISPATCH_FAILED", String(error).slice(0, 900));
-  }
-
-  try {
-    await dispatchVideoUploadsWhenDue(env, tick, state);
-  } catch (error) {
-    console.error("OFFERCHIN_VIDEO_DISPATCH_FAILED", String(error).slice(0, 900));
+    console.error("GOUSHIBAAZ_FILO_DISPATCH_FAILED", String(error).slice(0, 900));
   }
 }
 
