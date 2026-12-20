@@ -10,8 +10,6 @@ on:
       - "affilio_radar/editorial_bank.json"
       - "affilio_radar/editorial_content.py"
       - "affilio_radar/editorial_publisher.py"
-  schedule:
-    - cron: "0 */2 * * *"
   workflow_dispatch:
 
 permissions:
