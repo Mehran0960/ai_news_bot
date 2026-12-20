@@ -2,12 +2,6 @@ name: Opportunity Hunter
 
 on:
   workflow_dispatch:
-  push:
-    paths:
-      - 'opportunity_hunter/**'
-      - '.github/workflows/opportunity-hunter.yml'
-  # Scheduled execution paused: this independent scanner is outside Filo and OfferChin.
-
 permissions:
   contents: read
 

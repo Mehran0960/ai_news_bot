@@ -1,15 +1,7 @@
 name: OfferChin Filo Login Verification (Isolated)
 
 on:
-  push:
-    branches: [main]
-    paths:
-      - ".github/workflows/filo-login-verification.yml"
-      - "affilio_radar/filo_uploader.py"
-      - ".github/workflows/filo-video-upload.yml"
-  # Re-run isolated verification whenever this workflow's policy is intentionally refreshed.
   workflow_dispatch:
-
 permissions:
   contents: read
 

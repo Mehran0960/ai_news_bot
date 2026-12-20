@@ -2,11 +2,6 @@ name: Affilio Countdown Refresh
 
 on:
   workflow_dispatch:
-  push:
-    paths:
-      - ".github/workflows/affilio-countdown-refresh.yml"
-      - "affilio_radar/affilio_radar.py"
-
 permissions:
   contents: read
 
