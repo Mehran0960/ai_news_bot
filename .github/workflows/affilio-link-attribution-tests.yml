@@ -41,5 +41,6 @@ jobs:
             test_affilio.AffilioRadarTests.test_purchase_button_always_opens_direct_affilio_url_without_tracker \
             test_affilio.AffilioRadarTests.test_send_photo_adds_one_direct_affiliate_purchase_button \
             test_affilio.AffilioRadarTests.test_send_bale_photo_adds_channel_and_purchase_button \
+            test_affilio.AffilioRadarTests.test_snappshop_bale_purchase_button_uses_correct_store_name \
             test_affilio.AffilioRadarTests.test_edit_telegram_caption_preserves_affiliate_purchase_button \
             test_affilio.AffilioRadarTests.test_edit_bale_caption_preserves_purchase_button
