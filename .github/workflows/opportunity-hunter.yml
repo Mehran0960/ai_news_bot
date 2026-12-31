@@ -2,12 +2,26 @@ name: Opportunity Hunter
 
 on:
   workflow_dispatch:
+  schedule:
+    # Daily at 08:45 Tehran time (05:15 UTC).
+    - cron: "15 5 * * *"
+  push:
+    branches:
+      - main
+    paths:
+      - "opportunity_hunter/**"
+      - ".github/workflows/opportunity-hunter.yml"
+  pull_request:
+    paths:
+      - "opportunity_hunter/**"
+      - ".github/workflows/opportunity-hunter.yml"
+
 permissions:
   contents: read
 
 concurrency:
   group: opportunity-hunter-scan
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   scan:
@@ -20,16 +34,19 @@ jobs:
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
-          python-version: '3.12'
+          python-version: "3.12"
 
       - name: Run automated tests
         run: python -m unittest discover -s opportunity_hunter/tests -v
 
+      # PR validation stays network-free. Public-source scanning runs only
+      # on manual, scheduled, or main-branch executions.
       - name: Scan public sources
+        if: github.event_name != 'pull_request'
         run: python opportunity_hunter/scan.py
 
       - name: Upload scan report
-        if: always()
+        if: always() && github.event_name != 'pull_request'
         uses: actions/upload-artifact@v4
         with:
           name: opportunity-hunter-${{ github.run_id }}
