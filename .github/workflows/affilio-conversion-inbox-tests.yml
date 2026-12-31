@@ -1,0 +1,49 @@
+name: Affilio Conversion Inbox Tests
+
+on:
+  pull_request:
+    paths:
+      - "affilio_radar/conversion_inbox/**"
+      - ".github/workflows/affilio-conversion-inbox-tests.yml"
+  push:
+    branches:
+      - main
+    paths:
+      - "affilio_radar/conversion_inbox/**"
+      - ".github/workflows/affilio-conversion-inbox-tests.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: affilio-conversion-inbox-tests-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Check Worker syntax and regression tests
+        run: |
+          cp affilio_radar/conversion_inbox/worker.js affilio_radar/conversion_inbox/worker.mjs
+          node --check affilio_radar/conversion_inbox/worker.mjs
+          node --test affilio_radar/conversion_inbox/test_worker.mjs
+      - name: Validate D1 migration with SQLite
+        run: |
+          python - <<'PY'
+          import sqlite3
+          from pathlib import Path
+          sql = Path("affilio_radar/conversion_inbox/migrations/0001_conversion_events.sql").read_text(encoding="utf-8")
+          db = sqlite3.connect(":memory:")
+          db.executescript(sql)
+          columns = {row[1] for row in db.execute("PRAGMA table_info(affilio_conversion_events)")}
+          required = {"conversion_id", "event_type", "status", "event_timestamp", "aff_sub", "payout_toman", "amount_toman", "items_json", "received_at"}
+          assert required <= columns
+          print("D1_CONVERSION_SCHEMA_VALID")
+          PY

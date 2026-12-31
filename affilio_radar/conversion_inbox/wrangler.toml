@@ -1,0 +1,22 @@
+name = "affilio-conversion-inbox"
+main = "worker.js"
+account_id = "10dc992b8d84b77f509975e21ce5499d"
+compatibility_date = "2026-12-31"
+workers_dev = true
+keep_vars = true
+
+[[d1_databases]]
+binding = "DB"
+database_name = "affiliate-deal-radar"
+database_id = "ff8da0f0-7b6e-425e-b2d9-7fa55a2edf02"
+migrations_dir = "migrations"
+
+[observability]
+enabled = true
+head_sampling_rate = 0.1
+
+[observability.logs]
+enabled = true
+head_sampling_rate = 0.1
+invocation_logs = false
+persist = false
