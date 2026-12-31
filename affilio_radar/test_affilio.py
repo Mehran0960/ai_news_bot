@@ -4325,7 +4325,10 @@ class AffilioRadarTests(unittest.TestCase):
             _send_bale_photo(b"photo-bytes", "caption", link)
         markup = json.loads(post.call_args.kwargs["data"]["reply_markup"])
         self.assertEqual(markup["inline_keyboard"][0][0]["text"], purchase_action_label("اسنپ‌شاپ"))
-        self.assertEqual(markup["inline_keyboard"][0][0]["url"], link)
+        button_url = markup["inline_keyboard"][0][0]["url"]
+        self.assertEqual(urlsplit(button_url).netloc, "aflo.ir")
+        self.assertEqual(parse_qs(urlsplit(button_url).query).get("p"), ["https://snappshop.ir/product/snp-25751584"])
+        self.assertEqual(parse_qs(urlsplit(button_url).query).get("aff_sub"), ["oc_snp-25751584_bale"])
 
     def test_original_price_is_never_shown_in_telegram_or_bale_caption(self):
         product = {"title": "محصول نمونه", "current_price": 123_200, "original_price": 1_108_800, "discount_percent": 89}
