@@ -713,15 +713,38 @@ def tracked_affiliate_button_url(
     caption_experiment_id: str = "",
     caption_variant: str = "",
 ) -> str:
-    """Return the verified Affilio URL unchanged; purchase clicks never visit an intermediary.
+    """Keep the direct Affilio purchase route and attach its documented source sub-id.
 
-    The tracking parameters remain in the signature for backwards compatibility with
-    callers, but click analytics, experiment attribution, and tracker health are not
-    allowed to alter the user's purchase route. This keeps the CTA independent of
-    OfferChin/Cloudflare availability and resilient to an Iran-wide internet split.
+    The buyer still opens aflo.ir directly; no OfferChin Worker, shortener, proxy,
+    or analytics service sits in the purchase path. Affilio returns aff_sub in its
+    Conversion Postback, letting us attribute approved commission to product/source.
     """
     original = str(affiliate_url or "").strip()
-    return original if _is_valid_affilio_tracking_url(original) else ""
+    if not _is_valid_affilio_tracking_url(original):
+        return ""
+
+    source_value = str(source or "unknown").strip().lower()
+    allowed_sources = {"telegram", "bale", "rubika", "eitaa", "youtube", "aparat", "filo"}
+    destination = _affiliate_product_destination(original)
+    pid = product_id(destination)
+    if source_value not in allowed_sources or not pid:
+        return original
+
+    aff_sub = f"oc_{pid}_{source_value}"
+    if len(aff_sub) > 255 or not re.fullmatch(r"[A-Za-z0-9_-]{1,255}", aff_sub):
+        return original
+
+    parsed = urlsplit(original)
+    query = parse_qs(parsed.query, keep_blank_values=True)
+    # Replace, rather than duplicate, an older sub-id when a link is reused or repaired.
+    query["aff_sub"] = [aff_sub]
+    return urlunsplit((
+        parsed.scheme,
+        parsed.netloc,
+        parsed.path,
+        urlencode(query, doseq=True),
+        parsed.fragment,
+    ))
 
 
 def creative_experiment_assignment(product_id_value: str) -> tuple[str, str]:

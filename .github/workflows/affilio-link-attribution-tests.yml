@@ -1,0 +1,46 @@
+name: Affilio Direct Link Attribution Tests
+
+on:
+  pull_request:
+    paths:
+      - "affilio_radar/affilio_radar.py"
+      - "affilio_radar/test_affilio.py"
+      - ".github/workflows/affilio-link-attribution-tests.yml"
+  push:
+    branches:
+      - main
+    paths:
+      - "affilio_radar/affilio_radar.py"
+      - "affilio_radar/test_affilio.py"
+      - ".github/workflows/affilio-link-attribution-tests.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: affilio-link-attribution-tests-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install test dependencies
+        run: python -m pip install -r affilio_radar/requirements.txt
+      - name: Test direct Aflo purchase links and source attribution
+        working-directory: affilio_radar
+        run: |
+          python -m unittest -v \
+            test_affilio.AffilioRadarTests.test_snappshop_product_urls_and_affilio_destination \
+            test_affilio.AffilioRadarTests.test_purchase_button_always_opens_direct_affilio_url_without_tracker \
+            test_affilio.AffilioRadarTests.test_send_photo_adds_one_direct_affiliate_purchase_button \
+            test_affilio.AffilioRadarTests.test_send_bale_photo_adds_channel_and_purchase_button \
+            test_affilio.AffilioRadarTests.test_snappshop_bale_purchase_button_uses_correct_store_name \
+            test_affilio.AffilioRadarTests.test_edit_telegram_caption_preserves_affiliate_purchase_button \
+            test_affilio.AffilioRadarTests.test_edit_bale_caption_preserves_purchase_button
